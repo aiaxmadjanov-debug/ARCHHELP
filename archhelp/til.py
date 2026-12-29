@@ -113,6 +113,8 @@ async def chiqish(make_request, bot, method):
         u = {}
         if isinstance(getattr(method, "text", None), str):
             u["text"] = matn(method.text, t)
+        if isinstance(getattr(method, "caption", None), str):
+            u["caption"] = matn(method.caption, t)
         if getattr(method, "reply_markup", None) is not None:
             u["reply_markup"] = _kb(method.reply_markup, t)
         if u:

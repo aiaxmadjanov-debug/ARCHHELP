@@ -19,6 +19,8 @@ if "til" not in [x[1] for x in _c.execute("PRAGMA table_info(users)")]:
     _c.execute("ALTER TABLE users ADD COLUMN til TEXT")
 _c.execute("CREATE TABLE IF NOT EXISTS test(id INTEGER, vaqt TEXT, mavzu TEXT, ball INTEGER, jami INTEGER)")
 _c.execute("CREATE TABLE IF NOT EXISTS tarjima(til TEXT, uz TEXT, matn TEXT, PRIMARY KEY(til,uz))")
+_c.execute("CREATE TABLE IF NOT EXISTS korilgan(id INTEGER, savol TEXT, PRIMARY KEY(id,savol))")
+_c.execute("CREATE TABLE IF NOT EXISTS rasm(nom TEXT PRIMARY KEY, fid TEXT)")
 _c.commit()
 _til = {}
 
@@ -43,6 +45,31 @@ def tarjima_ol(t, L):
 
 def tarjima_yoz(t, d):
     _c.executemany("INSERT OR REPLACE INTO tarjima VALUES(?,?,?)", [(t, u, m) for u, m in d.items()])
+    _c.commit()
+
+
+def savol_korilgan(uid):
+    return {x[0] for x in _c.execute("SELECT savol FROM korilgan WHERE id=?", (uid,))}
+
+
+def savol_belgila(uid, s):
+    _c.execute("INSERT OR IGNORE INTO korilgan VALUES(?,?)", (uid, s))
+    _c.commit()
+
+
+def savol_unut(uid, S):
+    _c.executemany("DELETE FROM korilgan WHERE id=? AND savol=?", [(uid, s) for s in S])
+    _c.commit()
+
+
+def rasm_ol(nom):
+    """Telegramga bir marta yuklangan rasm qayta yuklanmaydi."""
+    x = _c.execute("SELECT fid FROM rasm WHERE nom=?", (nom,)).fetchone()
+    return x and x[0]
+
+
+def rasm_yoz(nom, fid):
+    _c.execute("INSERT OR REPLACE INTO rasm VALUES(?,?)", (nom, fid))
     _c.commit()
 
 
@@ -143,8 +170,9 @@ def qosh_fayldan(yol):
     _c.executemany("INSERT OR REPLACE INTO users(id,username,ism,kelgan,oxirgi,faol,til) VALUES(?,?,?,?,?,?,?)", R)
     if not _c.execute("SELECT COUNT(*) FROM test").fetchone()[0]:
         _c.executemany("INSERT INTO test VALUES(?,?,?,?,?)", T)
-    if k.execute("SELECT 1 FROM sqlite_master WHERE name='tarjima'").fetchone():
-        _c.executemany("INSERT OR IGNORE INTO tarjima VALUES(?,?,?)", k.execute("SELECT * FROM tarjima").fetchall())
+    for j, n in (("tarjima", 3), ("korilgan", 2)):
+        if k.execute("SELECT 1 FROM sqlite_master WHERE name=?", (j,)).fetchone():
+            _c.executemany(f"INSERT OR IGNORE INTO {j} VALUES({','.join('?' * n)})", k.execute(f"SELECT * FROM {j}").fetchall())
     _til.clear()
     _c.executemany("INSERT OR IGNORE INTO amal VALUES(?,?,?)", A)
     _c.commit()

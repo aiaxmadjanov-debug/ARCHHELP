@@ -281,7 +281,7 @@ Sof: {} m, {} kg¦Чистый: {} м, {} кг¦Net: {} m, {} kg
 🌐 <b>Tilni tanlang / Выберите язык / Choose a language</b>¦🌐 <b>Tilni tanlang / Выберите язык / Choose a language</b>¦🌐 <b>Tilni tanlang / Выберите язык / Choose a language</b>
 ✅ Til: O‘zbekcha¦✅ Язык: Русский¦✅ Language: English
 📝 <b>Arxitektura testi</b>¦📝 <b>Тест по архитектуре</b>¦📝 <b>Architecture quiz</b>
-Savollar faqat amaldagi ShNQ bandlaridan tuzilgan: jami {} ta savol.¦Вопросы составлены только по пунктам действующих ШНК: всего {}.¦All questions come from clauses of the current SHNQ codes: {} in total.
+Savollar faqat amaldagi ShNQ bandlaridan tuzilgan. Bazada {} ta savol bor.¦Вопросы составлены только по пунктам действующих ШНК. В базе {} вопросов.¦All questions come from clauses of the current SHNQ codes. The database has {} questions.
 Har testda 10 ta savol. Javobdan keyin to‘g‘ri qiymat, band raqami va asl matni chiqadi.¦В каждом тесте 10 вопросов. После ответа покажу верное значение, номер пункта и его текст.¦Each quiz has 10 questions. After each answer you will see the right value, the clause number and its text.
 Mavzuni tanlang:¦Выберите тему:¦Choose a topic:
 📝 <b>{}</b>  •  savol {}/{}¦📝 <b>{}</b>  •  вопрос {}/{}¦📝 <b>{}</b>  •  question {}/{}
@@ -311,3 +311,7 @@ Bu savolga javob berilgan.¦На этот вопрос уже отвечено.�
 ℹ️ Bu bo‘limning batafsil matni hozircha o‘zbekcha.¦ℹ️ Подробный текст этого раздела пока на узбекском.¦ℹ️ The detailed text of this section is in Uzbek for now.
 {}-band, {}-jadval¦Пункт {}, таблица {}¦Clause {}, table {}
 {}-band¦Пункт {}¦Clause {}
+✏️ Bo‘sh joyga qaysi qiymat to‘g‘ri keladi?¦✏️ Какое значение пропущено?¦✏️ Which value is missing?
+🏗 Loyihada bu o‘lcham <b>{}</b> qabul qilingan. ShNQ talabiga mosmi?¦🏗 В проекте принято <b>{}</b>. Соответствует ли это ШНК?¦🏗 The project uses <b>{}</b>. Does it comply with SHNQ?
+📐 ShNQ bo‘yicha: <b>{}</b>¦📐 По ШНК: <b>{}</b>¦📐 By SHNQ: <b>{}</b>
+👀 Ko‘rgan savollaringiz: {} / {}¦👀 Просмотрено вопросов: {} / {}¦👀 Questions seen: {} / {}

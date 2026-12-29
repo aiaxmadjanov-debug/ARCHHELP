@@ -95,3 +95,6 @@ Keyingi ▶️¦Следующая ▶️¦Next ▶️
 🔁 Yana test¦🔁 Ещё тест¦🔁 Another quiz
 ❗ Xatolarim¦❗ Мои ошибки¦❗ My mistakes
 ⏹ Tugatish¦⏹ Завершить¦⏹ Finish
+🏗 Konstruksiya va tizimlar¦🏗 Конструкции и системы¦🏗 Structures and systems
+✅ Mos¦✅ Соответствует¦✅ Complies
+❌ Mos emas¦❌ Не соответствует¦❌ Does not comply
