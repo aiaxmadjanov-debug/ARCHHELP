@@ -1,0 +1,3058 @@
+============================================================
+ARCHHELP — SHNQ DOCUMENT
+============================================================
+CODE: SHNQ 2.08.16-24
+CATEGORY: residential
+LEX.UZ: https://lex.uz/uz/docs/-7641633
+TITLE: SHNQ 2.08.16-24 “Bank muassasalari” shaharsozlik normalari va qoidalarini tasdiqlash toʻgʻrisida
+============================================================
+
+SHNQ 2.08.16-24 “Bank muassasalari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+ILOVA
+SHNQ 2.08.16-24 “Bank muassasalari” shaharsozlik normalari va qoidalari
+1-bob. Shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari, texnik jihatdan tartibga solish sohasidagi normativ hujjatlar hamda qurilish reglamentiga havolalar
+2-bob. Atamalar va ta'riflar
+3-bob. Umumiy qoidalar
+1-§. Asosiy talablar
+2-§. Yong'in xavfsizligiga qo'yiladigan talablar
+4-bob. Markaziy bank va uning hududiy bosh boshqarmalarining binolari qurilishini rejalashtirishning konstruktiv yechimlari
+1-§. Umumiy talablar
+2-§. Markaziy bank va uning hududiy bosh boshqarmalari binolari ning xonalariga qo'yiladigan talablar
+3-§. Markaziy bank va uning hududiy bosh boshqarmalari ning m a'muriy xonalariga qo'yiladigan talablar
+4-§. Markaziy bank va uning hududiy bosh boshqarmalarining elektron-hisoblash texnikasi va aloqa vositalari uchun mo'ljallangan maxsus xonalar iga qo'yiladigan talablar
+5-§. Markaziy bank va uning hududiy bosh boshqarmalarining ish yuritish va arxiv xonalariga qo'yiladigan talablar
+6-§. Markaziy bank va uning hududiy bosh boshqarmalari binolaridagi yordamchi va xizmat ko'rsatuvchi xonalarga qo'yiladigan talablar
+5-bob. Markaziy bankning hududiy bosh boshqarmalari HKKM binolari qurilishini rejalashtirishning konstruktiv yechimlariga qo'yiladigan talablar
+1-§. Umumiy talablar
+2-§. Hisob-kitob amaliyot zali
+3-§. Ma'muriy xonalar
+4-§. Markaziy bankning hududiy bosh boshqarmalari HKKM binolaridagi yordamchi va xizmat ko'rsatuvchi xonalarga qo'yiladigan talablar
+6-bob. Tijorat banklari binolarini loyihalashga qo'yiladigan talablar
+1-§. Tijorat banklari binolarining hajmiy-rejaviy va konstruktiv yechimlariga qo'yiladigan talablar
+2-§. Tijorat banklarining hisob-kitob amaliyot bloki
+3-§. Bank ishini avtomatlashtirish bo'linmalarining xonalari hamda Axborot-hisoblash markazi va plastik kartalar bo'yicha protsessing markaziga qo'yiladigan talablar
+4-§. Tijorat banklarining ma'muriy va xizmat xonalari
+5-§. Tijorat banklarining yordamchi va xo'jalik xonalariga qo'yiladigan talablar
+7-bob. Muhandislik ta'minoti tizimlari
+1-§. Suv ta'minoti va oqova suvlarni chiqarib yuborish tarmoqlariga qo'yiladigan talablar
+2-§. Issiqlik ta'minoti, isitish, ventilyatsiya va havoni konditsonerlash tizimlari
+3-§. Tabiiy va sun'iy yoritish tizimlari
+4-§. Elektr ta'minoti va elektr qurilmalari
+1-ILOVA
+Markaziy bank va uning hududiy bosh boshqarmalari rahbarlari hamda ularning o'rinbosarlari uchun mo'ljallangan xonalar, shuningdek mazkur xonalar oldidagi qabulxonalarning maydoni
+2-ILOVA
+Tijorat banklari filiallarining binolaridagi rahbarlar uchun mo'ljallangan xonalar va qabulxonalar maydoni
+3-ILOVA
+Bank muassasalari binolarining xonalaridagi havo harorati va havoni almashtirish karraligi
+4-ILOVA
+Po'lat-fibrobetondan ishlangan himoya to'suvchi konstruksiyalarning parametrlari
+5-ILOVA
+Panjarali himoya eshiklari va deraza panjaralariga qo'yiladigan texnik talablar
+6-ILOVA
+Xonada mo'ljal olish uchun zarur bo'lgan ko'rinuvchanlikni ta'minlash uchun xonalardan tutunni ventilyatsiya qilish vaqti
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining buyrug'i, 18.06.2025 yildagi 01/2-35-son
+Kuchga kirish sanasi
+22.07.2025
+Qo'shimcha axborot
+Asosiy rekvizitlar
+Kodifikatsiya
+Qayta ko'rib chiqilgan hujjatlar
+Hujjatni qayta ko'rib chiqishga asos bo'lgan hujjatlar
+Korrespondentlar
+Respondentlar
+Ulashish
+Telegram
+Facebook
+Twitter
+Instagram
+Hammasi
+Keyingi tahrirga havola
+Oldingi tahrirga havola
+QTUK bo'yicha indekslash
+QMQ bo'yicha indekslash
+O'zgartirishlar manbasi
+Rasmiy nashr manbasi
+Ko'rinish
+Рус
+Ўзб
+O'zb
+O'zb|Рус
+|
+[
+OKOZ:
+1.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.13.00.00 Shaharsozlik va arxitektura / 09.13.05.00 Shaharsozlik normativlari. Shaharsozlik hujjatlari. Ekspertiza]
+[
+TSZ:
+1.
+Iqtisodiyot / Arxitektura va qurilish]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'ZBEKISTON RESPUBLIKASI QURILISH VA UY-JOY KOMMUNAL XO'JALIGI VAZIRINING
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Buyrug'i
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.16-24 “Bank muassasalari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+[O'zbekiston Respublikasi Adliya vazirligi tomonidan 2025-yil 22-iyulda hisobga olindi, hisob raqami 360]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasining Shaharsozlik
+kodeksi
+hamda Vazirlar Mahkamasining 2024-yil 23-apreldagi 231-son “Qurilish sohasidagi normativ hujjatlarni xalqaro standartlar bilan uyg'unlashtirish chora-tadbirlari to'g'risida”gi
+qaroriga
+muvofiq buyuraman:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. SHNQ 2.08.16-24 “Bank muassasalari” shaharsozlik normalari va qoidalari
+ilovaga
+muvofiq tasdiqlansin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Mazkur buyruq O'zbekiston Respublikasi Ichki ishlar vazirligi, Favqulodda vaziyatlar vazirligi, Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vazirligi, Tog'-kon sanoati va geologiya vazirligi, Energetika vazirligi, Markaziy banki, O'zbekiston Respublikasi Prezidenti huzuridagi Ijtimoiy himoya milliy agentligi hamda Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi bilan kelishilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Mazkur buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vazir Sh. XIDOYATOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Toshkent sh.,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 18-iyun,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+01/2-35-son
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kelishildi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Prezident huzuridagi ijtimoiy himoya milliy agentligi direktori M. OLLOYOROV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 13-iyun
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Favqulodda vaziyatlar vaziri
+B. KUDRATXODJAYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 9-iyun
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Markaziy bank raisi T. ISHMETOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 13-may
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi
+vazirining birinchi o'rinbosari
+O. QUDRATOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 13-may
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Energetika vaziri
+J. MIRZAMAHMUDOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 2-may
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ichki ishlar vaziri
+A. TASHPULATOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 2-may
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tog'-kon sanoati va geologiya vaziri
+B. ISLAMOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 30-aprel
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi raisi
+B. YUSUPALIYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 30-aprel
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2025-yil 18-iyundagi 01/2-35-son
+buyrug'iga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.16-24 “Bank muassasalari” shaharsozlik normalari va qoidalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur shaharsozlik normalari va qoidalari (bundan buyon matnda SHNQ deb yuritiladi) bank muassasalarining binolarini loyihalashga oid talablarni belgilaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-bob.
+Shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari, texnik jihatdan tartibga solish sohasidagi normativ hujjatlar
+hamda qurilish reglamentiga
+havolalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Mazkur SHNQda quyidagi shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari, texnik jihatdan tartibga solish sohasidagi normativ hujjatlar hamda qurilish reglamentiga havolalar keltirilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 1.03.02-23
+“Hududlarni rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish to'g'risidagi shaharsozlik hujjatlarining tarkibi va mazmuni”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.01-22
+“Loyihalash uchun iqlimiy va fizikaviy-geologik ma'lumotlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.02-04 “Bino va inshootlarning yong'in xavfsizligi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.05-24
+“Tabiiy va sun'iy yoritish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.07-96
+“Yuklar va ta'sirlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.08-24
+“Shovqindan himoya”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.01-24 “Beton va temir-beton konstruksiyalar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.01-22 “Binolarning ichki suv ta'minoti va oqova suvlarni chiqarib yuborish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.05-22 “Isitish, ventilyatsiya va konditsiyalash”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.09-21 “Bino va inshootlarning yong'in avtomatikasi tizimi. Loyihalash talablari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.17-24 “Turar joy va jamoat binolarining elektr jihozlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.07-24 “Avtoturargohlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.01-23 “Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.02-24 “Qurilish obyektlarini nogironligi bo'lgan va hayot faoliyati cheklangan shaxslar hamda keksalar ehtiyojini inobatga olgan holda loyihalashtirish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.02-23 “Jamoat binolari va inshootlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 12.1.004-91 “Mehnat xavfsizligi standartlari tizimi. Yong'in xavfsizligi. Umumiy talablar”
+(rasmiy manba: “
+Sistema standartov bezopasnosti truda. Pojarnaya bezopasnost. Obshiye trebovaniya”);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 32144-2013 “Elektr energiyasi. Texnik vositalarning elektromagnit mosligi. Umumiy maqsaddagi elektr ta'minoti tizimlarida elektr energiyasining sifati normalari”
+(rasmiy manba:
+Elektricheskaya energiya. Sovmestimost texnicheskix sredstv elektromagnitnaya. Normi kachestva elektricheskoy energii v sistemax elektrosnabjeniya obshego naznacheniya”)
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 22011-95 “Yo'lovchi va yuk liftlari”
+(rasmiy manba “
+Lifti passajirskiye i gruzovie. Texnicheskiye usloviya”)
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 30494-2011 “Turar joy va jamoat binolari. Xonalar mikroiqlimining parametrlari”
+(rasmiy manba:
+“
+Zdaniya jilie i obshestvennie. Parametri mikroklimata v pomesheniyax
+”)
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 12.1.005-88 “Mehnat xavfsizligi standartlari tizimi. Ish joyining havosiga umumiy sanitariya-gigiyena talablari”
+(rasmiy manba:
+“Sistema standartov bezopasnosti truda.
+Obshiye sanitarno-gigiyenicheskiye trebovaniya k vozduxu rabochey zoni
+”);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0350-17 “O'zbekiston Respublikasi aholi yashash joylarining atmosfera havosini muhofaza qilishning sanitariya qoidalari va normalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0339-16 “O'zbekiston aholi punktlarini rejalashtirish va rivojlantirish bo'yicha sanitariya qoidalari va normalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0008-20 “Turar joylarda, jamoat binolarida, aholi yashash hududlarida va dam olish joylari (zonalari)da ruxsat etilgan shovqin darajasining sanitariya qoidalari va me'yorlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0324-16 “Ishlab chiqarish xonalari mikroiqlimining sanitar-gigiyenik normativlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0060-23 “Radiochastotalarning elektromagnit maydonlari manbalari bilan ishlashning sanitariya qoidalari va normalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0224-07 “Shaxsiy kompyuterlar, video displey terminallari va orgtexnika vositalarida ishlashda sanitariya qoidalari va normalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0027-22
+“Umumiy ovqatlanish korxonalariga qo'yiladigan sanitariya-gigiyena talablari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QR 03.01-23 “Yuk ko'taruvchi va to'suvchi konstruksiyalar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QR 05.06-23 “Elektrotexnik qurilmalar”.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-bob. Atamalar va ta'riflar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2.
+Ushbu SHNQda quyidagi atama va ta'riflardan foydalanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bank muassasalari —
+Markaziy bank, uning hududiy bosh boshqarmalari va tijorat banklari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+amaliyot zali
+— mijozlar va inkassatsiya xodimlari tomonidan hujjatlarni rasmiylashtirishga mo'ljallangan xona;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hisob-kitob
+amaliyot
+bloki
+— amaliyot zallari va hisoblash-amaliyot xodimlari uchun mo'ljallangan xonalar guruhi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+texnologik lift
+— texnologik jihozlar va qimmatliklarni tashish uchun mo'ljallangan lift;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+texnik xonalar
+— bank muassasalari binolarining muhandislik jihozlariga xizmat ko'rsatuvchi xonalar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Ushbu SHNQda quyidagi qisqartmalar qo'llanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+HKKM
+— hisob-kitob kassa markazi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ZAUQ
+—
+zaxirani avtomatik ulash qurilmalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+UETT
+— uzluksiz elektr ta'minoti tizimi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+DES
+— dizel elektr stansiyasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GO'O'M
+— gazli o't o'chirish moddalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+EHM
+— elektron hisoblash mashinalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+PEHM —
+personal elektron hisoblash mashinalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+EUTQ
+— elektr uskunalarining tuzilishi qoidalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+KETT —
+kafolatlangan elektr ta'minoti tizimi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+HO'Q
+— himoya o'chirish qurilmasi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-bob. Umumiy qoidalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Asosiy talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Markaziy bank va uning hududiy bosh boshqarmalari hamda ularning HKKMni bitta yoki alohida turuvchi binolarga joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Markaziy bank va uning hududiy bosh boshqarmalari hamda ularning HKKM binolarining muhimlik darajasi SHNQ 2.01.07-21 ga muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Bank muassasalari boshqa tashkilotlar bilan birgalikda bitta binoga joylashtirilganda, ularning o'zaro izolyatsiyasi va mustaqil (avtonom) faoliyat yuritishi ta'minlangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Bank muassasalari xodimlariga xizmat qiluvchi ijtimoiy-maishiy xonalar xizmat xonalari bilan bitta binoga joylashtirilganda, ijtimoiy-maishiy xonalar funksional-rejaviy jihatdan mustaqil (avtonom) bloklar ko'rinishida loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Bank muassasalarining alohida turuvchi binolari va ulardagi xonalarning o'lchamlari ushbu SHNQ talablariga muvofiq bo'lishi, bunda ularni moslashtiriladigan binolarga joylashtirganda xonalar balandligini 2,5 m o'lchamda loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Bank muassasasi xodimlarining sonini hisoblashda umumiy ovqatlanish xizmati xodimlari, haydovchilar, garderobchilar, farroshlar va boshqalar hisobga olinmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. Bank muassasalari binolarini loyihalash va qurishda quyidagilar amalga oshirilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muhandislik kommunikatsiya tarmoqlariga (elektr, suv va oqova suv) ulash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tamburlarning eni 1,8 m dan, uzunligini esa 2,2 m dan kam bo'lmasligini ta'minlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+metall panjaralar o'rnatiladigan xonalar binoning old fasad (ko'chaga qaratilgan) tomoniga joylashtirilganda, panjaralarni xonaning ichki tomonidan joylashtirish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Bank muassasalarining binolarini loyihalashda SanQvaN 0224-07, SanQvaN 0008-20, SanQvaN 0060-23 hamda SanQvaN 0324-16 talablariga rioya qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Fuqaro muhofazasining himoya (muhandislik) inshootlari va favqulodda vaziyat ro'y berish xavfi yoki favqulodda vaziyat ro'y berganligi haqida xabar berish tizimi loyihalash topshirig'ida belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Bank muassasalari binolarini loyihalashda SHNQ 1.03.02-23 va SHNQ 2.07.02-24 talablari inobatga olinishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. Kirish joylari (zonalari)dagi qoplamalar yuzasi SHNQ 2.07.02-24 ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15. Asosiy kirish joylariga, hojatxona va evakuatsiya yo'llarining eshiklari SHNQ 2.07.02-24 ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§.
+Yong'in xavfsizligiga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+16. Bank muassasalari binolarini loyihalashda yong'in xavfsizligi chora-tadbirlari SHNQ 2.01.02-04, SHNQ 2.08.02-23, SHNQ 2.04.09-21 va ushbu SHNQga muvofiq amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+17. Bank muassasalari binolarining olovbardoshlilik darajasi SHNQ 2.01.02-04 ga muvofiq II dan past bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18. Bank muassasalari binolari va qo'shni obyektlar orasidagi yong'inga qarshi oraliq masofa SHNQ 2.07.01-23 va SHNQ 2.01.02-04 ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+19. Bank muassasalari boshqa muassasalar bilan birgalikda bitta binoda joylashganda, ularni SHNQ 2.01.02-04 ga muvofiq kamida yong'inga qarshi 2-turdagi devorlar va 3-turdagi orayopmalar bilan ajratish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20. Bank muassasalari xonalarining quyidagi guruhlari yong'inga qarshi 2-turdagi devorlar, 1-turdagi to'siqlar va 3-turdagi orayopmalar bilan mustaqil yong'inga qarshi bo'lmalarga ajratilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+serverlar, aloqa va kriptohimoya jihozlari uchun mo'ljallangan xonalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+arxiv xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektroshchit, shamollatish kameralari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yonuvchi materiallarni saqlash omborxonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ta'mirlash ustaxonalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+21. Bank muassasalari binolari qavatlarining yong'inga qarshi devorlari orasidagi yo'l qo'yiladigan maydon SHNQ 2.08.02-23 ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+22. Bank muassasalari binolari uchun yer osti qavatlari yong'in bo'lmasining maksimal maydoni SHNQ 2.08.02-23 ga, yer osti avtoturargohlar uchun yong'inga qarshi bo'lma chegaralari ichidagi maydoni esa SHNQ 2.05.07-24 ga muvofiq bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+23. Bank muassasalari binolari ichida pnevmopochta tizimidan foydalanilganda, uning quvurlari yong'inga qarshi devorlar va to'siqlar bilan kesishadigan joylarda yong'in vaqtida ushbu devor hamda to'siqlarning olovbardoshligini kamaytirmaydigan olovni to'xtatuvchi klapanlar bilan jihozlangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+24. Pnevmopochta tizimi va yong'in to'suvchi klapanlarning olovbardoshlilik chegarasi EI 30 dan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yong'in to'suvchi klapanlarning tutun o'tkazmaslikka bo'lgan chidamliligi kamida 1 kv.m kesim yuzasiga 8000 kg/m dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25. Yong'in tarqalishiga to'sqinlik qiluvchi klapanlarning konstruksiyasi mazkur klapanlarni mexanik, avtomatik va masofadan boshqarish imkonini ta'minlashi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+26. Bank muassasasi binolaridagi axborot-hisoblash majmualarining xonalari, EHM lokalli tarmoqlari serverlari xonalari, yagona telekommunikatsiya bank tarmog'i uzellari, kriptohimoya jihozlari xonalari, moliyaviy hujjatlarning arxivlari, dizel elektrostansiyalari avtomatik gazli yong'in o'chirish qurilmalari bilan jihozlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+27. Avtomatik yong'in o'chirish qurilmasining turi (sprinklerli, drencherli), uning o'chirish turi (hajmli, maydoni bo'yicha, lokal) va yong'inni o'chirish vositalarini (suv, ko'pik, gaz) tanlash SHNQ 2.04.09-21 talablarini hisobga olgan holda texnologik talablar orqali belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Olovbardoshlilik chegarasi EI 45 bo'lgan to'suvchi konstruksiyalarga ega va maydoni 15 m
+2
+gacha bo'lgan alohida xonalarda lokal o't o'chirish qurilmalarini o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+28. Qimmatliklar saqlanadigan xonalarda, arxivlarda, EHMlarning markaziy qurilmalari joylashgan xonalarda, shuningdek elektron hisoblash texnikasi saqlanadigan xonalarda yong'inni o'chirish uchun gaz-aerozolli yong'in o'chirish moddalarini qo'llashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+29. EHM markaziy qurilmalari xonalari, qog'oz va elektron-hisoblash texnikasi saqlanadigan xonalarda, shuningdek qog'oz hujjatlar va magnit hamda optik tashigichlardagi hujjatlarni saqlash arxivlarida kukun va gaz turidagi yong'in o'chirish qurilmalarini qo'llashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30. Arxiv hujjatlari faqat temir konteyner yoki javon (shkaf)larda saqlanganda, avtomatik yong'in o'chirish qurilmasini loyihalamaslikka yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+31. Xonada mo'ljal olish uchun zarur bo'lgan ko'rinuvchanlikni ta'minlash uchun xonalardan tutunni ventilyatsiya qilish vaqti ushbu SHNQning
+6-ilovasiga
+muvofiq aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+32. Personal EHM, abonent punktlari hamda boshqa elektron-hisoblash texnikasi bilan jihozlangan (avtomatik yong'in o'chirish qurilmalari bilan jihozlanmaydigan) xonalar yong'inni o'chirishning birlamchi vositalari (olib yuriladigan yoki ko'chma harakatlanuvchi gazli yoki kukunli o't o'chirgichlar) bilan jihozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, xonaning 100 m
+2
+yuzasiga 1 ta o't o'chirgich to'g'ri kelishi, biroq 2 tadan kam bo'lmagan o't o'chirgich bo'lishi hisobga olinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+33. Bank muassasalari binolarida yong'in signalizatsiyasi tizimlari, yong'in haqida xabar berish tizimlari GOST 12.1.004-91 va SHNQ 2.04.09-21 ga, yong'in paytida odamlarni ogohlantirish va evakuatsiyani boshqarish tizimlari GOST 12.1.004 va SHNQ 2.04.09-21 ga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+34. Bir-ikki qavatli binolarda yong'in haqida xabarlar uzatish uchun tovushli, sirenali va boshqa signallardan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, mazkur signallar tonalligi bo'yicha boshqa signallardan farq qilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+35. Bank muassasalari binolarining tutunga qarshi himoya tizimi SHNQ 2.04.05-22 talablariga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+36. Evakuatsiya yo'llari va chiqish joylari SHNQ 2.01.02-04 va SHNQ 2.08.02-23 ga muvofiq loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+37. Bank muassasalari binolarida shift, devor va pol qoplamalarini pardozlashda qo'llaniladigan materiallar SHNQ 2.01.02-04 va SHNQ 2.08.02-23 ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+38. Bank muassasalari binolarida ikkita yer osti qavatlari mavjud bo'lganda, pastki qavatda joylashgan xonalardan evakuatsiya chiqish joylarining soni ikkitadan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Zinapoya kataklari bir-biridan alohida ajratilgan holda loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+39. Zinapoya kataklaridan chiqishni bevosita tashqariga olib chiquvchi bitta chiqish joyiga ega bo'lgan amaliyot zalining umumiy yo'lagi (koridori)dan amalga oshirishga yo'l qo'yiladi. Bunda, mazkur yo'lak (koridor)da boshqa xonalardan chiqish joylari bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+40. Lift shaxtalarida SHNQ 2.04.05-22 ga muvofiq yong'in vaqtida tutunga qarshi himoya (ortiqcha bosim hosil qilish) tizimi loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+41. Mijozlar va xizmat joylari (zonalari)ga ajratilgan amaliyot zalidan evakuatsiya qilish har bir joy (zona) uchun mustaqil ravishda amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+42. Bank muassasalari binolarining quyidagi xonalarining eshiklari yong'inga qarshi 2-turga mansub bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+server xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+arxiv xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+blankalarni saqlash xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xo'jalik xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ventilyatsiya kameralari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektr shit;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+liftlarning mashina bo'limlari xonalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43. Elektr isitish uskunalari SHNQ 2.04.17-24, QR 05.06-23 talablarini inobatga olgan holda, yonmaydigan materiallardan tayyorlangan asos ustiga o'rnatilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+44. Bank muassasalari binolari xonalarini akustik pardozlashda yonmaydigan yoki qiyin yonadigan materiallardan foydalanish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45. Bank muassasalari binolarining odamlar bo'ladigan barcha xonalarini yong'in xabarlagichlar bilan loyihalash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-bob.
+Markaziy bank va uning hududiy bosh boshqarmalarining binolari qurilishini rejalashtirishning konstruktiv yechimlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Umumiy talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+46. Markaziy bank va uning hududiy bosh boshqarmalari binolarining xonalarida poldan shiftgacha bo'lgan balandlik 3,3 m, osma shiftlar bo'lganda esa 2,8 m dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+47. Markaziy bank va uning hududiy bosh boshqarmalari binolaridagi yo'lak (koridor)larining balandligi 2,5 m o'lchamda bo'lishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yo'laklar (koridor) qarama-qarshi yo'nalishli yo'llarda o'rindiqli aravachadagi nogironligi bo'lgan shaxs harakatlanishi uchun yo'lning kengligi hamda ko'rishda nuqsoni bo'lgan shaxslarning navigatsiyasi SHNQ 2.07.02-24 ga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+48. Inkassatsiya avtomashinalarini yuklash va bo'shatish uchun mo'ljallangan bokslarning balandligi foydalaniladigan avtomashinalarning gabaritlarini hisobga olgan holda belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+49. Markaziy bank va uning hududiy bosh boshqarmalarining xizmat binolarida qimmatliklar, texnologik jihozlar hamda materiallarni tashish uchun liftlar o'rnatilishi talab etilganda, yuk-yo'lovchi liftlar mazkur binolarning qavatlar soniga bog'liq bo'lmagan holda GOST 22011-95 talablariga muvofiq o'rnatilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50. Liftlarning yuk ko'taruvchanligi va kabinalarining o'lchamlari loyiha topshirig'iga muvofiq aniqlanishi hamda liftlar soni ularning vazifasi va yuklanishini hisobga olgan holda belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'rindiqli aravachadagi nogironligi bo'lgan va hayot faoliyati cheklangan shaxslar hamda keksalar va ko'rishda nuqsoni bo'lgan shaxslar foydalanishi uchun liftlar SHNQ 2.07.02-24 ga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+51. Markaziy bank va uning hududiy bosh boshqarmalari binolarini loyihalashda yo'laklarning kengligi yangi qurilayotgan obyektlar uchun 1,5 m dan va rekonstruksiya sharoitlarida 1,2 m dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+52. Markaziy bank va uning hududiy bosh boshqarmalari binolarining xizmat xonalarini shovqindan himoya qilish chora-tadbirlari SHNQ 2.01.08-24 talablariga muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+53. Markaziy bank va uning hududiy bosh boshqarmalari binolarining xonalaridagi havoni yozda konditsionerlash yuklamalarini kamaytirish uchun mo'ljal olinadigan (gorizontga nisbatan 40 va shimolroq joylashgan) derazalarga quyoshdan himoya qiladigan rostlanuvchi qurilmalar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§.
+Markaziy bank va uning hududiy bosh boshqarmalari
+binolari
+ning xonalariga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+54. Markaziy bank va uning hududiy bosh boshqarmalari binolarining xonalari quyidagi funksional toifalarga bo'linishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ma'muriy xonalar (rahbarlar uchun xonalar va tuzilmaviy bo'linmalarning umumiy xizmat xonalari);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektron-hisoblash texnikasi va aloqa jihozlari uchun xonalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ish yuritish va arxiv xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yordamchi va xizmat ko'rsatish xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muhandislik-texnik vazifalarga mo'ljallangan xonalar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+55. Markaziy bank va uning hududiy bosh boshqarmalari binolarida mustaqil funksional-rejaviy joy (zona)lar sifatida amaliyot blokini ham joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+56. Markaziy bank va uning hududiy bosh boshqarmalari xonalarining tarkibi, shuningdek ularga qo'yiladigan talablar alohida loyiha topshirig'iga muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§. Markaziy bank va uning hududiy bosh boshqarmalari
+ning m
+a'muriy xonalariga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+57. Markaziy bank va uning hududiy bosh boshqarmalari rahbarlari hamda ularning o'rinbosarlari uchun mo'ljallangan xonalar, shuningdek mazkur xonalar oldidagi qabulxonalarning maydoni ushbu SHNQning 1-ilovasi 1-jadvaliga muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+58. Rahbarlar va ularning o'rinbosarlari xonalari umumiy qabulxonaga ega bo'lishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+59. Birlashtirilgan qabulxona maydoni rahbar qabulxonasini 8 m
+2
+ga kengaytirish yo'li bilan aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+60. Markaziy bank va uning hududiy bosh boshqarmalari rahbarlarining xonalari oldida loyiha topshirig'i bo'yicha maydoni 9 — 12 m
+2
+bo'lgan dam olish xonasi hamda 4 — 5 m
+2
+maydonga ega bo'lgan yordamchi xona bo'lishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+61. Boshqarma va bo'lim boshliqlari xonalarining maydoni boshqarma hamda bo'limlardagi xodimlar soniga bog'liq holda quyidagicha loyihalanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5 dan 10 nafargacha bo'lganda — 12 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10 dan 15 nafargacha bo'lganda — 16 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15 dan 20 nafargacha bo'lganda — 18 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20 dan 45 nafargacha bo'lganda — 20 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45 dan 75 nafargacha bo'lganda — 24 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+75 dan ko'p bo'lganda — 30 m
+2
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+62. Xodimlar soni 5 nafargacha bo'lganda, rahbar ish joyini umumiy ish xonasiga joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+63. Markaziy bankning hududiy bosh boshqarmalari XKKM bo'limlari umumiy ish joylarining maydoni ushbu SHNQning 1-ilovasi
+2-jadvalida
+keltirilgan ko'rsatkichlarni hisobga olgan holda belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§.
+Markaziy bank va uning hududiy bosh boshqarmalarining elektron-hisoblash texnikasi va aloqa vositalari uchun mo'ljallangan maxsus xonalar
+iga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+64. Elektron-hisoblash texnikasi vositalari va aloqa vositalari uchun mo'ljallangan maxsus xonalarning tarkibi va maydonlari, shuningdek ularga qo'yiladigan talablar loyiha topshirig'iga muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+65. Maxsus aloqa bo'linmalari uchun mo'ljallangan xonalar bloki ichiga kamida uchta xona kiritilishi va ularning maydoni joylashtiriladigan jihozlarga bog'liq holda quyidagicha belgilanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ijrochilar (telefonist) uchun kamida — 10 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ish yurituvchi uchun kamida — 15 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aloqa vositalari uchun kamida — 20 m
+2
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+66. Maxsus aloqa bo'linmalari uchun mo'ljallangan xonalar guruhini boshqa xonalardan, shuningdek ijrochilar uchun xonalarni xizmat xonalaridan ajratuvchi devor va pardadevorlar 40 dB dan kam bo'lmagan tovush izolyatsiyasiga ega bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+67. Ventilyatsiya kanallarini tovush yutuvchi qurilmalar bilan jihozlash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-§.
+Markaziy bank va uning hududiy bosh boshqarmalarining
+ish yuritish va arxiv xonalariga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+68. Nazorat oldi joyi (zonasi)ga chiquvchi deraza himoyalangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+69. Yozishmalarni qabul qilish va jo'natish bo'yicha xonalarning maydonlari ushbu SHNQning 1-ilovasi
+2-jadvalida
+keltirilgan ko'rsatkichlarga muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+70. Hujjatlardan nusxa olish (kserokopiya) uchun joylar maydoni jihozlarga qo'yiladigan texnik talablardan kelib chiqqan holda belgilanishi, biroq bitta ish joyiga kamida 6 m
+2
+to'g'ri kelishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+71. Operativ poligrafiya xizmati xonalarining tarkibi va maydonlari hamda ularga qo'yiladigan talablar loyiha topshirig'iga muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+72. Arxiv xonasining talab etiladigan maydonini hisoblash quyidagilarni hisobga olgan holda amalga oshirilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+arxiv saqlash hajmi to'liq to'lishining hisobiy davrini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mavjud fondlar hajmlarini (xatlovdan chiqariladigan hujjatlarni hisobga olmasdan);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hujjatlarni saqlash usuli va qo'llaniladigan jihozlar turlarining tarkibini.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+73. Arxiv xonalarining talab etilgan maydonlarini aniqlashda quyidagi ko'rsatkichlardan foydalanish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+arxivariusning bitta ish joyiga — 8,0 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bitta yordamchi ish joyiga — 4,5 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tashrif buyuruvchilar bilan ishlash uchun bitta ish joyiga — 3,0 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ikki tomonlama o'rnatilgan stellajning bir pogon metriga — 1,9 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ikki tomonlama o'rnatilgan ko'chma stellajning bir pogon metriga — 1,2 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+eni 1 m bo'lgan 1 ta javon (shkaf)ga — 1,5 m
+2
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+74. Arxiv xonalarini binoning pastki qavatlariga joylashtirish kerak. Bunda, arxiv xonalari namlikdan himoyalangan bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-§. Markaziy bank va uning hududiy bosh boshqarmalari binolaridagi yordamchi va xizmat ko'rsatuvchi xonalarga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+75. Yordamchi va xizmat ko'rsatuvchi xonalarga quyidagilar kiritilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+majlis va muzokaralar o'tkazish xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+umumiy ovqatlanish xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ta'mirlash ustaxonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+materiallar va xo'jalik anjomlarini saqlash xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+maishiy, shaxsiy gigiyena va sanitariya xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish joyi xonalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+76. Majlis va muzokaralar o'tkazish xonalaridagi joylar soni loyihalash topshirig'iga muvofiq belgilanishi va 15 ta joy (o'rindiq) qo'shilishini inobatga olib xodimlar sonining 10 foizidan oshmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+77. Majlis va muzokaralar o'tkazish xonalari maydoni audiovizual axborot vositalaridan foydalanilganda, 1 ta joyga 2,7 m
+2
+va audiovizual axborot vositalari bo'lmaganda, 1 ta joyga kamida 2 m
+2
+to'g'ri kelishini hisobga olgan holda belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+78.
+Majlis va muzokaralar o'tkazish xonalarida qo'shiladigan har bir joyga (stol qo'yilmaydigan) kamida 1 m
+2
+to'g'ri kelishi inobatga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+79. Yig'ilish zalining sig'imi xodimlar sonining 50 — 70 foizini hisobga olgan holda belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+80. Yig'ilish zalining maydoni prezidiumga ajratilgan joyni kiritgan holda pyupitr mavjud bo'lmaganda, bitta joyga kamida 1,2 m
+2
+va pyupitr mavjud bo'lganda bitta joyga kamida 1,4 m
+2
+to'g'ri kelishini hisobga olgan holda belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+81. Yig'ilish zallari oldidagi kuluarlarning maydonini belgilashda zaldagi bitta joyga 0,45 m
+2
+to'g'ri kelishi inobatga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+82. Umumiy ovqatlanish xonalarining sig'imi xizmat ko'rsatiladigan kontingent sonining 25 foizini hisobga olgan holda belgilanishi kerak. Bunda, xonalarning tarkibi va maydonlari SHNQ 2.08.02-23 ga muvofiq bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+83. Ishlab chiqarish vazifasidagi materiallar (orgtexnika, butlovchi qismlar, o'rash materiallari) saqlanadigan xonalarning tarkibi va maydoni, ularni jihozlashga qo'yiladigan talablar loyiha topshirig'iga muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+84. Kanselyariya tovarlari saqlanadigan xona maydoni bir nafar xodimga kamida 0,1 m
+2
+to'g'ri kelishini hisobga olgan holda belgilanishi, bunda mazkur xona maydoniga materiallarni qabul qilish va berish joyi (zonasi) uchun 6 m
+2
+maydon qo'shilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+85.
+Tozalash anjomlarini saqlash uchun har bir qavatda kamida 1,5 m
+2
+maydonga ega bo'lgan xona bo'lishi, bu xonalarni sanitariya uzellari oldida joylashtirish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+86. Sanitariya uzellari har bir qavatga joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+87. Sanitariya uzellarini loyihalashda SHNQ 2.07.02-24 talablari inobatga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+88. Markaziy bank va uning hududiy bosh boshqarmalari binolarini rekonstruksiya qilishda qavatda ishlaydiganlar sonidan qat'i nazar, erkak va ayollar uchun sanitariya uzellarini har bir qavatda joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+89. Sanitariya uzellaridagi santexnika jihozlari soni 50 nafar erkak kishiga kamida bitta unitaz va bitta pissuar, 20 nafar ayolga kamida bitta unitaz, 3 ta jihozga 1 ta qo'l yuvish moslamasi to'g'ri kelishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+90. Shaxsiy gigiyena xonalari 50 nafar ayolga kamida bitta xona to'g'ri kelishini hisobga olgan holda, ayollarning sanitariya uzellari oldida joylashtirilishi hamda ushbu xonalarning maydoni 4 m
+2
+dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+91. Xizmat ko'rsatuvchi xodimlarning garderoblari quyidagilarni hisobga olgan holda loyihalanishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muhandislik tizimlariga xizmat ko'rsatuvchi xodimlar soni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xonalarni hamda hududni tozalovchi xodimlar soni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+92.
+Xizmat ko'rsatuvchi xodimlarning garderoblari individual javon (shkaf)lar bilan jihozlanishi va ularning maydoni bitta javon (shkaf)ga 1,5 m
+2
+to'g'ri kelishini hisobga olgan holda belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+93. Garderob xonasini erkaklar va ayollar uchun ajratmasdan joylashtirishga to'g'ri kelgan hollarda, 10 ta joyga bitta kiyim almashtirish kabinasi bo'lishi va ushbu kabinaning maydoni 1 m
+2
+ni bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+94. Xizmat ko'rsatuvchi xodimlar uchun dushlar garderobdagi 10 ta joyga bitta dush kabinasi to'g'ri kelishini hisobga olib loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+95. Ish vaqtida yuqori darajadagi diqqat va e'tiborni talab qiladigan xodim (amaliyot kassalarining kassirlari, naqd pul kassalari kassirlari va EHM operatorlari)ning qisqa vaqtli va psixologik dam olishi uchun loyiha topshirig'iga muvofiq, maxsus xona loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, uning maydoni bir kishiga 0,7 m
+2
+to'g'ri kelishi, biroq 12 m
+2
+dan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+96. Qisqa vaqtli va psixologik dam olish uchun maxsus xonalar kichik oshxona bilan jihozlanganda, uning hisobiy maydoni jihozlarning vazifasi va o'lchamlariga bog'liq holda 4 — 6 m
+2
+ga oshirilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+97. Xizmat ko'rsatish va ekspluatatsiya xodimlari (haydovchilar, garderobchilar, binoga texnik xizmat ko'rsatuvchi xodimlar) uchun dam olish xonasining maydoni har bir xodimga 0,5 m
+2
+to'g'ri kelishi, biroq umumiy maydoni 9 m
+2
+dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+98. Markaziy bank va uning hududiy bosh boshqarmalari binolariga kirish joyi guruhining xonalari tarkibiga quyidagilar kiritilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+vestibyulning nazorat joyi (zonasi) oldidagi joy — avanvestibyul;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+vestibyul;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tashrif buyuruvchilar uchun garderob;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish uchun ruxsatnoma berish byurosi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+99. Avanvestibyul quyidagilar uchun mo'ljallangan bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ruxsatnoma rasmiylashtirilishini kutayotgan tashrif buyuruvchilar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ichki aloqa telefon kabinalarini joylashtirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zarur hollarda Markaziy bank va uning hududiy bosh boshqarmalari xodimlarining tashrif buyuruvchilar bilan muloqot qilishi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+100.
+Avanvestibyul maydoni xodimlarning hisoblangan soniga asoslanib, har bir xodimga 0,06 m
+2
+to'g'ri kelishi va qo'shimcha 10 m
+2
+qo'shilishini hisobga olgan holda belgilanishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+101. Vestibyul maydoni xodimlarning hisobiy soniga bog'liq holda har bir xodimga 0,15 m
+2
+to'g'ri kelishi va 30 m
+2
+qo'shilishini hisobga olib belgilashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+102. Tashrif buyuruvchilar uchun garderob vestibyulda bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Garderobning maydoni binoda bir vaqtda bo'ladiganlarning maksimal sonidan kelib chiqqan holda bitta ilgakka 0,1 m
+2
+yoki bitta kiyim ilgichga 0,14 m
+2
+to'g'ri kelishini hisobga olib belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+103. Qo'l yuklari uchun saqlash kameralariga bo'lgan ehtiyoj tegishlicha asoslanganda, kameralarni asosiy bino hajmidan tashqarida yordamchi vazifadagi binoga joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+104. Ruxsatnoma beradigan byuro xonalarining tarkibi va maydoni xodimlarning shtat soni hamda foydalaniladigan texnik vositalarga bog'liq holda loyiha topshiriq bo'yicha belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+105.
+Ruxsatnoma berish uchun xona maydoni bir ish joyiga kamida 4,5 m
+2
+, ruxsatnoma beradigan byuro oldidagi kutish joyi (zonasi)ning maydoni bitta tuynukka 6 m
+2
+to'g'ri kelishini hisobga olib belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+106. Tibbiy va ijtimoiy-maishiy vazifadagi xonalarning tarkibi va maydonlari loyiha topshirig'i bo'yicha belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+107. Markaziy bank va uning hududiy bosh boshqarmalari binolaridagi ta'mirlash ustaxonalari va xo'jalik xonalarining maydoni ushbu SHNQning 1-ilovasi 3-jadvalida belgilangan ko'rsatkichlardan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-bob.
+Markaziy bankning hududiy bosh boshqarmalari
+HKKM
+binolari qurilishini rejalashtirishning konstruktiv yechimlariga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Umumiy talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+108. Markaziy bankning hududiy bosh boshqarmalari HKKM binolarining xonalari quyidagi funksional guruhlarga bo'linishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kassa tarmog'i;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hisoblash-amaliyot tarmog'i (buxgalteriya, amaliyot zali, texnologik ta'minlash xonalari, shu jumladan elektron-hisoblash texnikasi, aloqa apparaturasi va kriptohimoya va boshqalar uchun xonalar guruhlari);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ma'muriyat va boshqa bo'limlarning ish xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yordamchi va xizmat ko'rsatuvchi xonalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muhandislik-texnik vazifadagi xonalar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+109. Amaliyot zali ishchi joylari (zonalari)ning o'zaro joylashishi hujjatlar almashinuvi uchun qulay rejalashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§.
+Hisob-kitob
+amaliyot
+zali
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+110. Hisob-kitob amaliyot zali quyidagilarni o'z ichiga olishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mijozlar uchun mo'ljallangan joy (zona) va bank operatsionistlarining (kassir-operatsionist) xizmat joyi (zonasi) tarkibidagi amaliyot zali;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hisoblash bank amaliyotlarini o'tkazuvchi bo'limlar uchun xonalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektron-hisoblash texnikasi, aloqa apparaturasi va kriptohimoya uchun xonalar guruhi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+111. Mijozlarga xizmat ko'rsatuvchi operatorlar joylashgan amaliyot zalining xizmat ko'rsatish zonasi mijozlar zonasidan to'siq bilan ajratilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+112. To'siq 0,4-0,5 m kenglikda gorizontal holatda o'rnatiladigan taxtadan tayyorlanishi va poldan 1,15 m balandlikda joylashishi, bunda to'siq ustiga hujjatlarni uzatish uchun tuynukka ega bo'lgan oyna o'rnatilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+113. Mijozlarning bank ma'lumotlarini himoya qilish maqsadida, to'siq bo'ylab joylashgan mijozlarga xizmat ko'rsatish joylarini bir-biridan tovush yutuvchi qoplamali 1,8 m balandlikdagi ekranlar bilan ajratishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+114. Amaliyot zalidagi xizmat joyi (zonasi)ning maydoni har bir xodimga kamida 6 m
+2
+to'g'ri kelishini hisobga olib belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+115. Kutish zali maydoni hamda amaliyot zalidagi mijozlarga ajratilgan hudud (zona) maydonini mijozlarga bevosita xizmat ko'rsatadigan har bir xodim uchun 6 m
+2
+hisobidan belgilashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+116. Kutish zaliga yoki uning oldidagi maxsus xonaga xat-hujjatlarga mo'ljallangan abonent kataklariga ega bo'lgan bo'lmalarni joylashtirish uchun qo'shimcha maydon bo'lmalarning soniga bog'liq holda belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+117. Hisob-kitob amaliyotlari xodimlari uchun mo'ljallangan umumiy ish xonalarining maydoni individual ish joylarini PEHM bilan jihozlagan holda bitta ish joyiga 6 m
+2
+dan kam bo'lmagan maydon to'g'ri kelishini hisobga olgan holda belgilash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+118. Aloqa vositalari, kriptohimoya qurilmasi va EHM lokalli tarmoqlarining markaziy qurilmalari uchun xonalar tarkibi va maydoni loyiha topshirig'iga muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Xonalarning talab etiladigan maydonlarini hisoblashda jihozlarni montaj va ulardan foydalanishga qo'yiladigan texnik talablar hamda xonadagi bitta individual ish joyi uchun quyidagi hisobiy ko'rsatkichlarga rioya qilinishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+operator uchun — 6 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+dasturchi uchun — 6 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+texnik xizmat ko'rsatish va ta'mirlash bo'yicha xodim uchun — 8 m
+2
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§.
+Ma'muriy xonalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+119. Markaziy bankning hududiy bosh boshqarmalari HKKM binolaridagi ma'muriy xonalar tarkibiga rahbarlar uchun xonalar (kabinetlar) va qabulxonalar, shuningdek bo'linmalar xodimlarining umumiy ish xonalari kiritilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+120. Markaziy bankning hududiy bosh boshqarmalari HKKM rahbarlari uchun xonalar va qabulxonalarning maydoni ulardagi xodimlar soni 300 nafardan kam bo'lganda ushbu SHNQning 1-ilovasi
+4-jadvaliga
+muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+121. Rahbarlar va ularning o'rinbosarlari xonalari umumiy qabulxonaga ega bo'lishi, mazkur qabulxona maydoni rahbar qabulxonasi maydonini 6 m
+2
+ga oshirish (kengaytirish) yo'li bilan aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+122. Markaziy bankning hududiy bosh boshqarmalari HKKM tuzilmaviy bo'linmalari rahbarlari xonalarining maydoni bo'linmadagi xodimlar soniga bog'liq holda quyidagicha belgilanishi zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7 dan ko'p 12 nafargacha bo'lganda — 9 — 12 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12 dan ko'p 20 nafargacha bo'lganda — 16 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20 dan ko'p 30 nafargacha bo'lganda — 18 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30 nafar bo'lganda — 24 m
+2
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+123. Bo'linma xodimlari soni 7 nafargacha bo'lganda, rahbarning ish joyi umumiy ish xonasiga joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+124. Markaziy bankning hududiy bosh boshqarmalari HKKM bo'limlari umumiy ish xonalarining maydoni ushbu SHNQning 1-ilovasi
+2-jadvaliga
+muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+125. Boshliq, uning o'rinbosari, bosh buxgalter xonalari, shuningdek tashrif buyuruvchilarni qabul qilish bilan bog'liq bo'lgan bo'limlar xonalarining joylashishi mazkur xonalarning vestibyul va amaliyot zali bilan qulay bog'lanishini ta'minlashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§.
+Markaziy bankning hududiy bosh boshqarmalari
+HKKM binolaridagi yordamchi va xizmat ko'rsatuvchi xonalarga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+126. Markaziy bankning hududiy bosh boshqarmalari HKKM binolarida arxiv xonalarini loyihalashda ushbu SHNQning 72-bandidagi talablarga rioya qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+127. Orgtexnika, butlovchi va ehtiyot qismlar, o'rash materiallari saqlanadigan xonalarning tarkibi, maydonlari hamda ularni jihozlashga qo'yiladigan talablar loyiha topshirig'iga muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+128.
+Kanselyariya tovarlarini saqlash xonasining maydoni bir nafar xodimga 0,1 m
+2
+to'g'ri kelishini hisobga olgan holda belgilanishi hamda materiallarni qabul qilish va tarqatish joyi (zonasi) uchun 4,5 — 6 m
+2
+qo'shilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+129. Markaziy bankning hududiy bosh boshqarmalari HKKM binolarida oshxonalarni loyihalashda quyidagilar inobatga olinishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xodimlarning hisobiy soni 50 kishidan kam bo'lganda, ovqatlanish xonasini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xodimlar soni 50 — 100 kishi bo'lganda, bufetni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xodimlar soni 100 dan 200 kishigacha bo'lganda, loyiha topshirig'i bo'yicha umumiy ovqatlanish maydonini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xodimlar soni 200 va undan ko'p bo'lganda SanQvaN 0350-17, SanQvaN 0339-16ga muvofiq.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+130. Ovqatlanish xonasining maydoni xizmat ko'rsatiladigan har bir kishiga 0,8 m
+2
+to'g'ri kelishini hisobga olib belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+131. Markaziy bankning hududiy bosh boshqarmalari HKKM binolarida bufet yoki oshxonadagi xonalar tarkibi hamda maydonlari SHNQ 2.08.02-23 talablariga muvofiq belgilanishi, bunda SanQvaN 0350-17, SanQvaN 0339-16, SanQvaN 0027-22 talablari hisobga olinishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+132. Ish vaqtida yuqori darajadagi diqqat va e'tiborni talab qiladigan xodimlar uchun dam olish xonalari ushbu SHNQ
+95-bandining
+talablari inobatga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+133. Maxsus dam olish xonalari ushbu SHNQning
+96-bandiga
+muvofiq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+134. Majlislar va muzokaralar uchun mo'ljallangan xonalardagi joylar soni ushbu SHNQning
+79-bandiga
+muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+135. Majlislar va muzokaralar o'tkaziladigan xonalarning maydoni ushbu SHNQ ning
+77-bandiga
+va stolsiz har bir qo'shimcha joy uchun maydon ushbu SHNQning
+78-bandiga
+muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+136. Xodimlar soni 100 va undan ko'p bo'lganda, qo'shimcha ravishda yig'ilish zalini loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, mazkur zalning sig'imi xodimlar sonining 70 — 80 foiziga mo'ljallangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+137. Yig'ilish zalining maydoni (prezidium joyini kiritgan holda) ushbu SHNQning
+80-bandiga
+muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+138. Asosiy kirish joyi uzelining xonalarini ushbu SHNQning
+98 — 105-bandlarida
+keltirilgan talablarga muvofiq loyihalash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+139. Markaziy bankning hududiy bosh boshqarmalari HKKM binolarida sanitariya uzellarining soni xodimlar soni hamda erkak va ayollar nisbatiga bog'liq holda belgilanishi, biroq ikkitadan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+140. Sanitariya uzellaridagi santexnika jihozlari soni ushbu SHNQning
+89-bandiga
+muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+141. Ayollarning shaxsiy gigiyena xonasi ushbu SHNQning
+90-bandiga
+muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+142. Markaziy bankning hududiy bosh boshqarmalari HKKM binolaridagi yordamchi va xizmat ko'rsatuvchi xonalarning maydonlari ushbu SHNQning 1-ilovasi
+5-jadvalida
+keltirilgan ko'rsatkichlardan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-bob. Tijorat banklari binolarini loyihalashga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§.
+Tijorat banklari binolarining hajmiy-rejaviy va konstruktiv yechimlariga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+143. Tijorat banklari binolarining yer usti qavatlari soni loyiha topshirig'iga muvofiq aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+144. Tijorat banklari binolarining yer osti qavatlari soni (sokol qavatni kiritgan holda) uchtadan oshmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+145. Yangi qurilishi rejalashtirilgan tijorat banklari binolaridagi xonalarning balandligi ushbu SHNQning
+46-bandiga
+muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+146. Mavjud binolardan tijorat banki sifatida foydalanilganda, xonalarning balandligi ularning haqiqiy (mavjud) balandligidan kelib chiqqan holda belgilanishi, biroq xonalarning sof balandligi 2,5 m dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+147. Tijorat banklari turar joy binosining oldiga qurilgan blokka joylashtirilganda, xonalar balandligini yashash xonalarining balandligiga teng qilib belgilash (amaliyot zali hamda inkassatsiya avtomashinalari uchun bokslar bundan mustasno) zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+148. Amaliyot zalining balandligi loyiha topshirig'i va inkassatsiya avtomashinalari uchun bokslarning balandligi ushbu SHNQning
+48-bandiga
+muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+149. Tijorat banklari binolarida yo'lak (koridor)larning balandligi ushbu SHNQning
+47-bandiga
+muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yangi qurilishi rejalashtirilgan tijorat banklari binolaridagi yo'lak (koridor)larning eni SHNQ 2.07.02-24 ga muvofiq belgilanishi, rekonstruksiya qilinayotgan tijorat binolarida esa 1,2 m dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+150. Evakuatsiya yo'llaridagi eshik o'rinlarining balandligi pol sathidan 2,15 m dan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+151. Tijorat banki binolaridagi texnik yerto'la balandligi SHNQ 2.08.02-23 ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+152. Tijorat banklari binolarida liftlar ushbu SHNQning
+50-bandiga
+muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+153. Tijorat banklari binolarida atriumlarni loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+154. Tijorat banklari binolariga kirish hamda ulardan chiqish joylarining soni SHNQ 2.01.02-04 talablariga muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+155. Qurilish konstruksiyalari, eshiklar, derazalar va deraza panjaralarining buzilishga qarshi mustahkamligini ta'minlashga qo'yiladigan talablar loyiha topshirig'iga asosan belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Panjarali himoya eshiklari va deraza panjaralariga qo'yiladigan texnik talablar ushbu SHNQning
+5-ilovasida
+keltirilgan ko'rsatkichlarga muvofiq bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+156. Tijorat banklari binolari (xonalari)ni loyihalashda SHNQ 2.07.02-24 talablari inobatga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+157. Tijorat banklari binolarining xonalari quyidagi funksional guruhlarga bo'linishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kassa bloki (kassa zali, kassa tarmog'i va depozitariylar);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hisob-kitob va amaliyot bloki (amaliyot zallari va buxgalteriya);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tijorat banki ishini avtomatizatsiyalash bo'linmalarining xonalari (axborot-hisoblash markazi va plastik kartalar bo'yicha protsessing markazi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xonalar va umumiy ish xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yordamchi va xizmat ko'rsatish xonalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+158. Qimmatliklar saqlanadigan xonalarning himoya qobig'i quyma po'lat-fibrobetondan yoki yig'ma metall yoxud ko'p qatlamli konstruksiyalardan tayyorlanishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, SHNQ 2.01.07-96, SHNQ 2.03.01-24 va QR 03.01-23 talablari inobatga olinishi, po'lat-fibrobetondan ishlangan himoya to'suvchi konstruksiyalarning parametrlari ushbu SHNQning
+4-ilovasiga
+muvofiq aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+159. Depozitariy mijozlarning qimmatliklarini saqlash uchun omborxonani (individual seyflar bilan birgalikda) va oldxonani o'z ichiga olishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+100 dan ortiq seyf katakchalari bo'lgan depozitariylarda qo'shimcha ravishda quyidagi xonalar tashkil etilishiga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+asosiy kartoteka bilan ta'minlangan xodimning ish joyi bilan shlyuz xonasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mijozlarning yakka tartibda ishlashi uchun kabinalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mijozlar uchun kutish xonasi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+160. Depozitariylarga kirish nazorat shlyuzi orqali indvidual ravishda amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+161. Mijozlar uchun kutish joyi (xonasi) nazorat shlyuzi oldida joylashishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+162. Tijorat banki xodimlarining mijozlar bilan individual ishlash uchun bitta kabinaning maydoni 3 m
+2
+dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§.
+Tijorat banklarining hisob-kitob amaliyot bloki
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+163. Tijorat banklarining hisob-kitob amaliyot bloki o'z tarkibiga amaliyot zallari va hisoblash-amaliyot (buxgalteriya) xodimlari uchun mo'ljallangan xonalar kiritilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+164. Tijorat banklarida va ularning filiallarida amaliyot-kassa zallari loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, jihozlar balandligi SHNQ 2.07.02-24 ga muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+165. Amaliyot zalida bank operatsionistlari (kassir-operanist) tomonidan mijozlarga ko'rsatiladigan xizmat to'siq (baryer) orqali yoki mustaqil (avtonom) ish joylarida amalga oshirilishi, amaliyot zallarida ular uchun ish joylari bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+166. Amaliyot zalida mijozlarga xizmat ko'rsatish joyi (zonasi) va xizmat joyi (zonasi)ning maydoni ushbu SHNQning
+114
+va
+115-bandlariga
+muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+167. Amaliyot xodimlari uchun mo'ljallangan joy (zona) maydoni har bir operatsionist uchun ushbu SHNQning
+117-bandiga
+muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+168. Tashrif buyuruvchilar uchun amaliyot zalini birinchi qavatga joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Amaliyot zaliga tashrif buyuruvchilar uchun tashqaridan kirish joylari bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tijorat banki xodimlari hamda qimmatliklarni yetkazish uchun amaliyot zaliga o'tish bankning xizmat xonalari orqali amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169. Tashrif buyuruvchilar uchun amaliyot zaliga tashqaridan (ko'chadan) alohida kirish joyi mavjud bo'lmagan hollarda, asosiy kirish joyidagi tambur orqali kirish joyi loyihalanishi va uni binodagi nazorat shlyuzigacha bo'lgan maydonchaga joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+170. Jismoniy shaxslar uchun amaliyot zalining maydoni ushbu SHNQning
+117-bandi
+bo'yicha belgilanishi kerak. Bunda, amaliyot zalining maydoni unda bankomatlar, valyuta ayirboshlash avtomatlari o'rnatilganda, zal maydoni bitta apparatga 3 m
+2
+to'g'ri kelishini hisobga olgan holda kengaytirish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+171. Hisoblash amaliyoti (buxgalteriya) xodimlari uchun xonalar maydoni har bir ish joyiga 6 m
+2
+to'g'ri kelishini hisobga olgan holda loyihalanishi lozim. Bunda, bosh buxgalter xonasining maydoni 12 m
+2
+dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+172. Pullarni kirim-chiqim qilish hujjatlarini kodli himoya qilish xonasining maydoni bitta ish joyiga kamida 4,5 m
+2
+to'g'ri kelishini hisobga olgan holda belgilanishi, biroq 12 m
+2
+dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§. Bank ishini avtomatlashtirish bo'linmalarining xonalari hamda Axborot-hisoblash markazi va plastik kartalar bo'yicha protsessing markaziga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+173. Axborot-hisoblash markazi xonalarining tarkibi va maydonlari har bir muayyan (konkret) holda bank ishining texnologik hamda foydalanishning o'ziga xos jihatlariga asoslangan holda loyiha topshirig'iga muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+174. Axborot-hisoblash markaziga quyidagi xonalar kiritilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ma'lumotlarni qabul qilish, saqlash, qayta ishlash markazi (tizim markaziy bloki (server) xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektron-hisoblash texnikasi operatorlari xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+banklararo elektron hisob-kitob xizmati xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tez ishlaydigan alifbo-raqamli bosma qurilmalar uchun xonalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish-kabelli jihozlar va kanalli telekommunikatsiya jihozlari uchun xonalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+dastur ta'minoti bo'linmalari (dasturchilar xonasi, magnitli axborot tashigichlar uchun arxiv xonasi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hisoblash texnikasi va texnik vositalarga xizmat ko'rsatuvchi servis xizmati xonasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+moliya xavfsizligi xizmati xonalari (personalizatsiya xonalari, indentifikatsiya kartalari tayyorlanadigan xonalar, laminatsiyalangan kartalarga ishlov berish va saqlash xonalari);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektron ma'lumotni kriptografik himoya qilish xizmati, kriptohimoya apparaturasi xonasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aloqa vositalari xonalari guruhi (telekommunikatsiya texnikasi vositalari xonasi (pochta serverlari), sun'iy yo'ldosh (sputnik) aloqasi, maxsus aloqa xonasi, operatorlar xonasi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+plastik kartalar bo'yicha protsessing markazi xonalari (plastik kartalar emissiyasi markazi xonalari, avtorizatsiya xonalari, imprinterlar tayyorlash bo'yicha ustaxona, qog'oz va magnitli axborot tashigichlarni saqlash arxiv xonasi).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+175. Hisob-kitob-kassa markazining barcha xonalari ixcham (bir-biriga qulay bog'langan holda) joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+176. Server va kriptohimoya qurilmalari xonalari binoning tashqi devorlariga birikmagan ichki qismiga joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+177. Tijorat bankida diling zallari bo'lganda, telekommunikatsiya texnikasi vositalari xonalari ushbu zallar yoniga joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+178. Tijorat banki filialining avtomatlashtirish bo'limi xonalariga quyidagi xonalarni kiritish zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bankning bosh EHM (server) xonasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+operatorlar xonasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+dasturchilar xonasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muhandis-elektronchi xodimlar xonasi (ta'mirlash joyi (zonasi)ga ega bo'lgan) yoki mashinalarni ta'mirlash xonasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+magnitli axborot tashigichlar arxivi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ish-xizmat jarayonida ishlatiladigan materiallarni saqlash xonasi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+179. Tijorat banki ishini avtomatlashtirish xizmati xonalarining maydoni bitta ish joyiga quyidagi maydon ko'rsatkichlari to'g'ri kelishini hisobga olib belgilanishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+EHM operatori uchun — 5 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+dasturchi uchun — 6 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+texnik xizmat ko'rsatish va ta'mirlash bo'yicha xodim uchun — 6 m
+2
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+180. Kompyuter-server xonasi maydoni qo'llaniladigan kompyuter jihozlarining texnik va foydalanish tavsiflaridan kelib chiqqan holda server joylari (zonalari)ni hisobga olib belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kompyuter-server xonasi maydoni yangi tijorat banki binolarini qurishda 12 m
+2
+va mavjudlarini rekonstruksiya qilish sharoitlarida 6 m
+2
+dan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+181. Magnitli axborot tashigichlar arxivining maydoni 3 m
+2
+ni tashkil etishi, ish-xizmat jarayonida ishlatiladigan materiallarni saqlash xonasining maydoni esa 8 m
+2
+dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§. Tijorat banklarining ma'muriy va xizmat xonalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+182. Tijorat banklarining markaziy binolarida rahbarlar uchun mo'ljallangan xonalar va qabulxonalar maydoni ushbu SHNQning 2-ilovasi
+2-jadvaliga
+, filiallari binolaridagi rahbarlar uchun mo'ljallangan xonalar va qabulxonalar maydoni ushbu SHNQning 2-ilovasi
+1-jadvaliga
+asosan belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+183. Tijorat banklari rahbarlarining xonasi oldida dam olish xonasi ushbu SHNQning 60-bandiga muvofiq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+184. Bo'lim rahbarlari uchun xonalarning maydoni quyidagicha bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bo'lim xodimlari soni 5 dan 10 nafargacha bo'lganda — 12 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bo'lim xodimlari soni 10 dan 15 nafargacha bo'lganda — 16 — 18 m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bo'lim xodimlari soni 15 dan 25 nafargacha bo'lganda — 18 — 20 m
+2
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+185. Bo'lim xodimlari soni 5 nafargacha bo'lganda bo'lim rahbarining ish joyi ushbu SHNQning
+62-bandiga
+muvofiq joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+186. Bo'limlar xonalaridagi umumiy ish joylarining maydoni bitta ish joyiga kamida 6 m
+2
+to'g'ri kelishini hisobga olgan holda belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+187. Bo'lim rahbarining ish joyi umumiy ish xonasiga joylashtirilganda ushbu ish joyining maydoni 8 m
+2
+dan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+188. Xodimlar soni 8 nafardan ortiq bo'lgan umumiy ish xonalarini tovush yutuvchi materiallar bilan pardozlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+189. Inkassatsiya bo'limiga tegishli xonalarning o'lchamlari quyidagilarni hisobga olgan holda belgilanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+inkassatsiya xizmatini samarali tarzda tashkil etish uchun qulay sharoitlarni yaratib berish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ishlar hajmi va xodimlar soni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-§.
+Tijorat banklarining
+yordamchi va xo'jalik xonalariga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+190. Tijorat banklarining yordamchi va xo'jalik xonalariga quyidagilarni kiritish zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+majlis va muzokaralar o'tkaziladigan xonalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hujjatlarni saqlash, qayta ishlash va ko'paytirish uchun xonalar (arxiv, ekspeditsiya (devonxona), mashina byurosi, nusxa olish va ko'paytirish xonalari);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish guruhi (garderob, kutish joyi va vestibyul) xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+umumiy ovqatlanish xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ta'mirlash ustaxonalari va xo'jalik xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sanitariya-maishiy xonalar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+191. Majlislar va muzokaralar uchun xonalar guruhiga quyidagilar kiritilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tijorat banki boshqaruvi majlislari zali (server va yordamchi xona bilan birgalikda);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rahbariyat xonalari oldida joylashgan majlislar zali;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mijozlar bilan muloqot qilish xonalari (tashrif buyuruvchilar ko'p bo'ladigan xonalar yaqiniga yoki alohida blokka joylashtiriladigan);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yig'ilish zali.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+192. Majlislar va muzokaralar uchun xonalar guruhiga kiradigan xonalarning maydonlari hamda ulardagi o'rin-joylar soni loyiha topshirig'iga muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+193. Rahbariyat xonalari oldida joylashgan majlislar zalida doimiy ishtirok etuvchilar uchun joylar stol atrofida, taklif etilganlar uchun kursilar (stullar) qatori nazarda tutilishi, bunda mazkur zal maydoni stol atrofida bitta joyga 2 m
+2
+, kursilar (stullar) qatorida bitta joyga 1 m
+2
+to'g'ri kelishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+194. Tijorat banklari binolarida moliyaviy hujjatlarni saqlash va ish yuritish arxivi uchun alohida xonalar loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+195. Tijorat banki binolarida favqulodda vaziyatlarda hujjatlarni evakuatsiya qilish qulay bo'lishi uchun moliyaviy hujjatlar saqlanadigan arxiv xonalarini birinchi qavatga joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+196. Arxiv xonalarining maydonlari hujjatlar hajmi va ularni saqlash usuliga bog'liq holda loyiha topshirig'iga asosan belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+197. Arxiv xonalaridagi devorlar va eshiklarning buzilishga qarshi mustahkamlik sinfi loyiha topshirig'iga asosan aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+198. Ekspeditsiya xonasi (devonxona)ning maydoni bitta ish joyiga 8 m
+2
+va mashina byurosi xonalari, shuningdek PEHM joylashtiriladigan xonalar maydoni bitta ish joyiga 4,5 m
+2
+to'g'ri kelishini hisobga olib belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+199. Nusxa olish va ko'paytirish xizmati tarkibiga quyidagilar kirishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ksero-nusxalash joyi (uchastkasi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+operativ poligrafiya xizmati.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+200. Hujjatlarni ksero-nusxalash joyining maydoni ushbu SHNQning
+70-bandiga
+muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+201. Operativ poligrafiya xizmati xonalari ushbu SHNQning
+71-bandiga
+muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+202. Kirish xonalari guruhiga quyidagilar kiritilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+vestibyul;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avanvestibyul (garderob va qo'lda olib yuriladigan buyumlarni saqlash kameralariga ega bo'lgan);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'tkazish joyi (byurosi).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+203. Vestibyul maydoni loyiha topshirig'iga muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+204. Garderob va qo'lda olib yuriladigan buyumlarni saqlash kameralarining maydoni ushbu SHNQning
+102
+va
+103-bandlari
+talablari bo'yicha belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+205. O'tkazish joyidagi xizmat xonasining maydoni bitta ish joyiga 4 m
+2
+, o'tkazish joyi oldidagi kutish joyi (zonasi)ning maydoni bitta o'tkazish tuynugi (darchasi)ga 6 m
+2
+to'g'ri kelishini hisobga olgan holda belgilanishi kerak (agar kutish joyi (zonasi) avanzalning bir qismi deb hisoblansa).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+206. O'tkazish joyini tashqaridan kiriladigan alohida kirish joyiga ega bo'lgan holda loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+207. Tijorat banklarida bufet, umumiy ovqatlanish maydoni, oshxona ushbu SHNQning
+129-bandiga
+muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+208. Ovqatlanish xonasining maydoni ushbu SHNQning
+130-bandiga
+muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+209. Tijorat banklaridagi oshxonaning o'rin-joylar soni xodimlar sonining 25 foizini qamrab olishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+210. Buxgalteriya hamda amaliyot zallari yaqinida qat'iy hisobot blankalarini saqlash xonasi nazarda tutilishi va uning maydoni 6 m
+2
+dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+211. Kanselyariya tovarlarini saqlash xonasining maydoni ushbu SHNQ ning
+128-bandiga
+muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+212. Kanselyariya tovarlarini saqlash xonasini ishlab chiqarish vazifasida ishlatiladigan materiallarni saqlash xonasi bilan birlashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+213. Sarflanadigan materiallarni saqlash maydoni ularning operativ zaxira hisob-kitob qilingan hajmlaridan kelib chiqqan holda, loyiha topshirig'i orqali aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+214. Tijorat banki binosining ta'mirlash ustaxonalari va xo'jalik xonalarining maydonlari ushbu SHNQning 2-ilovasi
+3-jadvalida
+keltirilgan maydonlardan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+215. Tozalash anjomlari (inventari)ni saqlash uchun xonalar har bir qavatda kamida 1,5 m
+2
+maydon bilan loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+216. Tozalash anjomlari (inventari)ni saqlash uchun xonalar sanitariya uzellari yaqinida joylashishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+217. Tijorat banklari binolarida qavatdagi ishlovchilar sonidan qat'i nazar, erkaklar va ayollar uchun sanitariya uzellari ushbu SHNQning
+88-bandiga
+muvofiq joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+218. Sanitariya uzellarining ish xonalaridan uzoqligi 75 m dan oshmasligi, ulardagi jihozlar soni ushbu SHNQning
+89-bandiga
+muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+219. Alohida sanitariya uzellari mustaqil (avtonom) funksiya yuritadigan bo'linmalar, inkassatsiya joylari va mijozlar kirishi taqiqlangan amaliyot xodimlarining texnik xonalari uchun loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+220. Mijozlar uchun vestibyul oldida erkaklar va ayollar uchun bittadan sanitariya uzeli loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+221. Tijorat banki muassasasidagi haydovchilar, garderobchilar, binoga texnik xizmat ko'rsatuvchi ishchi-xodimlarning dam olishiga mo'ljallangan xona maydoni ushbu SHNQning
+97-bandiga
+muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+222. Xizmat ko'rsatuvchi xodimlar uchun garderob xonalari muhandislik tizimlariga xizmat ko'rsatuvchi ishchi-xodimlar va xonalarni tozalovchi xodimlarning jami soniga mo'ljallanishi, bunda ularning maydoni bir kishiga 1,2 m
+2
+to'g'ri kelishini hisobga olgan holda belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+223. Tijorat banklarining tuman filiallari binolarida yordamchi va xizmat ko'rsatish vazifasidagi xonalar maydoni ushbu SHNQning 2-ilovasi
+4-jadvalida
+keltirilgan ko'rsatkichlardan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-bob. Muhandislik ta'minoti tizimlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§.
+Suv ta'minoti va oqova suvlarni chiqarib yuborish tarmoqlariga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+224. Bank muassasalari binolarining sovuq hamda issiq suv ta'minoti, oqova suvlarni chiqarib yuborish tarmoqlari va boshqa muhandislik tizimlari SHNQ 2.04.01-22, SHNQ 2.04.05-22, shuningdek ushbu SHNQ talablariga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+225. Loyiha topshirig'i bo'yicha bank muassasalarining alohida iste'molchilari uchun issiq suv ta'minotining mustaqil (avtonom) manbalarini ko'zda tutishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+226. Server va moliyaviy hujjatlar saqlanadigan arxiv xonalaridan sovuq hamda issiq suv ta'minoti, oqova suvlarni chiqarib yuborish tarmoqlarini o'tkazishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+227. Inkassatsiya avtomashinalari uchun bokslarda muz erishi va avtomobillar ustidagi qor erishidan hosil bo'ladigan suvni oqizish tarmoqlari loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§.
+Issiqlik ta'minoti, isitish, ventilyatsiya va havoni konditsonerlash tizimlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+228. Bank muassasalari binolarining issiqlik ta'minoti, isitish, ventilyatsiya va havoni konditsonerlash tizimlari SHNQ 2.04.05-22 hamda ushbu SHNQ talablariga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+229. Axborotlashtirish bo'linmalarining xonalarida havoni texnologik konditsionerlash tizimi loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+230. Bank muassasalari binolarini issiqlik ta'minotining tashqi tarmoqlari yoki mustaqil (avtonom) issiqlik manbalari orqali issiqlik bilan ta'minlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+231. Bank muassasalari jihozlarining ishlashiga xalal beradigan alohida xonalarning isitilishini to'xtatish mumkin bo'lmagan hollarda, bunday xonalar zaxira issiqlik manbaidan isitilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+232. Uzluksiz isitishni talab etuvchi xonalar ro'yxati loyiha topshirig'ida ko'rsatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+233. Bank muassasalari binolarida suv bilan isitish tizimi, panjaralar o'rnatiladigan xonalarda tortuvchi ventilyatsiyaga qo'shilgan havoli isitish tizimi loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+234. Isitish tizimi ishdan tashqari vaqtda issiqlik quvvati kamaytirilishini inobatga olgan holda loyihalanishi kerak. Bunda, havo haroratining pasayishi texnologik jihozlar ishlashiga salbiy ta'sir ko'rsatmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+235.
+Qimmatliklar saqlanadigan xonalarda, ularning kirish joylarida va kuzatuv yo'laklarida suv to'ldirilgan quvurlarni o'tkazishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Majburiy qayta qurish yoki mukammal ta'mirlash holatlarida, faqatgina berkitish va rostlash fitinglarsiz payvandlangan po'lat quvurlardan foydalanish sharti bilan tranzit (tashuvchi) quvurlarni o'tkazishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+236. Amaliyot zallarini, shuningdek ichki qurilgan oshxonalarni isitish alohida tarmoqlar va haroratni avtomatik rostlaydigan tarmoqlar orqali amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+237. Bank muassasalari binolari xonalaridagi havo harorati va havoni almashtirish karraligi ushbu SHNQning
+3-ilovasi
+jadvaliga muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+238. Bank muassasalari binolarida havoni konditsionerlash tizimlarini tanlash texnik-iqtisodiy baholash asosida amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+239. Hisoblash texnikasi vositalari xonalarida, shuningdek amaliyot zallarida havoni sun'iy haydash qurilmalari mavjud bo'lganda, mustaqil havoni tortuvchi tizimlar loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+240. Surguchni qizdirishga mo'ljallangan qurilmalar o'rnatilgan joylarda va zararli gazlar ajralib chiqishi bilan bog'liq bo'lgan boshqa hollarda mustaqil (muayyan, mahalliy) havo tortuvchi tizimlar loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+241. Xonalarga yo'lak (koridor)lar, xollar yoki eshiklar bilan ajratilgan xonalar orqali havo berishga quyidagi hollarda yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+havo almashinuvining normativ karraligi 1 h da 1,5 dan oshmaganda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mazkur xonalarda birlashtiruvchi maxsus ventilyatsiya teshiklari qurilganda.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+242. Havoni chiqarish uchun ventilyatsiya ulash detallari (utkalar)ni havo tortuvchi teshiklarga qarama-qarshi joylashgan devorga birikkan shift ostiga va pol atrofida joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+243.
+Ventilyatsiya ulash detallari (utkalar) 76 × 3,5 dan 100 × 4,5 mm o'lchamda po'lat quvurlardan tayyorlanishi hamda panjaralar o'rnatiladigan xonalarga qarama-qarshi bo'lgan tomonga qiya holatda o'rnatilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+244. Avtomatik yong'in o'chirish qurilmalari bilan jihozlangan xonalarning ventilyatsiya tizimlarida quyidagilar bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in signalizatsiyasi tizimining kamida ikkita yong'in xabarlagichi ishlab ketganda ventilyatsiyaning o'chirilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+havo haydash quvurlariga yong'in tarqalishiga to'sqinlik qiluvchi hamda germetiklashtiruvchi qopqoq hamda klapanlar o'rnatilishi va yong'in ro'y berganda ularning avtomatik yopilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+gazli o't o'chirish moddalari berilgan vaqtda va berilgandan keyin qo'shni xonalarga tutun hamda gazlarning siqib chiqarilmasligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+odamlar qisqa vaqt davomida bo'ladigan xonalarni ventilyatsiya qilishda ushbu SHNQ ning 6-ilovasi
+2-jadvali
+bo'yicha aniqlanadigan o't o'chiruvchi gazning xavfsiz konsentratsiyalariga (uglerod ikki oksidi uchun 5 foiz va azot uchun 83 foiz) erishilishini ta'minlovchi ventilyatsiya vaqti;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'indan keyin himoya qilinuvchi xonalardan tutun va gazlar soatiga kamida 3 karrali havo almashtirish hajmida chiqarilishi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yong'indan keyin himoya qilinuvchi xonalardan tutun va gazlar soatiga kamida 3 karrali havo almashtirish hajmida chiqarilishi uchun avtomatik yong'in o'chirish qurilmasi ishlab ketganda yonish mahsullari va gazni bevosita himoya qilinuvchi xonadan chiqarish uchun mo'ljallangan umumiy almashtirish yoki sun'iy qo'zg'atgichli mustaqil ventilyatsiya tizimini qo'llashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+245. Bank muassasalari binolarida yilning sovuq davri uchun havoning hisobiy harorati va havoni almashtirish karraligi SHNQ 2.08.02-23 ga muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§.
+Tabiiy va sun'iy yoritish tizimlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+246. Bank muassasalari binolarini tabiiy va sun'iy yoritish tizimlarini loyihalashda SHNQ 2.01.05-24, SHNQ 2.08.02-23, SHNQ 2.01.01-22 va ushbu SHNQ talablariga rioya qilish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+247. Bank muassasalari binolarining xonalarini yoritish tizimlarini SHNQ 2.01.05-24 ga muvofiq loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+248. Bank muassasalari binolarining yer usti qavatlaridagi yo'lak (koridor)lar yorug'lik karmonlari orqali tabiiy yorug'lik bilan yoritilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+249. Eni 6 m dan va maydoni 36 m
+2
+dan katta bo'lgan amaliyot zali qo'shma yoritish usulida yoritilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+250. Hisoblash texnikasi va issiqlik manbai hisoblangan boshqa jihozlar joylashgan xonalarni quyoshdan himoyalovchi rostlanuvchi qurilmalar bilan himoya qilish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§.
+Elektr ta'minoti va elektr qurilmalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+251. Bank muassasalari binolari hamda hududlarining elektr ta'minoti tizimlari hamda elektr jihozlari, shuningdek axborotlashtirish tizimlarining elektr ta'minoti va elektr-texnik qurilmalarini SHNQ 2.04.17-24 va GOST 32144-2013 talablariga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+252. Bank muassasalari binolarini loyihalashda elektr energiyasini iste'mol qiluvchi elektr qurilmalari SHNQ 2.04.17-24, EUTQ ga muvofiq I ishonchlilik toifasiga tegishli bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+253. Ishonchlilik bo'yicha I toifadagi elektr qabul qilgichlarga quyidagilar kiritilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+texnologik jihozlar va kassa tarmoqlarining ishchi yoritkichlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+havo tortuvchi qurilmalar va yong'in ro'y berganda tutun chiqaruvchi ventilyatsiya o'rnatmalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ikkinchi qavatga chiqadigan texnologik liftlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xabar berish vositalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qimmatliklarni tashish yo'llarining ishchi yoritkichlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bank muassasasi binosining muhandislik tizimlari va texnik vositalarini boshqarish bo'yicha dispetcherlik xonasining ishchi yoritkichlari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+254. Ishonchlilik bo'yicha I toifadagi elektr qabul qilgichlarning alohida guruhiga quyidagilar kiritilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in o'chirish nasoslari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektron-hisoblash va kompyuter texnikasi vositalari, ma'lumotlarni uzatish (berish) apparaturasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+telekommunikatsiya va sun'iy yo'ldosh (sputnik) aloqasi tizimlarining jihozlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in signalizatsiyasi tizimi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomatik yong'in o'chirish qurilmalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+uzluksiz ishlaydigan (energiya bilan ta'minlanadigan) manbalarga ega bo'lgan xonalardagi sovitish va ventilyatsiya tizimlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aloqa vositalari, pnevmopochta jihozlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avariya holatlarida kassa tarmog'i, amaliyot va kassa zallarini yoritish tizimi (qurilmasi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qimmatliklarni tashish yo'llarining ishchi yoritkichlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avariya holatlarida muhandislik tizimlari va texnik vositalarni boshqarish bo'yicha dispetcherlik xonalarining yoritkichlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bank muassasalari boshliqlari xonalarining avariyaviy yoritkichlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+barcha qavatlarga chiquvchi texnologik liftlar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+255. Ishonchlilik bo'yicha I toifaning ushbu SHNK
+253
+va
+254-bandlarida
+keltirilganlarni elektr energiyasi bilan ta'minlashda UETT amalga oshiruvchi sxema asosida loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+256. UETT iste'molchilarni ZAUQga ega bo'lgan tashqi elektr ta'minotining ikkita mustaqil manbalaridan elektr energiyasi bilan ta'minlashi, tashqi kirish joylarida kuchlanish bo'lmagan hollarda iste'molchilar mustaqil (avtonom) avtomatlashtirilgan DESdan elektr bilan ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+257. Uzluksiz elektr ta'minoti tizimi iste'molchilar (yoritkichlar, kompyuter texnikasi, nasoslar va boshqalarni)ni normal sharoitda KETTdan UETT orqali elektr energiyasi bilan ta'minlashi, kirish qismlarida kuchlanish yo'qligida UETT tarkibiga kiruvchi akkumulyator batareyalari energiyasi hisobiga elektr ta'minotini amalga oshirishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+258. Uzluksiz ta'minlash manbalarining mustaqil (avtonom) rejimda ishlash vaqti DESdan elektr bilan ta'minlashga o'tgunga qadar iste'molchilarni uzluksiz elektr bilan ta'minlashi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+259. Elektr energiyasi bilan uzluksiz ta'minlash tizimlari markaziy, lokalli va aralash usullar bo'yicha qurilishi, bunda zaxiraviy uzluksiz ta'minlash manbalari bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+260. Uzluksiz ta'minlash manbalarining soni va quvvati elektr qabul qilgichlarning quvvatiga bog'liq holda aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+261. Markaziy bank va uning hududiy bosh boshqarmalari hamda ularning HKKM binolarini elektr energiyasi bilan ta'minlash tashqi elektr ta'minotining ikkitadan kam bo'lmagan mustaqil manbalari orqali amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+262. Transformator podstansiyalarini bank muassasasining qo'riqlanadigan hududiga joylashtirish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+263. Bank muassasalari binolarida favqulodda vaziyatlar yuzaga kelganda, ularning ishlashini ta'minlash uchun elektr ta'minotining zaxira (rezerv) manbai sifatida DES qurilmasidan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+264. DES qurilmalari alohida turuvchi binolarning yer usti va yer osti qavatlariga hamda qo'riqlanadigan hududdagi maxsus konteynerlarga joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+265. Bank muassasalari binolarini loyihalashda DES avtomatik ulanish rejimida UETT iste'molchilarini va qo'l yordamida (mexanik) ulanish rejimida esa boshqa iste'molchilarni favqulodda vaziyatlarda 3-mustaqil elektr ta'minoti manbai sifatida elektr energiyasi bilan ta'minlashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+266. Bank muassasalari binolarida qarshiligi 4 Ω dan katta bo'lmagan yerga ulovchi qurilma bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+267. Bank muassasalari binolarning yangi elektr ta'minoti tizimlarini loyihalashda va mavjud elektr ta'minoti tizimlarini rekonstruksiya qilishda elektr tarmoqlarini yerga ulashning TN-S va TN-C-S turdagi tizimlari qo'llanilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+268. Har bir elektr qurilmasida kabellarni yerga ulovchi qisqich yoki shina bo'lishi, bunda qisqich yoki shinaga yerga ulanuvchi o'tkazgichlar, elektr energiyasi, kuchlanishni tenglashtirish tizimlarining kabellari (o'tkazgichlari) biriktirilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+269. Bank muassasalari binolaridagi elektr ta'minoti tizimlarining ishonchliligi hamda xavfsizligini oshirish uchun ikkita izolyatsiya qobig'iga ega (o'tkazgichlarning ko'ndalang kesimi yuzasi loyiha asosida aniqlanadi) bo'lgan kabellar va simlar qo'llanilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+270. Personal kompyuterlar, hisoblash-sanash mashinalari, yoritish va boshqa elektr jihozlarini ulash uchun elektr rozetkalari yerga ulanuvchi moslama bilan o'rnatilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+271. Mexanizatsiya, yoritish, avtomatizatsiya, signalizatsiya va aloqa vositalarini elektr energiyasi bilan ta'minlovchi kabellarning kirish joylarini loyihalashda panjaralar o'rnatiladigan xonalarning devorlariga diametri 76 mm bo'lgan metall quvurlar o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+272. Kichik amperli tarmoqlar uchun alohida kirish joylari loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+273. Panjaralar o'rnatiladigan xonalardagi elektr tarmog'ini uzish tugmalarini old xonalarga o'rnatish, bunda old xonalarning elektr simlari (kabellari) quvurlar yoki metall shlanglar ichidan o'tkazilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+274. Elektr o'rnatmalarini loyihalashda differensial tokni sezadigan HO'Q inobatga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+275. HO'Q tashqi o'rnatmalarni elektr energiyasi bilan ta'minlovchi guruhli tarmoqlar, yuqori xavfli deb hisoblanuvchi alohida xonalar, tashqi yoritish tarmoqlari, yuqori xavfga ega bo'lmagan xonalardagi guruhli tarmoqlarga o'rnatilishi (qo'llanilishi) zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+276. Bank muassasalari binolarining loyiha topshirig'ida elektr qabul qilgichlarni monitoring qilish tizimi inobatga olinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+277. Elektr qabul qilgichlarni monitoring qilish tizimi quyidagilarni nazorat qilinishini ta'minlashi zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektr tarmoqlarining kirish joylarida elektr ta'minotining tashqi manbalaridan kuchlanish borligi yoki yo'qligini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+seksiyali uzish tugmalarining holatini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+UETT holatini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+DES holatini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+DES dagi yoqilg'ining chegaraviy sathlarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+iste'molchilarga mustaqil (avtonom) manbalarga ulanganligi (o'tganligi) to'g'risida xabar berilishini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avariya holatlarida alohida turdagi jihozlarning masofadan boshqarilishini.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.16-24
+“Bank muassasalari” shaharsozlik normalari va
+qoidalariga
+1-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Markaziy bank va uning hududiy bosh boshqarmalari rahbarlari hamda ularning o'rinbosarlari uchun mo'ljallangan xonalar, shuningdek mazkur xonalar oldidagi qabulxonalarning maydoni
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | 1-jadval
+Xonalar nomi | Xonalar va qabulxonalarning maydoni, (m 2 ), xodimlar soni quyidagicha bo'lganda, (nafar)
+300 gacha | 300 dan 400 gacha | 400 dan 500 gacha | 500 dan 600 gacha | 600 va undan ortiq
+Markaziy bank va uning hududiy bosh boshqarmalari rahbarining xonasi | 48 | 54 | 60 | 65 | 72
+Markaziy bank va uning hududiy bosh boshqarmalari rahbari birinchi o'rinbosarining xonasi | 36 | 42 | 48 | 54 | 60
+Markaziy bank va uning hududiy bosh boshqarmalari rahbari o'rinbosari, bosh buxgalter xonasi | 24 | 27 | 30 | 36 | 40
+Markaziy bank va uning hududiy bosh boshqarmalari rahbari qabulxonasi | 27 | 27 | 30 | 36 | 36
+Markaziy bank va uning hududiy bosh boshqarmalari rahbari o'rinbosari, bosh buxgalterining qabulxonasi | 16 | 16 | 18 | 18 | 24
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Markaziy bankning hududiy bosh boshqarmalari HKKM bo'limlari umumiy ish joylarining maydoni
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 2-jadval
+Lavozimi, faoliyat tavsifi | Bitta ish joyiga to'g'ri keladigan maydon, m 2
+Xodimlar soni 5 nafargacha bo'lganda bo'lim rahbarining ish joyi umumiy ish xonasiga joylashtirilganda | 8,5
+Mutaxassislar va PEHMni qo'llovchilar, kassir | 6,0
+Ish vaqtining kamida o'rtacha 25 foizini tashrif buyuruvchilar bilan ishlashga sarflaydiganlar | 7,5
+Yozishmalarni qabul qilish va jo'natish bo'yicha xonalari | 8,0
+Texnik ijrochilar | 4,5
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh. Operativ arxivlar, mijozlar bilan ishlash uchun joylar va umumiy foydalanishdagi orgtexnikani o'rnatish joylari bevosita xizmat (ish) xonalariga joylashtirilganda xonalarning hisobiy maydoni eni 1 m bo'lgan javonga 1,4 m
+2
+, tashrif buyuruvchilar uchun bitta ish joyiga 3 m
+2
+va umumiy foydalanishdagi orgtexnikani joylashtirish uchun 1 ta stol to'g'ri kelishini hisobga olib oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Markaziy bank va uning hududiy bosh boshqarmalari binolaridagi ta'mirlash ustaxonalari va xo'jalik xonalari maydoni
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | 3-jadval
+Xonalar | Xonalar maydoni, m 2 , binoning umumiy maydoni quyidagicha bo'lganda, ming m 2
+5,0 | 7,5 | 10,0 | 15,0 | 20,0
+Ta'mirlash ustaxonalari: | | | | | 
+elektrotexnik | 16 | 18 | 18 | 18 | 24
+slesar-mexanik | 18 | 18 | 24 | 30 | 36
+duradgorlik | 27 | 27 | 36 | 48 | 54
+Xo'jalik xonalari: | | | | | 
+xo'jalik anjomlari uchun | 18 | 24 | 30 | 36 | 48
+mebel va jihozlar uchun | 30 | 36 | 48 | 54 | 72
+ta'mirlash-qurilish materiallari uchun | 24 | 24 | 27 | 27 | 36
+makulatura uchun xona | 18 | 18 | 24 | 30 | 36
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Markaziy bankning hududiy bosh boshqarmalari HKKM rahbarlari uchun xonalar va qabulxonalarning maydoni
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | | 4-jadval
+Xonalar nomi | Maydon, m 2 , xodimlar soni quyidagicha bo'lganda (nafar)
+25 gacha | 50 | 75 | 100 | 150 | 200 va undan ortiq
+Markaziy bankning hududiy bosh boshqarmalari HKKM boshlig'ining xonasi | 30 | 36 | 40 | 42 | 48 | 54
+Qabulxona | 12 | 16 | 18 | 20 | 24 | 27
+Markaziy bankning hududiy bosh boshqarmalari HKKM boshlig'i birinchi o'rinbosarining xonasi | 20 | 24 | 27 | 30 | 36 | 36
+Markaziy bankning hududiy bosh boshqarmalari HKKM boshlig'i o'rinbosarining xonasi | 12 | 16 | 16 | 18 | 18 | 24
+Bosh buxgalterning xonasi | 16 | 18 | 24 | 36 | 36 | 40
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Markaziy bankning hududiy bosh boshqarmalari
+HKKM
+binolaridagi yordamchi va xizmat ko'rsatuvchi xonalarning maydonlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | | 5-jadval
+Xonalarning vazifasi | Maydon (m 2 ), xodimlar soni quyidagicha bo'lganda (nafar)
+25 | 50 | 75 | 100 | 150 | 200
+Ish yuritish vazifasidagi arxiv xonasi | 12 | 18 | 24 | 36 | 48 | 54
+Blankalar saqlanadigan xona | 18 | 20 | 24 | 30 | 36 | 40
+Xo'jalik anjomlarini saqlash xonalari | 24 | 30 | 36 | 48 | 54 | 80
+Xizmat ko'rsatuvchi xodimlar xonalari | 18 | 24 | 30 | 36 | 48 | 54
+Ta'mirlash ustaxonalari: | | | | | | 
+elektromexanik ustaxona | 9 | 12 | 16 | 18 | 20 | 24
+duradgorlik ustaxonasi | 12 | 18 | 24 | 36 | 48 | 54
+makulatura to'plash xonasi | 12 | 16 | 18 | 24 | 30 | 30
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.16-24
+“Bank muassasalari” shaharsozlik normalari va
+qoidalariga
+2-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tijorat banklari filiallarining binolaridagi rahbarlar uchun mo'ljallangan xonalar va qabulxonalar maydoni
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 1-jadval
+Xonalar | Tijorat banklari filiallarining xodimlar soniga (nafar) bog'liq holda xonalar maydoni (m 2 )
+20 gacha | 20 dan 100 gacha | 100 dan ko'p bo'lganda
+Filial boshlig'i xonasi | 18 | 24 | 36
+Qabulxona | 9 | 12 | 18
+Filial boshlig'i o'rinbosarining xonasi | 12 | 15 | 24
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tijorat banklarining markaziy binolarida rahbarlar uchun mo'ljallangan xonalar va qabulxonalarning maydoni
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | 2-jadval
+Xonalar | Tijorat banklarining markaziy binolaridagi xodimlar soniga (nafar) bog'liq holda xonalar maydoni (m 2 )
+100 gacha | 100 dan 300 gacha | 300 dan 500 gacha | 500 dan ko'p bo'lganda
+Tijorat banki rahbarining xonasi | 30 | 36 | 48 | 54
+Tijorat banki rahbari o'rinbosarining xonasi | 18 | 20 | 24 | 36
+Qabulxona | 12 | 16 | 18 | 24
+Boshqarma boshlig'i xonasi | 16 | 18 | 24 | 24
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tijorat banki binosining t
+a'mirlash ustaxonalari va xo'jalik xonalarining maydonlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 3-jadval
+Xonalar | Xonalar maydoni (m 2 ) binoning umumiy maydoni quyidagicha bo'lganda (ming (m 2 )
+0,5 gacha | 0,5 dan 1 gacha | 1 dan ortiq
+Duradgorlik bo'yicha mayda ta'mirlash ishlari uchun xona | 18 | 4 | 36
+Mexanik va elektromexanik ustaxonasi | 12 | 18 | 24
+Jihozlar va inventar saqlanadigan xona | 18 | 24 | 36
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tijorat banklarining tuman filiallari binolarida yo
+rdamchi va xizmat ko'rsatish vazifasidagi xonalar maydoni
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 4-jadval
+Xonalar | Tijorat banklarining tuman filiallaridagi xodimlar soni quyidagicha bo'lganda (nafar) xonalar maydoni (m 2 )
+20 gacha | 20 dan 50 gacha | 50 dan 100 gacha
+Moliyaviy hujjatlar arxivi | 18 | 24 | 36
+Ish yuritish hujjatlari arxivi | 8 | 12 | 18
+Blankalar saqlanadigan xona | 6 | 9 | 12
+Majlislar va muzokaralar uchun xona | 24 | 36 | 54
+Kanselyariya tovalarini saqlash xonasi | 6 | 9 | 12
+Xo'jalik inventari saqlanadigan xona | 9 | 12 | 18
+Xizmat ko'rsatuvchi xodimlar xonasi | 9 | 9 | 12
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.16-24
+“Bank muassasalari” shaharsozlik normalari va
+qoidalariga
+3-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bank muassasalari binolarining xonalaridagi havo harorati va havoni almashtirish karraligi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Xona | Yilning sovuq davrida havo harorati | Bir soatda havo almashinish karraligi yoki almashtiriladigan havo hajmi, m 3 /h
+kiruvchi | chiquvchi
+Amaliyot zali | GOST 30494-2011 bo'yicha | Ortiqcha issiqlik-namlik assimilyatsiyasining hisobi bo'yicha 1) , biroq 2 dan kam bo'lmasligi kerak
+Umumiy ish xonalari, majlislar va muzokaralar uchun xonalar | GOST 30494-2011 bo'yicha | 3 | 3
+biroq kamida 30 m 3 / h
+Majlislar zali | GOST 30494-2011 bo'yicha | Ortiqcha issiqlik-namlik assimilyatsiyasining hisobi bo'yicha, biroq kamida 30 m 3 / h
+Xonalar va qabulxonalar | GOST 30494-2011 bo'yicha | 2 | 2
+Hisoblash texnikasi, aloqa vositalari, kriptohimoya va kserokopiya uchun xonalar | 22 — 24 ° S | Ortiqcha issiqlik-namlik assimilyatsiyasining kamida 30 m 3 //soat
+Blankalar, uskunalar, anjomlar, qog'oz va o'rash materiallari | GOST 30494-2011 bo'yicha | 1,5 | 1,5
+Moliyaviy hujjatlar saqlanadigan arxivlar | 17 — 19 ° S | 1,5 | 1,5
+Ta'mirlash ustaxonalari | 21 — 24 ° S | 2 | 2
+Dam olish, ovqatlanish xonalari | GOST 30494-2011 bo'yicha | 3 | 3
+kamida 30 m 3 / h
+Inkassatsiya avtomashinalari uchun bokslar | 10 ° S | Avtoturargohlarni loyihalash normalari bo'yicha
+Ayollar shaxsiy gigiyena xonalari | 24 — 26 ° S | 3 | 3
+Sanitariya uzellari | GOST 30494-2011 bo'yicha | - | Har bir unitaz va pissuarga 50 m 3 /h
+Vestibyullar | GOST 30494-2011 bo'yicha | 2 | -
+Ustki kiyim garderobi | GOST 30494-2011 bo'yicha | - | 2
+Ishchi kiyim garderoblari | GOST 30494-2011 bo'yicha | 2 | 2
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1)
+Tarkibida (hajmida) hisoblash-amaliyot xodimlari va mijozlar uchun joylar (zonalar) bo'lgan amaliyot zalida havo almashinuvini hisoblashda har bir xodim tomonidan 3 nafar mijozga xizmat ko'rsatilishi hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2)
+Derazalarini ochish taqiqlangan xonalarga tashqi havonining kiritilishi tabiiy ravishda shamollatilmaydigan xonalarga qo'yiladigan talablar
+SHNQ 2.04.05-22
+bo'yicha amalga oshirilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.16-24
+“Bank muassasalari” shaharsozlik normalari va
+qoidalariga
+4-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Po'lat-fibrobetondan ishlangan himoya to'suvchi konstruksiyalarning parametrlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'suvchi konstruksiyalarning buzilishga qarshi mustahkamlik sinfi | To'siq qalinligi, mm | Fibrobetonning siqilishga mustahkamlik sinfi | Himoya qatlamining armaturagacha bo'lgan qalinligi, mm | To'rlar orasidagi sof masofa, mm | Armatura diametri, mm | Dispersli armaturalash ko'rsatkichlari
+Fibralarning uzilishga qarshi kafolatlangan vaqtinchalik qarshiligi, s L Vr , MPa | Hajm bo'yicha fibrali armaturalash koeffitsiyenti, m fv , % | Fibra sarfi, kg/m 3
+V | 200 | V 20 | 25 | 102 | 12 | 400 | 0,6 | 50
+VI | 200 | V 20 | 25 | 102 | 12 | 400 | 1,0 | 80
+VII | 200 | V 25 | 25 | 102 | 12 | 400 | 1,5 | 120
+VIII | 250 | V 30 | 30 | 126 | 16 | 400 | 0,8 | 60
+IX | 300 | V 30 | 40 | 156 | 16 | 600 | 1,0 | 80
+X | 300 | V 40 | 40 | 156 | 16 | 600 | 1,25 | 100
+XI | 400 | V 45 | 50 | 236 | 16 | 600 | 1,5 | 120
+XII | 550 | V 50 | 50 | 386 | 16 | 600 | 1,5 | 120
+XIII | 700 | V 60 | 50 | 536 | 16 | 600 | 1,5 | 120
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.16-24
+“Bank muassasalari” shaharsozlik normalari va
+qoidalariga
+5-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Panjarali himoya eshiklari va deraza panjaralariga qo'yiladigan texnik talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Qo'shimcha panjarali eshiklar ichki tomondan o'rnatilishi va ikki tomonga ochiladigan yoki ikki tomonga suriladigan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Eshik kesaki (rama)si po'lat profildan tayyorlanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+56 × 36 ×5 mm li metall burchaklik bilan kuchaytirilgan yog'och eshik kesakilarini qo'llashga yo'l qo'yiladi, bunda mazkur kesakilar diametri 12 mm dan kam bo'lmagan po'lat qoziqlar bilan devorga mahkamlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Derazalardagi panjaralar ikki tomonga ochilishi yoki ikki tomonga surilishi va ichki tomondan o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Panjaralar diametri 16 mm dan kichik bo'lmagan po'lat armaturadan tayyorlanishi va ular kataklarining o'lchami 150 × 150 mm dan kam bo'lmasligi, armaturalarning kesishgan tugunlari payvandlanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Panjaraning kesakisi (ramasi) 75 × 75 × 6 mm li metall burchaklikdan tayyorlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Deraza o'rinlarining perimetri bo'ylab 75 × 75 × 6 mm li metall burchaklikdan tayyorlangan quti o'rnatilishi, mazkur quti devorga har 500 mm da devorga kiritib mahkamlangan po'lat ankerlarga payvandlanishi, po'lat ankerning diametri 12 mm dan kichik bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Panjaraning bitta tomonidagi ankerlar soni ikkitadan kam bo'lmasligi, qutiga panjara mahkamlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Dekorativ panjaralarni qo'llashga yo'l qo'yiladi, bunda ularning mustahkamligi yuqorida ko'rsatilgan panjaralarnikidan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.16-24
+“Bank muassasalari” shaharsozlik normalari va
+qoidalariga
+6-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Xonada mo'ljal olish uchun zarur bo'lgan ko'rinuvchanlikni ta'minlash uchun xonalardan tutunni ventilyatsiya qilish vaqti
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | 1-jadval
+Xonalar maydoni, m 2 | Havoni almashtirishning turli karraliklari (n) da ventilyatsiya vaqti, h
+n = 2 | n = 3 | n = 4 | n = 5 | n = 8
+100 | 1,38 | 0,92 | 0,70 | 0,55 | 0,35
+200 | 1,56 | 1,04 | 0,78 | 0,62 | 0,39
+500 | 1,79 | 1,19 | 0,89 | 0,72 | 0,45
+1000 | 1,96 | 1,30 | 0,98 | 0,78 | 0,49
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Odamlar qisqa vaqt davomida bo'ladigan xonalarni ventilyatsiya qilishda o't o'chiruvchi gazning xavfsiz konsentratsiyalariga (uglerod ikki oksidi uchun 5 % va azot uchun 83 %) erishilishini ta'minlovchi ventilyatsiya vaqti
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | 2-jadval
+O't o'chiruvchi gaz | Havo almashtirishning turli karraligi (n)da ventilyatsiya vaqti (h)
+n = 2 | n = 3 | n = 4 | n = 5 | n = 8
+Uglerod ikki oksidi | 1,50 | 1,00 | 0,75 | 0,60 | 0,38
+Azot | 0,89 | 0,59 | 0,44 | 0,35 | 0,22
+Hujjatga taklif yuborish
+Taklif turini tanlang
+Hujjatga taklif
+Texnik xatolik
+Qonunchilikka taklif berish
+qoidalari
+bilan tanishdim

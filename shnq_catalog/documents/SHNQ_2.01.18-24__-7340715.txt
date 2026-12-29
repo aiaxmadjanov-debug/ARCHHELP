@@ -1,0 +1,1824 @@
+============================================================
+ARCHHELP — SHNQ DOCUMENT
+============================================================
+CODE: SHNQ 2.01.18-24
+CATEGORY: public
+LEX.UZ: https://lex.uz/uz/docs/-7340715
+TITLE: SHNQ 2.01.18-24 “Binolar va inshootlarni isitish, shamollatish va konditsiyalashtirish uchun energiya sarfi normalari” shaharsozlik normalari va qoidalarini tasdiqlash toʻgʻrisida
+============================================================
+
+SHNQ 2.01.18-24 “Binolar va inshootlarni isitish, shamollatish va konditsiyalashtirish uchun energiya sarfi normalari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+ILOVA
+SHNQ 2.01.18-24 “Binolar va inshootlarni isitish, shamollatish va konditsiyalashtirish uchun energiya sarfi normalari” shaharsozlik normalari va qoidalari
+1-bob. Shaharsozlik normalari va qoidalariga havolalar
+2-bob. Atamalar, ta'riflar va qisqartma
+3-bob. Umumiy qoidalar
+4-bob. Isitish va ventilyatsiya uchun issiqlikning normativ solishtirma sarfi
+5-bob. Issiqlik va sovuqlik solishtirma sarflarining normativ ko'rsatkichlarini aniqlash usuli
+6-bob. Uskunalar energiya samaradorligining normativ ko'rsatkichlari
+1-ILOVA
+Binodagi yoritish oraliqlarining normasini belgilovchi maydonini hisoblash
+2-ILOVA
+Tashqi va ichkariga oqib kiruvchi havoning normativ sarfini hisoblash
+O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirining buyrug'i, 14.01.2025 yildagi 01/2-4-son
+Kuchga kirish sanasi
+27.01.2025
+Qo'shimcha axborot
+Asosiy rekvizitlar
+Kodifikatsiya
+Qayta ko'rib chiqilgan hujjatlar
+Hujjatni qayta ko'rib chiqishga asos bo'lgan hujjatlar
+Korrespondentlar
+Respondentlar
+Ulashish
+Telegram
+Facebook
+Twitter
+Instagram
+Hammasi
+Keyingi tahrirga havola
+Oldingi tahrirga havola
+QTUK bo'yicha indekslash
+QMQ bo'yicha indekslash
+O'zgartirishlar manbasi
+Rasmiy nashr manbasi
+Ko'rinish
+Рус
+Ўзб
+O'zb
+O'zb|Рус
+|
+[
+OKOZ:
+1.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.13.00.00 Shaharsozlik va arxitektura / 09.13.05.00 Shaharsozlik normativlari. Shaharsozlik hujjatlari. Ekspertiza;
+2.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.13.00.00 Shaharsozlik va arxitektura / 09.13.06.00 Shaharsozlik to'g'risidagi qonunchilik hujjatlarining bajarilishi ustidan nazorat]
+[
+TSZ:
+1.
+Iqtisodiyot / Arxitektura va qurilish]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+buyrug'i
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.18-24 “Binolar va inshootlarni isitish, shamollatish va konditsiyalashtirish uchun energiya sarfi normalari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+[O'zbekiston Respublikasi Adliya vazirligi tomonidan 2025-yil 27-yanvarda ro'yxatdan o'tkazildi, ro'yxat raqami 330]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasining Shaharsozlik
+kodeksi
+hamda O'zbekiston Respublikasi Vazirlar Mahkamasining 2024-yil 23-apreldagi 231-son “Qurilish sohasidagi normativ hujjatlarni xalqaro standartlar bilan uyg'unlashtirish chora-tadbirlari to'g'risida”gi
+qaroriga
+muvofiq buyuraman:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. SHNQ 2.01.18-24 “Binolar va inshootlarni isitish, shamollatish va konditsiyalashtirish uchun energiya sarfi normalari” shaharsozlik normalari va qoidalari
+ilovaga
+muvofiq tasdiqlansin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. O'zbekiston Respublikasi qurilish vazirining 2018-yil 7-dekabrdagi 311-son buyrug'i bilan tasdiqlangan QMQ 2.01.18-2018 “Binolar va inshootlarni isitish, shamollatish va konditsiyalashtirish uchun energiya sarfi me'yorlari” shaharsozlik normalari va qoidalari o'z kuchini yo'qotgan deb topilsin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Mazkur buyruq O'zbekiston Respublikasi Favqulodda vaziyatlar vazirligi, Energetika vazirligi hamda Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi bilan kelishilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Ushbu buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vazir Sh. XIDOYATOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Toshkent sh.,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 14-yanvar,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+01/2-4-son
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kelishildi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Energetika vaziri J. MIRZAMAHMUDOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 18-dekabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Favqulodda vaziyatlar vaziri A. KULDASHEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 6-dekabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mita raisi B. YUSUPALIYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 28-noyabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2025-yil 14-yanvardagi 01/2-4-son
+buyrug'iga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.18-24 “Binolar va inshootlarni isitish, shamollatish va konditsiyalashtirish uchun energiya sarfi normalari” shaharsozlik normalari va qoidalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur shaharsozlik normalari va qoidalari (bundan buyon matnda SHNQ deb yuritiladi) bino va inshootlarni loyihalashda isitish, shamollatish va konditsiyalashtirish uchun energiya sarfi normalarini belgilaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu SHNQning talablari noyob, eksperimental obyektlarni, vaqtinchalik hamda ko'chma binolarni, shuningdek alohida maqsadlarga mo'ljallangan bino va inshootlarni loyihalashga nisbatan tatbiq etilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-bob. Shaharsozlik normalari va qoidalariga havolalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Mazkur SHNQda quyidagi shaharsozlik normalari va qoidalariga havolalar keltirilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.01-22 “
+Loyihalash uchun iqlimiy va fizikaviy-geologik ma'lumotlar
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.02-23 “
+Jamoat binolari va inshootlari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.05-22 “
+Isitish, ventilyatsiya va konditsiyalash
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.05-24 “
+Tabiiy va sun'iy yoritish
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.04-18 “
+Qurilish issiqlik texnikasi
+”.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-bob. Atamalar,
+ta'riflar va qisqartma
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Mazkur SHNQda quyidagi atamalar va ularning ta'riflari qo'llanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+isitish va shamollatishga ketadigan normativ yillik solishtirma issiqlik sarfi
+— solishtirma yillik issiqlik sarfining energiya iste'moli qoniqarli hisoblanadigan maksimal normativ qiymati, kW h/(/m
+2
+, yil);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+normativ
+solishtirma sovuqlik sarfi —
+binoga xizmat ko'rsatadigan barcha konditsiyalashtirish tizimlaridagi havo sovitgichlarining hisobiy sovuqlik oqimlari yig'indisining bino umumiy maydoniga nisbati;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+normativ
+solishtirma issiqlik sarfi —
+binoga xizmat ko'rsatuvchi barcha isitish tizimlari, kirish ventilyatsiyasi havo isitgichlarining issiqlik ta'minoti tizimlari va xonalarda o'rnatilgan retsirkulyatsiya havo isitgichlarining hisobiy issiqlik oqimlari yig'indisini binoning umumiy maydoniga nisbati;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yorug'lik tushiradigan tirqishlarning normativ yuzasi
+— yorug'lik iqlimini hisobga olgan holda tabiiy yoritish koeffitsiyentining normativ qiymatini ta'minlaydigan binodagi eng kichik yorug'lik tushiradigan tirqishlar maydoni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Ushbu SHNQda QHQ — quyoshdan himoyalovchi qurilmalar qisqartmasi qo'llanilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-bob. Umumiy qoidalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Binoning isitish, shamollatish va havoni konditsiyalash loyihalarida bino bo'yicha quyidagi energiya sarfi normalariga rioya qilish kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yilning sovuq mavsumi uchun
+SHNQ 2.01.01-22
+va
+SHNQ 2.04.05-22
+talablariga muvofiq tashqi havoning hisobiy parametrlarida binoni isitish va shamollatishga ketadigan normativ solishtirma issiqlik sarfiga;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yilning issiq mavsumi uchun
+SHNQ 2.01.01-22
+va
+SHNQ 2.04.05-22
+talablariga asosan tashqi havoning hisobiy parametrlarida binoni konditsiyalashtirishga ketadigan normativ solishtirma sovuqlik sarfiga;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ushbu SHNQning
+6-bobida
+keltirilgan uskunalarning energiya samaradorligining normativ ko'rsatkichlariga.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Isitish va shamollatishga ketadigan normativ solishtirma issiqlik sarfini, q
+ov
+t
+, W/m
+2
+ushbu SHNQning
+4-bobida
+keltirilgan jadvallarga muvofiq qabul qilinishi, bunda jadvallarda mavjud bo'lmagan binolar uchun ushbu SHNQning
+5-bobi
+bo'yicha hisoblanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Loyihalanayotgan bino va inshootning o'ziga xos xususiyatlarini ushbu SHNQning
+4-bobiga
+muvofiq hisoblashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Normativ solishtirma issiqlik sarfini q
+ov
+t
+, W/m
+2
+, davriy isitiladigan hamda ishchi joylari mahalliy isitiladigan binolar uchun tatbiq etilmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Konditsionerlash uchun normativ solishtirma sovuqlik sarfi q
+k
+t
+, W/m
+2
+, ushbu SHNQning
+5-bobi
+bo'yicha hisoblanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Havoni sovitish uchun to'g'ridan-to'g'ri yoki bilvosita bug'latib sovitish, sovuq artezian yoki daryo suvi va boshqa sovuqlik manbalaridan foydalanilganda q
+k
+t
+normasi olinmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Normativ solishtirma issiqlik sarfini q
+ov
+t
+, W/m
+2
+va konditsionerlash uchun normativ solishtirma sovuqlik sarfi q
+k
+t
+, W/m
+2
+da quyidagilarga ketadigan energiya sarfi hisobga olinmasligi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ventilyatorlar, nasoslar, filtrlar, issiqlik utilizatorlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avariya holatida shamollatish tizimlari va tutunga qarshi himoya tizimlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+havo-issiqlik pardalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zaxira tizimlari va asbob-uskunalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomatlashtirish va nazorat qilish tizimlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+havoni tozalash va chiqindilarni atmosferaga tashlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+davriy foydalaniladigan ko'chma havo isitkichlari va havo sovitgichlari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Isitish, shamollatish va konditsionerlash uchun energiyadan oqilona foydalanish quyidagi yo'llar bilan ta'minlanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+binoning to'suvchi konstruksiyalari orqali issiqlik yo'qotilishini ularning termik qarshiligi va havo o'tkazuvchanligiga qarshiligini oshirish hisobiga kamaytirish, shuningdek yoritish eshik va deraza o'rinlari yuzalarini qisqartirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yilning issiq davrida quyoshdan himoyalovchi qurilmalar yordamida issiqlikni kamaytirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ventilyatsiya zarari eng kam ajraladigan texnologik uskunalar va jarayonlarni qo'llash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zararli moddalarni ajratib chiqaradigan uskunalarni samarali berkitish, zararli moddalarni tutish samaradorligi yuqori bo'lgan mahalliy so'rg'ichlarni qo'llash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ventilyatsiya va konditsionerlash tizimlarida havo almashinuvini tashkil etish orqali tashqi havo sarfini kamaytirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirib kelayotgan havoning gaz, issiqlik va sovuqni o'zlashtirish qobiliyatini oshirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yilning sovuq davri sharoitlari uchun maxsus hisoblangan shamollatish tizimlarini qo'llash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bino yoki majmuaning xonalarida qulay havo haroratini ta'minlash uchun markazlashgan yagona isitish, ventilyatsiya yoki havoni konditsionerlash tizimlarini loyihalash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bino va inshootlardagi markazlashgan isitish, ventilyatsiya va havoni konditsionerlash tizimlarida energiya samarador texnologiyalar (quyosh panellari, geliokollektor, issiqlik nasosi, issiqlikni qayta foydalanish tizimi va boshqalar)ni qo'llash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yilning issiq davrida issiq suv ta'minoti uchun quyosh issiqlik kollektor (geliokollektor)larni yoki issiqlik nasoslarini quyosh panellari bilan birga qo'llash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+isitiladigan xonalardan tashqarida joylashgan uskunalar, quvurlar hamda havo quvurlaridan issiqlik va sovuqlik yo'qotilishini kamaytirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+unumdorligi boshqariladigan, shuningdek parametrlarining avtomatik rostlanadigan isitish, shamollatish va konditsionerlash tizimlarini qo'llash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+energiyadan foydalanishning yuqori koeffitsiyentlari bilan tavsiflanadigan isitish-shamollatish va sovitish uskunalarini qo'llash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+konditsionerlash uchun tabiiy sovuqlik manbalaridan foydalanish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. Loyihalanayotgan binoning issiqlik sarfi ko'rsatkichlari ushbu SHNQning
+1
+,
+2
+va
+3-jadvallarida
+keltirilgan qiymatlardan ortiq bo'lganda, mazkur qiymatlar ushbu SHNQning
+5-bobiga
+muvofiq hisoblanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Texnik — iqtisodiy asoslantirilganda energiya sarfi normativ ko'rsatkichlariga rioya qilinmasligiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-bob. Isitish va ventilyatsiya uchun issiqlikning normativ solishtirma sarfi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Turar joy binosini isitish va tabiiy shamollatishga ketadigan normativ solishtirma issiqlik sarfi q
+ov
+t
+, W/m
+2
+, binoda issiqlik ajralib chiqishini hisobga olgan holda, tashqi havoning B parametrlari bo'yicha hisobiy haroratda qurilish hududidagi isitish mavsumining gradus-sutka D
+d
+,
+o
+S d, qiymatlaridan kelib chiqib quyidagi
+1-jadval
+bo'yicha qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 1-jadval
+Turar joylarning turlari | Umumiy maydonning 1 m 2 uchun isitish va tabiiy shamollatishga ketadigan normativ solishtirma issiqlik sarfi, W/m 2 , isitish mavsumining quyidagi gradus-sutka qiymatida, D d , o S × d,
+2000 gacha | 2000 dan ko'p 3000 gacha | 3000 dan ko'p
+1 qavatli | 94 | 100 | 102
+2 qavatli | 74 | 79 | 82
+3 qavatli | 57 | 62 | 64
+4 qavatli | 51 | 57 | 58
+5 qavatli | 50 | 57 | 58
+9 qavatli | 48 | 57 | 59
+Yakka tartibdagi turar joylar Bloklangan: | | | 
+1 qavatli 2 qavatli | 83 65 | 91 71 | 93 74
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Jamoat binosini isitish uchun normativ solishtirma issiqlik sarfi q
+o
+t
+, W/m
+2
+binoda infiltratsiyalanayotgan havoning isishi va issiqlik ajralishini hisobga olgan holda tashqi havoning B parametrlari bo'yicha qurilish hududidagi isitish mavsumining gradus-sutka D
+d
+,
+o
+S d, qiymatiga ko'ra ushbu SHNQning
+2
+va
+3-jadvallari
+bo'yicha qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu SHNQning
+2
+va
+3-jadvallaridagi
+binolarga ketadigan issiqlik sarfining normativ qiymati
+SHNQ 2.01.04-18
+ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 2-jadval
+Ijtimoiy soha obyektlari | Umumiy maydonning 1 m 2 uchun isitish va tabiiy shamollatishga ketadigan normativ solishtirma issiqlik sarfi, W/m 2 , isitish mavsumining quyidagi gradus-sutka qiymatida, D d , o S × d,
+2000 gacha | 2000 dan ko'p 3000 gacha | 3000 dan ko'p
+1. Maktabgacha ta'lim tashkilotlari: | | | 
+1 qavatli 2 qavatli | 85 56 | 100 61 | 110 64
+2. Umumta'lim va ixtisoslashtirilgan maktablar: | | | 
+2 qavatli 3 qavatli | 64 47 | 72 50 | 72 54
+3. Akademik litsey va professional ta'lim binolari: | | | 
+1 qavatli 2 qavatli 3 qavatli aralash qavatli | 86 65 48 70 | 85 73 52 75 | 91 74 55 77
+4. Sog'liqni saqlash va tibbiy-ijtimoiy muassasalar: | | | 
+1 qavatli 2 qavatli 3 qavatli 4 qavatli | 82 73 62 53 | 86 75 64 56 | 89 80 65 58
+5. Poliklinika, dispanser va ambulatoriyalar: | | | 
+1 qavatli 2 qavatli 3 qavatli | 82 73 53 | 86 75 56 | 89 80 58
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 3-jadval
+Binolar turlari | Umumiy maydonning 1 m 2 uchun isitish va tabiiy shamollatishga ketadigan normativ solishtirma issiqlik sarfi, W/m 2 , isitish mavsumining quyidagi gradus-sutka qiymatida, D d , o S × d,
+2000 gacha | 2000 dan ortiq 3000 gacha | 3000 dan ortiq
+1. Konsert zallari, teatrlar | 98 | 112 | 120
+2. Bo'sh vaqtni o'tkazish va ijod uylari (ijodiyot markazlari, internet-studiyalar va boshqalar): | | | 
+1 qavatli 2 qavatli | 84 72 | 96 83 | 100 92
+3. Loyiha va konstruktorlik tashkilotlari: | | | 
+1 qavatli 2 qavatli 3 qavatli 4 qavatli | 80 64 56 55 | 91 73 63 57 | 96 77 67 59
+4. Savdo majmualari: | | | 
+1 qavatli 2 qavatli 3 qavatli | 60 55 50 | 63 58 59 | 68 62 60
+5. Umumiy ovqatlanish shoxobchalari: | | | 
+1 qavatli 2 qavatli | 80 70 | 88 75 | 94 76
+6. Maishiy xizmat ko'rsatish korxonalari: | | | 
+1 qavatli 2 qavatli | 109 70 | 125 80 | 130 85
+7. Sport-sog'lomlashtirish majmualari, bir qavatli | 100 | 115 | 120
+8. Dam olish va turizm muassasalarining yotoq korpuslari binolari: | | | 
+1 qavatli 2 qavatli 3 qavatli | 100 80 70 | 115 86 80 | 120 92 90
+9. Sanatoriyalar | 80 | 110 | 125
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. Jamoat binosini shamollatishga ketadigan normativ solishtirma issiqlik sarfi q
+v
+t
+, W/m
+2
+, tashqi havoning B parametri bo'yicha hisobiy haroratda quyidagi
+1-formula
+bo'yicha hisoblanishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (1)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+c — havoning issiqlik sig'imi, 1,2 kJ/(m
+3
+×
+o
+S) ga teng;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+s
+— bino umumiy maydonining 1 m
+2
+ga tashqi havoning normativ solishtirma sarfi, m
+3
+/(h×m
+2
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+i
+— bino ichidagi havoning hisobiy o'rtacha harorati,
+o
+S;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+t
+— tashqi havoning hisobiy harorati,
+o
+S.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, L
+s
+kattaligini quyidagicha qabul qilishga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+maktabgacha ta'lim tashkilotlari, tomosha va sport obyektlari uchun — 6 m
+3
+/(h×m
+2
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sog'liqni saqlash va ta'lim tashkilotlari uchun — 5 m
+3
+/(h×m
+2
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ofislar, servis xizmati korxonalari uchun — 6 m
+3
+/(h×m
+2
+).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Jamoat binosini isitish va shamollatishga ketadigan issiqlikning umumiy normativ solishtirma sarfi, q
+ov
+t
+, W/m
+2
+, quyidagi
+2-formula
+bo'yicha aniqlanishi zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+q
+ov
+t
+= q
+o
+t
++ q
+v
+t
+(2)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15. Sanoat korxonalarining ma'muriy-maishiy va yordamchi binolarini, shuningdek qishloq xo'jaligi binolari va inshootlarini tashqi havoning hisobiy haroratida isitish va shamollatishga ketadigan normativ solishtirma issiqlik sarfini mazkur SHNQning
+5-bobiga
+muvofiq hisoblash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+16. Isitish va shamollatishga ketadigan normativ yillik solishtirma issiqlik sarfi quyidagi
+3-formula
+bo'yicha aniqlanishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+q
+ov
+n.yil
+= q
+ov
+t
+·D
+d
+·24(t
+i
+-t
+t
+)/1000, kW h/(/m
+2
+, yil), (3)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+D
+d
+= (t
+i
+-t
+is.davri.
+)Z
+is.davri.
+— isitish davrining gradus-sutkalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+i
+— bino va inshootlarni loyihalashtirish normalariga muvofiq qabul qilinadigan ichki havoning hisobiy harorati,
+o
+S;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+t
+—
+SHNQ 2.01.01-22
+bo'yicha 0,92 bilan ta'minlangan eng sovuq besh kunlikning o'rtacha haroratiga teng bo'lgan tashqi havoning hisobiy qishki harorati,
+o
+S;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+is.davri
+, Z
+is.davri
+— o'rtacha sutkali havo harorati 10
+o
+Sdan oshmagan davrning o'rtacha harorati (
+o
+S) va davomiyligi (sutka)
+SHNQ 2.01.01-22
+bo'yicha qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-bob. Issiqlik va sovuqlik solishtirma sarflarining normativ ko'rsatkichlarini aniqlash usuli
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+17. Energiya sarfi ko'rsatkichlarining qiymatini hisoblash loyihalashtirilayotgan obyektning asosiy arxitektura va texnik yechimlarini ishlab chiqish, qiyoslash va tanlash bosqichida amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, loyihaning arxitektura-qurilish qismida binoning deraza o'rinlarining normasini belgilovchi maydonini ushbu SHNQning
+1-ilovasiga
+muvofiq hisoblash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18. Ko'rsatkich qiymatini hisoblashda xonalarning harorat-namlik, yorug'lik va havo rejimlariga qo'yiladigan sanitariya-gigiyena talablarini ta'minlash hamda energiya tejamkor chora-tadbirlarni amalga oshirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+19. Loyihalashtirilayotgan bino uchun dastlab isitish va shamollatishga ketadigan issiqlik sarfining normativ ko'rsatkichini aniqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, konditsiyalashtiriluvchi binolar uchun konditsiyalashtirishga ketadigan sovuqlik sarfining normativ ko'rsatkichi ham hisoblab topilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20. Yilning sovuq davrida binoni isitish va shamollatishga ketadigan issiqlik sarfining normativ ko'rsatkichi tashqi havoning hisobiy haroratida quyidagi
+4-formula
+bo'yicha hisoblanishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, W/m
+2
+, (4)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+konditsiyalashtirishga ketadigan sovuqlik sarfining normativ ko'rsatkichi esa quyidagi
+5-formula
+bo'yicha hisoblanishi zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, W/m
+2
+, (5)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q
+sh
+t
+— ushbu SHNQning
+21-bandiga
+muvofiq hisoblanuvchi binoning to'suvchi konstruksiyalari orqali norma belgilovchi issiqlik yo'qolishlar, W;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q
+mh
+— binoga olib kirilayotgan materiallar, uskunalar va transport vositalarining isishiga ketadigan hisobiy issiqlik sarfi, W;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q
+mc
+— binoga materiallar, uskunalar, va odamlardan hisobiy issiqlikning ajralib chiqishi, W;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q
+ah
+t
+— ushbu SHNQning
+22-bandiga
+muvofiq hisoblanuvchi yilning sovuq davrida ventilyatsiya havosini isitishga ketadigan norma belgilovchi issiqlik sarfi, W;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q
+ss
+t
+— ushbu SHNQning
+23-bandiga
+muvofiq hisoblanuvchi konditsiyalashtirishda to'suvchi konstruksiyalar orqali norma belgilovchi issiqlik kirishlari, W;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q
+as
+t
+— ushbu SHNQning
+22-bandiga
+muvofiq hisoblanuvchi ventilyatsiya havosini yilning issiq davrida sovitishga ketadigan norma belgilovchi sovuqlik sarfi, W;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+F
+— binoning umumiy maydoni, m
+2
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+21. Q
+sh
+t
+kattalik quyidagi
+6-formula
+bo'yicha aniqlanishi zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, W, (6)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+i
+— binodagi ichki havoning hisobiy o'rtacha harorati,
+o
+S;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+t
+— isitishni loyihalash uchun tashqi havoning hisobiy harorati, °S;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+w
+— bino tashqi devorlarining maydoni (derazalar, tashqi eshiklar va darvozalar maydonini istisno qilgan holda), m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+L
+t
+— binoning ushbu SHNQning
+1-ilovasiga
+muvofiq hisoblanadigan yorug'lik tushiradigan tirqishlarning normativ yuzasi, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+G
+— isitilmaydigan yerto'lalar va tagxonalar ustidagi pollarning jami maydoni, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+GC
+— grunt ustidagi pollar hamda yer sathidan pastda joylashgan tashqi devorlarning jami maydoni, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+R
+— tomyopamalar (yoki chordoq orayopmalari)ning jami maydoni, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+d —
+tashqi eshiklar va darvozalarning jami maydoni, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+n — tomyopmalar va chordoq orayopmalari uchun donali materiallardan tom yopishda 1,0 ga teng deb, o'ramli (rulonli) materiallardan tom yopishda 0,9 ga teng deb qabul qilinadigan koeffitsiyent;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+oW
+t
+, R
+oL
+t
+, R
+oG
+t
+, R
+oR
+t
+— mos ravishda tashqi devorlar, yorug'lik oraliqlari, isitilmaydigan yerto'lalar va tagxonalar ustidagi orayopmalar, tomyopmalar va chordoq orayopmalarining keltirilgan issiqlik uzatishga qarshiliklarining
+SHNQ 2.01.04-18
+bo'yicha qabul qilinadigan normativ qiymatlari, m
+2
+o
+S/ W;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+GC —
+binoning gruntdagi pollarining, yer sathidan pastda joylashgan tashqi devorlar yuzasining, gabarit o'lchamlari (“a” — bo'yi, “v” — eni)ga bog'liq holda, ushbu SHNQning
+4-jadvali
+bo'yicha qabul qilinadigan issiqlik uzatilishga qarshiliklari, m
+2
+o
+S/ W;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+K
+d
+— eshik va darvozalarning keltirilgan issiqlik uzatish koeffitsiyenti, k
+d
+=7 W /(m
+2
+o
+S).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | | | | | | 4-jadval
+_ a × v_ a + v | 3 | 4 | 5 | 6 | 8 | 10 | 12 | 15 | 20 | 25 va undan ortiq
+R GC , m 2 × o S/ W | 1,57 | 1,85 | 2,2 | 2,4 | 3,0 | 3,3 | 3,8 | 4,4 | 5,2 | 6,0
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+22. Hisobiy issiqlik ajralishlari, Q
+mc
+, W, quyidagi
+7
+,
+8-formulalar
+bo'yicha aniqlanishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+turar joy binolarida:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q
+mc
+= q
+mc.1
+×A
+mc.1
+; (7)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+jamoat binolarida:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (8)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+q
+mc.1
+— turar joy binosi xonalari va oshxonalari pol maydonining har 1 m
+2
+ga to'g'ri keladigan, 10 W/m
+2
+miqdorida qabul qilinadigan maishiy issiqlik ajralishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+q
+mc.2 —
+jamoat binosidagi orgtexnikasi mavjud xonalarning pol yuzasini har 1m
+2
+ga to'g'ri keladigan 10 W/m
+2
+miqdorida qabul qilinadigan orgtexnikasidan issiqlik ajralishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+mc.1
+— turar joy binosi xona va oshxonalarining jami maydoni, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+mc.2
+— jamoat binosidagi orgtexnikali xonalarning jami maydoni, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+q
+l
+— bir odamdan ajraladigan issiqliklar kattaligi, 90W/odam deb qabul qilinadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+N
+l
+— jamoat binosidagi odamlarning hisobiy soni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+n
+w
+— jamoat binosi ish soatlarining bir haftalik hisobiy soni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+23. Yilning sovuq davrida ventilyatsiya havosini isitish uchun normativ issiqlik sarfini quyidagi
+9-formula
+orqali aniqlash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, W, (9)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yilning issiq davrida konditsionerlash paytida ventilyatsiya havosini sovitish normasini belgilovchi sovuqlik sarfi quyidagi
+10-formula
+orqali hisoblanishi zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(10)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+s — havoning 1,2 kJ/(m
+3
+×
+o
+S) ga teng bo'lgan issiqlik sig'imi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+wz
+— binoning xizmat ko'rsatilayotgan yoki ishchi zonasidan (mahalliy so'rgichlar, texnologik uskunalar, tortuvchi ventilyatsiya tizimlari va eksfiltratsiya vositasida) tashqariga chiqarib yuborilayotgan havo sarfi, m
+3
+/h;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+l
+— xizmat ko'rsatilayotgan yoki ishchi zonadan tashqaridagi tortuvchi tizimlar tomonidan va eksfiltratsiya vositasida chiqarib yuborilayotgan havo sarfi, m
+3
+/h;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+wz
+, I
+wz
+— xizmat ko'rsatilayotgan yoki ishchi zonada havoning hisobiy harorati va entalpiyasi,
+o
+S va kJ/kg t.h. (toza havo);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+l
+, I
+l
+— xizmat ko'rsatilayotgan yoki ishchi zonadan tashqarida binodan chiqayotgan havo harorati va entalpiyasi,
+o
+S i kJ / kg t.h (toza havo);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+I
+ext
+— konditsiyalashtirishni loyihalash uchun tashqi havoning hisobiy entalpiyasi, kJ/kg toza havo;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ρ
+— ichki havoning zichligi, kg /m
+3
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q
+ah
+t
+va Q
+as
+t
+miqdorlarini hisoblashda quyidagi ketma-ketlikka amal qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Dastlab yilning issiq va sovuq davrlarida havo almashinuvi sxemasi, havo berish va tortish tizimlarining miqdori, havo uzatish hamda chiqarish usullari bo'yicha yechimlar qabul qilinishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sovuq davr uchun binoga kirayotgan tashqi havoning normasini belgilovchi sarfini L
+ext
+t
+, aniqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shamollatish havosining uyushtirilgan oqib kirishida L
+ext
+t
+kattalikni ushbu SHNQning
+2-ilovasiga
+muvofiq hisoblash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+ext
+t
+kattalik sifatida quyidagi ikki qiymatdan kattasini qabul qilish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+amaldagi sanitariya qoidalari, normalari va gigiyena normativlari va SHNQ talablariga muvofiq tashqi havo bilan minimal havo almashinuvi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tortuvchi ventilyatsiya tizimlarining normativ sarfi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+ext
+t
+qiymat aniqlangandan so'ng, xizmat ko'rsatilayotgan hamda ishchi zonadan L
+wz
+va uning tashqarisidan L
+l
+chiqarib yuborilayotgan havo sarfini quyidagi formulalar bo'yicha ajratib olish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+uyushtirilgan oqib kirish va qabul qilingan L
+wz
+qiymatda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+l
+= L
+ext
+t
+— L
+wz
+; (11)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tashqi havoning oqib kiruvchi havo bilan birga faqat ishchi zonaga kirishida:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+l
+= 0; L
+wz
+= L
+ext
+t
+. (12)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur SHNQning
+5-formulasi
+bo'yicha Q
+ah
+t
+ni hisoblab topish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sun'iy sovuqlik manbalaridan konditsiyalashtirish tizimlari uchun Q
+ah
+tr
+kattaliklari, yilning issiq davri shart-sharoitlari bo'yicha ta'sir etuvchi barcha kattaliklar qiymatlarini qabul qilgan holda hisoblanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Konditsiyalashtirish uchun tashqi havoning normativ sarfini hisoblashda oqib kiruvchi havoning entalpiyasi I
+in
+t
+quyidagilarga teng qabul qilinishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+39 kJ/kg t.h. (toza havo) — havoni bug' bilan ishlaydigan mexanizmli (ejeksion) uzatgichlar va soplolar orqali uzatishda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43 kJ/kg t.h. (toza havo) — xonaning tepa zonasiga havo taqsimlashda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+47 kJ/kg t.h. (toza havo) — havoni xizmat ko'rsatilayotgan yoki ishchi zonaga uzatishda.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+24. Jamoat binolari uchun ventilyatsiya havosining Q
+ah
+t,
+W, isitishga ketadigan normasini belgilovchi issiqlik sarfini quyidagi formula bo'yicha aniqlash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(13)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+ext
+— ventilyatsiya tizimlari ishlayotganida binoga kirayotgan tashqi havo sarfi, m
+3
+/h.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tashqi havoni shamollatish uchun xonaga kirayotgan sovuqlikning normativ sarfi Q
+as
+t
+, W, konditsioner yoki sovitish tizimlaridan foydalanganda, yilning issiq davri uchun ta'sir qiluvchi qiymatlarni qabul qilib hisoblash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25. To'suvchi konstruksiyalarning issiqlik uzatilishiga keltirilgan qarshiliklarining normativ qiymatlarida hisoblangan hisobiy issiqlik kiruvlarini konditsiyalashtirishda binoning to'suvchi konstruksiyalari orqali kirib kelayotgan norma belgilovchi issiqlik kiruvlari Q
+ss
+t
+deb hisoblash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hisoblarda yorug'lik oraliqlarining o'lchamlarini ushbu SHNQning
+1-ilovasiga
+muvofiq qabul qilish va binoning derazalari hamda fonarlarida
+SHNQ 2.01.04-18
+va
+SHNQ 2.08.02-23
+larda keltirilgan hollarda quyoshdan saqlaydigan qurilmalarning mavjudligini hisobga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+26. Ushbu bobda aniqlash usuli belgilangan kattaliklardan tashqari, mazkur SHNQning
+2 — 9-formulalarga
+kiritilgan barcha kattaliklar loyihalash uchun arxitektura-qurilish va texnologik vazifalarga muvofiq qabul qilinishi yoki umumiy qabul qilingan hisoblash usullari bilan aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-bob. Uskunalar energiya samaradorligining normativ ko'rsatkichlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+27. O't yoqiladigan xonalar va mustaqil (avtonom) qozonxonalarda o'rnatiladigan hamda issiqlik unumdorligi 100 kW gacha bo'lgan suv isitish uskunalari va qozonlarning energiya samaradorligi, η, %, quyidagi formula bo'yicha hisoblanadigan talabdagi normativ qiymatdan, η
+t
+,% kam bo'lmasligi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+η
+t
+= a + 0,044 Q, (14)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a — gaz yoki yengil suyuq yoqilg'ini yoqishda 80,5 foizga, tosh ko'mirni yoqishda 71,5 foizga, qo'ng'ir ko'mirni yoqishda 68,5 foizga teng kattalik;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q — uskuna yoki qozonning nominal issiqlik unumdorligi, kW.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Uskunalar va qozonlarning issiqlik unumdorligi 100 kW dan ortiq bo'lganda, η
+t
+kattaligi 100 kW issiqlik unumdorligi kabi qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+28. Mustaqil (avtonom) konditsionerlar va bug' kompressorli sovitish mashinalaridan foydalanadigan mustaqil (avtonom) bo'lmagan konditsionerlarning sovitish tizimlarining energiya samaradorligi havoni konditsionerlash uchun nominal harorat rejimida kamida 2,6 bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+29. Hisobiy ish rejimida ishlayotgan ventilyatorning foydali ish koeffitsiyenti mazkur xil va o'lchamdagi ventilyator uchun maksimal foydali ish koeffitsiyentiga nisbatan 10 foizdan ortiq farq qilmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30. Ventilyatorlar uchun elektr dvigatellarini ushbu SHNQning
+5-jadvali
+bo'yicha qabul qilinadigan quvvat zaxirasi koeffitsiyentini hisobga olgan holda tanlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | 5-jadval
+Elektr dvigateli validagi quvvat, kW | Ventilyator uchun koeffitsiyent
+markazdan qochma | o'q bo'ylab yo'nalgan
+0,5 gacha 0,5dan 1 gacha 1dan 2 gacha 2dan 5 gacha 5 dan ortiq | 1,5 1,3 1,2 1,15 1,1 | 1,2 1,15 1,1 1,05 1,05
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+31. Energiya iste'mol qiluvchi uskunalar hisoblangan ish unumdorligiga muvofiq tanlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Konditsioner tizimlarining ish unumdorligi bo'yicha zaxira 15 foizdan, ventilyatorlarning ish unumdorligi bo'yicha 15 foizdan, qolgan hollarda 10 foizdan ortiq bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+32. Sovuqlik ta'minoti tizimlarining uskunalari va quvurlaridagi sovuqlikning yo'qotilishi sovitish qurilmasi quvvatining ko'pi bilan 5 foiz bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+33. Loyihalarda isitish, shamollatish va konditsiyalashtirishga ketadigan energiya sarfiga ta'sir ko'rsatadigan uskunalar va qurilmalari quyidagi normativ qiymatlarni ta'minlanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zararliklarni ushlab qolish koeffitsiyenti:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tortuvchilar uchun kamida 0,9 ni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g'iloflar va soyabonlar uchun kamida 0,75 ni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yonbosh va yondevor so'rgichlari uchun kamida 0,6 ni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+konditsiyalashtiriluvchi binolar uchun quyoshdan himoya qurilmalarining issiqlik o'tkazish koeffitsiyenti 0,4 dan oshmasligi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.18-24 “Binolar va inshootlarni isitish, shamollatish va konditsiyalashtirish uchun energiya sarfi normalari” shaharsozlik normalari va
+qoidalariga
+1-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Binodagi yoritish oraliqlarining normasini belgilovchi maydonini hisoblash
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Energiya sarfi normasini hisoblash uchun bino yoritish oraliqlarining maydonini, A
+L
+t
+, quyidagi formula bo'yicha aniqlash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (1)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+e — tabiiy yoritish koeffitsiyentining normativ qiymati, yorug'lik iqlimini hisobga olgan holda
+SHNQ 2.01.05-24
+ning 20-bandi bo'yicha qabul qilinadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+F
+— binoning umumiy maydoni, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+k
+z
+— zaxira koeffitsiyenti, ushbu ilovaning 3-jadvali bo'yicha qabul qilinadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+η — yorug'lik oraliqlari yorug'ligining tavsifi, yorug'lik qaytarilishi hisobga olgan holda
+1
+va
+2-jadvallar
+bo'yicha qabul qilinadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+K
+zd
+— derazalarning qarama-qarshi tomonidagi binolardan soyalanishini inobatga oluvchi koeffitsiyent (zich solingan shahar imoratlari orasida joylashgan binolar uchun 1,7 ga, o'rtacha soyali sharoitda 1,4 ga, qarama-qarshi turgan binolar o'zlarining balandligiga nisbatan ikki marta ortiqroq masofada joylashganida 1,1 ga, fonarli binolar uchun 1,0 ga teng qabul qilinadi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+τ
+o —
+yorug'lik o'tkazishning umumiy koeffitsiyenti quyidagi formula bo'yicha aniqlanishi zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+τ
+o
+= τ​​​​​​​
+1
+× τ​​​​​​​
+2
+× τ​​​​​​​
+3
+× τ​​​​​​​
+4
+× τ​​​​​​​
+5
+; (2)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+τ
+1
+— materialning yorug'lik o'tkazish koeffitsiyenti quyidagicha olinadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bir qavat oynali derazada — 0,9;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bir qavat oynali derazada — 0,8;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+uch qavat oynali derazada — 0,75;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+vitrina oynasida — 0,8;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ichi bo'sh shisha bloklarida — 0,5.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+τ
+2
+—
+yoritish oraliqlarining tabaqalarida yorug'lik yo'qolishini hisobga oluvchi koeffitsiyent quyidagicha olinadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bir qavat oynali yog'och tabaqalarda — 0,75;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+juft qavat tabaqalarda — 0,7;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zich berk metall yakka tabaqalarda — 0,9;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochiladiganlarida — 0,75;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+juftlangan alohida tabaqalarda — 0,6;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+τ
+3
+— yuk ko'taruvchi konstruksiyalarda yorug'lik yo'qolishini hisobga oluvchi koeffitsiyent quyidagicha olinadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+po'lat fermalarda — 0,9;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+temir-beton fermalar va arkalarda — 0,89;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yon tarafdan yoritilganda — 1,0.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+τ
+4
+—
+QHQ hisobiga yorug'likni yo'qolishini hisobga oluvchi koeffitsiyent quyidagicha olinadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yig'iladigan QHQ — 1,0;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+gorizontal soyabonlar va saqlash burchagi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15
+o
+— 0,95;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30
+o
+— 0,8;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45
+o
+— 0,65 bo'lgan vertikal qovurg'alar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yacheykali quyoshdan himoyalovchi — 0,6;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochiladigan jalyuza — 0,35.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+τ
+5
+— fonarlar ostiga o'rnatiladigan himoya to'rlaridan tushadigan soyalanishni hisobga oluvchi koeffitsiyent, bunda ushbu koeffitsiyent 0,9 ga teng olinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | | 1-jadval
+Xona uzunligining uning ichkarisiga nisbati | Xona ichkarisining uning balandligiga nisbati
+0,5 | 1,0 | 1,5 | 2 | 3 | 4 va undan ortiq
+4 va undan ortiq 3 2 1,5 1 0,5 | 7,0 7,4 8,0 8,6 9,5 13,0 | 5,9 6,4 7,0 7,6 9,1 12,6 | 4,4 4,8 5,5 6,2 7,6 12,0 | 3,8 4,2 4,7 5,4 6,8 11,6 | 3,4 3,8 4,3 4,9 6,2 11,3 | 3,2 3,4 3,8 4,6 5,9 11,0
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | 2-jadval
+Fonar turi | Oraliqlar soni | Xona uzunligining oraliq eniga nisbati
+1 dan 2 gacha | 2 dan 4 gacha | 4 dan ortiq
+Xona balandligining oraliq kengligiga ( eniga) nisbati
+0,2 — 0,4 | 0,4 — 0,7 | 0,7 — 1,0 | 0,2 — 0,4 | 0,4 — 0,7 | 0,7 — 1,0 | 0,2 — 0,4 | 0,4 — 0,7 | 0,7 — 1,0
+Vertikal ikki tomonlama oynali (to'g'ri burchakli, M-simon) | Bitta | 3,9 | 6,0 | 9,7 | 3,1 | 4,4 | 6,4 | 2,9 | 4,1 | 5,5
+Ikkita | 3,8 | 5,2 | 8,5 | 2,9 | 3,5 | 5,2 | 2,7 | 3,3 | 4,3
+Uchta va undan ortiq | 3,6 | 5,1 | 8,6 | 2,9 | 3,4 | 5,2 | 2,6 | 3,2 | 4,2
+Vertikal bir tomonlama oynali arrasimon (shed) | Bitta | 3,7 | 5,8 | 7,9 | 2,9 | 4,2 | 5,2 | 2,8 | 3,9 | 4,4
+Ikkita | 3,8 | 4,8 | 6,2 | 2,9 | 3,3 | 3,7 | 2,7 | 3,0 | 3,1
+Uchta va undan ortiq | 3,3 | 4,2 | 5,3 | 2,6 | 2,8 | 3,2 | 2,3 | 2,5 | 2,7
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.18-24 “Binolar va inshootlarni isitish, shamollatish va konditsiyalashtirish uchun energiya sarfi normalari” shaharsozlik normalari va
+qoidalariga
+2-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tashqi va ichkariga oqib kiruvchi havoning normativ sarfini hisoblash
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1.
+Energiya sarfi normasini hisoblash uchun oqib kiruvchi L
+in
+tr
+, m
+3
+/h hamda tashqi L
+ext
+tr
+, m
+3
+/h havo sarfini SHNQ 2.04.05-22 ga muvofiq aniqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Zararli moddalarning erish sharoitlari bo'yicha sarf xarajatlarni hisoblashda, xizmat ko'rsatilayotgan yoki ishchi zonadan tashqaridagi havo harorati t
+l
+,
+o
+S, namlik d
+l
+, g/kg toza havo, entalpiya I
+l
+,kJ/kg toza havo hamda havodagi zararli moddalar konsentratsiyasi g
+l
+, g/kg qiymatlarini quyidagi formulalaridan foydalanish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+l
+= K
+v
+t
+× t
+wz
++ t
+in
+(1 — K
+v
+t
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+d
+l
+= K
+v
+t
+× d
+w
++ d
+in
+(1 — K
+v
+t
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+I
+l
+= K
+v
+t
+× I
+wz
++ I
+in
+(1 — K
+v
+t
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+t
+= K
+v
+t
+× g
+wz
++ g
+in
+(1 — K
+v
+t
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+in
+, d
+in
+, I
+in
+, g
+in
+— mos ravishda hisobiy harorat, namgarchilik, entalpiya va oqib kirayotgan havodagi zararli moddalar konsentratsiyasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+K
+v
+t
+— havo almashinish samaradorligi koeffitsiyentining norma belgilovchi qiymati ushbu ilovaning
+1
+va
+2-jadvallari
+bo'yicha qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 1-jadval
+Havo almashinish sxemasi | K v t , kamida
+1. Oqib kiruvchi havoni bevosita ishchi zonaga uzatish, yuqori zonadan tortib olish | 1,3
+2. Oqib kiruvchi havoni ishchi zonaga 4 m gacha balandlikdan kelib tushayotgan oqimlar ko'rinishida uzatish, yuqori zonadan tortib olish | 1,15
+3. Oqib kiruvchi havoni ishchi zonaga bunda 4 m dan ortiq balandlikdan uzatish | 1,05
+4. Xona poli maydonining 40 foizdan ortig'ini texnologik uskuna egallab turganida, havoning bir joyga qaratib uzatilishi | 0,9
+5. Oqib kiruvchi havoni ishchi zonaga bunda xona enlama kesimining 25 foizidan ortiqrog'ini texnologik uskuna egallab turganida | 0,8
+6. Havo ishchi zonadan umumalmashinuv shamollatuv vositasida chiqarib tashlanganida | 1,0
+7. Balandligi 4 m va undan past bo'lgan xonalarning (jamoaviy ishlatishga mo'ljallangan xonalar, ko'p qavatli ishlab chiqarish binolari va boshqalar) ustki zonasida havo uzatish va tortishda | 1,0
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 2-jadval
+Xonalarning turlari | K v t , kamida
+Sexlar: | 
+temirchilik-presslash termik quyuv prokat plastmassadan buyumlar ishlab chiqarish mashina zallari, kompressorxonalar, elektroliz sexlari | 2,0 1,8 1,7 1,5 1,3 1,4
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2.
+L
+ext
+tr
+hamda
+L
+in
+tr
+kattaliklarni aniqlashda xonaga ajralib chiqayotgan zararli yoki portlovchi moddalar, ortiqcha namlik va issiqlik sarfi yilning hisoblanayotgan davri uchun qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mahalliy so'rgichlar mavjudligida, zararliliklarning ushlab qolishni hisobga olish hamda ushlab qolish koeffitsiyentlarining qiymatlarini ushbu SHNQning
+33-bandiga
+muvofiq qabul qilish lozim.
+Hujjatga taklif yuborish
+Taklif turini tanlang
+Hujjatga taklif
+Texnik xatolik
+Qonunchilikka taklif berish
+qoidalari
+bilan tanishdim

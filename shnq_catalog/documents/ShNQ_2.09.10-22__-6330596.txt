@@ -1,0 +1,930 @@
+============================================================
+ARCHHELP — SHNQ DOCUMENT
+============================================================
+CODE: ShNQ 2.09.10-22
+CATEGORY: agricultural
+LEX.UZ: https://lex.uz/uz/docs/-6330596
+TITLE: ShNQ 2.09.10-22 “Qishloq xoʻjaligi mahsulotlarini saqlash va qayta ishlash korxonalarining binolari va xonalari” shaharsozlik normalari va qoidalarini tasdiqlash toʻgʻrisida
+============================================================
+
+ShNQ 2.09.10-22 “Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash korxonalarining binolari va xonalari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+ILOVA
+ShNQ 2.09.10-22 “Qishloq ho'jalik mahsulotlarini saqlash va qayta ishlash korxonalarining binolari va xonalari” shaharsozlik normalari va qoidalari
+1-bob. Texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+2-bob. Umumiy qoidalar
+3-bob. Hajmli-rejalashtirish va konstruktiv yechimlar
+4-bob. Suv ta'minoti va kanalizatsiya
+5-bob. Isitish, shamollatish va konditsionerlash
+6-bob. Elektr ta'minoti, elektr uskunalari va elektr bilan yoritish
+7-bob. Avtomatlashtirish. Umumiy talablar
+O'zbekiston Respublikasi qurilish vazirining buyrug'i, 25.11.2022 yildagi 212-son
+Kuchga kirish sanasi
+28.12.2022
+Qo'shimcha axborot
+Asosiy rekvizitlar
+Kodifikatsiya
+Qayta ko'rib chiqilgan hujjatlar
+Hujjatni qayta ko'rib chiqishga asos bo'lgan hujjatlar
+Korrespondentlar
+Respondentlar
+Ulashish
+Telegram
+Facebook
+Twitter
+Instagram
+Hammasi
+Keyingi tahrirga havola
+Oldingi tahrirga havola
+QTUK bo'yicha indekslash
+QMQ bo'yicha indekslash
+O'zgartirishlar manbasi
+Rasmiy nashr manbasi
+Ko'rinish
+Рус
+Ўзб
+O'zb
+O'zb|Рус
+|
+[
+OKOZ:
+1.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.13.00.00 Shaharsozlik va arxitektura / 09.13.05.00 Shaharsozlik normativlari. Shaharsozlik hujjatlari. Ekspertiza]
+[
+TSZ:
+1.
+Iqtisodiyot / Arxitektura va qurilish]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish vazirining
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+buyrug'i
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.09.10-22 “Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash korxonalarining binolari va xonalari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+[O'zbekiston Respublikasi Adliya vazirligi tomonidan 2022-yil 28-dekabrda hisobga olindi, hisob raqami 129]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasining Shaharsozlik
+kodeksiga
+muvofiq buyuraman:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. ShNQ 2.09.10-22 “Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash korxonalarining binolari va xonalari” shaharsozlik normalari va qoidalari
+ilovaga
+muvofiq tasdiqlansin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. O'zbekiston Respublikasi davlat arxitektura va qurilish qo'mitasi raisining 2008-yil 19-fevraldagi 10-son buyrug'i bilan tasdiqlangan ShNQ 2.09.10-07 “Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash uchun binolar va xonalar” shaharsozlik normalari va qoidalari o'z kuchini yo'qotgan deb topilsin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Mazkur buyruq O'zbekiston Respublikasi Qishloq xo'jaligi vazirligi hamda Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati bilan kelishilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Mazkur buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vazir B. ZAKIROV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Toshkent sh.,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2022-yil 25-noyabr,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+212-son
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kelishildi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qishloq xo'jaligi vaziri A. VOITOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2022-yil 24-noyabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi xizmati boshlig'i B. YuSUPALIYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2022-yil 15-oktabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish vazirining 2022-yil 25-noyabrdagi 212-son
+buyrug'iga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.09.10-22 “Qishloq ho'jalik mahsulotlarini saqlash va qayta ishlash korxonalarining binolari va xonalari” shaharsozlik normalari va qoidalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur shaharsozlik normalari va qoidalari (bundan buyon matnda ShNQ deb yuritiladi) qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash korxonalarining binolari va xonalarini (bundan buyon matnda bino va xonalar deb yuritiladi) loyihalash, qurish hamda mavjudlarini rekonstruksiya qilishga oid talablarni belgilaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-bob. Texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Ushbu ShNQda quyidagi texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar keltirilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.01.02-04 “Bino va inshootlarning yong'in xavfsizligi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.01.05-19 “Tabiiy va sun'iy yoritgichlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.01.19-22 “Portlab-yonish va yong'in xavfi bo'lgan xonalar, bino va inshootlar hamda tashqi qurilmalar toifalarini aniqlash”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.03.10-19 “Tom va tom qoplamalar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.03.13-19 “Pollar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.04.01-98 “Binoning ichki suv quvurlari va kanalizatsiyasi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.04.05-97* “Isitish, shamollatish va konditsionerlash”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.04.09-07 “Bino inshootlarda yong'in xavfsizligi avtomatikasi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.04.20-98 “Turar joy va jamoat binolari muhandislik uskunalarining aloqa, signalizatsiya va dispetcherlashtirish qurilmalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.07.02-22 “ShNQ 2.07.02-22 “Qurilish obyektlarini nogironligi bo'lgan shaxslar hamda keksalar ehtiyojini inobatga olgan holda loyihalashtirish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.08.04-04* “Ma'muriy binolar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.09.01-19 “Qishloq xo'jalik korxonalarining bosh rejalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.09.02-19 “Ishlab chiqarish binolari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.09.03-02 “Sanoat korxonalari inshootlari”
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.09.04-09 “Korxonalarning ma'muriy va maishiy binolari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.09.12-09 “Ombor binolari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.09.15-97 “Muzlatkichlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.09.21-22 “Yong'in-qutqaruv depolari va postlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'z DST 950:2011 “Ichimlik suvi. Gigiyenik talablar va sifatni nazorat qilish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 12.1.005-88 “Mehnat xavfsizligi standartlari tizimi. Ishchi zonasi havosiga bo'lgan umumiy sanitariya-gigiyenik talablar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 27751-2014 (EN 1990:2002, ISO 2394:1998) “Qurilish konstruksiyalari va asoslarining ishonchliligi. Asosiy qoidalar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 23838-89 “Korxona binolari. Parametrlar”.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 2572-83 “Zinapoyalar, balkonlar va tomlarning po'lat to'siqlari. Umumiy texnik shartlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 21.408-2013 “Qurilish uchun loyiha hujjatlari tizimi. Texnologik jarayonlarni avtomatlashtirish bo'yicha ishchi hujjatlarini tayyorlash qoidalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0203-06 “Ishlab chiqarish xonalari mikroiqlimiga nisbatan sanitariya qoidalari va normalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0350-17 “O'zbekiston Respublikasi aholi punktlarida atmosfera havosini muhofaza qilish bo'yicha sanitariya qoidalari va normalari”.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-bob. Umumiy qoidalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Mazkur ShNQ qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash korxonalarining quyidagilar uchun bino va xonalarni loyihalash, qurish hamda mavjudlarini rekonstruksiya qilishga tatbiq qilinadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sabzavotlar, kartoshka, mevachilik va uzumchilik mahsulotlarini saqlash va qayta ishlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+go'sht va sut mahsulotlarini saqlash va qayta ishlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+chorva va parranda mahsulotlarini saqlash va qayta ishlash (qushxonalar);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qo'y va echki junlarini saqlash va qayta ishlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mo'yna terilarni saqlash va qayta ishlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qorako'l terilarini saqlash va qayta ishlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mo'ynali hayvonlar va quyon terilarni saqlash va qayta ishlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tolali ekinlarni (zig'ir va kanop) saqlash va qayta ishlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+moyli ekinlarni saqlash va qayta ishlash.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu ShNQ veterinariya-sanitariya utilizatsiya sexlari hamda zavodlarining binolari va xonalarini loyihalashda ham qo'llanilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Qishloq xo'jaligi mahsulotlarini sovutib saqlash uchun binolar va xonalar QMQ 2.09.15 ga muvofiq loyihalashtirilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Bino va xonalarni loyihalashda quyidagilar hisobga olinishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qurilish va foydalanish jarayonlarining barcha bosqichlarida binolar va bino elementlari mustahkamligi, deformatsiyaga bardoshliligi va hajmiy o'zgarmasligini ta'minlaydigan konstruktiv tizimlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+iqtisodiy jihatdan maqbul konstruktiv yechimlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bir maydonda joylashgan binolar uchun qurilish materiallari va buyumlarini tanlashda obyektlarni birxillashtirish (unifikatsiya qilish) imkoniyatlari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Bino va xonalarni loyihalashda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bino va xonalarning portlash, portlash-yong'in va yong'in xavfliligi toifalari ShNQ 2.01.19 bo'yicha aniqlanishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ShNQ 2.09.21 ga muvofiq yong'in-qutqaruv postlarini nazarda tutilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mahsulot ishlab chiqarishning iqtisodiy samaradorligini ta'minlaydigan zamonaviy ilg'or texnologiyalar tatbiq qilinishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ishlab chiqarish jarayonlarini kompleks mexanizatsiyalash va avtomatlashtirish nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash uchun binolar va xonalarning umumiy maydoni ShNQ 2.09.02 ga muvofiq hisoblanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash korxonalarida ma'muriy, maishiy va yordamchi bino (xona)lar ShNQ 2.08.04 va ShNQ 2.09.04 ga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Qishloq xo'jaligi mahsulotlarini qayta ishlash uchun yilning faqat iliq paytida (mavsumiy) foydalaniladigan binolarda ishlovchilar uchun (ketma-ket ishlovchi smenalardagi har bir ishlovchiga ikkitadan ilgak hisobida) ko'cha va ish kiyimlarini ochiq javonlarda saqlash uchun garderoblar ko'zda tutiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash korxonalarida tonnel, galereya, estakada, kanal, bunker, maydoncha kabi inshootlar QMQ 2.09.03 ga muvofiq loyihalashtiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. Uskunalarning pasportlari, kuzatuv texnik hujjatlari hamda loyihaning texnologik yechimlariga muvofiq bino va xonalardan tashqarida o'rnatilishi mumkin bo'lgan texnologik, energetika va sanitariya-texnika uskunalarni joylashtirish uchun ochiq maydonchalar nazarda tutilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Atmosfera yog'ingarchiliklari, shamol va changning noxush ta'siri sababli ochiq maydonchada joylashtirib bo'lmaydigan, shuningdek muayyan haroratni tutib turishni va doimiy xizmat ko'rsatuvchi xodimlar bo'lishini talab qilmaydigan uskunalarni joylashtirish uchun ayvonlar yoki isitilmaydigan binolar loyihalashtirilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash uchun binolar va inshootlar GOST 27751 ga muvofiq qurilish konstruksiyalari va zaminlarining ishonchliligi bo'yicha II mas'ullik darajasiga ega.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash korxonalarida nogironligi bo'lgan shaxslarning mehnatidan foydalanish nazarda tutilganda, ushbu korxonaning bino va xonalarini loyihalashda ShNQ 2.07.02 talablariga rioya etilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash uchun binolar va inshootlardan turar joy zonalarigacha bo'lgan sanitariya masofalari SanQvaN 0350-17 ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15. Bino va xonalarda ShNQ 2.04.09 va QMQ 2.04.20 ga muvofiq telekommunikatsiya aloqasi, radiolashtirish, yong'indan xabar berish, yong'in va qo'riqlash avtomatik signalizatsiyalari nazarda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+16. Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash korxonalarining bosh rejalari ShNQ 2.09.01 ga muvofiq loyihalashtirilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+17. Bosh rejalarni loyihalashda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sexlar, binolar va inshootlarning funksional-texnologik jihatdan o'zaro aloqalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hududning zonalashtirilishi va korxona ichidagi transport tizimini, yuklar va odamlar oqimlarining tashkil etilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+maydonchaning tabiiy, geologik, gidrogeologik, seysmik shart-sharoitlari hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18. Ko'kalamzorlashtirish uchastkalari maydoni korxona hududi maydonining kamida 15 foizini tashkil qilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-bob. Hajmli-rejalashtirish va konstruktiv yechimlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+19. Bino va xonalarning loyihalarida hajmli-rejalashtirish yechimlari loyihalashtirish topshirig'iga muvofiq, qoida tariqasida, bir qavatli, chordoqsiz, rejada to'g'ri burchakli, bir xil kenglikda va balandlikda hamda parallel oraliqlar bilan qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ko'p qavatli binolarni hudud maydoni cheklangan, relyefi keskin notekis bo'lgan yer uchastkalarida, shuningdek bunday binolarning bir qavatli binolarga nisbatan texnik-iqtisodiy afzalliklari bo'lganida, ularni ShNQ 2.01.02, ShNQ 2.01.19, ShNQ 2.04.09 va ShNQ 2.09.01 talablarini inobatga olgan holda loyihalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20. Bino va xonalarni loyihalashda ularning parametrlari va geometrik o'lchami sxemalari GOST 23838 talablariga muvofiq bo'lishi lozim. Bir yo'nalishdagi qo'shni oraliqlar o'rtasidagi balandlik farqi 6 m lik modulga barobar qilib qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+21. Bino va xonalarning balandligi jihozlarning o'lchamlaridan yoki saqlanadigan mahsulotlarning ruxsat etilgan eng yuqori balandligidan kelib chiqib qabul qilinishi lozim. Saqlash talablari bir xil bo'lgan har xil turdagi qishloq xo'jaligi mahsulotlarini saqlash uchun binolar birxillashtirilgan balandlikda loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+22. Xonalarning shiftlari orqali o'tkazilgan jihozlar va kommunikatsiyalarning pastki qismidan polgacha bo'lgan balandligi odamlar muntazam o'tadigan joylarda 2 m dan va odamlar kam o'tadigan joylarda esa 1,8 m dan kam bo'lmasligi kerak. Texnologik uskunalardan shiftgacha bo'lgan eng kichik masofa 0,4 m dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+23. Binolarda xonalarning hajmi eng katta (eng ko'p xodim ishlaydigan) smenada ishlovchilarning bir nafariga 13 m
+3
+dan, pol maydoni esa 4 m
+2
+dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+24. Binolarning olovga bardoshliligi, qavatlardagi yong'inga chidamli devorlar oralig'idagi maydoni va qavatlar soni, shuningdek odamlarni evakuatsiya qilish va binolardan tutunni olib chiqish ShNQ 2.01.02 ga va quyidagi
+1-jadvalga
+muvofiq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | 1-jadval
+Ishlab chiqarish toifasi | O'tga chidamlilik darajasi | Xonaning qarama-qarshi devorlari o'rtasidagi maydon
+A B V | II III IV V | Cheklanmaydi 3000 1000 600
+D | II III IV V | Cheklanmaydi 5200 3500 1000
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: V darajali yong'inga chidamli binolarning yong'inga qarshi devorlari o'rtasidagi polning jadvalda ko'rsatilgan maydonini V toifali (ShNQ 2.01.19 bo'yicha) ishlab chiqarish texnologiya talablari bo'yicha 1000 m
+2
+gacha ko'paytirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25. Binolarni, qoidaga ko'ra, yig'ma yuk ko'taruvchi va to'suvchi konstruksiyalarni, shuningdek mahalliy qurilish materiallaridan (g'isht, tabiiy tosh va b.) tayyorlangan konstruksiyalar va mahsulotlarni qo'llagan holda karkasli qilib loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Oziq-ovqat mahsulotlarini qayta ishlash xonalarida qurilish konstruksiyalarini pardozlash va himoyalash qoplamalari Vazirlar Mahkamasining 2019-yil 8-maydagi 386-son qarori bilan tasdiqlangan Ixtisoslashtirilgan so'yish korxonalari uchun veterinariya, veterinariya-sanitariya
+norma va qoidalari
+hamda Hayvonotga mansub mahsulot va xomashyolarni ishlab chiqarish, saqlash va sotish bo'yicha veterinariya, veterinariya-sanitariya
+norma va qoidalari
+talablariga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+26. Ho'l yoki nam rejimli binolarda shamollatilmaydigan tomyopmalar ularning bug'ni yo'qotuvchi qurilmasi yillik ekspluatatsiya davrida konstruksiyalarda namlikning to'planishini istisno qilgan taqdirdagina qo'llanishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+27. Kengligi 72 m dan ortiq bo'lgan, isitiladigan binolar tomlarini loyihalashtirishda ShNQ 2.03.10 ga muvofiq yog'ingarchilik suvlari oqib ketadigan ichki quvurlar nazarda tutilishi lozim. Bir qavatli binolar suv oqib ketadigan ichki quvurlarsiz loyihalashtirilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+28. Bino va xonalarning pollarini ularda saqlanadigan mahsulotlar vazni, mexanik va boshqa ta'sirlar turlari va intensivligini hisobga olgan holda ShNQ 2.03.13 ga muvofiq loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kartoshka, sabzavot va mevalar konteynerlarda hamda to'kilgan holda saqlanadigan omborlardagi o'tish joylarida asfalt-betonli va betonli pollar loyihalashtiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Oziq-ovqat (kartoshka, sabzavot, meva, chorvachilik va parrandachilik) mahsulotlarini saqlash va qayta ishlash binolarida pol va shiftlar bo'shliqsiz bo'lishi kerak. Bunday binolardagi xonalarning pol qoplamalari uchun qatronlar va qatronli mastikalardan hamda plastmassalardan foydalanishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+29. Binolarning darvozalari ikki tabaqali, surib ochiladigan yoki shtorli bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Odamlarni evakuatsiya qilish uchun avtomobil transporti o'tadigan darvozalarda ostonasiz yoki balandligi 0,1 m dan oshmaydigan bo'sag'ali, binodan chiqish yo'nalishi bo'yicha ochiladigan eshiklar o'rnatiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Relssiz transportni o'tkazish uchun darvozalarning o'lchamlari yuk tashuvchi transport vositalarining gabarit o'lchamlaridan balandligi bo'yicha 0,2 m va kengligi bo'yicha 0,6 m ga ortiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30. Binolarda kemiruvchilarga qarshi kurashni ta'minlash maqsadida:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kemiruvchilar shikast yetkazmaydigan materiallardan bo'shliqlarsiz to'siqlar, bo'shliqlarsiz tashqi eshiklar, darvozalar va pollardagi lyuk qopqoqlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+deraza va framugalarning ochiladigan joylarida olib-qo'yiladigan to'rlarni mahkamlash uchun qurilmalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+pol sathidan 0,5 m balandlikda joylashgan devorlar va havo kanallaridagi shamollatish teshiklarni to'sish uchun ruhlangan po'lat to'rli to'siqlar (12x12 mm li teshikli) nazarda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+31. Kartoshka va sabzavot omborlari, shuningdek saqlanadigan mahsulotni binolarning tashqi devorlaridan ajratadigan to'siqlar (havo bo'shlig'ini yaratish uchun) yoki binoni seksiyalarga ajratuvchi to'siqlar (mahsulotni saqlash texnologiyasi talablariga muvofiq) texnik matoli, plyonkali, asbest sementli listlar va ekstruzion panelli, suvga chidamli fanerli yoki taxtali qoplamali sinchli qilib loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Texnik matolar, plyonkalar va boshqa o'ramli materiallardan to'siqlarni loyihalashda mahsulotlarni yuklash va tushirish ketma-ketligi ko'rsatilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+32. Mevalarni saqlash uchun gaz muhiti boshqariladigan xona (kamera)larning o'rab turuvchi konstruksiyalari (devorlar, qoplamalar, shiftlar, pollar va devorlardagi ochiq joylarning to'ldirilishi) ichki tomonidan gaz o'tkazmaydigan qoplamali bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Xona (kamera)lar devorlaridagi ochiq joylarni to'ldiruvchi eshik va derazalarning pritvorlari va falslari zichlovchi qistirmalar bilan ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+33. Binolarning to'suvchi konstruksiyalarining ichki yuzalari quyidagi
+2-jadvalga
+muvofiq pardozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 2-jadval
+Tavsiyalangan pardoz turi | Xonalar nomi
+Devor panellari, g'ishtli devorlar, to'siqlar, kolonnalar yuzasi poldan 1,8 m balandlikkacha sopol plitkalar bilan qoplanadi. Qoplamaning tepasi — g'ishtli devorlar va to'siqlar yaxshi suvoqli, ohakli bo'yoq bilan bo'yaladi. Shiftlarning choklari suvaladi va shiftlar ohakli bo'yoq bilan oqlanadi. | Texnologik jihatdan haroratli-namli me'yorlangan ishlab chiqarish sexlari, laboratoriyalar
+Panellar choklari suvaladi. G'ishtli devorlar va to'siqlar suvaladi va ohak bilan bo'yaladi. Shift choklari suvaladi, shift oha� bilan oqlanadi. | Xom ashyo va tayyor mahsulot omborlari, transformator podstansiyalari, mexanik ustaxonalar
+Devorlar, to'siqlar va shiftlar choklari suvaladi va ohak bilan oqlanadi. | Saqlash kamerasi, moddiy omborlar, ventilatsiya kameralari, issiqlik punktlari, nasos, yuk transport dahlizlari, idish sexlari, ekspeditsiyalar, tayyor mahsulot omborlari
+Devor panellari choklari, g'isht devorlar va to'siqlar yaxshilab suvaladi. 1,8 m balandlikda moy bo'yoqda bo'yalgan panel bilan qoplanadi. Shiftlar choklari suvaladi. Devorlar va shiftlar yelimli bo'yoq bilan bo'yaladi. | Tovarni ishlash sexi, dahlizlar, zinapoyalar, sex laboratoriyalari va idoralari, navbatchi slesarlar xonalari, shchitli nazorat-o'lchov uskunalari joylashgan xonalar
+Devor panellari choklari, g'isht devorlar va to'siqlar yaxshilab suvaladi, gipsbetonli to'siqlar ohakli-alebastrli eritma bilan suvaladi. �evorlar suvli-emulsiyali bo'yoq bilan bo'yaladi. Shiftlar yelimli bo'yoq bilan oqlanadi. | Ma'muriy xonalar, vestibyullar, xollar, majlis zallari, jamoat tashkilotlari xonalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+34. Kornizning yuqori qismiga qadar balandligi 10 m dan ortiq bo'lgan binolar tashqi devorlarining perimetri bo'ylab tomlarda yong'inga chidamli materiallardan kamida 0,6 m balandlikdagi parapetlar nazarda tutilishi zarur. Yog'ingarchilik suvlari oqib ketadigan ichki quvurlari bo'lmagan binolarda bunday parapetlar panjarali bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ishlatiladigan tomlardagi panjarali to'siqlar GOST 2572 ga muvofiq balkonlarniki kabi, kamida 1,1 m balandlikda loyihalashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+35. Kornizning yuqori qismiga qadar balandligi 10 m dan ortiq bo'lgan binolar uchun 0,6 m kenglikda tashqi po'lat vertikal yong'inga qarshi zinalarni nazarda tutish kerak. Binolar perimetri bo'ylab zinalar orasidagi masofa 200 m dan oshmasligi zarur. Yong'in zinalari erdan 1,5 m balandlikda boshlanishi, tepada tutqichli maydoncha bilan tugallanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+36. Yuk platforma (pandus)lari, o'tish hamda transport vositalari uchun kirish panduslari qiyaligi ShNQ 2.09.02 va ShNQ 2.09.12 ga hamda transport vositalarining texnik tavsiflariga muvofiq loyihalashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+37. Bino va xonalarni loyihalashtirishda quyidagilarni hisobga olish kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a) konstruksiyaga bosim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+to'kilgan kartoshka, sabzavot va mevalarning zichligi — texnologik loyihalarga muvofiq belgilanadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+to'kilgan holda saqlanadigan boshqa turdagi mahsulotlar bosimi — to'kiladigan jinslardan tushadigan bosim kabi qabul qilinadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+b) ortiqcha yuk koeffitsiyenti:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+piyozdan — 1,2;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+boshqa turdagi mahsulotlardan — 1,1;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+v) to'kilgan holda saqlanadigan mahsulotlar uchun ichki ishqalanishning hisobiy burchagi quyidagicha qabul qilinadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+karam — 44°;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sabzi — 41°;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kartoshka va piyoz, oziq-ovqat va ildizli ozuqa navli ekinlar, qand lavlagi — 38°;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+danakli mevalar — 20°;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g) to'kilgan holda saqlanadigan mahsulotlar uchun ichki ishqalanishning hisobiy koeffitsiyenti:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kartoshka, sabzavot va karam uchun beton, randalanmagan taxta ustidan to'kilganda — 0,6;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+randalangan taxta, xrizotilsement, fanera, po'lat listlar ustidan to'kilganda — 0,4;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ruhlangan po'lat yoki polietilen plyonka ustidan to'kilganda — 0,1;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+barcha navli piyoz va danakli mevalari uchun — 0,3.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+38. Omborlarning mahsulotlar to'kilgan holda saqlanadigan joylaridagi yuk ko'taruvchi to'siqli konstruksiyalarida texnik matolar va plyonkalar qo'llanilganda, ulardagi kartoshka va sabzavotlarning ishqalanish koeffitsiyenti nolga teng deb qabul qilinadi. Bunda, boshqa barcha turdagi mahsulotlarning ishqalanish koeffitsiyenti 0,3 ga teng deb qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-bob. Suv ta'minoti va kanalizatsiya
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+39. Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash uchun binolar va xonalarning ichki suv ta'minoti va kanalizatsiya tizimlari ShNQ 2.04.01 ga hamda ushbu bob talablariga muvofiq loyihalashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+40. Oziq-ovqat mahsulotlarini (kartoshka, sabzavot, meva, chorvachilik va parrandachilik mahsulotlari va b.) qayta ishlash, shuningdek o'simlik tolasini (kanop, zig'ir va b.) ho'llab qayta ishlash maqsadlari uchun bino (xona)lar O'z DST 950:2011 talablariga javob beradigan ichimlik suvi, shuningdek takroran ishlatiladigan va texnik suv ta'minoti tizimi jihozlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+41. Bino va xonalarni yetarli darajada ichimlik suvi bilan ta'minlash imkoni bo'lmaganda, oziq-ovqat mahsulotlarini qayta ishlash bilan bog'liq bo'lgan ishlab chiqarish jarayonlari uchun suv ta'minoti texnologik talablariga muvofiq qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+42. Sun'iy sovutilmaydigan va namli ishlov beriladigan kartoshka va sabzavotlarni saqlash uchun binolarda suv ta'minoti tizimini nazarda tutish talab etilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43. Takroran ishlatiladigan, texnik va ichimlik suvi ta'minoti tizimlari alohida bo'lishi va quvurlari farqli ranglarda bo'yalishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+44. Ishlab chiqarish ehtiyojlari uchun suv sarfi va bosimi (sutkalik, soatlik, daqiqalik) hamda soatlik notekis iste'moli koeffitsiyenti texnologik loyiha yechimlariga binoan belgilanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45. Binolarining ichki suv ta'minoti tarmoqlarida quvurlarni bo'shatish uchun qurilmalar nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+46. Bino va xonalarda ichki kanalizatsiya tarmoqlari oqova suvlarning ifloslanishiga qarab quyidagicha alohida-alohida loyihalanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ishlab chiqarishga doir moysiz ifloslangan oqova suvlar uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+maishiy oqova suvlar uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yog'ingarchilik suvlari uchun.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Oziq-ovqat mahsulotlarini qayta ishlash binolarining ishlab chiqarish xonalariga o'rnatilgan qo'lyuvgichlar suvlari kanalizatsiyaga tushirib yuborilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+47. Oziq-ovqat mahsulotlarini qayta ishlash va saqlash uchun xonalarning shifti ostidan (yopiq va ochiq holda) hamda pol ustidan ichki kanalizatsiya tarmoqlarini o'tkazishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+48. Suv ta'minoti bilan jihozlangan binolarda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+pol va uskunalarni yuvish uchun harakat radiusi 30 m bo'lgan kranlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+issiq va sovuq suvga ulangan qo'lyuvgichlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+pol sathining har 150 m
+2
+maydoni uchun diametri 100 mm li bitta trap;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+oqova suvlarni traplarga oqizib yuborish uchun pollarda nishablik va 10 — 15 sm kenglikdagi ochiq novlar nazarda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+49. Ishlab chiqarish oqova suvlarini tashqi kanalizatsiya tarmoqlariga chiqarishdan oldin tozalash uchun binolardan tashqarida quyidagi maxsus qurilmalarni nazarda tutish kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qum tutqichlar va tindirgichlar — kartoshka va sabzavotlarni yuvishdan chiqadigan loyqa oqova suvlar uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yog' tutqichlar — chorvachilik va parrandachilik mahsulotlarini qayta ishlash korxonalarining yog'i bo'lgan oqova suvlar uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kraxmal tutqichlar — kartoshkani qayta ishlash korxonalarining kraxmalli oqova suvlar uchun.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qum tutqichlarni loyihalashda tushayotgan qum miqdori yuviladigan 1,0 t kartoshka yoki sabzavot hisobidan 0,03 m
+3
+miqdorida qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50. Bino va xonalardagi ishlab chiqarish oqova suvlarining tarkibi texnologik loyiha yechimlarida yoki loyihalashtirish topshirig'ida belgilanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+51. Qishloq xo'jaligi mahsulotlarini qayta ishlashdan hosil bo'ladigan konsentratlangan eritmalar va chiqindilarning kanalizatsiyaga to'g'ridan to'g'ri chiqarib yuborilishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu eritmalar va chiqindilarni yig'ish va utilizatsiya qilish texnologik loyiha yechimlarida nazarda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+52. Qishloq xo'jaligi mahsulotlarini qayta ishlash korxonalarining mavsumiy binolari kanalizatsiyasi loyihalarida korxona ishini tugatganidan keyin kanalizatsiya tarmog'i quvurlari, asboblari va uskunalari oqova suvdan bo'shatilishi nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-bob. Isitish, shamollatish va konditsionerlash
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+53. Binolar va xonalardagi isitish, shamollatish va konditsionerlash tizimlari ShNQ 2.04.05, SanQvaN 0203-06 va GOST 12.1.005 talablariga muvofiq loyihalashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+54. Binolar va xonalarni issiqlik bilan ta'minlash uchun markazlashgan qozonxonalardan foydalanish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Texnologik imkoniyatlar mavjud bo'lganda hamda iqtisodiy jihatdan maqbulligi ta'minlanganda alternativ manbalardan (elektr isitish uskunalari, issiqlik generatorlari, quyosh kollektorlari va sh.k.) foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+55. Isitish va shamollatish tizimlarini loyihalash uchun ichki havoning hisobiy parametrlari (harorat, nisbiy namlik, harakat tezligi) texnologik loyihalar hamda GOST 12.1.005 ga muvofiq qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+56. Faqat kuz va bahor oylarida (mavsumiy korxonalarda) ishlatiladigan bino va xonalarni isitish hamda shamollatish tizimlarini loyihalashda yilning eng sovuq davridagi tashqi havoning hisobiy harorati isitish uchun 0,5º ga, shamollatish uchun esa ushbu davrdagi tashqi havo harorati kunlik tebranishlarining maksimal amplitudasi 0,4º ga pasaytirib qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+57. Binolar va xonalarda issiqlik yo'qotishlari mahsulotlarning issiqlik chiqarishi hisobiga qoplanmaydigan bo'lsa, ularni havo orqali isitishni nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+58. Oziq-ovqat mahsulotlarini qayta ishlash binolari va xonalarida isitish moslamalari sifatida silliq yuzali radiatorlardan foydalanish lozim. Ushbu radiatorlar tozalash uchun qulay bo'lgan ochiq joylarda o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+59. Xonalarda belgilangan meteorologik sharoitlar va havoning tozaligini xonalarni shamollatish, shu jumladan bug'lantirish yo'li bilan havoni sovutish yordamida ta'minlash imkoni bo'lmaganda, shuningdek mahsulotlarni saqlash texnologiyasi talablari va iqtisodiy samaradorligidan kelib chiqib havoni konditsionerlash tizimlari qo'llanilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+60. Binolarning issiq suv ta'minoti QMQ 2.04.01 ga muvofiq loyihalashtiriladi. Issiq suv harorati va xarajati texnologik loyihalar asosida qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+61. Binolar loyihalarida ikkilamchi yoqilg'i-energetika resurslaridan foydalanish darajasini oshirish bo'yicha choralar ko'rilishi kerak. Bunda, texnologik agregatlarda issiqlikni qayta tiklash usulidan maksimal darajada foydalanish, shuningdek potensiali past bo'lgan issiqlikni issiqlik nasoslari yordamida yo'qotishni nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-bob. Elektr ta'minoti, elektr uskunalari va elektr bilan yoritish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+62. Binolar va xonalarning elektr ta'minoti hamda binolar va inshootlarni yashindan himoyalash “Elektr uskunalarining tuzilishi qoidalari”ning (2004-yil 27-fevral, 20-15-62/24-son), III (2005-yil 12-oktabr, 20-15-206/22-son), IV (2006-yil 2-noyabr, 20-15-232/11-son), VI va VII (2006-yil 18-iyul, 20-15-143/14-son) bo'limlariga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+63. Binolar va xonalarning elektr qabul qilgichlari elektr ta'minoti ishonchliligi jihatdan “Elektr uskunalarining tuzilishi qoidalari”ga muvofiq (2004-yil 27-fevral, 20-15-62/24-son) III toifaga mansub bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yengil metall konstruksiyali omborlar va germetik idishdagi konserva mahsulotlari ishlab chiqarish xonalarining elektr qabul qilgichlari elektr ta'minoti ishonchliligi jihatdan II toifaga, yong'inga qarshi qurilmalarning elektr qabul qilgichlari esa I toifaga mansub bo'ladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+64. Maksimal yuklanganida transformatorlar quvvatini hisoblashdagi talab koeffitsiyenti 0,6-0,7 ga teng qilib olinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+65. Binolar va xonalarda elektr energiyasi iste'molchilari ehtiyojini hisoblashda quyidagicha talab koeffitsiyentlari qo'llaniladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+texnologik uskunalar — 0,4-0,5;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kompressorlar, nasoslar — 0,65-0,7;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+santexnika ventilyatorlari — 0,7;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zaryadlash agregatlari — 0,8;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+isitish elementlari — 0,85.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+66. Omborlarning saqlash xonalari ularda odamning qamalib qolishi holatlarining oldini olish uchun xavfsizlik signalizatsiyasi bilan jihozlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Xona (kamera, seksiya) larning yuk dahliziga chiqadigan tashqi devorida ichkaridan ulanadigan yorug'likli (qizil chiroqli) va tovushli avariya signalizatsiyasi o'rnatiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+67. Bino va xonalarda yoritish tizimlari ShNQ 2.01.05 ga muvofiq loyihalashtiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+68. Yopiladigan omborxona (kamera, seksiya)larning ichida o'chirgichlar bo'lishidan qat'i nazar yoritish tarmoqlarini tashqaridan o'chirish imkoniyati bo'lishi lozim. O'chirgichlar plombalash moslamasi bo'lgan yonmaydigan qutida o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+69. Asbob-uskunalarning barcha metall qismlari kuchlanish ostida bo'lmagan normal holatda “Elektr uskunalarining tuzilishi qoidalari”ning (2006-yil 18-iyul, 20-15-143/14-son) V-bo'limiga muvofiq erga ulash shinasi orqali erga ulangan (nullangan) bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+70. Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash binolari va inshootlarini yashindan himoyalash “Elektr uskunalarining tuzilishi qoidalari”ning (2006-yil 2-noyabr, 20-15-232/11-son) IV-bo'limiga muvofiq nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-bob. Avtomatlashtirish. Umumiy talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+71. Qishloq xo'jaligi mahsulotlarini saqlash va qayta ishlash korxonalarida ishlab chiqarish jarayonlarini avtomatlashtirish texnologik talablar, shuningdek loyihada qabul qilingan nazorat-o'lchov va avtomatika uskunalarni hisobga olgan holda QMQ 2.02.20, “Elektr uskunalarining tuzilishi qoidalari”ning (2005-yil 12-oktabr, 20-15-206/22-son) III-bo'limi hamda GOST 21.408 talablariga muvofiq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+72. Nazorat-o'lchov va avtomatika uskunalari bilan komplektda yetkazib beriladigan agregat, mashina va qurilmalar faqat alohida uchastkalarni avtomatlashtirish uchun qo'llanishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+73. Avtomatlashtirish vositalari (avtomatik boshqarish, yong'in signalizatsiyasi nazorati, uskunalar himoyasi, bloklash va masofadan boshqarish) quyidagilarni ta'minlashi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+belgilangan saqlash rejimlarini ushlab turishni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qurilmalarning ishlash ishonchliligini oshirishni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'inni aniqlashni, yong'in paytida ventilatsiyani o'chirishni, tutun chiqarish tizimlarini ishga tushirishni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ish rejimlari nazoratini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xizmat ko'rsatuvchi xodimlar sonini kamaytirishni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektr energiyasi va issiqlikni tejashni.
+Hujjatga taklif yuborish
+Taklif turini tanlang
+Hujjatga taklif
+Texnik xatolik
+Qonunchilikka taklif berish
+qoidalari
+bilan tanishdim

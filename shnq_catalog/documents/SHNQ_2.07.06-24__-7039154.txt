@@ -1,0 +1,1795 @@
+============================================================
+ARCHHELP — SHNQ DOCUMENT
+============================================================
+CODE: SHNQ 2.07.06-24
+CATEGORY: special
+LEX.UZ: https://lex.uz/uz/docs/-7039154
+TITLE: SHNQ 2.07.06-24 “Shahar koʻcha-yoʻllari. Loyihalash talablari” shaharsozlik normalari va qoidalarini tasdiqlash toʻgʻrisida
+============================================================
+
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+ILOVA
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik normalari va qoidalari
+1-bob. Shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+2-bob. Atamalar va ta'riflar
+3-bob. Shahar ko'cha-yo'llarining asosiy klassifikatsiyasi
+1-§. Umumiy talablar
+2-§. Shahar ko'cha-yo'l asosiy klassifikatsiyasi
+4-bob. Shahar ko'cha-yo'llarining namunaviy loyihalari
+1-§. Shahar ahamiyatidagi magistral ko'cha-yo'llar
+2-§. Kollektor yo'llari (jamlovchi ko'chalar)
+3-§. Tuman ahamiyatidagi yo'llar
+4-§. Mahalliy ahamiyatdagi ko'cha-yo'llar
+5-§. Turar joy hududlari (mahalla) ichki yo'llari (boshi berk ko'chalar)
+6-§. Turar joy hududlari (mavze, daha) yo'llari
+7-§. Jamoat-ishchi va savdo hududlari yo'llari
+8-§. Tijorat (hududlari) tumanlaridagi yo'llar
+9-§. Sanoat hududi (zonasi) yo'llari
+10-§. O'tish joylari bo'lmagan yo'llar (halqa yo'llar)
+5-bob. Shahar ko'cha-yo'llarini rejalashtirish
+6-bob. Reja va bo'ylama kesim elementlarini hisoblash
+1-ILOVA
+Shahar ko'cha-yo'llarining klassifikatsiyasi
+2-ILOVA
+Shahar ko'cha-yo'llarining klassifikatsiyasiga ko'ra ko'rsatkichlari
+13-ILOVA
+Rejadagi egri chiziqlarning minimal radiusi
+Bir va ikki qatorli harakatlanadigan yo'llarning qatnov qismi harakat tasmasi kengligi
+Bo'ylama kesimning chegaraviy uzunligi
+Hisobiy tezlik hamda ko'ndalang kuch koeffitsiyentlari
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining buyrug'i, 25.06.2024 yildagi 01/2-23-son
+Kuchga kirish sanasi
+25.07.2024
+Qo'shimcha axborot
+Asosiy rekvizitlar
+Kodifikatsiya
+Qayta ko'rib chiqilgan hujjatlar
+Hujjatni qayta ko'rib chiqishga asos bo'lgan hujjatlar
+Korrespondentlar
+Respondentlar
+Ulashish
+Telegram
+Facebook
+Twitter
+Instagram
+Hammasi
+Keyingi tahrirga havola
+Oldingi tahrirga havola
+QTUK bo'yicha indekslash
+QMQ bo'yicha indekslash
+O'zgartirishlar manbasi
+Rasmiy nashr manbasi
+Ko'rinish
+Рус
+Ўзб
+O'zb
+O'zb|Рус
+|
+[
+OKOZ:
+1.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.13.00.00 Shaharsozlik va arxitektura / 09.13.05.00 Shaharsozlik normativlari. Shaharsozlik hujjatlari. Ekspertiza]
+[
+TSZ:
+1.
+Iqtisodiyot / Arxitektura va qurilish]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+buyrug'i
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+[O'zbekiston Respublikasi Adliya vazirligi tomonidan 2024-yil 25-iyulda hisobga olindi, hisob raqami 266]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasining Shaharsozlik
+kodeksi
+, O'zbekiston Respublikasi Prezidentining 2020-yil 27-noyabrdagi PF-6119-son “
+O'zbekiston Respublikasi qurilish tarmog'ini modernizatsiya qilish, jadal va innovatsion rivojlantirishning 2021 — 2025-yillarga mo'ljallangan strategiyasini tasdiqlash to'g'risida
+”gi, 2023-yil 28-avgustdagi PF-151-son “
+Ma'muriy islohotlar doirasida qurilish va uy-joy kommunal xo'jaligi sohasida davlat boshqaruvini samarali tashkil qilish chora-tadbirlari to'g'risida
+”gi farmonlari hamda O'zbekiston Respublikasi Vazirlar Mahkamasining 2024-yil 23-apreldagi 231-son “Qurilish sohasidagi normativ hujjatlarni xalqaro standartlar bilan uyg'unlashtirish chora-tadbirlari to'g'risida”gi
+qaroriga
+muvofiq buyuraman:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik normalari va qoidalari
+ilovaga
+muvofiq tasdiqlansin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Mazkur buyruq O'zbekiston Respublikasi Favqulodda vaziyatlar vazirligi, Transport vazirligi hamda Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi bilan kelishilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Ushbu buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vazir B. ZAKIROV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Toshkent sh.,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 25-iyun,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+01/2-23-son
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kelishildi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi raisi B. YUSUPALIYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 28-may
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Transport vaziri I. MAXKAMOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 7-iyun
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Favqulodda vaziyatlar vaziri A. KULDASHEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 18-iyun
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2024-yil 25-iyundagi 01/2-23-son
+buyrug'iga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik normalari va qoidalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur shaharsozlik normalari va qoidalari (bundan buyon matnda SHNQ deb yuritiladi) shahar ko'cha-yo'llarining asosiy klassifikatsiyasi, texnik talablari, loyiha elementlari, namunaviy loyihalari va ularni joylashtirishning rejaviy sxemalariga oid talablarni belgilaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu SHNQning talablari shahar ko'cha-yo'llarida velosiped va piyodalar yo'lkalarini yoritish elementlari, obodonlashtirish, jihozlashga nisbatan tatbiq etilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-bob. Shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Mazkur SHNQda quyidagi shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar keltirilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.02-07 “
+Avtomobil yo'llari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.01-23 “
+Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.07-22 “
+Nogironligi bo'lgan bolalar uchun ixtisoslashtirilgan ta'lim muassasalari binolarini loyihalash
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.04.03-19 “Kanalizatsiya. Tashqi tarmoqlar va inshootlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0008-20 “
+Turar joylarda, jamoat binolarida, aholi yashash hududlarida va dam olish zonalarida ruxsat etilgan shovqin darajasining sanitariya qoidalari va me'yorlari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 52289-2004 “Yo'l belgilari, chiziqlar, to'siqlar va svetaforlarni o'rnatish qoidalari bo'yicha asosiy hujjat”
+(rasmiy manba:
+Osnovnoy dokument, opisivayushiy pravila razmesheniya dorojnix znakov, razmetki, ograjdeniy i svetoforov).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-bob. Atamalar va ta'riflar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Ushbu SHNQda quyidagi atama va ta'riflardan foydalanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shahar ko'cha-yo'llarining asosiy klassifikatsiyasi —
+ko'cha yoki yo'lning shaharsozlik ahamiyati, funksional maqsadi va loyiha parametrlarini belgilaydigan xususiyati;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shahar ahamiyatidagi magistral ko'cha-yo'llar —
+magistral yo'l aralash foydalanish (tijorat, turar joy, kichik tijorat maqsadlarida)dagi ko'cha;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kollektor yo'llar (jamlovchi ko'chalar)
+— bir necha ko'chalar bilan kesishib magistral ko'cha-yo'llari bilan bog'lovchi ko'cha yo'l tarmog'i;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tuman ahamiyatidagi yo'llar —
+turar joy, savdo va xizmat ko'rsatish sohalari aralash foydalanish bilan kirish ko'chasi yoki magistral yo'l;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mahalliy ahamiyatdagi ko'cha-yo'llar —
+mahalliy asosiy ko'chalar shaharlarning markazida yoki kichik va o'rta shaharlarning markazlarida joylashgan yo'l;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+turar joy hududlari (mahalla) ichki yo'llari (boshi berk ko'chalar) —
+terassali va alohida uylar bilan qoplangan turar joy hududlaridagi yo'l;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+turar joy hududlari (mavze, daha) yo'llari
+— qatorlar, terassali va yakka tartibdagi uylarga kirish yo'li;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+jamoat-ishchi va savdo hududlari yo'llari
+— turar joy obyektlari bilan tijorat maqsadlarida foydalanish uchun mo'ljallangan yo'l;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tijorat (hududlari) tumanlaridagi yo'llar —
+alohida turuvchi binolar va tegishli avtomobil to'xtash joylariga ega bo'lgan katta yer uchastkalariga ega yo'l;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sanoat hududi (zonasi) yo'li
+— sanoat obyektlari va omborlarni bog'lovchi yo'l;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'tish joylari bo'lmagan yo'llar (halqa yo'llar)
+—
+bino jabhalari ko'chaga qaragan holda yoki o'zlashtirilmagan joylarga yaqinlashganda yoki qurilgan hudud ichida joylashgan yo'llar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-bob. Shahar ko'cha-yo'llarining asosiy klassifikatsiyasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Umumiy talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Shahar ko'cha-yo'llari quyidagilarga bo'linadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shahar ahamiyatidagi magistral ko'cha-yo'llar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kollektor yo'llar (jamlovchi ko'chalar);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tuman ahamiyatidagi yo'llar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mahalliy ahamiyatdagi ko'cha-yo'llar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+turar joy hududlari (mahalla) ichki yo'llari (boshi berk ko'chalar);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+turar joy hududlari (mavze, daha) yo'llari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+jamoat-ishchi va savdo hududlari yo'llari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tijorat (hududlari) tumanlaridagi yo'llar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sanoat hududi (zonasi) yo'li;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'tish joylari bo'lmagan yo'llar (halqa yo'llar).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Shaharsozlik hujjatlarining transport bo'limida quyidagilarni inobatga olish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aholiga transport xizmati ko'rsatishni tashkil etish va ishlab chiqishni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+transport infratuzilmasini shakllantirishni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ko'cha-yo'l tarmog'ini shakllantirish va rivojlantirishni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+joriy transport holatini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aholi punkti hududida yo'lovchi va yuk tashishning zarur hajmlari prognozini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+transport infratuzilmasini rivojlantirish chora-tadbirlarini amalga oshirishni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+transport infratuzilmasi obyektlarini loyihalash, qurish, rekonstruksiya qilishni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Shaharning ko'cha-yo'l tarmog'ining bosh rejasida quyidagilar hisobga olinishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yo'lovchi va yuk tashish, ularning transport turlari bo'yicha taqsimlanishning prognoz hajmi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+prognoz hajmi asosida transport infratuzilmasini rivojlantirish ehtiyojlarini aniqlanishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+transport infratuzilmasi obyektlarini, avtomobil yo'llari bilan birgalikda joylashtirilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+transport infratuzilmasini rivojlantirish va aholiga transport xizmati ko'rsatishni tashkil etish ishlab chiqilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shaharning transport loyihalash va rejalashtirish asoslarini shakllantirish, ko'chalar va yo'llarning tasnifi toifalarini belgilash, ularning asosiy xususiyatlarini aniqlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yuqori tezlikda harakatlanishga ruxsat etilgan yo'llardan tashqari transport (temir yo'l, metro) shox bekatlarida yoki boshqa turdagi tezyurar transportning to'xtash joylarida tashkil etilgan asosiy transport tugunlarining joylashuvi va sonini aniqlanishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shaharning turli funksional hududlarida turli klassifikatsiyadagi ko'chalar va yo'llarda harakatlanish tezligi rejimlarini aniqlashga oid tadqiqotlar o'tkazilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+umumiy shahar ahamiyatiga ega bo'lgan asosiy ko'cha-yo'l tarmog'i chorrahalarida tashkil etilgan asosiy transport chorrahalarining joylashuvi va soni aniqlanishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+piyoda va velosipedda harakatlanish uchun infratuzilmani shakllantirishda harakat jadalligining o'sishi va ularni bosqichma-bosqich qurilishi
+SHNQ 2.05.02-07
+talablariga muvofiqligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+jamoat joylarida, turar joy va sanoat hududlarida ko'cha-yo'l tarmog'ini rivojlantirish, istiqbolini belgilash
+SHNQ 2.07.01-23
+talablariga muvofiq belgilanishi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Ko'cha-yo'l tarmog'ining bir yoki bir nechta chiziqli obyektlarni joylashtirishda hududlarni rejalashtirish loyihalari ishlab chiqilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Shaharsozlik hujjati loyihalarida ko'cha-yo'l tarmog'ining quyidagi ko'rsatkichlari aniqlanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qatnov qismlarning soni va kengligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+harakat tasmasining soni va kengligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+piyoda yo'laklarining uzunligi va kengligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobil to'xtash joylarining joylashuvi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+umumiy foydalanishdagi yo'lovchi transportining hudud bo'ylab harakat yo'nalishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+transport vositalarini saqlash joylarining joylashuvi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ko'cha-yo'l tarmog'ining boshqa elementlari, shuningdek obodonlashtirish va ko'kalamzorlashtirish elementlari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Ko'cha-yo'l tarmog'ining bir yoki bir nechta chiziqli obyektlarini joylashtirishni nazarda tutuvchi hududni rejalashtirish loyihalari doirasida aholiga transport xizmatlarini ko'rsatishni tashkil etish bo'yicha loyihalar 1:10 000, 1:5000 masshtablarida ishlab chiqilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Chiziqli obyektlar uchun rejalashtirish yechimlarini hisobga olgan holda ushbu SHNQ talablariga muvofiq 1:2000, 1:500 masshtablarida ishlab chiqilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. Loyiha hujjatlarini tayyorlashda hududiy rejalashtirish loyihalarida qabul qilingan loyiha qarorlari, shu jumladan bir yoki bir nechta klassifikatsiyadagi ko'cha-yo'l tarmog'i obyektlarini joylashtirishni inobatga oluvchi hududiy rejalashtirish loyihalari amalga oshirilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Shahar aholi punktlaridan tashqarida o'tadigan yo'llarni loyihalash
+SHNQ 2.05.02-07
+talablariga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Piyodalar oqimini inobatga olgan holda piyodalar o'tish joylari oraliqlarini 300 m dan 500 m gacha bo'lgan masofada loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Avtobus va trolleybuslarning to'xtash joylarini
+SHNK 2.07.01-23
+talablariga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. Yo'lning qatnov qismini chetida tashqi suvlarni qochirish uchun QMQ 2.04.03-19 talablariga muvofiq yopiq turdagi drenajlar loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§. Shahar ko'cha-yo'l asosiy klassifikatsiyasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15. Shaharsozlik hujjatini ishlab chiqishda shahar ko'cha-yo'l asosiy klassifikatsiyasi, tarkibi va ularning tasnifi shaharning kattaligi, uni rejalashtirish tuzilmasi, iqlim sharoiti, relyefi, transport hajmiga ko'ra shakllantirilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+16. Shahar ko'cha-yo'l tarmog'idagi mavjud harakat oqimi, tarkibi, shuningdek istiqbolda kutilayotgan harakat jadalligi, yo'lovchi oqimi va shaharni rivojlantirish holatini inobatga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+17. Shahar ko'cha-yo'llari tizimining rejaviy yechimlari aholi punktlarining barcha funksional zonalari orasida qulay aloqalar, markaziy va tarixiy zonalardan avtomobillar tranzit oqimlarini chetlatish, yuk va yengil avtomobillar oqimlari ajratilishini ta'minlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18. Shahar ko'cha-yo'llarining klassifikatsiyasi harakat jadalligi, transport qatnovining tezligi va tarkibi, shuningdek shaharning funksional vazifasi hamda ushbu SHNQning
+1-ilovasiga
+muvofiq qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+19. To'xtovsiz harakat magistrallari yo'lini aholi punkti markazidan chetda loyihalash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20. Uzluksiz transport yo'llarining qatnov qismining chetidan qurilish chizig'igacha bo'lgan masofa
+SHNQ 2.07.01-23
+talablariga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+21. To'xtovsiz harakat magistrallarida markaziy qatnov qismlari va bir tomonlama harakatli mahalliy o'tishlar loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'xtovsiz harakat magistrallari o'tishlarining eni aholi punkti ichida ko'pi bilan 11,25 m, aholi punktidan tashqarida 7,5 m ni bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+22. Shahar ko'cha-yo'llarni loyihalashda klassifikatsiyasiga ko'ra ko'rsatkichlar ushbu SHNQning
+2-ilovasiga
+muvofiq bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-bob. Shahar ko'cha-yo'llarining namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Shahar ahamiyatidagi magistral ko'cha-yo'llar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+23. Shahar ahamiyatidagi avtomobil yo'llari boshqa yo'llar bilan, shuningdek temir yo'llar bilan uzluksiz harakatlanadigan avtomobil yo'llarining markaziy qatnov qismlarining barcha kesishmalari turli sathlarda amalga oshiriladi va kamida 1500 — 2000 m masofada
+SHNK 2.07.01-23
+talablariga muvofiq joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+24. Harakat jadalligi bir tomonlama harakat uchun 1000 avt/h dan 2500 avt/h gacha ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25. Tezlikni pasaytirish va o'tish imkoniyatini ta'minlash uchun ko'chani qismlarga bo'lib loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+26. Transport infratuzilmasi obyektlari shahar yo'lovchilar transporti bekatlari orasidagi masofa 400 m dan 600 m gacha bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+27. Yo'llarni kesishuvida xavfsizlik orolchalari va kichik aylanma yo'llarni rejalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+28. Hududda joylashgan binolarning funksional vazifasidan kelib chiqib, ko'cha bo'ylab yo'l yoqasida vaqtinchalik avtomobil saqlash joylarini loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+29. Yo'lning qatnov qismini va piyodalar yo'lagi orasida himoya hududi loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30. Shahar ahamiyatidagi magistral ko'cha-yo'llarni ushbu SHNQning
+3-ilovasidagi
+1 va 2-rasmlarga muvofiq loyihalash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§. Kollektor yo'llari (jamlovchi ko'chalar)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+31. Aholi punktining kattaligiga qarab yo'lning uzunligi 300 m dan 1000 m gacha loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+32. Kollektor yo'llarida (jamlovchi ko'chalar) harakat jadalligi bir tomonlama harakat uchun kamida 400 avt/h dan 800 avt/h ni ta'minlash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+33. To'xtovsiz harakat magistrallarining markaziy qatnov qismlaridan piyodalar o'tish joylarini turli sathlarda loyihalash
+SHNQ 2.07.01-23
+talablariga muvofiq amalga oshirilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+34. Piyodalar o'tish joylarini hisobga olgan holda avtobus bekatlarini
+SHNQ 2.07.01-23
+talablariga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+35. Kollektor yo'llarda (jamlovchi ko'chalar) tezlikni cheklash yoki oshirish belgilarini GOST 52289-2004 talablariga muvofiq o'rnatilishini inobatga olib loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+36. Kollektor (jamlovchi ko'chalar) yo'llarni ushbu SHNQning
+4-ilovasidagi
+1 va 2-rasmlarga muvofiq loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§. Tuman ahamiyatidagi yo'llar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+37. Ko'cha bo'ylab turar joy, tijorat va xizmat ko'rsatish obyektlarini loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+38. Ko'chaning uzunligini 100 m dan 1000 m gacha loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+39. Qurilish chizig'i orasidagi masofa
+SHNQ 2.07.01-23
+talablariga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+40. Harakat jadalligini minimum 500 avt/h dan 2000 avt/h gacha ta'minlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+41. Ko'cha bo'ylab piyodalar yo'llari, shuningdek yo'l yoqasida vaqtinchalik avtomobil saqlash joylarini loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+42. Tuman ahamiyatidagi magistral ko'chalarda joylashgan turar joy, jamoat va dam olish hududlarida nogironligi bo'lgan shaxslarning o'zi yurar o'rindiqli aravachalari o'ta oladigan piyoda yo'laklari
+SHNQ 2.08.07-22
+talablariga muvofiq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43. Tuman ahamiyatidagi magistral ko'chalarda qatnov qismidan maxsus ajratish yo'llari (maxsus chiziqlar) bilan ajratilgan velosiped yo'laklarini loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+44. Avtotransport vositalarining taqiqlangan hududlarda to'xtashini oldini olish maqsadida GOST 52289-2004 talablariga muvofiq maxsus yo'l belgilarini o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45. Tuman ahamiyatidagi yo'llarni ushbu SHNQning
+5-ilovasidagi
+1 va 2-rasmlarga muvofiq loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§. Mahalliy ahamiyatdagi ko'cha-yo'llar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+46. Hududning relefi va joylashuviga ko'ra ko'cha-yo'l kengligi turli o'lchamlarda bo'lishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+47. Ko'chaning uzunligini 300 m dan 600 m gacha loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+48. Harakat jadalligini kamida 500 avt/h dan 1500 avt/h gacha ta'minlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+49. Piyodalar harakatini ta'minlashda yo'l bo'ylab piyoda yo'laklarini yo'lning harakat tasmasidan 20 — 30 sm balandlikda alohida qilib loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50. Ko'cha-yo'l bo'yida parallel vaqtinchalik avtoturargohlar joylashtirilganda kesishmalarda avtotransport erkin harakatlanishini ta'minlashga yetarli maydon bilan loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+51. Yo'lovchilar oqimini hisobga olgan holda ko'chada avtobus yoki tramvay jamoat transporti harakatini yo'lga qo'yish
+SHNK 2.07.01-23
+talablariga muvofiq amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+52. Tijorat, ofis va boshqa maqsadlarda foydalanishga moslashtirilgan binolar oldidagi piyodalar yo'lagini ko'kalamzor hudud bilan ajratgan holda loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+53. Tramvaylar qatnovi mavjud ko'cha yo'l kesishmasida katta kuchlanishli elektr ta'minot liniyasi (tramvay ta'minot liniyasi) ustunlari hisobga olinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+54. Mahalliy ahamiyatdagi ko'cha-yo'llarni ushbu SHNQning
+6-ilovasidagi
+1 va 2-rasmlarga muvofiq loyihalash
+lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-§. Turar joy hududlari (mahalla) ichki yo'llari (boshi berk ko'chalar)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+55. Turar joy hududlari (mahalla) ichki yo'llari (boshi berk ko'chalar) quyidagilarni o'z ichiga olishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish yo'llarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+terassali va mustaqil ravishda qurilgan yakka tartibdagi uylar joylashgan ko'chalarni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ichki yo'llarning uzunligi 100 m dan kam bo'lmagan ko'chalarni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+56. Harakat jadalligi 150 avt/h dan 300 avt/h gachani ta'minlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+57. Berk ko'chalar qatnov qismlarini aylanish radiusi kamida 15 m bo'lgan maydonchalar yoki aylanib olish uchun o'lchami 20 x 20 m bo'lgan maydonchalar bilan tugashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+58. Aylanish maydonchalarida jamoat transportining oxirgi bekatlarini va avtotransport to'xtash joylarini joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+59. Yo'lning kengligi velosipedlar va transport vositalarining bir sathda to'siqsiz harakatlanishiga imkon berishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+60. Yashash hududiga kirish-chiqish joylariga juda yaqin keladigan transport vositalaridan himoyalangan bo'lishi, bunda ko'rish uchburchagi ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+61. Nogironligi bo'lgan shaxslarning o'zi yurar o'rindiqli aravachalari o'ta oladigan piyoda yo'laklarini
+SHNQ 2.08.07-22
+talablariga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+62. Turar joy hududi (mahalla) ichki yo'llarini
+ushbu SHNQning
+7-ilovasidagi
+1 va 2-rasmlarga muvofiq loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-§. Turar joy hududlari (mavze, daha) yo'llari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+63. Turar joy hududlari
+(mavze, daha) yo'llarini loyihalashda quyidagi talablarni nazarda tutish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+turar joy hududlariga (mavze, daha) kirish va chiqish yo'li bilan ta'minlanishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish yo'llarning kamida uzunligi 30 m dan oshmasligi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+64. Harakat jadalligi 400 avt/h ni ta'minlashi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+65. Turar joy hududlarining
+(mavze, daha) ichki yo'llaridan avtomobil saqlash joyi sifatida foydalanishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+66. Turar joy hududlari (mavze, daha) yo'llarini ushbu SHNQning
+8-ilovasidagi
+1 va 2-rasmlarga muvofiq loyihalash
+kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-§. Jamoat-ishchi va savdo hududlari yo'llari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+67. Jamoat-ishchi va savdo hududlari yo'llarini loyihalash quyidagi talablarni nazarda tutish kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Jamoat-ishchi va savdo hududlariga
+kirish va chiqish yo'li bilan ta'minlanishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+asosiy savdo ko'chalari yirik va o'rta shaharlarning markazlarida rejalashtirishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shaharning kattaligiga ko'ra uzunligi 300 — 000 m dan oshmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+68. Harakat jadalligi bir tomonlama harakat uchun 800 avt/h dan 1000 avt/h gachani ta'minlash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+69. Piyodalar harakatini ta'minlashda yo'l bo'ylab piyoda yo'laklarini yo'lning harakat tasmasidan alohida loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+70. Piyodalar yo'lagi enini piyodalar harakatini hisobga olgan holda piyodalar o'tkazish qobiliyatini ta'minlanishi, bunda
+piyodalar maydonlarini loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Piyodalar yo'llarini to'g'ridan-to'g'ri piyodalar maydonlariga xavfsiz o'tishini ta'minlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+71. Ko'cha bo'ylab
+nogironligi bo'lgan shaxslarning o'zi yurar o'rindiqli aravachalari o'ta oladigan piyoda yo'laklarini
+SHNQ 2.08.07-22
+talablarig
+a
+muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Harakat paytida kesib o'tish zarurati tufayli piyodalar va transport vositalari o'rtasida belgilangan tezlik va ko'rish uchburchagi ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+72. Savdo hududlari ko'cha-yo'llarida odamlarning gavjumligini hisobga olgan holda harakat tezligini tartibga soluvchi yo'l belgilarini GOST 52289-2004 talablariga muvofiq o'rnatish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+73. Kesishmalarda erkin harakatlanishni ta'minlash uchun vaqtinchalik avtoturargohlar yetarli maydon bilan loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+74. Savdo markazlariga tashrif buyuruvchilar harakatini yaxshilash va bo'linish ta'sirini pasaytirish maqsadida asosiy shahar savdo ko'chalarida joylashgan savdo obyektlarini old tomoni va shahar markazlariga turli transport vositalari (taksi, yuk tashish mashinalari va velosiped harakati)ni va ba'zi hollarda jamoat transporti harakatini cheklashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+75. Velosiped harakatini tashkillashtirish bo'yicha ishlab chiqiladigan loyihaviy yechimlar avtomobil harakatining jadalligini
+SHNQ 2.05.02-07
+talablarini inobatga olgan holda amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+76. Tramvaylar qatnovi mavjud ko'cha yo'l kesishmasida katta kuchlanishli elektr ta'minot liniyasi (tramvay ta'minot liniyasi) ustunlari hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+77. Jamoat-ishchi va savdo hududlari
+yo'llarini
+ushbu SHNQning
+9-ilovasidagi
+1 — 3-rasmlarga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8-§. Tijorat (hududlari) tumanlaridagi yo'llar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+78. Tijorat (hududlari) tumanlaridagi yo'llarni loyihalashda quyidagi talablarni nazarda tutish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish yo'llarning loyihalashni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ko'cha bo'ylab tijorat maqsadlarida foydalanishda chakana savdo, ofis, dam olish joylari obyektlarini rejalashtirishni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ko'chaning uzunligini 200 dan 1000 m gacha loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+79. Harakat jadalligi bir tomonlama harakat uchun 400 avt/h dan 1000 avt/h gacha ta'minlash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+80. Tashrif buyuruvchilar uchun ko'chaning kiraverishida yoki chiqishida maxsus avtoturargoh loyihalanilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+81. Ko'kalamzorlashtirilgan hudud ichida yashil avtoturargohlar loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+82. Tijorat (hududlari) tumanlaridagi yo'llarga boshqa avtomobil yo'llari bilan bog'lashda transport vositalari uchun qulay bo'lgan yo'l inshootlari (yo'l o'tkazgichlar va piyoda ko'priklari) loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+83. Tijorat (hududlari) tumanlaridagi yo'llarni ushbu SHNQning
+10-ilovasidagi
+1 va 2-rasmlarga muvofiq loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9-§. Sanoat hududi (zonasi) yo'llari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+84. Sanoat hududi yo'llarini loyihalashda quyidagi talablar nazarda tutilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish yo'llarni loyihalanishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+uzunligi 500 dan 1000 m gacha rejalashtirish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+85. Harakat jadalligi 800 avt/h dan 1500 avt/h gacha ta'minlashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+86. Muntazam avtobus qatnovini tashkillashtirishda
+SHNK 2.07.01-23
+da belgilangan talablarni inobatga olish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+87. Ko'cha-yo'lning ko'ndalang kesimida yuk mashinalari, yarim tirkamali mashinalar uchun to'xtash joylari loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+88. Sanoat hududi yo'llari ushbu SHNQning
+11-ilovasidagi
+1 va 2-rasmlarga muvofiq loyihalanishi
+lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10-§. O'tish joylari bo'lmagan yo'llar (halqa yo'llar)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+89. O'tish joylari bo'lmagan yo'llarni loyihalashda quyidagi talablarni nazarda lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'tish joylari bo'lmagan yo'llarni aholi punktlaridan tashqarida rejalashtirilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'tish joylari bo'lmagan yo'llarda aholi punktlaridan chiquvchi aholini hisobga olgan holda jamoat transporti qatnovini yo'lga qo'yilishi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+90. Harakat jadalligi 2000 avt/h dan 2500 avt/h gacha ta'minlash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+91. Yo'lning markaziy ajratuvchi qismida ko'kalamzorlashtirilgan hudud loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+92. Piyodalar va velosipedchilar harakati yo'lning qatnov qismidan alohida tashkillashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+93. O'tish joylari bo'lmagan (halqa) yo'llarga yaqin joylashgan aholi punktlarini transport shovqinidan himoya qilish tadbirlari ishlab chiqilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+94. Yo'l yaqinida joylashgan aholi punktlaridagi avtotransport shovqinining yo'l qo'yilgan me'yorlari
+SanQvaN 0008-20
+talablariga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+95. O'tish joylari bo'lmagan yo'llarni
+ushbu SHNQning
+12-ilovasidagi
+1 va 2-rasmlarga muvofiq loyihalash
+lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-bob. Shahar ko'cha-yo'llarini rejalashtirish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+96. Shahar ko'cha-yo'llarining rejasini loyihalashda harakat xavfsizligi va qulayligi, shuningdek uni kelajakda qayta qurish imkoniyatini ta'minlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+97. Shahar ko'cha-yo'llarini loyihalashda minimal radiuslar avtomobil egri bo'ylab harakatlanayotganda hosil bo'ladigan ko'chalarni hisobga olgan holda belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+98. Rejadagi egri chiziqlarning minimal radiusi ushbu SHNQning 1-formulasiga muvofiq hisoblash yo'li bilan aniqlanishi, bunda mazkur SHNQning
+13-ilovasidagi
+1-jadval talablariga javob berishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+99. To'xtash uchun ko'rishning eng kichik masofasi avtomobil haydovchisi ko'zining qatnov qismi yuzasidan 1,2 m bo'lgan balandlikdan, harakat tasmasining o'rtasida joylashgan, balandligi 0,2 m va undan katta bo'lgan barcha predmetlarni ko'rishni ta'minlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+100. Radiusi 750 m gacha bo'lgan gorizontal egri uchastkalarida bir yo'nalishda bir va ikki qatorli harakatlanadigan yo'llarning qatnov qismi harakat tasmasining kengligi ushbu SHNQning
+13-ilovasidagi
+2-jadvalga muvofiq kengaytirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+101. Yo'lning bo'ylama qiyaligi 40 foizdan katta hamda uzunligi 300 m dan ortiq bo'lganda qo'shimcha harakat tasmasini loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+102. Rejada bir tomonga yo'nalgan ikki egrilik orasida o'lchami kichik to'g'ri qism joylashtirishga yo'l qo'yilmaydi. Uning uzunligi 100 m dan kam bo'lganda ikkala egrilikni katta radiusli bitta egrilik bilan almashtirish, uzunligi 100 — 300 m bo'lganida to'g'ri qismni katta uzunlikdagi o'tish egriligi bilan almashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'g'ri qism yo'l o'qining alohida elementi sifatida uning uzunligi tuman va mahalliy ahamiyatdagi yo'llar uchun 700 m dan ortiq, turar joy hududlari yo'llari uchun 300 m dan ortiq qilib loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+103. Bo'ylama kesimda uzun to'g'ri qismlar bo'lishiga yo'l qo'yilmaslik kerak. Bo'ylama kesimning chegaraviy uzunligi ushbu SHNQning
+13-ilovasidagi
+3-jadvalga muvofiq loyihalanishi
+lozim
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+104. Rejadagi va bo'ylama kesimdagi egriliklar birgalikda joylashishi, bunda ular bo'ylama kesimdagi egriliklardan 100 — 150 m uzun bo'lishi hamda egrilik cho'qqilarining siljishi kichik egrilikning 1/4 uzunligidan katta bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+105. Rejadagi egrilik oxiri bilan bo'ylama kesimdagi egrilik boshining tutashishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, ular orasidagi masofa 150 m dan kam bo'lmasligi, uzunligi 500 m dan va qiyaligi 30 ‰ dan ortiq bo'lgan rejadagi egrilik tushishning oxirida joylashgan bo'lsa, uning radiusini mazkur SHNQning
+13-ilovasidagi
+1-jadvalda keltirilgan qiymatlarga nisbatan 1,5 marotaba oshirilishi, tushish oxirida rejadagi egrilik bilan bo'ylama kesimdagi botiq egrilikning birligini ta'minlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+106. Ko'p qavatli uylarda yashovchi aholining soni 3 ming kishidan ortiq bo'lganda turar joy obyektlari guruhiga olib boruvchi yo'lning eni 5,5 m ikki tasmali hamda piyodalar yo'laklarini esa 1,5 m qiymatda bo'lishi, bunda uzunligi 150 m dan oshmagan boshi berk tor ko'chalar piyodalar yo'lagi bilan birlashtirilgan holda, enini kamida 3,5 m qilib loyihalanishi, boshi berk ko'chalar o'lchamlari 12x12 m bo'lgan aylanish maydonchalari yoki yo'l o'qi bo'yicha kamida 20 m radiusli halqa bilan tugashi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+107. Bir tomonlama harakat tashkil etilgan transport harakatlanuvchi yo'llarning uzunligi 300 m dan ortiq bo'lmaganda, shuningdek piyodalar yo'laklari bo'lganda, qatnov qismining enini 3,5 m olinishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bir tasmali yo'llarda transport vositalarini o'tkazib yuborish uchun kengligi 6 m, uzunligi 15 m bo'lgan keng joylar loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+108. Trotuarlar cheti va ajratuvchi tasmalarda qatnov qismidagi burilish radiusini 15 m dan kam bo'lmagan holda hisoblanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qayta qurilayotgan murakkab qurilishlar vaqtida ushbu radiusni 5 m gacha hisoblashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+109. To'xtovsiz harakat davom etadigan magistrallarda markaziy ajratuvchi tasmaning kengligini 4 m etib loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu qiymatni ajratuvchi to'siq yoki himoya to'sig'ini qo'llaganda 2 m gacha kamaytirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+110. Markaziy ajratuvchi tasmaning kengligi 5 m dan kam bo'lmaganda, harakat xavfsizligini ta'minlashga mo'ljallanmagan inshootlarni joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+111. Piyodalar yo'lakchalaridagi bo'ylama qiyaliklarni 60 ‰ dan hamda tog'li hududlarda esa 80 ‰ dan oshmagan holda, qiyaliklar uzunligi 30 m dan oshirmaslik kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+112. Asfaltbeton va sementbeton qoplamalar bilan qurilgan yo'llarning chetiga o'rnatiladigan yon ariqlarining bo'ylama qiyaligini 4 ‰ dan kam bo'lmasligi, bunda qatnov qismining qoplamasi boshqa turdagi materiallardan bo'lsa, bo'ylama qiyaligi 5 foizdan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+113. Qurilishdan tashqarida qo'llanilgan ochiq turdagi suv chetlatuvchi tizimlarning minimal qiyaligi normalanmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+114. Yopiq turdagi suv chetlatuvchi inshootning bo'ylama qiyaligini 4 ‰ dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+115. Suv chetlatuvchi ariqlarning yo'l o'qi bo'yicha alohida bo'ylama kesimda loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+116. Bir xil sathda kesishgan chorrahalarda bo'ylama qiyalikni qiymatini 40 ‰ dan ortiq qilib loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+117. Ikki qatorli ko'chalar va transport vositalarini quvib o'tish mumkin bo'lgan yo'llarning qismlarida vertikal qavariq egri chizig'ining minimal radiusi quvib o'tish paytida yaqinlashib kelayotgan transport vositasining minimal ko'rish masofasiga muvofiq hisob-kitob yo'li bilan aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+118. Aholi punktlarining ko'chalari va yo'llarini loyihalashda ko'rinish uchburchagi masofalarini quyidagi minimal qiymatlarini ta'minlash kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+transport vositasini to'siq oldida to'xtashi uchun eng kichik masofa;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rejadagi egrida yondan ko'rinishda eng kam masofa;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kesishmalardagi eng kichik ko'rinish masofasi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+119. Haqiqiy ko'rinish masofalari minimal qiymatlardan katta bo'lishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+120. Avtotransport vositasini to'xtatish uchun to'siqning minimal ko'rinadigan masofasi balandligi 0,2 m va undan ko'p bo'lgan, harakat tasmasining o'rtasida joylashgan, qatnov qismining yuzasidan transport vositasi haydovchisining ko'z balandligigacha 1,0 m bo'lgan obyektlarning ko'rinishini ta'minlashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+121. Transport vositasini to'siq oldida to'xtash uchun eng kichik ko'rinish masofasi ushbu SHNQning
+13-ilovasiga
+muvofiq aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+122. Rejadagi egrilarda trassaning o'qidan harakat tasmasining eng chetki qismini ko'rish imkoniyatini ta'minlaydigan darajada ko'rinish masofasi ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+123. Rejadagi egri bo'lakda harakatlanib kelayotgan avtomobil haydovchisi qatnov qismining o'rtasida turgan 1 m va undan baland bo'lgan obyektlarni ko'ra oladigan darajadan yondan ko'rinish sxemasi bo'yicha ko'rinishlik ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, qatnov qismidan haydovchining ko'zigacha bo'lgan balandlikni hamda qarama-qarshi harakatlanayotgan avtomobilni ko'rish uchun eng kichik hisobiy ko'rish masofasi ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+124. Murakkab shaharsozlik sharoitida va rejadagi egri chiziqli qismlarni qayta qurishda, yondan ko'rinishni ta'minlashning iloji bo'lmasa, hisobiy tezlikni minimal ko'rinish masofasini ta'minlaydigan darajada kamaytirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-bob. Reja va bo'ylama kesim elementlarini hisoblash
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+125. Rejadagi egrini eng kichik qiymati 1-formulaga asosan aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+min
+— rejadagi egrining eng kichik qiymati, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+v
+his
+— hisobiy tezlik, km/h mazkur SHNQning
+13-ilovasidagi
+4-jadvali;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+μ
+— ko'ndalang kuch koeffitsiyenti, ushbu SHNQning
+13-ilovasidagi
+4-jadvali;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+i
+n
+— qatnov qismining ko'ndalang qiyaligi (ulush).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+126. O'tish egrilarining eng kam uzunligi hisoblash usuli bilan quyidagi 2-formula yordamida aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+— o'tish egrisining uzunligi, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+v
+his
+— hisobiy tezlik, km/h;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+— rejadagi egrining radiusi, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+I
+r
+— markazdan qochma tezlanish, magistral ko'chalar uchun — 0,8 m/s
+3
+, qolgan ko'cha va yo'llar uchun — 1,0 m/s
+3
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+127. Rejadagi egrining qiymatidan kelib chiqib bitta harakat tasmasini transport vositasining uzunligidan kelib chiqib kengaytirish quyidagi 3-formula yordamida aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+𐤃 — kengaytirish qiymati, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+— o'tish egrisining uzunligi, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+— Rejadagi egrining radiusi, m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+128. Virajdagi o'tish egriligining minimal uzunligi
+L
+hisob yo'li bilan quyidagi 4-formuladan aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+L
+— virajdagi o'tish egriligining uzunligi, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+i
+v
+— virajdagi ko'ndalang qiyalik, ‰;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+i
+k
+— qatnov qismining ko'ndalang qiyaligi (qatnov qismining virajgacha bo'lgan oralig'i hamda virajdagi qiyaliklar qarama-qarshi yo'nalgan bo'lsa “ — ” ishorasi olinadi), ‰;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+I
+— bo'ylama qiyalikning o'sish qiymati, ‰; (bo'ylama qiyalikning o'sish qiymatini 10 ‰ dan katta olmaslik kerak, murakkab sharoitlarda — 20 ‰).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+B
+q
+— yo'lning chetki nuqtasidan qo'shimcha ko'tarilish boshlangan nuqtagacha bo'lgan masofa kesimdagi masofa, m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+1-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shahar ko'cha-yo'llarining klassifikatsiyasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shahar ko'cha-yo'llarining tasnifi | Yo'llar va ko'chalarning asosiy maqsadi
+Asosiy shahar yo'llari: | 
+1-sinf — yuqori tezlikdagi harakatlanish | Eng yirik va yirik shaharlardagi uzoq sanoat va turar joy hududlari o'rtasidagi yuqori tezlikdagi transport aloqasi, tashqi avtomagistrallar, aeroportlar, yirik dam olish joylariga va aholini joylashtirish tizimidagi aholi punktlariga chiqish. Harakat uzluksiz bo'lishi. Turli darajadagi chorrahalar (razvyazkalar) orqali transport vositalariga kirish. Barcha transport turlarini o'tkazish. Barcha toifadagi yo'llar va ko'chalar bilan kesishish — turli darajalarda. Piyodalar o'tish joylari yo'lning tashqarisida quriladi.
+2-sinf — boshqariladigan harakatlanish | Shahar tumanlari o'rtasidagi transport aloqasi, tashqi avtomobil yo'llariga chiqish. Chorrahalar va tutashuvlar orqali transport vositalariga kirish 300-400 m dan oshmaydi. Barcha transport turlarini o'tkazish. Barcha toifadagi yo'llar va ko'chalar bilan kesishish — bir xil yoki turli darajalarda. Piyodalar o'tish joylari qatnov qismidan tashqarida va qatnov qismi darajasida joylashgan. Bog'lovchi yo'l, magistral yo'l. Ichki hududning chetidan, turli xil shahar belgilariga ega bo'lgan turli joylar. Foydalanish uchun maxsus talablar: velosiped harakati, jamoat transporti.
+Shahar ahamiyatiga ega asosiy ko'chalar: | Shaharning asosiy yo'li — Aralash foydalanishdagi magistral yo'l, tijorat, turar joy, kichik tijorat foydalanish.
+1-sinf — uzluksiz harakatlanish (qatnov) | Eng yirik, yirik va katta shaharlardagi turar joy, sanoat hududlari va jamoat markazlari, shuningdek boshqa asosiy ko'chalar, shahar va tashqi avtomobil yo'llari bilan transport aloqasi. Asosiy yo'nalish bo'yicha to'xtovsiz uzluksiz harakatni ta'minlaydi. Urbanizatsiyalashgan shahar hududlarida yuqori tezlikda bog'lanishni ta'minlaydigan asosiy transport kommunikatsiyalari. Avtomobil yo'llariga chiqishni ta'minlaydi. Tutash binolarga xizmat ko'rsatish yon yoki mahalliy o'tish yo'llaridan amalga oshiriladi. Barcha transport turlarini o'tkazish. Piyodalar o'tish joylari yo'lning tashqarisida quriladi.
+2-sinf — boshqariladigan harakatlanish | Turar joy, sanoat hududlari va shahar markazi, rejalashtirish hududlarining markazlari o'rtasidagi transport aloqasi, tashqi avtomobil yo'llariga chiqish. Shaharning transport va rejalashtirish o'qlari, shaharning funksional va rejalashtirish tuzilishining asosiy elementlari, aholi punktlari. Boshqariladigan harakat. Barcha transport turlarini o'tkazish. Yer usti jamoat transporti harakati uchun tegishli asoslash bilan ajratilgan yo'l quriladi. Boshqa toifadagi yo'llar va ko'chalar bilan kesishmalar — bir xil yoki turli darajalarda. Piyodalar o'tish joylari qatnov qismidan tashqarida va svetoforli tartibga solish (boshqarish) bilan qatnov qismi darajasida quriladi. Sanoat hududining yo'li. Boshqa foydalanish uchun minimal talablar. Harakat intensivligi 800 dan 2600 avt/h gacha, katta intensiv (shiddatli) harakat bilan.
+3-sinf — boshqariladigan harakatlanish | Shahar tumanlarini, shahar okruglarini bir-biri bilan bog'laydi. Harakat boshqariladi va o'zini o'zi tartibga soladi. Barcha transport turlarini o'tkazish. Yer usti jamoat transporti harakati uchun tegishli asoslash bilan ajratilgan yo'l quriladi. Piyodalar o'tish joylari qatnov qismi darajasida va qatnov qismidan tashqarida quriladi.
+Tuman ahamiyatidagi asosiy ko'chalar | Turar joylar ichidagi transport va piyodalar aloqalari, boshqa magistral ko'chalarga chiqish. Tumanlararo va shahar miqyosidagi ko'chalar va yo'llarga chiqishni ta'minlaydi. Harakat boshqariladi va o'zini o'zi tartibga soladi. Barcha transport turlarini o'tkazish. Bir xil darajadagi yo'llar va ko'chalar bilan kesishish. Piyodalar o'tish joylari qatnov qismidan tashqarida va qatnov qismi darajasida quriladi. Tuman ahamiyatidagi yo'llar. Kirish yo'li/turar joy, savdo va xizmat ko'rsatish sohalaridan aralash foydalanish bilan magistral yo'l. Foydalanish uchun talablar: piyodalar yo'llari, yo'l bo'ylab mashinalarning to'xtash joylari.
+Mahalliy ko'chalar va yo'llar: | Mahalliy asosiy ko'chalar shaharlarning markazida yoki kichik va o'rta shaharlarning markazlarida joylashgan. Maxsus foydalanish ehtiyojlari: bo'ylab va ko'ndalang yuradigan piyodalar, to'xtash joyi, yetkazib berish va yuklash, avtobus va/yoki tramvay ko'rinishidagi mahalliy jamoat transporti.
+turar joylar hududidagi ko'chalar | Turar joylar (mikrorayonlar) hududidagi transport va piyodalar bog'lanishlari, tuman ahamiyatiga ega bo'lgan magistral ko'chalarga chiqish, boshqariladigan harakatning ko'chalari va yo'llari. Binolar va yer uchastkalariga to'g'ridan-to'g'ri kirishni ta'minlaydi. Kirish yo'llari asosan terrasali va yakka tartibdagi uylar bilan qurilgan. Faqat harakat intensivligi 150 transport/h dan past bo'lgan turar joylar. Turar joy hududidagi yo'llar — Qator shakllari, terrasali va yakka tartibdagi uylar bilan va harakat intensivligi 400 transport/h dan past bo'lgan kirish yo'li
+jamoat, biznes va savdo hududlaridagi ko'chalar | Savdo, ofis va ma'muriy binolar, aholiga xizmat ko'rsatish obyektlari, ta'lim tashkilotlari va boshqalarga kirishni ta'minlash uchun zonalar va tumanlar ichidagi transport va piyodalar bog'lanishlari. Piyodalar o'tish joylari yo'l darajasida quriladi. Tijorat hududlaridagi yo'llar. Asosan alohida binolar va tegishli to'xtash joylari bo'lgan katta yer uchastkalari. Maxsus foydalanish talablari: yetkazib berish va yuklash, tashrif buyuruvchilar uchun to'xtash joyi Asosiy savdo ko'chasi. Binoning uzluksiz fasadi bilan zich tijorat maqsadlarida foydalanish, turar joy faqat alohida holatlarda. Foydalanish uchun maxsus talablar: bo'ylab va ko'ndalang yuradigan piyodalar, to'xtash joyi, yetkazib berish va yuklash, mahalliy jamoat transporti va odamlarning umumiy mavjudligi.
+ishlab chiqarish hududlaridagi ko'chalar va yo'llar | Sanoat, kommunal va ombor hududlari hamda tumanlar ichidagi transport va piyodalar aloqalari, ushbu hududlarning binolari va yer uchastkalariga kirishni ta'minlash. Piyodalar o'tish joylari yo'l darajasida quriladi.
+Piyodalar ko'chalari va maydonlari | Piyodalarning to'liq xavfsizligi va yuqori qulayligi bilan harakatlanish va dam olish uchun mo'ljallangan ko'cha va yo'l tarmog'ining bir qismi sifatida obodonlashtirilgan makonlar. Ommaviy qatnashish va piyodalar konsentratsiyasi obyektlarining piyodalar bog'lanishlari. Barcha transport turlarining harakati istisno qilinadi. Maxsus transportning o'tish imkoniyati ta'minlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+2-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shahar ko'cha-yo'llarining klassifikatsiyasiga ko'ra ko'rsatkichlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | | | | 1-jadval
+Ko'cha-yo'l klassifikatsiyasi | Hisobiy harakat tezligi, km/h | Harakat tasmasi kengligi, m | Harakat tasmalari soni (ikkala yo'nalish bo'yicha jami) | Virajsiz yo'lning eng kam qiyaligi, m | Eng kam bo'ylama qiyalik, ‰ | Vertikal ko'tarilish qiyaligining eng kichik radiusi, m | Vertikal botiqlik qiyaligining eng kichik radiusi, m | Trotuardagi piyoda yo'lagi kengligi, m
+Magistral ko'cha-yo'llar
+Shahar magistral ko'chalari:
+1-toifa | 130 | 3,0-3,50 | 4-10 | 1200/1900 | 40 | 21500 | 2600 | -
+110 | 760/1100 | 45 | 12500 | 1900 | 
+90 | 430/580 | 55 | 6700 | 1300 | 
+2-toifa | 90 | 3,0-3,25 | 4-8 | 430/580 | 55 | 5700 | 1300 | -
+80 | 2,75-3,0 | 310/420 | 60 | 3900 | 1000 | 
+70 | 230/310 | 65 | 2600 | 800 | 
+Umumiy foydalanishdagi magistral yo'llar:
+1-toifa | 90 | 3,0-3,50 | 4-10 | 430/580 | 55 | 5700 | 1300 | 4,5
+80 | 3,0-3,25 | 310/420 | 60 | 3900 | 1000 | 
+70 | 230/310 | 65 | 2600 | 800
+2-toifa | 80 | 2,75-3,0 | 4-10 | 310/420 | 60 | 3900 | 1000 | 3,0
+70 | 230/310 | 65 | 2600 | 800 | 
+60 | 170/220 | 70 | 1700 | 600
+3-toifa | 70 | 2,75-3,0 | 4-6 | 230/310 | 65 | 2600 | 800 | 3,0
+60 | 170/220 | 70 | 1700 | 600 | 
+50 | 110/140 | 70 | 1000 | 400
+Tuman ahamiyatidagi magistral yo'llar | 70 | 3,0-3,50 | 2-4 | 230/310 | 60 | 2600 | 800 | 2,25
+60 | 170/220 | 70 | 1700 | 600 | 
+50 | 110/140 | 70 | 1000 | 400
+Mahalliy ahamiyatdagi ko'cha-yo'llar:
+Turar joy hududidagi yo'llar | 50 | | 2-4 | 110/140 | 80 | 1000 | 400 | 2,0
+40 | 70/80 | 80 | 600 | 250 | 
+30 | 40/40 | 80 | 600 | 200
+Jamoat-ishchi va savdo hududlari yo'llari | 50 | 3,0-3,5 | 2-4 | 110/140 | 80 | 1000 | 400 | 2,0
+40 | | | 70/80 | 80 | 600 | 250 | 
+30 | 40/40 | 80 | 600 | 200 | 
+Sanoat hududidagi ko'cha va yo'llar | 50 | 3,5 | 2-4 | 110/140 | 60 | 1000 | 400 | 2,0
+Piyodalar yo'lagi va maydoni:
+Piyodalar yo'lagi va maydoni | | Hisob-kitob bo'yicha | Hisob-kitob bo'yicha | - | 50 | - | - | Loyiha bo'yicha
+Xiyobon (Parkovie) ko'chalari | 40 | 3,0 | 2 | 75 | 80 | 600 | 250 | -
+Kvartal ichki yo'llari: | | | | | | | | 
+asosiy | 40 | 3,0 | 2 | 50 | 70 | 600 | 250 | 1,0
+ikkinchi darajali | 30 | 3,5 | 1 | 25 | 80 | 600 | 200 | 0,75
+Velosiped yo'lagi: | | | | | | | | 
+Ko'cha yo'l tizimi ko'ndalang kesimi tarkibida | - | 1,50* 1,00** | 1-2 2 | 25 | 70 | - | - | -
+dam olish maskanlari hududlari, turar joy hududlari va boshqalar tarkibida | 20 | 1,50* 1,00** | 1-2 2 | 25 | 70 | - | - | -
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+* Bir tomonlama harakatda.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+** Ikki tomonlama harakatda.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+3-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Shahar ahamiyatidagi magistral ko'chalarning joylashuv sxematik ko'rinishi. Namunaviy rasmlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Shahar ahamiyatidagi magistral ko'cha-yo'llarning namunaviy loyihasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+4-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Kollektor (jamlovchi ko'chalar) yo'llarni joylashuvini sxematik ko'rinishi. Namunaviy rasmlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Kollektor (jamlovchi ko'chalar) yo'llarning namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+5-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Tuman ahamiyatidagi yo'llar joylashuvini sxematik ko'rinishi. Namunaviy rasmlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Tuman ahamiyatidagi yo'llarning namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+6-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Mahalliy ahamiyatidagi yo'llar joylashuvini sxematik ko'rinishi. Namunaviy rasmlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Mahalliy ahamiyatdagi ko'cha-yo'llarining namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+7-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Turar joy hududlari (mahalla) ichki yo'llari (boshi berk ko'chalar) joylashuvini sxematik ko'rinishi. Namunaviy rasmlar sxematik ko'rinishi. Namunaviy rasmlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm Turar joy hududlari (mahalla) ichki yo'llari (boshi berk ko'chalar)ning namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+8-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Turar joy hududlari (mavze, daha) yo'llari joylashuvini sxematik ko'rinishi. Namunaviy rasmlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Turar joy hududlari (mavze, daha) yo'llarining namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+9-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Jamoat-ishchi va savdo hududlari ko'cha-yo'llari joylashuvini sxematik ko'rinishi. Namunaviy rasmlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Jamoat-ishchi va savdo hududlari ko'cha-yo'llarining namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-rasm. Jamoat-ishchi va savdo hududlari ko'cha-yo'llarining namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+10-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Tijorat (hududlari) tumanlaridagi ko'cha-yo'llari joylashuvini sxematik ko'rinishi. Namunaviy rasmlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Tijorat (hududlari) tumanlaridagi ko'cha-yo'llarini namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+11-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Sanoat hududi (zonasi) yo'llari joylashuvini sxematik ko'rinishi. Namunaviy rasmlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Sanoat hududi (zonasi) ko'cha-yo'llarining namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+12-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. O'tish joylari bo'lmagan yo'llar joylashuvini sxematik ko'rinishi. Namunaviy rasmlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. O'tish joylari bo'lmagan yo'llarning namunaviy loyihalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+13-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Rejadagi egri chiziqlarning minimal radiusi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | | | | 1-jadval
+Hisobiy tezlik, km/soat | eng katta bo'ylama nishablik, ‰ | Eng kichik ko'rish masofasi, m | Egrilikning eng kichik radiuslari, m
+To'xtash uchun* | Qarama-qarshi harakatlanayotgan avtomobillar uchun | Rejada | Bo'ylama kesimda
+qabariqda | botiq
+Asosiy joylarda | Tog'li joylarda | Asosiy joylarda | Tog'li joylarda
+150 | 30 | 300 | - | 1200 | 1000 | 30000 | 8000 | 4000
+120 | 40 | 250 | 450 | 800 | 600 | 15000 | 5000 | 2500
+100 | 50 | 200 | 350 | 600 | 400 | 10000 | 3000 | 1500
+80 | 60 | 150 | 250 | 300 | 250 | 5000 | 2000 | 1000
+60 | 70 | 85 | 170 | 150 | 125 | 2500 | 1500 | 600
+50 | 80 | 75 | 130 | 100 | 100 | 1500 | 1200 | 400
+40 | 90 | 55 | 110 | 60 | 60 | 1000 | 1000 | 300
+30 | 100 | 45 | 90 | 30 | 30 | 600 | 600 | 200
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bir va ikki qatorli harakatlanadigan yo'llarning qatnov qismi harakat tasmasi kengligi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 2-jadval
+Radius, m | Har bir harakat tasmasini kengaytirish, m
+551 dan 750 gacha | 0,2
+401 — 550 | 0,25
+301 — 400 | 0,3
+201 — 300 | 0,35
+151 — 200 | 0,6
+91 — 150 | 0,7
+51 — 90 | 0,8
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bo'ylama kesimning chegaraviy uzunligi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 3-jadval
+Bo'ylama kesimda botiq egriliklar radiusi, m | Bo'ylama qiyaliklarning algebraik farqi, ‰
+20 | 30 | 40 | 50 | 60 | 80 | 100
+Bo'ylama kesimdagi to'g'ri qismining eng katta uzunligi, m
+2000 | 120 | 100 | 50 | - | - | - | -
+4000 | 150 | 100 | 50 | - | - | - | -
+6000 | 550 | 440 | 320 | 220 | 140 | 60 | -
+8000 | 360 | 250 | 200 | 170 | 140 | 110 | -
+10000 | - | - | 680 | 600 | 420 | 300 | 200
+12000 | 680 | 500 | 400 | 350 | 250 | 200 | -
+15000 | - | - | - | - | - | 800 | 600
+20000 | - | - | 850 | 700 | 600 | 550 | -
+25000 | - | - | - | - | 900 | 800 | -
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hisobiy tezlik hamda ko'ndalang kuch koeffitsiyentlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 4-jadval
+Hisobiy tezlik v his , km/h | Ko'ndalang kuch koeffitsiyenti, μ
+150 | 0.08
+120 | 0.09
+100 | 0.12
+80 | 0.14
+60 | 0.15
+50 | 0.16
+40 | 0.17
+30 dan kam | 0.18
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: ko'ndalang kuch koeffitsiyentining oraliq qiymatlari interpolyatsiya usuli bilan aniqlanadi.
+Hujjatga taklif yuborish
+Taklif turini tanlang
+Hujjatga taklif
+Texnik xatolik
+Qonunchilikka taklif berish
+qoidalari
+bilan tanishdim

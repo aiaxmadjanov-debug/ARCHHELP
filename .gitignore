@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.session
+*.session-journal
+users.json
+malumot/
+_eski/
+*.db-wal
+*.db-shm
+shnq_catalog/pdf/
+model_index/

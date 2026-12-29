@@ -1,0 +1,3518 @@
+============================================================
+ARCHHELP — SHNQ DOCUMENT
+============================================================
+CODE: SHNQ 2.05.07-24
+CATEGORY: residential
+LEX.UZ: https://lex.uz/uz/docs/-7396504
+TITLE: SHNQ 2.05.07-24 “Avtoturargohlar” shaharsozlik normalari va qoidalarini tasdiqlash toʻgʻrisida
+============================================================
+
+SHNQ 2.05.07-24 “Avtoturargohlar” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+ILOVA
+SHNQ 2.05.07-24 “Avtoturargohlar” shaharsozlik normalari va qoidalari
+1-bob. Shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+2-bob. Atamalar, ta'riflar va qisqartmalar
+3-bob. Umumiy qoidalar
+4-bob. Avtoturargohlarning hajmiy-rejaviy yechimlariga qo'yiladigan talablar
+5-bob. Konstruktiv yechimlarga qo'yiladigan talablar
+6-bob. Yong'in xavfsizligi talablari
+7-bob. Avtoturargohlarning turlari va ularga qo'yiladigan talablar
+1-§. Yer osti avtoturargohlari
+2-§. Yopiq turdagi yer usti avtoturargohlari
+3-§. Tekis yuzada joylashgan ochiq turdagi avtoturargohlar
+4-§. Ochiq turdagi yer usti avtoturargohlari
+5-§. Mexanizatsiyalashgan avtoturargohlar
+6-§. Atrofi o'ralgan avtoturargohlar
+7-§. Yarim mexanizatsiyalashgan avtoturargohlar
+7 1 -bob. Tog' va tog'oldi hududlarida hamda suv obyektlari atrofida joylashtiriladigan avtoturargohlar
+8-bob. Elektromobillarni saqlash va quvvatlantirish joylari
+9-bob. Muhandislik qurilmalari va muhandislik-texnik ta'minot tarmoqlari
+1-§. Umumiy talablar
+2-§. Suv ta'minoti va oqova suvlarni chiqarib yuborish tizimi
+3-§. Isitish va ventilyatsiya
+4-§. Elektr ta'minoti tarmoqlari
+5-§. Avtomatik yong'in o'chirish va yong'in signalizatsiyasi tizimlari
+10-bob. Aloqa va signalizatsiya tarmoqlari (tizimlari)ga qo'yiladigan talablar
+11-bob. Nogironligi bo'lgan shaxslar uchun qulayliklar
+12-bob. Atrof-muhit muhofazasi
+1-ILOVA
+Avtoturargohlarda avtomobil-o'rinlarining o'lchamlarini aniqlash uchun avtomobillarning tasnifi
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining buyrug'i, 24.01.2025 yildagi 01/2-6-son
+Kuchga kirish sanasi
+24.02.2025
+Qo'shimcha axborot
+Asosiy rekvizitlar
+Kodifikatsiya
+Qayta ko'rib chiqilgan hujjatlar
+Hujjatni qayta ko'rib chiqishga asos bo'lgan hujjatlar
+Korrespondentlar
+Respondentlar
+Ulashish
+Telegram
+Facebook
+Twitter
+Instagram
+Hammasi
+Keyingi tahrirga havola
+Oldingi tahrirga havola
+QTUK bo'yicha indekslash
+QMQ bo'yicha indekslash
+O'zgartirishlar manbasi
+Rasmiy nashr manbasi
+11.08.2026
+24.02.2025
+Ko'rinish
+Рус
+Ўзб
+O'zb
+O'zb|Рус
+|
+[
+OKOZ:
+1.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.13.00.00 Shaharsozlik va arxitektura / 09.13.01.00 Umumiy qoidalar]
+[
+TSZ:
+1.
+Iqtisodiyot / Arxitektura va qurilish]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+buyrug'i
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.07-24 “Avtoturargohlar” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+[O'zbekiston Respublikasi Adliya vazirligi tomonidan 2025-yil 24-fevralda hisobga olindi, hisob raqami 335]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasining Shaharsozlik
+kodeksi
+hamda Vazirlar Mahkamasining 2022-yil 6-oktabrdagi 577-son
+“
+Qurilish sohasiga oid talablarni soddalashtirish hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarni tizimlashtirish chora-tadbirlari to'g'risida
+”
+gi
+qaroriga
+muvofiq buyuraman:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. SHNQ 2.05.07-24
+“
+Avtoturargohlar
+”
+shaharsozlik normalari va qoidalari
+ilovaga
+muvofiq tasdiqlansin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Mazkur buyruq O'zbekiston Respublikasi Favqulodda vaziyatlar vazirligi, Transport vazirligi, Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vazirligi, Energetika vazirligi, O'zbekiston Respublikasi Prezidenti huzuridagi Ijtimoiy himoya milliy agentligi hamda Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi bilan kelishilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Ushbu buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vazir Sh. XIDOYATOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Toshkent sh.,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 24-yanvar,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+01/2-6-son
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kelishildi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vaziri A. ABDUXAKIMOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 16-yanvar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Favqulodda vaziyatlar vaziri A. KULDASHEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 13-yanvar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Energetika vaziri J. MIRZAMAHMUDOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 8-yanvar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ijtimoiy himoya milliy agentligi direktori M. OLLOYOROV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 18-dekabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Transport vaziri I. MAXKAMOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 13-dekabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi raisi B. YUSUPALIYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 6-dekabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2025-yil 24-yanvardagi 01/2-6-son
+buyrug'iga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.07-24 “Avtoturargohlar” shaharsozlik normalari va qoidalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur shaharsozlik normalari va qoidalari (bundan buyon matnda SHNQ deb yuritiladi) aholi punktlarida, tog' va tog'oldi hududlarda, suv obyektlari atrofida, turistik obyektlar hududlarida joylashgan avtomobillar, shu jumladan elektromobillar va gibrid avtomobillar, mikroavtobuslar, mototransport hamda velotransport vositalari uchun mo'ljallangan avtoturargohlarni (bundan buyon matnda avtoturargohlar deb yuritiladi) loyihalashga oid talablarni belgilaydi.
+(muqaddimaning birinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu SHNQning talablari quyidagilarga nisbatan tatbiq etilmaydi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillarni joriy ta'mirlash va ularga texnik xizmat ko'rsatishga mo'ljallangan garajlarga (avtomobillarni yuvish joylari bundan mustasno);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ruxsat etilgan maksimal og'irligi 3,5 t dan ortiq bo'lgan avtomobillar avtoturargohlariga;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+portlovchi, zaharli va radiatsiyasi faol moddalarni tashiydigan avtomobillar, yong'in-qutqaruv, tibbiy tez yordam, avariya holatlarida (favqulodda vaziyatlarda) xizmat ko'rsatuvchi avtomobillar avtoturargohlari va garajlariga.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-bob. Shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Mazkur SHNQda quyidagi shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar keltirilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.02-04 “
+Bino va inshootlarning yong'in xavfsizligi
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.07-21 “Yuklamalar va ta'sirlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.01.03-19 “Seysmik hududlarda qurilish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.19-22 “
+Portlab-yonish va yong'in xavfi bo'lgan xonalar, binolar va tashqi qurilmalar toifalarini aniqlash
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.01-24 “
+Beton va temir-beton konstruksiyalar
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.05-23 “
+Po'lat konstruksiyalar. Loyihalash talablari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.10-24 “
+Tomlar va tom qoplamalari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.01-23 “
+Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.02-24 “
+Qurilish obyektlarini nogironligi bo'lgan va hayot faoliyati cheklangan shaxslar hamda keksalar ehtiyojini inobatga olgan holda loyihalashtirish
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.01-24 “
+Turar joy obyektlarini loyihalash
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.02-23 “
+Jamoat binolari va inshootlari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.05-24 “
+Tabiiy va sun'iy yoritish
+”;
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.08-24 “
+Shovqindan himoya
+”;
+(1-bandning o'n to'rtinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.13-24 “
+Pollar
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.01-22 “
+Binolarning ichki suv ta'minoti va oqova suvlarni chiqarib yuborish
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.02-19 “
+Suv ta'minoti. Tashqi tarmoqlar va inshootlar
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.05-22 “
+Isitish, ventilyatsiya va konditsiyalash
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.08-22 “
+Gaz ta'minoti. Loyihalash talablari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.09-21 “
+Bino va inshootlarning yong'in avtomatikasi tizimi. Loyihalash talablari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.17-24 “Turar joy va jamoat binolarining elektr jihozlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “
+Shahar ko'cha-yo'llari. Loyihalash talablari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.20-08 “
+Avtomobillarga yonilg'i quyish stansiyalari
+”;
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.22-25 “Yer usti oqova suvlarini tozalash inshootlarini loyihalash”;
+(1-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) asosan yigirma to'rtinchi xatboshi bilan to'ldirilgan)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 12.1.005-2015 “Mehnat xavfsizligi standartlari tizimi. Ish zonasining havosiga qo'yiladigan umumiy sanitar-gigiyenik talablar” (rasmiy manba:“Sistema standartov bezopasnosti truda. Obshiye sanitarno-gigiyenicheskiye trebovaniya k vozduxu rabochey zoni”);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 14254-2015
+-
+(IEC 60529:2013) “(Kod IP) qobiqlari bilan ta'minlanadigan himoya darajalari” (rasmiy manba: “Stepeni zashiti, obespechivayemie obolochkami (Kod IP)”;
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 25772-2025 “Zinapoyalar, balkonlar, tomlar, zinapoya marshlari va maydonchalarning metall to'siqlari. Umumiy texnik shartlar” (rasmiy manba: Ograjdeniya metallicheskiye lestnits, balkonov, krish, lestnichnix marshey i ploshadok. Obshiye texnicheskiye usloviya)
+;
+(1-bandning yigirma yettinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 27751-2014 “Qurilish konstruksiyalari va asoslarning ishonchliligi. Asosiy qoidalar” (rasmiy manba: Nadejnost stroitelnix konstruksiy i osnovaniy. Osnovnie polojeniya);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 29322-2014
+- (IEC 60038:2009) “Standart kuchlanishlar” (rasmiy manba: Napryajeniya standartnie);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 31565-2012 “Kabellar. Yong'in xavfsizligi talablari (rasmiy manba: Kabelnie izdeliya. Trebovaniya pojarnoy bezopasnosti);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 33652-2019 “Liftlar. Aholining nogironligi bo'lgan shaxslari hamda boshqa harakatlanishi cheklangan guruhlari uchun havfsizlik va qulaylik talablari” (rasmiy manba: Lifti. Spetsialnie trebovaniya bezopasnosti i dostupnosti dlya invalidov i drugix malomobilnix grupp naseleniya);
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 33984.1-2023 “Liftlar. O'rnatishga qo'yiladigan umumiy xavfsizlik talablari” (rasmiy manba: Lifti. Obshiye trebovaniya bezopasnosti k ustroystvu i ustanovke. Lifti dlya transportirovaniya lyudey ili lyudey i gruzov);
+(1-bandning o'ttiz ikkinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 34442-2018 (EN 81-73:2016) “Liftlar. Yong'in xavfsizligi” (rasmiy manba: Lifti. Pojarnaya bezopasnost);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 3826-82 “Kvadrat teshikli sim to'rlar. Texnik talablar” (rasmiy manba: GOST 3826-82 Setki provolochnie tkanie s kvadratnimi yacheykami. Texnicheskiye usloviya);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST R 53254–2009 “Yong'in texnikasi. Tashqi o'rnatilgan yong'in zinalari. Tom to'siqlari. Umumiy texnik shartlar. Sinash usullari” (rasmiy manba: Texnika pojarnaya. Lestnitsi pojarnie narujnie statsionarnie. Ograjdeniya krovli. Obshiye texnicheskiye trebovaniya. Metodi ispitaniy);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST R 53296-2009 “Bino va inshootlarda yong'in o'chiruvchilar uchun liftlarni o'rnatish. Yong'in xavfsizligi talablari” (rasmiy manba: Ustanovka liftov dlya pojarnix v zdaniyax i soorujeniyax. Trebovaniya pojarnoy bezopasnosti);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 5746-2015
+(ISO 4190-1:2010)
+“Yo'lovchi tashuvchi liftlar. Asosiy parametrlari va o'lchamlari” (rasmiy manba: Lifti passajirskiye. Osnovnie parametri i razmeri);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST IEC 60332-2-2-2011 “Elektr va optik kabellarni olov ta'siri holatida sinash” (rasmiy manba: Ispitaniya elektricheskix i opticheskix kabeley v usloviyax vozdeystviya plameni);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST IEC 61851-1-2017 “Elektromobillarni quvvatlantirishning tok o'tkazuvchi tizimi. 1-qism. Umumiy talablar” (rasmiy manba: Sistema zaryadki elektricheskix transportnix sredstv provodnaya Chast 1 Obshiye trebovaniya);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST IEC 62196-2-2018
+“Transport vositalarining vilkalari, shtepselli rozetkalari, ko'chma rozetkalari va kiritish detallari. Elektromobillar uchun konduktiv quvvatlantirgich. 2-qism. Elektr transport vositalarini simli quvvatlantirish. O'zgaruvchan tok yordamchi uskunasining shtirlari va kontakt uyalari bilan o'lchamlarining mosligi va o'zaro almashinuvchanligiga qo'yiladigan talablar” (rasmiy manba: Vilki, shtepselnie rozetki, perenosnie rozetki i vvodi transportnix sredstv. Provodnaya zaryadka elektricheskix transportnix sredstv. Chast 2. Trebovaniya k sovmestimosti i vzaimozamenyayemosti razmerov vspomogatelnogo oborudovaniya peremennogo toka so shtiryami i kontaktnimi gnezdami);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 8823-2018 “Yuk tashuvchi liftlar. Asosiy parametrlar va o'lchamlar” (rasmiy manba: Lifti gruzovie. Osnovnie parametri i razmeri);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'z DSt IEC 60364-4-41-2020 (IEC 60364-4-41-2005, IDT) “Past kuchlanishli elektr qurilmalari. 4-41-qism. Xavfsizlik uchun himoya qilish. Elektr toki urishidan himoya qilish”;
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0103-25 “Sanitariya-muhofaza zonasiga doir sanitariya qoidalari, normalari va gigiyena normativlari”.
+(1-bandning qirq uchinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-bob. Atamalar, ta'riflar va qisqartmalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Ushbu SHNQda quyidagi atamalar va ularning ta'riflari qo'llanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomatik yong'in o'chirish qurilmasi
+– yong'in signalizatsiyasi tizimi yoki qurilmaning o'zida o'rnatilgan yong'inni inson aralashuvisiz aniqlovchi texnik vositalar orqali qabul qilingan boshqaruv signalidan so'ng o't o'chirish moddasining uzatilishini (chiqarilishini) hamda yong'in to'g'risidagi signalni tashqi zanjirlarga uzatib berilishini ta'minlovchi yong'in o'chirish qurilmasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ko'p qavatli avtoturargoh –
+transport vositalarini doimiy, vaqtincha yoki mavsumiy saqlash (turishi) uchun mo'ljallangan alohida yoki qo'shib qurilgan, yer usti, yer osti yoki birlashgan hamda balandligi 9 qavatgacha bo'lgan bino, inshoot (bino yoki inshoot qismi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+boks turidagi avtomobillarni saqlash joyi
+– bevosita tashqariga chiqadigan yoki ichki yo'lakka o'tadigan avtomobilni alohida bokslarda saqlash joyi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+manej turidagi avtomobillarni saqlash joyi
+– avtomobillar saqlanadigan umumiy zal;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bir yo'lli rampa
+– avtomobillarni ko'chirish uchun bitta yo'l (polosa)ga ega bo'lgan qiya konstruksiya;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in avtomatikasi tizimi
+– obyektning yong'in xavfsizligini ta'minlash uchun mo'ljallangan o'zaro aloqa qiluvchi yong'in signalizatsiyasi, yong'in to'g'risida xabar berish, odamlarni ogohlantirish va evakuatsiya qilish, tutunga qarshi shamollatish tizimlari hamda AYOO'Q va boshqa avtomatik yong'inga qarshi himoya texnik uskunalari majmui;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+izolyatsiyalangan rampa
+– ko'cha tomondan va avtoturargoh xonalaridan, jumladan avtomobillarni saqlash xonasidan to'siqlar bilan ajratilgan rampa;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mexanizatsiyalashgan avtoturargoh
+– avtomobillarni saqlash joyiga maxsus mexanizatsiyalashgan qurilmalar yordamida (haydovchi ishtirokisiz) joylashtirish uchun mo'ljallangan avtoturargoh;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektromobillarni quvvatlantirish stansiyasi (kolonka)
+– elektr tarmog'iga ulanadigan, elektromobil batareyasini quvvatlantirish uchun zarur bo'lgan funksiyalarni bajaradigan qurilma;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yarim mexanizatsiyalashgan avtoturargoh
+– avtomobillarni saqlash joyiga qo'yish maxsus mexanizatsiyalashgan qurilmalardan foydalangan holda haydovchi ishtirokida amalga oshiriladigan avtoturargoh.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Mazkur SHNQda quyidagi qisqartmalar qo'llanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+EUTQ
+– elektr uskunalarning tuzilish qoidalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+EQS
+– elektr quvvatlantirish stansiyalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+NO'P
+– nazorat-o'tkazish punkti;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+XBEBT
+–
+xabar berish evakuatsiyani boshqarish tizimi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ATPKCH
+– alanga tarqalishining pastki konsentratsiya chegarasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+AYOO'Q
+– avtomatik yong'in o'chirish qurilmalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-bob. Umumiy qoidalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Avtotransport (yengil avtomobillar, mikroavtobuslar va mototransport) vositalari uchun mo'ljallangan avtoturargohlarni loyihalashda mazkur SHNQning
+1-ilovasida
+keltirilgan tasniflar va o'lchamlar inobatga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Avtoturargohlarni aholi punktlari hududlariga joylashtirishda ularning yer uchastkalari o'lchamlari
+SHNQ 2.07.01-23
+ga muvofiq belgilanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Turar joy obyektlari, jamoat bino va inshootlari hamda dam olish maskanlaridagi avtoturargohlarni loyihalashda avtomobillar uchun ajratiladigan saqlash joylarining soni
+SHNQ 2.07.01-23
+ga muvofiq bo'lishi kerak.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6
+1
+. Turistik obyekt hududidagi avtoturargohda avtomobil o'rinlari soni mavsumiy eng yuqori tashrif davrini hisobga olgan holda aniqlanishi lozim.
+(6
+1
+-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'iga
+(hisob raqami 413, 11.08.2026-y.) asosan kiritilgan)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Ochiq turdagi avtoturargohlardan binolar yoki inshootlargacha bo'lgan masofa
+SHNQ 2.07.01-23
+,
+SHNQ 2.07.02-24
+hamda mazkur SHNQning
+6-bobiga
+muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Gazballonli, gaz va suyuq motor yoqilg'isida ishlaydigan avtomobillar uchun mo'ljallangan yopiq turdagi avtoturargohlarni mazkur SHNQning
+6-bobini
+hisobga olgan holda joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Avtoturargohlarning kirish-chiqish yo'llari va ventilyatsiya shaxtalari turar joy obyekti binolari derazalaridan, shuningdek maktabgacha va maktab ta'limi tashkilotlari, davolash profilaktika muassasalari, dam olish maydonchalarigacha bo'lgan masofalar
+SHNQ 2.07.01-23
+ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. Jamoat va turar joy obyektlari binolarida joylashgan avtomobillar uchun yer osti, yarim yer osti to'xtash joylarining kirish-chiqish joyidan jamoat va turar joy obyekti binosigacha bo'lgan masofa belgilanmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Nogironligi bo'lgan shaxslarning avtomobillari uchun avtomobil-o'rinlarini
+SHNQ 2.07.01-23
+va
+SHNQ 2.07.02-24
+lariga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Avtoturargohlarning kirish-chiqish yo'llari ko'z bilan (vizual) yaxshi ko'rinadigan bo'lishi va avtomobillarning barcha manyovrlari, piyodalarga va yaqin atrofdagi transport harakatiga xalaqit qilmasdan amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Avtoturargohlarga kelish yo'llari va o'tish yo'laklarini
+SHNQ 2.01.02-04
+,
+SHNQ 2.07.01-23
+,
+SHNQ 2.07.06-24
+larga muvofiq loyihalash zarur.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13
+1
+. Avtoturargohlarning ochiq qavatlarida hamda avtotransport vositalarining pastga tushib ketish xavfi mavjud bo'lgan boshqa joylarda to'siqlar nazarda tutilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda to'siqning balandligi pol yoki rampa sathidan kamida 1,2 m bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'siq yuk ko'taruvchi konstruksiyaga mahkamlanishi hamda to'siq va uning mahkamlash elementlari kamida 26,7 kN miqdordagi gorizontal jamlangan yuk ta'siriga bardosh berishi zarur.
+(13
+1
+-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'iga
+(hisob raqami 413, 11.08.2026-y.) asosan kiritilgan)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-bob. Avtoturargohlarning hajmiy-rejaviy yechimlariga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. Avtoturargohlarda avtomobillar sig'imini ushbu SHNQning
+1-ilovasida
+keltirilgan avtomobil-o'rinlarining o'lchamlariga muvofiq aniqlash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15. Yer usti qavatlarini hisoblashda foydalaniladigan tomdagi avtoturargoh ochiq va uning ustiga soyabon o'rnatilmagan bo'lsa, uni qavatlar soniga kiritishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Soyabon o'rnatilgan bo'lsa, bunda yer usti qavatlari soniga kiritish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+16. Yarim qavatlarga ega bo'lgan ko'p qavatli avtoturargohlar uchun qavatlarning umumiy soni yarim qavatlar soni sifatida aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qavat maydoni esa ikkita yonma-yon yarim qavat maydonining yig'indisi sifatida aniqlanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Foydalaniladigan tomda avtomobillar uchun vaqtinchalik soyabonlar o'rnatishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+17. Avtoturargohlarni loyihalashda avtomobillarni joylashtirishning quyidagi usullarini qo'llashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+haydovchilar ishtirokida – panduslar, rampalar yoki yuk liftlari yordamida;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+haydovchilar ishtirokisiz – mexanizatsiyalashgan qurilmalar yordamida.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargoh maydonida yo'l harakati chiziqlari va belgilari bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18. Loyihalash jarayonida quyidagi parametrlar avtomobillarning turiga, hajmiga, ularni saqlash usuliga, manyovrliligiga va joylashtirish shakliga ko'ra mazkur SHNQning
+1-ilovasi
+hamda quyidagilarga muvofiq belgilanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillarni saqlash joylari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+panduslar parametrlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+saqlash joylaridagi avtomobillar orasidagi masofa, shuningdek avtomobillar va bino konstruksiyalari o'rtasidagi masofa;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillar yuradigan yo'llarning kengligi hamda rampalarning o'lchamlari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+19. Avtoturargohlarda avtomobillarni mazkur SHNQning
+2-ilovasida
+keltirilganidek, to'siq konstruksiyalarga nisbatan parallel, perpendikulyar va qiya (45
+o
+, 60
+o
+, 75
+o
+burchak ostida) joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20. Avtomobillarni joylashtirish imkoni bo'lmagan (yetarli bo'lmagan balandlik, konstruksiyalar yoki muhandislik tizimlarining chiqib turuvchi elementlari va noqulay kirish joylari mavjud bo'lganda) joylarda mototransport vositalarini saqlashga yo'l qo'yiladi.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohlarda mototransport vositalari (mototsikl, elektromototsikl, moped va skuterlar) hamda velotransport vositalari uchun saqlash joylari bo'lishi va maxsus belgilar bilan belgilanishi lozim.
+(20-bandning ikkinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu saqlash joylari piyodalar kirish joyiga yaqin, ko'rinadigan va yoritilgan joylarda joylashtirilishi hamda piyodalar harakatiga to'sqinlik qilmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Velotransport vositalari uchun saqlash joylari ularning ramasi va kamida bitta g'ildiragini qulflash imkonini ta'minlashi lozim.
+(20-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) asosan uchinchi va to'rtinchi xatboshilar bilan to'ldirilgan)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+21. Mototransport vositalari (mototsikl, elektromototsikl, moped va skuterlar)ning o'lchamlari ushbu SHNQning
+1-ilovasida
+keltirilgan o'lchamlaridan katta bo'lgan hollarda, ularni saqlash joylari avtomobillarni saqlash joylariga qo'yiladigan talablarga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+22. Avtoturargohlarda quyidagilarni loyihalashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xizmat ko'rsatuvchi xodimlar uchun xizmat xonalarini (navbatchi xodimlar xonasi, nazorat va kassa punktlari, lift, sanitariya uzellari, shuningdek nogironligi bo'lgan shaxslar uchun mo'ljallangan xonalar);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muhandislik-texnik ta'minot tarmoqlarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yo'lovchi liftlarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillarni yuvish joylarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillar shinalarini saqlash xonalarini.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ularning tarkibi va maydonlarning o'lchamlarini loyihalash topshirig'iga muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Savdo xonalari (do'konlar, kiosklar, rastalar)ni avtoturargohlar xonalariga bevosita joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+23. Ombor va texnik maqsadlardagi xonalar (muhandislik-texnik ta'minot tarmoqlari bilan birga), (portlab-yonish va yong'in xavfi bo'yicha V4 va D toifadagi xonalar bundan mustasno) olovbardoshlilik darajasi I, II va III bo'lgan binolarda 1-turdagi yong'inga qarshi to'siqlar hamda 3-turdagi orayopmalar bilan, olovbardoshlilik darajasi IV bo'lgan binolarda esa 2-turdagi to'siqlar va 4-turdagi orayopmalar bilan ajratilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+24. Avtoturargohlarda avtomobillarni saqlash xonalaridan ajratilgan alohida xonalarda mazkur SHNQning
+6-bobiga
+muvofiq yuk tushirish joylarini loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yuk tushirish joylari ikkitadan ortiq bo'lmasa, ushbu xonalarga avtomobillarni saqlash xonalari orqali kirishga yo'l qo'yiladi, biroq rejalashtirish yechimida avtoturargohlarning yuk tushirish joylarida tovarlar, idishlar va boshqa materiallarni saqlashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobillarni saqlash uchun foydalaniladigan xona va binolarning portlab-yonish va yong'in xavfi bo'yicha toifalari
+SHNQ 2.01.19-22
+ga muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25. Sig'imi 50 va undan ortiq avtomobil-o'rinlariga ega bo'lgan avtoturargohlarni loyihalashda ularning asosiy kirish-chiqish qismida quyidagilarni joylashtirish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+NO'Pni
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tozalash texnikasini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xizmat ko'rsatuvchi xodimlar, sanitariya uzellari uchun xonalarni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+individual himoya vositalarini va yong'inga qarshi inventarlarni joylashtirish uchun jihozlangan maydonlarni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+26. Yengil avtomobillarni saqlashning manej turidagi xonalarida doimiy foydalanishga beriladigan avtomobil-o'rinlarini ajratish uchun yonmaydigan material (YONM)lardan ishlangan to'siqlarni (to'rsimon to'siqlarni) qo'llashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+27. Gazballonli avtomobillar o'rinlarini quyidagi joylarga joylashtirishga yo'l qo'yilmaydi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtoturargohlarning yer osti qavatlarida;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+boshqa maqsadlarga mo'ljallangan binolarda joylashtirilgan yopiq turdagi avtomobil to'xtash joylarining yer to'la va yer usti qavatlarida;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+izolyatsiyalanmagan rampalarga ega bo'lgan yopiq turdagi yer usti avtoturargohlarining yarim yerto'la (sokol) va yer usti qavatlarida;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillarni bevosita tashqariga chiqish yo'li bo'lmagan bokslarda, ko'p qavatli alohida turgan garaj-to'xtash joylarida.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Gazballonli avtomobillar uchun mo'ljallangan yopiq turdagi avtoturargohlarni olovbardoshlilik darajasi I, II, III, IV va konstruktiv yong'in xavfi bo'yicha sinfi C0 bo'lgan alohida bino va inshootlarga joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Gazballonli avtomobillarni avtoturargohning yuqori qavatlarida saqlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+28. Balandligi 10 m dan yuqori bo'lgan ko'p qavatli avtoturargohlardagi har bir yong'inga qarshi bo'lma (otsek)dan binoning tomiga chiqish uchun kamida ikkita chiqish yo'li bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+29. Avtomobillarni saqlash xonalarining balandligi, shuningdek poldan chiqib turgan qurilish konstruksiyalari, muhandislik kommunikatsiyalari yoki avtomobillar o'tadigan joylardagi osma uskunalarning pastki qismigacha, rampalar va darvozalar tepasigacha bo'lgan masofa eng baland avtomobil balandligidan 0,2 m ortiq bo'lishi, biroq 2 m dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, joylashtiriladigan avtomobillarning sinflari loyihalash topshirig'ida ko'rsatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Evakuatsiya yo'laklaridagi o'tish joylarining balandligi 2 m dan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30. Ko'p qavatli avtoturargohlarda oqova suvlar va boshqa suyuqliklarni oqib kirishini oldini olish uchun avtoturargoh pollari
+SHNQ 2.03.13-24
+ga muvofiq gidroizolyatsiya qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+31. Ko'p qavatli avtoturargoh binolarida har bir qavatning ko'ndalang va bo'ylama qiya yo'laklarini, trap va lotoklarini loyihalashda yuqorida joylashgan rampa va qavatlardan pastda joylashgan rampa va qavatlarga suyuqlik oqib tushmasligini ta'minlashni inobatga olish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+32. Qiya joylashgan qavatlararo orayopmalarning nishabligi 6 foizdan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+33. Avtoturargohning kirish va chiqish joylarida shlagbaum (mazkur SHNQning 2-ilovasi
+4-rasmda
+keltirilgan) o'rnatilishi lozim. Bunda, yo'llarning shlagbaumgacha bo'lgan 6 m qismi tekis bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+34. Ko'p qavatli avtoturargoh binolaridagi liftlar GOST 5746-2015 talablariga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Birinchi qavatdan tashqari barcha qavatlarda joylashgan har 100 ta avtomobil uchun ushbu SHNQning
+4-bobi
+hamda GOST 5746-2015 talablariga muvofiq bitta yo'lovchi lift loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yuk tashuvchi lift shaxtalari va kabinalari, ularning eshiklarini o'lchamlari GOST 8823-2018 ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yo'lovchi tashuvchi lift kabinasining o'lchamlari GOST 33652-2019 ga muvofiq kursi-aravachadan foydalanuvchi nogironligi bo'lgan shaxslarni tashish uchun mo'ljallangan bo'lishi kerak.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+35. Avtoturargohlarning ko'p qavatli binolarida avtomobillarni qavatlararo harakatlantirish (ko'chirish) maqsadida, bir yo'lli rampalar, panduslar, qavatlararo qiya orayopmalar yoki GOST 33984.1-2023 ga muvofiq avtomobil liftlari yoki mexanizatsiyalashgan qurilmalar loyihalanishi lozim.
+(35-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+36. Spiral ko'rinishidagi yo'lga ega bo'lgan konstruksiyalardan foydalanilganda, har bir to'liq aylanmani qavat sifatida qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+37. Avtomobillar to'xtash joylaridagi rampalar va zarur bo'lgan kirish-chiqishlar soni birinchi qavatdan tashqari barcha qavatlarda (yer osti to'xtash joylari uchun esa barcha qavatlarda) joylashgan avtomobillar soniga muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, avtomobillar to'xtash joyining ish tartibi, transport harakatining hisoblangan jadalligi va uni tashkil etish bo'yicha rejalashtirish yechimlari hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Rampalar turi va soni avtomobillar soniga ko'ra quyidagicha qabul qilinishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+100 ta gacha bo'lganda — signalizatsiyaga ega bo'lgan bitta bir tasmali rampa;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1000 ta gacha bo'lganda — 1-2 ta ikki tasmali rampa yoki 2-3 ta bir tasmali rampa;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1000 ta dan ortiq bo'lganda — 2-3 ta ikki tasmali rampa yoki rampalarning teng qiymatli kombinatsiyasi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+38. Yer ostida joylashgan avtoturargohlardan, shuningdek avtomobillarni tashuvchi liftdan kirish-chiqish joylarini loyihalash quyidagicha amalga oshirilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bevosita tashqariga olib chiqadigan qilib;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+birinchi yoki yarim yerto'la (sokol) qavatdagi avtomobillar saqlanadigan joylarni kesib o'tmaydigan yo'laklar orqali.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+39. Evakuatsiya zinapoya kataklari, maydonchalar va 3-turdagi zinapoyalarning marsh (qadam)lari va maydonchalarining kengligi 1 m dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+40. Yopiq yer usti avtoturargohlarda izolyatsiyalanmagan rapmalarni qurishga mazkur SHNQning
+7-bobiga
+muvofiq yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohlarning yer osti va yer usti qavatlari oralig'ida umumiy izolyatsiyalanmagan rampalar o'rnatilishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+41. Avtoturargohlardagi rampalar va panduslar quyidagilarga muvofiq bo'lishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+isitilmaydigan yopiq va ochiq avtoturargohlarda to'g'ri chiziqli rampalarning bo'ylama nishabligi harakatlanish tasmasi bo'yicha 18 foiz;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+egri chiziqli rampalarniki 13 foiz, ochiq holatdagi (yomg'ir va qordan himoya qilinmagan) rampalar 10 foizdan kichik;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rampaning qatnov qismidagi muzlashni bartaraf etish uchun shu qismni qizdirishda yoki boshqa muhandislik yechimlari qo'llanilganda, ochiq rampalarning nishabligi yopiq rampalarniki kabi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rampalarning ko'ndalang nishabligi 6 foizdan kichik;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+piyodalar harakatlanadigan rampalarda eni kamida 0,8 m, balandligi esa 0,1 m dan kam bo'lmagan bordyurli yo'lak (trotuar);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rampalar polning gorizontal qismlari bilan tutashgan joyi tekis sirtga ega bo'lishi hamda avtomobil ostki qismining eng past nuqtasidan polgacha bo'lgan masofa (klirens) 0,1 m dan kam bo'lmasligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+to'g'ri chiziqli va egri chiziqli joylarda rampalar yurish qismining minimal enining kengligi — 3,5 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish va chiqish yo'llar (tasmalar)ning minimal kengligi ushbu SHNQning
+1-ilovasiga
+muvofiq avtomobillarning o'lchamlariga ko'ra yoki loyihalashtirish topshirig'i bo'yicha;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+egri chiziqli joylarning minimal tashqi radiusi — 7,4 m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Rampalarning egri qismining ichki radiusi avtomobillarning sinfiga ko'ra yoki loyihalashtirish topshirig'iga muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+42. Avtomobillarni yuk tashuvchi liftlar (ko'targichlar) bilan ko'chirish-siljitishda yer osti va yer usti avtoturargohlarining sig'imi 100 ta avtomobil o'rindan oshmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohlar ikki va undan ortiq qavatda joylashtirilganda, yong'in vaqtida havo bosimi beriladigan shaxtalarga kamida ikkita yuk liftini o'rnatish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ularning to'suvchi konstruksiyalari qavatlararo orayopmalarning olovbardoshlilik chegarasidan kam bo'lmagan darajada bajarilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yuk tashuvchi lift shaxtalarining eshiklari EI 60 olovbardoshlilik chegarasiga ega bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43. Avtomobillarni avtoturargohning yer osti qavatlaridan birinchi yoki yarim yerto'la (sokol) qavatdagi avtomobillarni saqlash joylari orqali kirish-chiqishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+44. Rampaga yoki tutash yong'inga qarshi bo'lma (otsek)ga chiqish uchun darvoza yaqinida yoki darvozaning o'zida yong'inga qarshi eshik (kirish eshigi) o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kirish eshigining pastki qismidan yerning tekis yuzasigacha bo'lgan balandlik 0,15 m dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45. Avtomobillarni saqlash xonalari (joylari)da rampaga kirish-chiqish yoki qo'shni yong'inga qarshi bo'lma (otsek)ga kirish joylarida, shuningdek tom qismida (agar u yerda avtomobillar to'xtash joyi joylashgan bo'lsa) yong'in sodir bo'lganda, yonilg'ini oqib ketishini oldini olish uchun choralar (masalan, pandus-ostonalar o'rnatish, yonilg'ini yig'ish uchun lotoklar qurish) ko'rilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ko'p qavatli yer osti va yer usti avtoturargohlarda avtomobillarni saqlash joylari orqali bir rampadan boshqa rampaga o'tish harakatini amalga oshirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+46. Avtoturargohlar pollarini ularga ta'sir etuvchi qurilish-iqlim sharoitlarni hisobga olgan holda loyihalash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohlarning pol qoplamalari turlarini mexanik va harorat ta'sirlarining o'tkazuvchanligi bo'yicha hisob-kitoblarga hamda
+SHNQ 2.03.13-24
+ga muvofiq tanlash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+47. Avtoturargohlarning pollari neft mahsulotlari, moylar ta'siriga chidamli hamda xonalarni quruq (mexanizatsiyalashgan) tozalash uchun mo'ljallangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+48. Rampalar, panduslar va ulardagi piyodalar yo'lkalarining pol qoplamalari
+SHNQ 2.07.02-24
+ga muvofiq loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+49. Yong'in-qutqaruv bo'limlarini tashish uchun lift o'rnatish talab qilinadigan avtoturargohlarda har bir yong'inga qarshi bo'lma (otsek) hududiga GOST 34442-2018 (EN 81-73:2016) talablariga muvofiq “Yong'in-qutqaruv bo'limlarini tashish” rejimida ishlaydigan lift o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50. Yer osti avtoturargohlarida birinchi (yuqori) qavatdan past bo'lmagan joyda avtomobil yuvish xonalari, texnik xodimlar xonalari, yong'in o'chirish va suv ta'minoti uchun nasos stansiyalari, faqat quruq transformatorli yoki yonmaydigan suyuqlik bilan to'ldirilgan transformator podstansiyalarini joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Boshqa texnik xonalar (yong'in paytida va suv tomchilashi oqibatida to'plangan suvni tortib chiqaruvchi avtomatik nasos stansiyalari, elektr ta'minoti xonalari, ventilyatsiya kameralari, isitish punktlari)ni joylashtirishga talab qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+51. Binoning tomidan avtoturargoh sifatida foydalanilganda, ushbu tom qoplamasiga avtoturargohlar uchun mo'ljallangan orayopmalarga qo'yilgan talablar qo'llanilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunday foydalaniladigan tomning ustki qoplamasi
+SHNQ 2.03.10-24
+ga muvofiq yong'in tarqatmaydigan materiallardan bo'lishi (alanganing yuza bo'ylab tarqalishi bo'yicha yonuvchi qurilish materiallari guruhi AT1 dan ortiq bo'lmasligi) lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+52. Avtoturargoh sifatida foydalaniladigan tomlarda, yer osti va yarim yer osti, atrofi o'ralgan avtoturargohlarning tomlari ustida, yer usti avtoturargohlar atrofida
+SHNQ 2.03.10-24
+ga muvofiq yashil hududlarni loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+53. Foydalaniladigan va yashil tomlardagi chetki to'siqlarning balandligi
+SHNQ 2.03.10-24
+ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+54. Avtoturargohlar joylashgan binolarning foydalaniladigan tomlaridan odamlarni evakuatsiya qilish
+SHNQ 2.01.02-04
+ga muvofiq amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+55. Avtomobillar devorlarga nisbatan bo'ylama va ko'ndalang holatda qo'yilganda, shu devorlar hamda rampalarning ikki cheti bo'ylab avtomobillar g'ildiraklarining harakatini cheklovchi balandligi 0,1 m dan va eni 0,15 m dan kam bo'lmagan to'siqlar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+56. G'ildiraklar harakatini cheklovchi to'siqlar betondan, metalldan yoki polimer materiallar (eskirish va buzilishga chidamli yuqori mustahkamlikka ega kompozit materiallar) dan tayyorlanishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+G'ildiraklar harakatini cheklovchi to'siqlarda (yo'laklarda) pastki qavatdagi havoni chiqarish maqsadida havoo'tkazgichlar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+57. G'ildiraklar harakatini cheklovchi to'siqlarni o'rnatishda avtomobillar devorga parallel holatda qo'yilganda devordan shu to'siq qirrasigacha bo'lgan masofa 0,4 m dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobillar devorga perpendikulyar holatda qo'yilganda 0,3+r (bu yerda, r - avtomobildan devorgacha bo'lgan masofa) avtomobillarni joylashtirish sxemasiga bog'liq holda, ushbu SHNQning
+1-ilovasiga
+muvofiq qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+58. Ikki yo'lli rampalar uchun ularning qatnov qismini ajratish maqsadida, balandligi 0,15 m va eni 0,2 m bo'lgan o'rta to'siqlarni o'rnatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+59. Piyodalar harakatlanadigan rampalarda bitta g'ildirakning harakatini cheklovchi to'siq o'rniga rampaning ichki tomonidan eni 0,8 m ga teng bo'lgan yo'lakni joylashtirishga yo'l qo'yiladi.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+60. Avtoturargohlar ichki qurilgan binolarning xonalarida shovqin darajasi SHNQ 2.01.08-24 ga muvofiq bo'lishi kerak.
+(60-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-bob. Konstruktiv yechimlarga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+61. Avtoturargohning asoslari va yuk ko'taruvchi konstruksiyalari GOST 27751-2014,
+SHNQ 2.01.02-04
+,
+SHNQ 2.03.05-23
+, SHNQ 2.01.07-21 hamda
+SHNQ 2.03.01-24
+larga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+62. Konstruksiyalar ularning o'z yuklari hamda ularga tayanadigan konstruksiyalarga tushadigan qor va shamol yuklarini hisoblash SHNQ 2.01.07-21 ga muvofiq amalga oshirilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+63. Konstruksiyalar xavfli favqulodda vaziyatlar ehtimolini hisobga olgan holda GOST 27751-2014 bo'yicha chidamlilik va ishonchlilikka ega bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+64. Avtoturargohlarni 7, 8 va 9 balli seysmik hududlarda loyihalash ishlari QMQ 2.01.03-19 ni hisobga olgan holda amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+65. Avtoturargoh binolarida harorat, cho'kishga qarshi va antiseysmik choklarni ularning hajmiy-rejaviy yechimlariga hamda qurilish maydonining tabiiy-iqlim sharoitiga ko'ra loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+66. Masofadan va avtomatik ochiladigan darvozalarni barcha hollarda mexanik ochilishi (qo'l bilan) ham ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+67. Yerto'la va chordoq qavatlaridagi, zina kataklaridagi marsh (qadam)larning nishabligi hamda zina pog'onasi eniga bo'lgan talablar
+SHNQ 2.01.02-04
+,
+SHNQ 2.08.02-23
+larga muvofiq ishlab chiqilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+68. Avtoturargohlarning tomlaridagi parapetlar va to'siqlar
+SHNQ 2.03.10-24
+ga muvofiq loyihalanishi kerak.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+69. Foydalaniladigan tomga ega bo'lgan avtoturargohlarning tomlarida (bino balandligidan qat'iy nazar)
+SHNQ 2.03.10-24
+, GOST R 53254-2009 va GOST 25772-2025 ga muvofiq to'siqlar o'rnatilishi lozim.
+(69-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+70. Ichki suv oqizish tizimiga ega bo'lgan binolarning foydalanilmaydigan tomlarida parapetdan to'siq sifatida foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+71. Tashqi suv oqizish uyushgan va uyushmagan tomlarda
+SHNQ 2.03.10-24
+ga muvofiq qorni ushlab turuvchi elementlar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+72. Isitiladigan binolarning tomlari ichki suv oqizish tizimi bilan loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Isitiladigan va isitilmaydigan binolarda tashqi uyushgan suv oqizish tizimiga ega tomlarni sumalaklar va muz qatlamlarining hosil bo'lishini oldini olish chora-tadbirlari bajarilgan holda qurishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+73. Ushbu binolarda kirish eshigi va darvozaning yuqori qismida himoya soyabonini o'rnatish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Soyabon kirish maydonchasini yoki o'tish kengligini yopishi hamda qurilish joyining iqlim hududiga mos keladigan qor yukiga chidamli bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-bob. Yong'in xavfsizligi talablari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+74. Yer usti hamda yer osti avtoturargohlaridan bino va inshootlar (turar joy obyektlari va jamoat binolari)gacha bo'lgan yong'inga qarshi oraliq masofa
+SHNQ 2.07.01-23
+,
+SHNQ 2.01.02-04
+hamda
+SHNQ 2.09.20-08
+larga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+75. Boshqa funksional vazifalarga mo'ljallangan bino yoki inshootlarda joylashgan avtoturargohlar, ular joylashgan bino yoki inshootning olovbardoshlilik darajasi va konstruktiv yong'in xavfi sinfidan kam bo'lmagan olovbardoshlilik darajasi va konstruktiv yong'in xavfi sinfiga ega bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+76. Avtoturargohlarni boshqa funksional yong'in xavfi sinfidagi binolar (F 1.1 va F 4.1 kichik sinflariga, shuningdek portlab-yonish va yong'in xavfi bo'yicha A va B toifalaridagi F 5 sinfiga mansub binolar bundan mustasno) ichiga joylashtirishda, binolarning olovbardoshlilik darajasi I va II, konstruktiv yong'in xavfi bo'yicha sinflari esa C0 va C1 bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+77. Boshqa maqsadda foydalaniladigan binolarga joylashtirilgan (qurilgan) avtoturargohlar (mexanizatsiyalashganlari ham) ushbu binolarning boshqa xonalari (qavatlari)dan 1-turdagi yong'inga qarshi devor va orayopmalar bilan ajratilgan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+78. Funksional yong'in xavfi F1.4 sinfiga mansub binolarga biriktirib qurilgan uy egalarining avtoturargohlari 2-turdagi yong'inga qarshi devorlar yoki 1-turdagi yong'inga qarshi to'siqlar bilan ajratilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+79. F 1.4 sinfiga mansub, barcha olovbardoshlilik darajasidagi binolarda o'rnatilgan avtoturargohlar olovbardoshlilik chegarasi kamida (R)EI 45 bo'lgan konstruksiyalar bilan ajratilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+80. Avtoturargohlar bilan yashash xonalari orasiga olovbardoshlilik chegarasi kamida EI 30 bo'lgan yong'inga qarshi eshik o'rnatilgan bo'lishi (o'z-o'zidan yopiladigan va zichlaydigan moslamalar bilan jihozlangan holda) va bu eshiklar to'g'ridan-to'g'ri yotoqxonaga chiqmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+81. Turar joy obyektlari va jamoat binolariga (F1.4 funksional yong'in xavfi sinfidagi binolar bundan mustasno) biriktirib qurilgan yoki ularda joylashtirilgan avtoturargohlarda yong'inning tarqalishini oldini olish maqsadida quyidagi choralardan birini amalga oshirish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillar saqlanadigan xonalar va rampalarning bo'shliqlaridan boshqa maqsadga mo'ljallangan binoning eng yaqin yuqorida joylashgan deraza bo'shlig'i tagigacha bo'lgan masofa kamida 4 m bo'lishi yoki mazkur deraza bo'shliqlarini olovbardoshlilik chegarasi kamida E15 bo'lgan yong'inga qarshi materiallar bilan to'ldirishni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillar saqlanadigan xonalar va rampa bo'shliqlari ustida devor yuzasidan kamida 1 m chiqib turadigan, bo'shliq kengligini har tomondan kamida 0,5 m gacha qoplaydigan, yonuvchanlik guruhi Yo1 dan kam bo'lmagan materiallardan tayyorlangan to'suvchi konstruksiyali yopiq soyabonlar yoki balkonlar, lodjiyalar yoki galereyalarni loyihalash.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur hollarda avtomobillar saqlanadigan xonalar va yopiq rampalar tashqi devorlarining tashqi tomonidagi deraza bo'shlig'ining chetidan 4 m masofa oralig'idagi qismi K0 yong'in xavfsizligi sinfiga ega bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ularning yuzalarini qoplash, pardozlash va issiqlik izolyatsiyalashda yonuvchanlik guruhi Yo1 dan kam bo'lmagan materiallardan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Binoda joylashtirilgan yoki birlashtirib qurilgan avtoturargohni jamoat binosining bir qismi bilan qavatlar chegarasida bog'lashda, yong'in vaqtida havo bosimi bilan ta'minlanadigan 1-turdagi tambur-shlyuzlar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+82. Funksional yong'in xavfi bo'yicha F1.3 sinfiga mansub binolarda avtoturargoh turar joyi qismi bilan tutashishiga, shuningdek F1.1 va F4.1 funksional yong'in xavfi sinflariga mansub xonalarni boshqa funksional maqsadlarga mo'ljallangan binolarda, qavatlar doirasida ham umumiy zina kataklari va liftlar orqali ham joylashtirilishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohlarning qo'shni yong'inga qarshi bo'lma (otsek)lari o'rtasida, shuningdek avtoturargohlarning yong'inga qarshi bo'lma (otsek)lari va funksional yong'in xavfi F5 sinfiga mansub boshqa yong'inga qarshi bo'lma (otsek)lar o'rtasidagi bog'lanish bo'shliqlari 1-turdagi yong'inga qarshi to'ldiruvchilar bilan to'ldirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+83. Avtoturargohlar va turar joy obyektlari hamda jamoat binolari qismlari o'rtasidagi vertikal funksional bog'lanishni ta'minlash uchun avtoturargohning zina kataklari va lift shaxtalari boshqa maqsadlardagi binoning kirish vestibyuliga chiqishni ta'minlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+84. Avtoturargohning har bir qavatida yong'in vaqtida havo bosimi bilan ta'minlanadigan 1-turdagi tambur-shlyuzlar o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+85. Avtoturargohlarning kirish vestibyulidan tashqari, turar joy obyektlari yoki jamoat binosining boshqa qismlari bilan (kirish vestibyulini chetlab o'tgan holda) umumiy zina va liftlar orqali bog'lashga quyidagi shartlar bajarilganda yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+lift shaxtalarining olovbardoshlilik chegaralari REI 120 bo'lganda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+lift shaxtalari eshiklarining olovbardoshlilik chegaralari esa EI 60 dan kam bo'lmaganda.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohlarga liftlardan chiqishni quyidagi usullardan biri orqali amalga oshirilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-turdagi tambur-shlyuzlar orqali, bunda tambur-shlyuzlarga hamda umumiy lift shaxtalarining yer usti va yer osti qismlariga tashqi havoni alohida-alohida yetkazib berishini ta'minlagan holda (tambur-shlyuzlarga beriladigan havo sarfi ushbu tambur-shlyuzlarning ochiq eshiklari orqali havo chiqishining o'rtacha tezligi kamida 1,5 m/s bo'lishini ta'minlash sharti bilan hisoblanishi va tambur-shlyuzlarning eshiklari tutun va gaz o'tkazmaydigan qilib);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+umumiy lift shaxtalari hajmiga havo bosimini ta'minlamasdan, yong'in vaqtida havo bosimi bilan ta'minlanadigan juft ketma-ket joylashgan tambur-shlyuzlar orqali.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+86. Avtoturargohlarning barcha qavatlarida umumiy zina kataklariga kirish (chiqish) oldidan yong'in vaqtida havo bosimi bilan ta'minlanadigan 1-turdagi tambur-shlyuzlar o'rnatilishi, shuningdek umumiy zina kataklari maydonlari alohida tizimlar orqali havo bosimi bilan ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+87. Balandligi 28 m dan oshmaydigan binolarda yong'in vaqtida havo bosimi beriladigan, juft ketma-ket joylashgan tambur-shlyuzlarni avtoturargoh qavatlarida o'rnatishga yo'l qo'yiladi. Bunda, umumiy zina kataklariga havoni bosimli qilib berish talab etilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+88. Balandligi 15 m dan ortiq bo'lgan yer usti yopiq avtoturargohlarning to'xtash joylarida va uchta yoki undan ortiq yer osti qavatiga ega bo'lgan yer osti to'xtash joylarida har bir yong'inga qarshi bo'lma (otsek)da (faqat avtomobillar saqlanmaydigan rampalargina mavjud bo'lgan yong'inga qarshi bo'lma (otsek)lar bundan mustasno) GOST R 53296-2009 ga muvofiq yong'in-qutqaruv bo'linmalarini tashish uchun lift o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+89. Avtoturargoh bino va xonalarining portlab-yonish yong'in xavfi bo'yicha toifalari (F1.4 funksional yong'in xavfi toifasidagi binolarga qo'shib qurilgan yoki ichiga joylashtirilgan binolar bundan mustasno)
+SHNQ 2.01.19-22
+ga muvofiq hisob-kitob yo'li bilan aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, benzin va dizel yoqilg'isida ishlovchi transport vositalari, gibrid va elektromobillarni saqlash xonalarini portlab-yonish yong'in xavfi bo'yicha toifalarga kiritish va hisob-kitoblarni
+SHNQ 2.01.19-22
+ga muvofiq amalga oshirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+90. Yopiq turdagi avtoturargohlardagi elektromobillar va gibrid avtomobillar uchun quvvatlantirish stansiyalari bilan jihozlangan avtomobil-o'rinlarni o'z ichiga olgan xonaning bir qismi quyidagi usullardan biri orqali maydoni 1200 m
+2
+dan oshmaydigan alohida yong'inga qarshi seksiyaga ajratilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-turdagi yong'inga qarshi to'siqlar bilan;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+eni 8 m dan kam bo'lmagan, yong'in yuklamalari bo'lmagan zonalar (o'tish yo'llari) bilan;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+eni 6 m dan kam bo'lmagan, yong'in yuklamalari bo'lmagan zonalar (o'tish yo'llari) bilan;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zonaning o'rtasida bir chiziq bo'ylab drencherli parda o'rnatilgan holda, butun uzunligi bo'yicha 1 l/(sm) solishtirma sarfni ta'minlaydigan hisoblangan sug'orish qurilmalari soni bilan yoki yong'in vaqtida avtomatik ravishda hisoblangan balandlikka tushadigan tutunga qarshi ekranlar (pardalar) bilan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Quvvatlantirish stansiyalari bilan jihozlangan avtomobil joylarini quyidagi hollarda ajratish talab etilmaydi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+maydoni 1200 m
+2
+dan katta bo'lmagan yopiq avtoturargohlarda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+maydoni 1200 m
+2
+dan katta bo'lgan xonalarda (avtomobil-o'rinning umumiy soni 10 tadan oshmaganda).
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+EQS bilan jihozlangan avtomobil o'rinlari tashqi devorlar yonida joylashtirilishi lozim.
+(90-bandning to'qqizinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+91. Ikki qavatli avtoturargohlarning qavatlarini yong'inga qarshi orayopmalar bilan ajratishda va har bir qavatda izolyatsiyalangan kirish-chiqish joylari mavjud bo'lganda, har bir qavat uchun bir qavatli binoga qo'yiladigan yong'inga qarshi talablar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yong'inga qarshi orayopmalarning olovbardoshlilik chegarasi REI 60 dan past bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yong'inga qarshi orayopmaning turg'unligini ta'minlovchi yuk ko'taruvchi konstruksiyalar va ularni biriktiruvchi uzellarning olovbardoshlilik chegarasi R 60 dan past bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+92. Avtoturargohlarda yuk tushirish joylarini alohida xonalarda joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bu xonalar avtoturargoh xonalaridan olovbardoshlilik chegarasi REI 45 bo'lgan yong'inga qarshi pardadevorlar bilan ajratilgan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+93. Avtomobil shinalarini saqlash, shuningdek boshqa ishlab chiqarish va omborxona xonalarini alohida xonalarda joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bu xonalar avtoturargohlardan 2-turdagi yong'inga qarshi devorlar bilan, olovbardoshlilik darajasi IV bo'lgan binolarda esa 2-turdagi yong'inga qarshi to'siqlar bilan ajratilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+94. Yarim yerto'la (sokol) va yer osti (yerto'la) qavatlarida joylashgan avtomobil shinalarini saqlash xonalarining har birining maydoni 50 m
+2
+dan oshmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobil shinalarini ushbu SHNQning
+96-bandiga
+muvofiq avtomobil-o'rinlari chekkasida joylashgan shkaflarda saqlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+95. Avtomobillarga servis xizmati ko'rsatish xonalari yoki xonalar guruhi (texnik xizmat ko'rsatish va texnik ta'mirlash, diagnostika hamda sozlash ishlari) avtoturargohdan 2-turdagi yong'inga qarshi devor (1-turdagi pardevor)lar va 3-turdagi orayopmalar bilan ajratilishi lozim (avtomobillar yuviladigan xona yoki xonalar guruhi bundan mustasno).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobillarga servis xizmati ko'rsatish xonalarini yoki xonalar guruhini (avtomobillar yuviladigan xona yoki xonalar guruhi bundan mustasno), shuningdek yong'in va portlash-yonish xavfi bo'yicha A va B toifalarga mansub xonalarni avtoturargoh binolarining yer osti hamda yarim yerto'la (sokol) qavatlariga joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+96. Yopiq turdagi avtoturargohlarda evakuatsiya chiqishlaridan kamida 8 m masofada yonmaydigan (YONM) materiallardan tayyorlangan eni avtomobil-o'rinlari eniga teng bo'lgan, balandligi 1,5 m, kengligi (ichkariga) 1 m dan oshmaydigan shkaflar o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, shkafning o'lchamlari va o'rnatish joyi yong'inga qarshi himoya tizimlarining funksiyalarini buzmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shkaflarni o'rnatish avtomobil to'xtash joyining minimal ruxsat etilgan o'lchamlari (3,5×5,0 m) ni saqlagan holda amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shkaflar yong'in o'chirish vositalari bilan jihozlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+97. Yopiq turdagi avtoturargohlarda ikki va undan ortiq qavatlar uchun umumiy bo'lgan rampalar har bir qavatda avtomobillarni saqlash, texnik xizmat ko'rsatish va texnik ta'mirlash xonalaridan yong'inga qarshi to'siqlar, darvozalar (eshiklar) hamda ushbu SHNQning
+1-jadvaliga
+muvofiq yong'in vaqtida havo bosimi beriladigan tambur-shlyuzlar bilan ajratilishi (izolyatsiya qilinishi) lozim.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 1-jadval
+Avtoturargohlar turlari | Rampa to'siq konstruksiyalarining (yong'inga qarshi to'siqlarning) olovbardoshlilik chegarasi, kamida min | Tambur-shlyuz o'rnatish zarurati bo'yicha talablar
+devorlar (pardevorlar) | darvozalar (eshiklar)
+Yer osti | REI (EI) 45 | EI 30 | Darvozalarning ochilishi uchun yetarli o'lchamga ega (biroq 1,5 m dan kam bo'lmagan) tambur-shlyuz
+Yer usti | REI (EI) 15 | EI 15 | Talab etilmaydi
+(1-jadval O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+98. Yer osti avtoturargohlaridagi avtomobillarni saqlash xonalarini izolyatsiya qilingan panduslar (rampalar)dan ajratib turuvchi tambur-shlyuzlar o'rniga yong'inga qarshi eshiklarning yuqori qismiga (avtomobillarni saqlash xonasi tomonidan) bosim ostida havo chiqarib turadigan jihoz (zaves) o'rnatish bilan izolyatsiya qilishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, jihozda (zaves) havo oqimining tezligi 10 m/s dan, suv oqimining boshlang'ich kengligi 0,03 m dan va himoya qilinadigan darvoza kengligidan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+99. Olovbardoshlilik darajasi I va II, konstruktiv yong'in xavfi bo'yicha C0 sinfiga mansub bo'lgan avtomatik yong'in o'chirish tizimi bilan jihozlangan yopiq turdagi avtoturargohlarning izolyatsiya qilingan rampalarida yong'inga qarshi darvozalar bo'lmagan hollarda, tutun o'tkazmaydigan-yonmaydigan materialdan ishlangan avtomatik qurilmalar (tutunga qarshi ekranlar) loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qurilmalar (tutunga qarshi ekranlar) vertikal yo'naltiruvchilarga ega bo'lishi va yong'in sodir bo'lganda, qavatlar bo'yicha rampa bo'shliqlarini qavat balandligining yarmidan kam bo'lmagan balandlikda yopib turishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur qurilmalar avtomatik ishlaydigan va rampa bo'shliqlarining 1 m eniga 1 l/s suv sarflaydigan drencherli, ikki qatorli suv purkash moslamasi bilan jihozlangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+100. Avtoturargoh uchun mo'ljallangan binolarning pol qoplamalarida alangani yuza bo'ylab tarqalish guruhiga ko'ra, AT1dan (alanga tarqatmaydigan) past bo'lmagan materiallar qo'llanilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+101. Yer osti avtoturargohlarida ikki va undan ortiq yer osti qavatlari bo'lgan hollarda yer osti qavatlaridan zina kataklari va lift shaxtalariga chiqish qavatlardagi yong'in vaqtida havo bosimi beriladigan 1-turdagi tambur-shlyuzlar orqali amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+102. Yer osti avtoturargohlarining devor va shiftlarini pardozlashda yonish guruhi Yo1 dan kam bo'lmagan pardozlash materiallaridan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+103. Mexanizatsiyalashtirilgan yer osti avtoturargohlarining xonalari 1-turdagi yong'inga qarshi devor va orayopmalar bilan ajratilgan alohida bo'lma (otsek)larda joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+104. Mexanizatsiyalashtirilgan yer usti avtoturargohlarning bino-inshootlarini loyihalashda ularning konstruktiv yong'in xavfi sinfi S0 ga mansub bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Olovbardoshlilik darajasi IV bo'lgan yer usti avtoturargohlarning bino-inshootlarini loyihalash ishlarini yonish guruhi Yo1 dan kam bo'lmagan, himoyalanmagan metall karkas va to'siq konstruksiyalarini yonmaydigan issiqlik izolyatsiyalovchi materiallarni qo'llamagan holda amalga oshirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+105. Yong'inga qarshi to'siqlar, tambur-shlyuzlardagi darvoza va eshiklar yong'in sodir bo'lgan vaqtda tez yopilishi uchun avtomatik qurilmalar bilan jihozlangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+106. Yong'in o'chirish yenglarini darvozalarning pastki qismi orqali o'tkazish uchun shu qismda o'lchami 20x20 cm bo'lgan o'zi yopiladigan moslama (zaslonka) o'rnatilishi kerak.
+Oldingi
+tahrirga qarang.
+(107-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'iga
+(hisob raqami 413, 11.08.2026-y.) asosan o'z kuchini yo'qotgan)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+108. Avtoturargohlardagi evakuatsiya yo'llari va chiqish joylarining yong'in xavfsizligi talablari
+SHNQ 2.01.02-04
+ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Xizmat ko'rsatuvchi va navbatchi xodimlar uchun (nazorat va kassa punktlari, dispetcherlar, qo'riqchilar xonalari) xonalardan, texnik vositalar, sanitariya inshootlari, mijozlarning yuklarini saqlash, nogironligi bo'lgan shaxslar uchun xonalardan evakuatsiya chiqishlari avtomobillarni saqlash xonalari orqali amalga oshirilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bir qavatli yer osti avtoturargohlarida evakuatsiya uchun to'g'ridan-to'g'ri tashqariga chiqishi bo'lgan, tabiiy yoritishga ega bo'lmagan oddiy zinapoyalar loyihalanishiga yo'l qo'yiladi.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+108
+1
+. Avtoturargohlarda eng uzoq avtomobil o'rnidan eng yaqin evakuatsiya chiqish joyigacha bo'lgan masofa quyidagi 1
+1
+-jadvalda keltirilgan qiymatlardan oshmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 1 1 -jadval
+Avtoturargoh turi | Eng yaqin evakuatsiya chiqish joyigacha bo'lgan masofa, m
+A vtomobil o'rni evakuatsiya chiqishlari orasida joylashganda | Xonaning boshi berk qismida joylashganda
+Yer osti | 40 | 20
+Yer usti | 60 | 25
+Izoh. Evakuatsiya yo'lining uzunligi avtomobillarning joylashuvini hisobga olgan holda o'tish joylari va o'tish yo'llarining o'rta chizig'i bo'ylab o'lchash orqali amalga oshiriladi.
+(108
+1
+-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'iga
+(hisob raqami 413, 11.08.2026-y.) asosan kiritilgan)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+109. Avtoturargohlarning yong'indan himoyalash tizimlari, muhandislik tizimlari va jihozlarini
+SHNQ 2.01.02-04
+va
+SHNQ 2.04.09-21
+larga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+110. Evakuatsiya chiqish joylarining bittasini rampaga joylashtirishga yo'l qo'yiladi. Bunda, rampa
+SHNQ 2.01.02-04
+ga muvofiq izolyatsiyalangan va uning chetida eni 0,8 m dan kichik bo'lmagan yo'lak (trotuar) va avtomobillar g'ildiraklarining harakatini cheklovchi to'siq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+111. Qavatdagi har bir yong'inga qarshi bo'lma (otsek)dan to'g'ridan-to'g'ri tashqariga, rampaga, pandusga, rampa oldidagi maydonchaga yo'nalgan kirish-chiqish joylari ikkitadan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ikkita kirish-chiqish joylaridan bittasini qo'shma yong'inga qarshi bo'lma (otsek) orqali o'tkazishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+112. Har bir boksdan bevosita chiqish joylari bo'lgan boks turidagi bir va ikki qavatli avtoturargohlarda, shuningdek funksional yong'in xavfliligi bo'yicha F1.4 sinfiga mansub binolarga biriktirib va ichki qurilgan avtoturargohlarda quyidagilarni loyihalamaslikka yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ichki yong'inga qarshi suv ta'minoti tizimini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in sodir bo'lgan vaqtda odamlarni xabardor qilish va evakuatsiyani boshqarish tizimini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in o'chirish avtomatik qurilmasini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomatik yong'in signalizatsiyasini.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+113. Yopiq turdagi isitiladigan avtoturargohlarda ichki yong'inga qarshi suv quvur o'tkazgichlarining oqimlari soni va bitta oqimning minimal sarfi quyidagicha bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'inga qarshi bo'lma (otsek)ning hajmi 0,5 dan 5000 m
+3
+gacha bo'lsa, suv sarfi 2,5 l/s bo'lgan 2 ta oqim;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'inga qarshi bo'lma (otsek)ning hajmi 5000 m
+3
+dan yuqori bo'lsa, sarfi 5 l/s bo'lgan 2 ta oqim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohlarning isitilmaydigan to'xtash joylaridagi yong'inga qarshi ichki suv ta'minoti tizimlari SHNQ 2.04.01-23 ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+114. Yer osti avtoturargohlarida yong'inga qarshi ichki suv quvur o'tkazgichi va AYOO'Q SHNQ 2.04.01-23 ga muvofiq ko'chma yong'in-qutqaruv texnikalarini uchun ventillar va qaytarish klapanlariga ega bo'lgan ulanish kallaklari bilan jihozlangan hamda tashqariga chiqarilgan quvurlar bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+115. Avtomobil shinalarini saqlash xonalarining yong'in signalizatsiya tizimlarida tutunga qarshi yong'in xabarlagichlaridan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti qavatlarida joylashgan avtomobil shinalarini saqlash xonalari, shuningdek yer usti qavatlaridagi maydoni 200 m
+2
+dan ortiq bo'lgan avtomobillar shinalarini saqlash xonalari
+SHNQ 2.04.09-21
+ga muvofiq AYOO'Q bilan jihozlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+116. Avtoturargohlarda avtomobillarni ikki yoki undan ortiq bo'lgan qavatlarda saqlashda, AYOO'Q suv purkagichlarini avtomobillar saqlanadigan har bir sathda ularga to'liq suv purkalishini ta'minlaydigan holda o'rnatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+117. Elektromobillar va gibrid avtomobillarni quvvatlantirish stansiyalari o'rnatilgan avtomobil-o'rinlariga ega yopiq avtoturargohlar maydonidan qat'iy nazar, AYOO'Q bilan jihozlanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+118. Avtoturargohlar XBEBT bilan quyidagicha jihozlanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50 ta avtomobil-o'ringa ega 2-turdagi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50 ta dan 200 ta gacha avtomobil-o'ringa ega — 3-turdagi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+200 ta dan ortiq avtomobil-o'ringa ega — 4-turdagi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ikki va undan ko'p qavatli yer usti yopiq avtoturargohlari 100 ta avtomobil-o'ringacha bo'lganda 1-turdagi, 100 ta avtomobil-o'rindan ko'p bo'lganda, 2-turdagi XBEBT bilan jihozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+119. Texnologik jarayonlar natijasida, yonuvchi gazlar va/yoki yoqilg'i bug'lari ajralib chiquvchi barcha avtomobillarga texnik xizmat ko'rsatish va ta'mirlash xonalari yonuvchi gazlar va/yoki yoqilg'i bug'lari konsentratsiyasi ATPKCH 0,1 dan oshgan vaqtda, avariya ventilyatsiyasi ishga tushishini va yonilg'i berish liniyasida ATPKCH 0,5 ga yetganda berkitish klapanini o'chirishni ta'minlaydigan portlash xavfi bo'lgan konsentratsiya signalizatorlari bilan jihozlangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+120. Funksional yong'in xavfi F1.3 sinfiga mansub binolarga yopiq turdagi (shu binoda yashovchilar, undan foydalanuvchi ijarachilar yoki jamoatchilik maqsadlarida foydalaniladigan xonalar egalari uchun mo'ljallangan) avtoturargoh tutashtirib qurishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+121. Manej turidagi yer usti va yer osti avtoturargohlarida bir qavat oralig'ida avtomobillarni ikki sathda saqlashga olovbardoshlilik darajasi II va konstruktiv yong'in xavfi sinfi S0 bo'lgan holda yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobillarni ikki sathda joylashtirishda qavat ora yopmasining olovbardoshlilik darajasi REI 90 dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-bob. Avtoturargohlarning turlari va ularga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Yer osti avtoturargohlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+122. Yer osti avtoturargohlarida avtomobil-o'rinlarini to'siqlar bilan alohida bokslarga ajratishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+123. Qurilmagan hududda joylashgan, ko'pi bilan ikki qavatli alohida turgan yer osti avtoturargohlarida har bir yer osti qavatidan bevosita tashqariga mustaqil kirish-chiqishlarni rejalashtirishga yo'l qo'yiladi.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+124. Yer osti avtoturargohlarining kirish-chiqish joylari (konstruksiyalarning soyabonlari)dan funksional yong'in xavfi bo'yicha F1.1, F1.3 va F4.1 sinfiga mansub binolargacha bo'lgan masofa
+SHNQ 2.07.01-23
+, turar joy obyektlari va jamoat binolarigacha SanQvaN 0103-25 larga muvofiq belgilanishi kerak.
+(124-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+125. Yer osti avtoturargohlari uchun talab etiladigan olovbardoshlilik darajasi, yo'l qo'yiladigan qavatlar soni va yong'inga qarshi bo'lma (otsek)i chegarasida yo'l qo'yiladigan maydon mazkur SHNQning
+2-jadvaliga
+muvofiq qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+126. Yer osti avtoturargohlarining pollarida yong'inni o'chirish paytida sepiladigan suvlarni oqova tizimiga oqizish uchun mo'ljallangan qurilmalarni lokal tozalash inshootlarini o'rnatgan holda loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+127. Ichki qurilgan yer osti avtoturargohlaridan kirish-chiqish, shuningdek avtomobillarni yer osti avtoturargohlariga transportirovka qilishda liftdan kirish-chiqish bevosita tashqariga yoki binoning birinchi yoki yarim yerto'la (sokol) qavatidagi avtoturargoh orqali loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti va ichki qurilgan avtoturargohlardan kirish-chiqishlar, ularning binoning boshqa qismlari bilan bog'lanishi hamda umumiy lift shaxtalarini o'rnatish ushbu SHNQ ning
+6-bobiga
+muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 2-jadval
+Bino (inshoot)ning olovbardoshlilik darajasi | Bino (inshoot)ning konstruktiv yong'in xavfi bo'yicha sinfi | Yong'inga qarshi bo'lma (otsek) ning qavatlari soni | Yong'inga qarshi bo'lma (otsek) chegaralari ichidagi qavatning maydoni, m 2
+I | S0 | 5 | 3000
+II | S0 | 3 | 3000
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti avtoturargohining yong'in bo'lmasi (otseki) maydonini quyidagi texnik yechimlardan biri bilan maydoni 3000 m
+2
+dan ko'p bo'lmagan seksiyalarga ajratilganda 100 foizga oshirishga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+eni kamida 8 m bo'lgan, yong'in yuklamalari bo'lmagan zonalar (o'tish joylari) bilan;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+eni kamida 6 m bo'lgan, yong'in yuklamalari bo'lmagan zonalar (o'tish yo'llari) bilan, bunda zonaning o'rtasida bir chiziq bo'ylab joylashgan va uzunligi bo'ylab hisobiy soni solishtirma sarfi 1 l/(s×m)ni ta'minlaydigan suv purkagichli drencher qurilmasi yoki yong'in vaqtida hisobiy balandlikka avtomatik ravishda tushadigan yong'inga qarshi ekranlar (o'tish joylari) bilan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+128. Ko'p kvartirali uylarda yer osti avtoturargohlar
+SHNQ 2.08.01-24
+ga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ko'p kvartirali uylarda uyning birinchi qavatida yashash kvartiralari joylashgan bo'lsa, uyning birinchi qavati noturarjoy qavat bo'lishi yoki yer osti avtoturargohini texnik qavat bilan ajratish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+129. Avtomobillarni yuvish xonalarini birinchi yer osti qavatidan pastda joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yuvish xonalarini avtomobillarni saqlash xonalaridan 2-turdagi yong'inga qarshi to'siqlar bilan ajratish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu yuvish xonalarida gazballonli avtomobillarga xizmat ko'rsatishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+130. Yer osti avtoturargohlarida go'ng, chiqindi, zaharli, yonuvchi, moylovchi moddalarni (materiallarni) tashuvchi avtomobillarni saqlashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+131. Yer osti avtoturargohlari ustiga arxitekturaviy-landshaft obyektlarini
+SHNQ 2.03.10-24
+ga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer usti bog'ining hududiga avtomobillar kirmasligini ta'minlash uchun shu hudud 0,5 m balandlikdagi to'siqlar bilan o'ralashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§. Yopiq turdagi yer usti avtoturargohlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+132. Olovbardoshlilik darajasi I va II bo'lgan yer usti avtoturargohlarida shaxsiy avtomobillarni alohida bokslarda saqlashda, bokslar orasiga olovbardoshlilik chegarasi EI 45 dan kam bo'lmagan va yong'in xavfi bo'yicha K0 sinfiga ega to'siqlar o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu bokslardagi darvozalar (bevosita tashqariga olib chiquvchi chiqish darvozalari bundan mustasno) to'rsimon to'siq ko'rinishida bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+133. Hajmiy yong'in o'chirish tizimlaridan foydalaniladigan bokslardagi darvozalarni teshiklarsiz yaxlit qilib tayyorlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, barcha qavatlar uchun umumiy bo'lgan rampalar va panduslarni avtomobillarni saqlash xonalaridan yong'inga qarshi to'siqlar bilan ajratmaslikka yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+134. Yopiq turdagi yer usti avtoturargohlari uchun talab etiladigan olovbardoshlilik darajasi, yo'l qo'yiladigan qavatlar soni va yong'inga qarshi bo'lma (otsek) chegarasidagi qavatning yo'l qo'yiladigan maydoni ushbu SHNQning
+3-jadvali
+bo'yicha qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+135. Konstruktiv yong'in xavfi bo'yicha S0 sinfiga mansub bir qavatli binolarda hamda olovbardoshlilik darajasi I, II va III va konstruktiv yong'in xavfi bo'yicha S0 sinfiga mansub ikki qavatli binolarda har bir boksdan bevosita tashqariga chiqish mavjud bo'lgan hollarda, to'siqlar va darvozalarni yonmaydigan materiallardan (YONM) tayyorlash va ularning normadagi olovbardoshlilik chegarasida bajarishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | 3-jadval
+Bino (inshoot)ning olovbardoshlilik darajasi | Bino (inshoot)ning konstruktiv yong'in xavfi bo'yicha sinfi | Qavatlarning soni | Yong'inga qarshi bo'lma (otsek) chegaralari ichidagi qavatning maydoni, m 2
+bir qavatli bino | ko'p qavatli bino
+I, II | S0 | 9 | 10400 | 5200
+S1 | 2 | 5200 | 2000
+III | S0 S1 | 5 2 | 7800 3600 | 3600 1200
+IV | S0 S1 S2, S3 | 1 1 1 | 5200 3600 1200 | - - -
+V | normalanmaydi | 1 | 1200 | -
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh. Qavatlar soni yer ustidagi qavatlar sonini ifodalaydi, bunda yuqori texnik qavat hisobga olinmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§. Tekis yuzada joylashgan ochiq turdagi avtoturargohlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+136. Tekis yuzada joylashgan ochiq turdagi (poydevorlarsiz qurilgan) avtoturargohlar loyihalashtirish topshirig'iga ko'ra quyidagilarni inobatga olgan holda loyihalanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tashqi to'siqlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+alohida joylashgan kirish-chiqish joylari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish uchun kutish maydonchalari (yoki uzunligi avtomobillar navbatini joylashtirish uchun yetarli bo'lgan o'tish yo'li);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in o'chirish vositalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qo'riqlash punkti;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+signalizatsiya vositalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+vaqtni hisoblash jihozlari va boshqa avtomatik tizimlar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohga kirishni kutib turuvchi avtomobillar piyodalar harakatlanish yo'lini to'sib qo'ymasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+137. Avtoturargohlarning kirish-chiqish joylaridan mahalliy ahamiyatga ega ko'chalarning magistral ko'chalar bilan kesishish joyigacha bo'lgan eng kam masofa — 50 m, mahalliy ahamiyatga ega ko'chalargacha — 20 m, jamoat yo'lovchi transportining to'xtash punktlarigacha esa 30 m bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+138. Tekis yuzada joylashgan ochiq turdagi avtoturargohlarda avtomobil-o'rinlarining sonini oshirish uchun ularni mustaqil va mustaqil bo'lmagan yarim avtomat ko'tarish qurilmalari bilan jihozlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+139. Mustaqil ko'tarish qurilmalarini qo'llashda avtomobil saqlash joyining o'lchamlariga teng bo'lgan (avtomobilni yer usti qavatidan pastga tushirish uchun) chuqur o'ra loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ko'tarish qurilmalarini ikki yoki uch sathli bo'lishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobil-o'rinlari va saqlash sathlarining soni texnologik talablarga ko'ra, qurilmaning o'lchamlari va joylashtirilishini hisobga olgan holda aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§. Ochiq turdagi yer usti avtoturargohlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+140. Tabiiy ravishda (havoni mexanik tortuvchi qurilmalar yordamisiz) shamollatiladigan va tutunga qarshi ventilyatsiyaga ega bo'lmagan ochiq turdagi yer usti avtoturargoh binosining eni (qarama-qarshi turgan eng uzun devorlardagi ochiq joylar o'rtasidagi masofa) 40 m dan oshmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+141. Yengil avtomobillar uchun ochiq turdagi yer usti avtoturargohlariga talab etiladigan olovbardoshlilik darajasi, yo'l qo'yiladigan qavatlar soni va yong'inga qarshi bo'lma (otsek) chegarasidagi qavatning yo'l qo'yiladigan maydoni quyidagi
+4-jadval
+bo'yicha qabul qilinishi kerak.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | 4- jadval
+Bino (inshoot)ning olovbardoshlilik darajasi | Bino (inshoot)ning konstruktiv yong'in xavfi bo'yicha sinfi | Qavatlarning eng ko'p soni | Yong'inga qarshi bo'lma (otsek) chegaralari ichidagi qavatning maydoni, m 2
+bir qavatli bino | ko'p qavatli bino
+I, II | S0 | 9 | 10400 | 5200
+S1 | 2 | 3500 | 2000
+III | S0 | 6 | 7800 | 3600
+S1 | 2 | 2600 | 1200
+IV | S0 S1 | 6 2 | 7300 2000 | 2000 800
+(4-janval O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+142. Xonalarning shamollatilishini qiyinlashtiruvchi bokslarni o'rnatish, devorlar va pardadevorlarni (zinapoya devorlari, lift shaxtalari, xavfsiz zonalar, texnik maqsadlarda foydalaniladigan xonalar, xizmat ko'rsatuvchi xodimlar uchun xonalar, sanitariya xonalari bundan mustasno) qurishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+143. Yog'ingarchiliklarining ta'sirini kamaytirish uchun tashqi to'suvchi konstruksiyalaridagi ochiq joy (proyem)larning yuqori qismiga yonmaydigan YONM materiallardan tayyorlangan soyabon (naves)lar o'rnatish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tashqi to'suvchi konstruksiyalardagi ochiq joy (proyem)larni GOST 3826-82 ga muvofiq yonmaydigan materiallardan (YONM) yirik teshikli to'rsimon to'siqlar bilan yopishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+144. Tashqi konstruksiyalardagi ochiq joy (proyem)larning umumiy maydoni har bir qavat (sath)dagi tashqi to'siqlar yuzasining kamida 50 foizini tashkil etishi, bunda to'g'ridan-to'g'ri shamollatish ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+145. Olovbardoshlilik darajasi IV bo'lgan binolardagi zinapoya kataklarining to'suvchi konstruksiyalari va ularning elementlari olovbardoshlilik darajasi III bo'lgan binolarning zinapoya kataklariga qo'yiladigan talablarga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ochiq turdagi yer usti avtoturargohlarda tutun chiqarish va shamollatish tizimlarini o'rnatish talab qilinmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+146. Ochiq turdagi avtoturargohlarning birinchi qavatida birlamchi yong'in o'chirish vositalari, asboblari va shaxsiy himoya vositalarini saqlash uchun isitiladigan xona loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Har bir qavatda kamida ikkita evakuatsiya chiqish joylari bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+147. Evakuatsiya yo'li sifatida zinapoya katakchalari tomon yarim qavatga o'tuvchi panduslardan foydalanilganda, o'tish yo'lining kengligi kamida 0,8 m bo'lishi, qatnov qismidan 0,10 — 0,15 m balandlikda joylashishi yoki g'ildirak to'siq bilan o'ralgan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-§. Mexanizatsiyalashgan avtoturargohlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+148. Mexanizatsiyalashgan avtoturargohlarning hajmiy-rejaviy va konstruktiv yechimlari avtomobillarni joylash mexanizatsiyalashgan qurilmalarning avtomobilni vertikal va (yoki) gorizontal harakatlantirish imkoniyatidan kelib chiqib aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+149. Mexanizatsiyalashgan qurilmalarni ishlashi va ularni boshqarish, avtoturargoh yong'in xavfsizligini nazorat qilish loyihalash topshirig'iga muvofiq amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+150. Yer usti avtoturargohlarini boshqa vazifalarni bajaruvchi binolarning (olovbardoshlilik chegarasi REI 150 dan kam bo'lmagan) yaxlit devorlariga biriktirib qurishga yo'l qo'yiladi (statsionar davolash muassasalari, maktabgacha va maktab ta'limi tashkilotlarining binolari bundan mustasno).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+151. Boshqa vazifalarni bajaruvchi binolarga biriktirib yoki ichki quriladigan mexanizatsiyalashgan avtoturargohlarning balandligi asosiy binoning balandligiga bog'liq holda aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+152. Mexanizatsiyalashgan avtoturargohlarda avtomobillarni ko'p yarusli stellajlarda saqlashga har bir qavatdagi avtomobillarni saqlash joylarini normativ jadallikda suv sepilishini ta'minlovchi avtomatik yong'in o'chirish vositalari bilan jihozlangan holda yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+153. Suv (yong'in o'chirish moddalarini) sepish qurilmalarining termik sezgir elementlarini yoki majburiy ravishda ishga tushadigan qurilmalar (issiqlik qulflari, avtomatik yong'in xabarlarlagichlari)ni
+SHNQ 2.04.09-21
+ga muvofiq joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+154. Mexanizatsiyalashgan avtoturargohlar blokini avtomobil-o'rinlar soni 100 tadan ortiq bo'lmagan va 28 m dan baland bo'lmagan binoda joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohning balandligi yer sathidan 15 m gacha bo'lganda, mexanizatsiyalashgan avtoturargoh blokining sig'imini 150 ta avtomobil-o'ringacha oshirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+155. Mexanizatsiyalashgan ochiq turdagi avtoturargohlarda to'suvchi konstruksiyalarni ushbu SHNQning
+143-bandiga
+muvofiq loyihalashga yo'l qo'yiladi. Bunda, shamollatish va tutunni yo'qotish tizimlarini o'rnatish talab etilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+156. Bir nechta bloklardan tashkil topgan mexanizatsiyalashgan avtoturargohlarni avtomobillar soni 100 tadan ortiq bo'lmagan (15 m dan baland bo'lmagan holda 150 tadan oshmagan) qismlarga yong'inga qarshi devorlar bilan (yer usti avtoturargohlarida 2-tur, yer osti avtoturargohlarida 1-tur) ajratish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+157. Mexanizatsiyalashgan avtoturargohlar quyidagilarni o'z ichiga olishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillarni navbatma-navbat joylashtirish uchun terminalga olib boruvchi yo'laklarni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillarni mexanizatsiyalashgan qurilmalarga qo'yish terminallarni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillarni gorizontal va vertikal ko'chiradigan mexanizatsiyalashgan qurilmalarni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mexanizatsiyalashgan qurilmalarning ishlash maydonlarni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillarni saqlash joylarini.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+158. Mexanizatsiyalashgan avtoturargohlarda yong'in-qutqaruv avtomobillarining kirishi hamda yong'in-qutqaruv bo'limlarining har bir qavatiga erkin o'tishi ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+159. Balandligi 18 m dan (yuqori qavat poligacha) yoki eni 18 m dan ortiq bo'lgan mexanizatsiyalashgan avtoturargohlarga ikki qarama-qarshi tomonidan (oynavandlangan yoki ochiq oraliqlar orqali) yong'in-qutqaruv bo'limlarining kirishi ta'minlangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+160. Avtoturargohlarga avtomobillarni kirib kelishi, ularni kirib-chiqishi va avtoturargoh hududida harakatlanishni boshqarishni tashkil etish yo'l harakatini tashkillashtirish loyihasiga muvofiq amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Loyiha hujjatlari tarkibiga avtomobillarni boshqarish sxemasi kiritilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+161. Mexanizatsiyalashgan avtoturargohlar, shuningdek ularga kirib-chiqishlar tranzit transport oqimlari harakatiga xalaqit bermasligi, ichki o'tish yo'llari esa har qanday yo'nalishda to'siqsiz harakatlanishni ta'minlashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohga kirishni kutib turuvchi avtomobillarni vaqtinchalik saqlash uchun avtoturargoh sig'imining 5 foiziga hisoblangan maydonchalar loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+162. Sig'imi 20 ta avtomobil-o'rnidan ortiq bo'lgan avtoturargohda avtomobillarni qabul qilish va berish joylari alohida bo'lishi yoki ko'cha-yo'l tarmog'iga yagona kirish-chiqish loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-§. Atrofi o'ralgan avtoturargohlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+163. Atrofi o'ralgan avtoturargohlarni daha va mavzelarning ichki hududlarida qurishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ularning tomini ustki yuzasidan obodonlashtirish va ko'kalamzorlashtirish obyektlari, o'yin va sport maydonchalari sifatida foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+164. Kirish-chiqish joylaridan va ventilyatsiya shaxtalaridan boshqa binogacha bo'lgan masofa SanQvaN 0103-25 ga muvofiq bo'lishi kerak.
+(164-bandning birinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohlarning kirish-chiqish joylari bo'lmagan tomonlaridan qarama-qarshi turgan binolargacha bo'lgan minimal masofalar normalanmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+165. Atrofi o'ralgan avtoturargohlarning konstruktiv yong'in xavfi bo'yicha sinfi S0 dan, olovbardoshlilik darajasi II dan past bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+166. Atrofi o'ralgan ikki qavatli avtoturargohlarda har bir qavatdan tashqariga alohida kirish-chiqish joylarini loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-§. Yarim mexanizatsiyalashgan avtoturargohlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+167. Yarim mexanizatsiyalashgan avtoturargohlarni mustaqil yoki mustaqil bo'lmagan turdagi ko'tarma mexanizmlar bilan jihozlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+168. Yopiq turdagi yer usti avtoturargohlarida avtomobillarni bir qavat oralig'ida ko'tarma mexanizmlardan foydalangan holda ikki sathda saqlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169. Avtoturargohlarning xonalari, avtomobil-o'rinlarining tarkibi va maydoni, o'lchamlari avtomobillarni saqlash tizimining texnik xususiyatlariga muvofiq qabul qilinishi kerak.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7
+1
+-bob. Tog' va tog'oldi hududlarida hamda suv obyektlari atrofida joylashtiriladigan avtoturargohlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+1
+. Tog' va tog'oldi hududlarda joylashgan muhofaza etiladigan tabiiy hududlarda avtoturargohlarni ushbu hududlarning belgilangan maqsadi hamda muhofaza qilish va ulardan foydalanish rejimiga zid ravishda joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+2
+. Tog' va tog'oldi hududlarida avtoturargoh joylashtiriladigan yer uchastkalarida muhandislik-geologiya va muhandislik-gidrometeorologiya izlanishlari o'tkazilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izlanishlarda ko'chki, tosh qulash, sel, qor ko'chkisi va eroziya jarayonlarining mavjudligi, tarqalish chegaralari hamda faol seysmik yoriqlar, gruntlarning barqarorligi, shuningdek yer osti suvlarining sathi va rejimi aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izlanishlar natijalariga ko'ra, yer uchastkasining qurilish uchun yaroqliligi o'rganilishi hamda aniqlangan xavflardan muhandislik himoyasi bo'yicha zarur chora-tadbirlar loyiha hujjatlarida nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+3
+. Avtoturargohlarni tabiiy suv yo'llari, sel o'zanlari, faol ko'chki hududlari, qor ko'chkisi tushadigan hududlar va tosh qulashning hisobiy trayektoriyalarida joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+4
+. Qiyalik bo'ylab oqib keladigan yer usti suvlarining avtoturargoh hududiga kirib kelishining oldini olish uchun qiyalikning yuqori tomonida hisobiy suv sarfini qabul qilish va chiqarishga mo'ljallangan suv tutuvchi ariq, nov (lotok) yoki yopiq suv chiqarish tarmog'i nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tutib qolingan suvlar qiyaliklarning yuvilishi, gruntlar barqarorligining buzilishi, avtoturargoh va unga tutash hududlarni suv bosishiga olib kelmaydigan tarzda chiqarib yuborilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+5
+. Tog' va tog'oldi hududlaridagi avtoturargoh rampalari quyidagi talablarga muvofiq bo'lishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+to'g'ri chiziqli rampaning bo'ylama nishabligi 15 foizdan, egri chiziqli rampaniki esa 12 foizdan oshmasligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochiq va muzlash xavfi mavjud hududlarda rampa nishabligi mahalliy iqlim va muzlash sharoitlarini hisobga olgan holda 8 — 10 foiz oralig'ida qabul qilinishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rampa nishabligi 10 foizdan oshganda uning yuqori va pastki qismlarida uzunligi kamida 3,6 m bo'lgan o'tish qismlari bo'lishi, bunda ushbu qismlarning nishabligi asosiy rampa nishabligining yarmidan oshmasligi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ochiq rampalar va avtotransport vositalari harakatlanadigan yo'llar sirpanishga qarshi qoplama bilan ta'minlanishi, muzlash xavfi mavjud hududlarda esa muz hosil bo'lishining oldini oluvchi muhandislik yechimlari nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+6
+. Tog' va tog'oldi hududlarida avtoturargoh rampalarining minimal kengligi quyidagicha bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+to'g'ri bir yo'lakli rampa uchun kamida — 3,5 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+egri bir yo'lakli rampa uchun kamida — 3,6 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+to'g'ri ikki yo'lakli rampa uchun kamida — 6,0 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+egri ikki yo'lakli rampa uchun kamida — 6,5 m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+7
+. Tog' va tog'oldi hududlaridagi avtoturargohlarda tirgak devorlar ortida drenaj tizimi nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Drenaj suvlari gruntlarning yuvilishi, qiyaliklar barqarorligining buzilishi, shuningdek avtoturargoh va tutash hududlarning suv bosishiga olib kelmaydigan tarzda belgilangan suv chiqarish joyiga yo'naltirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+8
+. Qor qoplami hosil bo'ladigan hududlardagi avtoturargohlarda qorni vaqtincha to'plash uchun alohida maydon nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qor to'plash maydoni va undagi qor uyumlari evakuatsiya yo'llari, yong'in o'chirish texnikasi harakatlanadigan yo'llar, kirish-chiqish joylaridagi ko'rinish uchburchaklari hamda piyodalar yo'laklarini to'smasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+9
+. Tabiiy yong'inlarning avtoturargohga tarqalish xavfi mavjud bo'lgan tog' va tog'oldi hududlarida avtoturargohning yong'in tarqalishi mumkin bo'lgan tomoni bo'ylab yonmaydigan materiallardan yong'inga qarshi devor nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+10
+. Suv obyektlari atrofidagi hududlarda avtoturargohlarni joylashtirishda O'zbekiston Respublikasining Suv kodeksida belgilangan suvni muhofaza qilish zonalari, sohilbo'yi mintaqalari va sanitariya muhofazasi zonalariga rioya etilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169
+11
+. Suv obyektlari atrofidagi hududlarda avtoturargohlardan hosil bo'ladigan ifloslangan yer usti oqova suvlari alohida yig'ilib, suv o'tkazmaydigan novlar (lotoklar) yoki yopiq quvurlar orqali tozalash inshootlariga yo'naltirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Oqova suvlarni tozalash inshootlariga bevosita yo'naltirish imkoniyati mavjud bo'lmaganda, ular keyinchalik tozalashga yuborish uchun yig'uvchi (akkumulyatsiya) sig'imlarda (rezervuarlarda) to'planishi kerak.
+(7
+1
+-bob O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'iga
+(hisob raqami 413, 11.08.2026-y.) asosan kiritilgan)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8-bob. Elektromobillarni saqlash va quvvatlantirish joylari
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+170. Avtoturargohlarda elektromobillar va gibrid avtomobillar, shuningdek ularni quvvatlantirish uchun avtomobil o'rinlarini ichki yonuv dvigatelli avtomobillar bilan birga saqlashga yo'l qo'yiladi.
+(170-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+171. Elektromobillar va gibrid avtomobillar uchun EQS larni quyidagi joylarda o'rnatishga yo'l qo'yiladi (mexanizatsiyalashtirilgan va yarim mexanizatsiyalashtirilgan avtoturargohlar bundan mustasno):
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochiq maydonchalarda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+konstruktiv yong'in xavfliligi S0 yoki S1 sinfiga mansub ochiq va yopiq turdagi avtoturargohlarda.
+(171-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+171
+1
+. Ichki avtoturargohlarda elektromobillar va gibrid avtomobillar uchun EQS larni faqat birinchi yer osti (−1) yoki birinchi yer usti (+1) qavatida o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+171
+2
+. Tutunga qarshi shamollatish tizimlari nazarda tutiladigan avtoturargohlarda ushbu tizimlarning ish unumdorligi ichki yonuv dvigatelli avtomobillar, shuningdek elektromobillar va gibrid avtomobillar uchun issiqlik ajralish quvvati 8 MW bo'lgan hisobiy yong'in bo'yicha aniqlanishi lozim.
+(171
+1-
+171
+2
+-bandlar O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'iga
+(hisob raqami 413, 11.08.2026-y.) asosan kiritilgan)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+172. Yonilg'i berish liniyasida ATPKCH 0,5 ga yetganda berkitish klapanini o'chirishni ta'minlaydigan portlash xavfi bo'lgan konsentratsiya signalizatorlari bilan jihozlangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+173. Elektromobillar va gibrid avtomobillar uchun quvvatlantirish stansiyalari bilan jihozlangan avtomobil-o'rinlarini ushbu SHNQning
+90-bandiga
+muvofiq o'rnatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+174. Quvvatlantirish infratuzilmasini tanlashda mavjud elektr tarmog'i infratuzilmasi va ulanish uchun zarur quvvat (yoki zarur quvvatni ajratish maqsadida taqsimlash obyektlarini qayta qurish imkoniyati) mavjudligini hisobga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Elektromobillarni quvvatlantirish uchun maxsus qurilmalar (quvvatlantirish stansiyalari)dan foydalanish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+175. Elektromobillarni quvvatlantirish stansiyalarning elektr ta'minoti uchun quyosh panellaridan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+176. Loyiha hujjatlarida EQS kabellari trassasining tugash joyi, elektromobillarni quvvatlantirish joylari va ularning rozetkalarini o'rnatish nuqtalari keltirilgan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+177. EQS yonidagi elektromobillarni saqlash joyini loyihalashda quyidagilarni hisobga olish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektromobillarning o'lchamlarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektromobillarni quvvatlantirishga qo'yishning mumkin bo'lgan usullarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+turli markadagi elektromobillarning quvvatlantirish qurilmalari kabellarining uzunligini.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+178. Yong'in xavfini minimallashtirish uchun EQS o'rnatilgan elektromobillar saqlanadigan zonani yoqilg'i dvigatelli avtomobillar saqlanadigan zonadan ajratishni mazkur SHNQning
+90-bandiga
+muvofiq bajarish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+179. Quvvatlantirish stansiyasini elektromobilni quvvatlantirish uchun qo'yishga mo'ljallangan maydonchadan 1 m dan uzoq bo'lmagan masofada va avtomobil-o'rinlarining o'lchamlarini (3000x6000 mm) hisobga olgan holda joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+180. Elektromobillarni saqlash joylariga ega bo'lgan avtoturargohlarda “Elektromobillarni quvvatlantirish stansiyasiga ega bo'lgan joy”ni bildiruvchi belgi o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Elektromobil avtomobil-o'rinlarining o'lchamlarini quyidagicha qabul qilish kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2500x6000 mm — avtomobil-o'rinlarini o'tish yo'lining o'qiga parallel ravishda yo'laklar (trotuarlar) bo'ylab joylashtirish uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3000x6000 mm — avtomobil-o'rinlarini joylashtirishning boshqa holatlari uchun.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Quvvatlash stansiyasi elektromobilni quvvatlash uchun mo'ljallangan maydonchadan 1 m dan ortiq uzoqlikda bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+181. Elektromobillarni saqlash joylarida quvvatlantirish stansiyasini himoyalash maqsadida ularni o'tish yo'li o'qiga burchak ostida joylashtirilganda, yurib ketishini oldini olish uchun g'ildiraklar harakatini cheklovchi qurilma o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+182. Elektromobillarni saqlash joylarida quvvatlantirish stansiyasini himoyalash maqsadida saqlash joylarini o'tish yo'llariga parallel joylashtirilganda balandligi kamida 0,2 m va tarh (loyiha)dagi o'lchamlari 0,5x0,5 m dan katta bo'lmagan beton tumba va g'ildiraklarni harakatini cheklaydigan to'siq o'rnatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+183. Vilkalar, shtepselli rozetkalar, ko'chiriladigan rozetkalar, transport vositalariga kiritish joylari standartlashtirilgan konfiguratsiyalarga ega bo'lgan kontakt teshiklariga (bundan buyon qurilmalar deb yuritiladi) qo'yiladigan talablar GOST IEC 62196-2-2018 ga mos kelishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bu qurilmalar GOST 29322-2014 bo'yicha 500 V dan ortiq bo'lmagan nominal ishchi kuchlanishga ega bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, 50-60 Hz li o'zgaruvchan elektr tokiga mo'ljallangan va elektromobillarni konduktiv (simlar bilan) quvvatlantirishda qo'llaniladigan uch fazali tarmoq uchun tok kuchi 63 A dan, bir fazali tarmoq uchun 70 A dan oshmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+184. Elektromobillarni elektr energiyasi bilan ta'minlash manbaiga ulashda, normal foydalanish shart-sharoitlarida elektr energiyasini konduktiv (simlar orqali) uzatish GOST IEC 61851-1-2017 ga muvofiq xavfsiz bajarilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+185. Har bir EQSda yong'in xavfsizligini ta'minlash maqsadida elektr ta'minotidan avtomatik va qo'lda o'chiriladigan asosiy o'chirgich bilan jihozlanishi lozim. Bunda, qo'l yordamida elektr ta'minotidan o'chiriladigan o'chirgichlar, avtomobil o'rinlaridan eniga kamida 3 m, bo'yiga ko'pi bilan 1,5 m masofada o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+186. Elektr toki urishidan himoyalashda elektromobillarning tashqi tizimlari yoki jihozlar uchun O'z DSt IEC 60364-4-41-2020 (IEC 60364-4-41-2005, IDT) ga muvofiq chora-tadbirlar amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+187. Elektromobillarni elektr energiyasi bilan ta'minlash manbai tarmog'iga ulashda GOST 14254-2015 (IEC 60529:2013, MOD) ga muvofiq hech qanday ochiq tok o'tkazuvchi qismlar bo'lmasligi kerak (asboblar yordamisiz yechiladigan qismlar olingandan keyin ham).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yong'in signalizatsiyasi va (yoki) avtomatik yong'in o'chirish qurilmasi ishga tushishi bilan quvvatlantirish qurilmalari toksizlantirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+188. Quvvatlantirish infratuzilmasiga kirish ochiq tarzda bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+189. Yer osti avtoturargohlarida EQS larni elektr tarmog'iga ulash uchun GOST 31565-2012 ga muvofiq olovni tarqatmaydigan elektr kabellardan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, orayopmadan o'tadigan kabellar metall quvurchalar ichiga yotqiziladi yoki olovbardoshlilik chegarasi GOST IEC 60332-2-2-2011 ga muvofiq bo'lgan nov (korob) lar orqali o'tkazilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+190. Ochiq turdagi avtoturargohlarda EQS namdan va ular ichiga qattiq predmetlarning tushishidan himoyalangan bo'lishi va bunday himoyalanganlik darajasi GOST 14254-2015 (IEC 60529:2013 MOD) bo'yicha IP54 dan past bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+191. EQS larning konstruksiyasi va joylashtirish o'rinlari yomg'ir, qor, kuchli shamol bo'lganda, ularning xavfsiz foydalanilishini ta'minlashi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9-bob. Muhandislik qurilmalari va muhandislik-texnik ta'minot tarmoqlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Umumiy talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+192. Avtoturargohlarning muhandislik-texnik ta'minoti tarmoqlari va ularning muhandislik jihozlarini
+SHNQ 2.07.01-23
+,
+SHNQ 2.04.01-22
+,
+SHNQ 2.04.02-19
+,
+SHNQ 2.04.05-22
+,
+SHNQ 2.04.08-22
+,
+SHNQ 2.04.09-21
+, SHNQ 2.04.17-24 hamda mazkur SHNQni hisobga olgan holda loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+193. Avtoturargohlar turidan, sig'imi va foydalanish sharoitidan kelib chiqib, quyidagi muhandislik tizimlari va jihozlari bilan ta'minlanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektr ta'minoti;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektr yoritish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avariya (evakuatsiya) rejimidagi yoritish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suv ta'minoti (yong'inga qarshi) va oqova suvlarni chiqarib yuborish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+isitish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tortuvchi-chiqaruvchi va tutunga qarshi ventilyatsiyalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomatik yong'in o'chirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in signalizatsiyasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in vaqtida odamlarni xabardor qilish va boshqarish tizimi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+video kuzatuv va bo'sh joylarni ko'rsatish tizimi (loyiha topshirig'i bo'yicha).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+194. Ko'p qavatli avtoturargohlardagi muhandislik kommunikatsiyalari (suv ta'minoti va oqova suvlarni chiqarib yuborish, issiqlik ta'minoti tizimlari)ning orayopmalardan o'tadigan qismi metall quvurlardan loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+195. Muhandislik kommunikatsiyalarining polimer materiallardan bo'lgan quvuro'tkazgichlarini, shuningdek avtoturargohlar ichki qurilgan binolarning tranzit muhandislik tizimlarining quvuro'tkazgichlarini avtoturargohlarning xonalaridan o'tkazishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Muhandislik kommunikatsiyalari tizimlarining quvuro'tkazgichlari va havo quvurlarining olovbardoshlilik darajasi normalangan to'siq konstruksiyalari bilan kesishgan joylaridagi o'tish uzellarining olovbardoshlilik chegarasi ushbu konstruksiyalarning olovbardoshlilik chegarasidan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+196. Avtoturargohlar xonalaridan muhandislik kommunikatsiyalarini (metall quvurlardan bajarilgan suv ta'minoti va oqova suvlarni chiqarib yuborish hamda issiqlik ta'minoti quvuro'tkazgichlari bundan mustasno) tranzit o'tkazishda, muhandislik kommunikatsiyalari va kabel tarmoqlari qurilish konstruksiyalari bilan izolyatsiyalangan bo'lishi yoki kesib o'tuvchi qurilish konstruksiyalarining olovbardoshlilik darajasidan kam bo'lmagan olovbardoshlilik chegarasiga ega bo'lgan nov (korob)larda o'tkazilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+197. Muhandislik kommunikatsiyalarini avtoturargoh xonalaridan tranzit o'tkazilganda, yong'inga qarshi himoya tizimiga tegishli quvvati 110 V dan kam bo'lmagan aloqa va signalizatsiya kabel liniyalarining oraliq joylarini qurilish konstruksiyalari bilan izolyatsiya qilinmaslikka yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+198. Energiya ta'minoti tarmoqlari, suv ta'minoti va kuchsiz tok tizimlarini kiritish uskunalarini joylashtirish uchun mo'ljallangan xonalarni tashqi devor yonida, kirish joyida joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+199. Navbatchi xodimlar xonasida loyihalash topshirig'iga asosan avtoturargohning muhandislik tizimlarini boshqarishning dispetcherlik pultini o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Navbatchi xodimlar xonasi yer usti avtoturargohlarida birinchi qavatda, yer osti avtoturargohlarida bevosita tashqariga yoki tashqariga olib chiqadigan zina katagiga chiqishi bo'lgan birinchi yer osti qavatida joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Xona isitish va ventilyatsiya tizimlari hamda sanitariya uzeli bilan jihozlangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§. Suv ta'minoti va oqova suvlarni chiqarib yuborish tizimi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+200. Avtoturargohlarning suv ta'minoti va suvlarni chiqarish, suvli yong'in o'chirish tizimlari
+SHNQ 2.04.01-22
+,
+SHNQ 2.04.09-21
+hamda ushbu SHNQga muvofiq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+201. Har bir yong'in o'chirish nasosi va jokey (yordamchi) nasosining bosim liniyasida
+SHNQ 2.04.02-19
+ga muvofiq qaytarma klapanlar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yong'in o'chirish nasos stansiyasi
+SHNQ 2.04.09-21
+ga muvofiq joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Nasos stansiyasi xonasi suv ta'minoti kirish joylari bilan bir xonada bo'lishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti avtoturargohlarida yong'in vaqtida suvni tortib olish uchun ishlatiladigan avtomatik nasos stansiyasi pastki qavatda joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu xonalar isitish va ventilyatsiya tizimlari bilan jihozlangan bo'lishi karak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+202. Avtomobillar egalarining ehtiyojlari uchun ishlatiladigan suv sarfi normalarini
+SHNQ 2.04.01-22
+ga muvofiq qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+203. Ko'p qavatli yer osti avtoturargohlarining orayopmalarida yong'in o'chirish vaqtida ishlatilgan suvni chiqarish uchun qurilma loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Pastki yer osti qavatida har bir yong'inga qarshi bo'lma (otsek)iga suv yig'ib, keyinchalik uni jala oqova tizimiga tortib chiqarish uchun rezervuarlar o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+204. Avtoturargohlarning barcha turlari uchun tashqi yong'in o'chirishda ishlatiladigan hisobiy suv sarfi
+SHNQ 2.04.02-19
+ga muvofiq qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§. Isitish va ventilyatsiya
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+205. Avtoturargohlarning isitish, umumiy va tutunga qarshi ventilyatsiya tizimlarini
+SHNQ 2.04.05-22
+ga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+206. Isitiladigan xonalarning isitish punktlarini binoning tashqi devorida, issiqlik tarmog'ining kirish joyi bilan birga avtoturargohlarning har qanday sathida joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Loyihalash topshirig'iga ko'ra, ichki va biriktirib qurilgan avtoturargohlarning issiqlik ta'minotini shu binoning issiqlik tarmog'idan ta'minlanishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+207. Saqlash zonalari va yopiq holatdagi avtoturargohlardagi rampalar uchun isitish tizimi loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobillarni yuvish xonalari, nazorat-o'tkazish punktlarining xonalari, dispetcherlik xonalari hamda elektr shchit xonalari isitiladigan ochiq va yopiq turdagi avtoturargohlarda hamda isitilmaydigan ochiq va yopiq turdagi avtoturargohlarda isitilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+208. Isitilmaydigan avtoturargohlarda mazkur SHNQning
+22
+va
+25-bandida
+keltirilgan yordamchi xonalar isitilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Chiqib ketish uchun doim tayyor holatda turishi kerak bo'lgan (yong'in o'chirish, tibbiy tez yordam, favqulodda holatlarda xizmat ko'rsatuvchi) avtomobillarni saqlash xonalari isitiladigan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+209. Isitiladigan avtoturargohlarning avtomobillarni saqlash xonalarida, yuvish postlarida, elektr shchit, yong'in o'chirish nasos xonasida, suv ta'minoti tizimining kirish uzellarida ish vaqtidan tashqari vaqtdagi qabul qilinadigan minimal havo harorati 8 °C dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ish vaqtidagi havo haroratini quyidagicha qabul qilishga yo'l qo'yiladi (agar loyihalash topshirig'ida boshqa harorat ko'rsatilmagan bo'lsa):
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+isitilmaydigan garajlarning avtomobillarni saqlash zonasida — 8 °C ÷ 10 °C;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yuvish xonalari, texnik xizmat ko'rsatish va joriy ta'mirlash xonalarida — 18 °C;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+texnik xonalarda (elektr shchit, yong'in o'chirish nasoslari xonasi, suv quvurlari va boshqalarning kirish uzellari) — 8 °C dan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+210. Avtomobillar to'xtab turish joylari va ular hududida joylashgan xonalarni isitish va ventilyatsiya tizimlari hisobga olish uzellari o'rnatilgan issiqlik punktida umumiy taqsimlash tarmog'iga ulanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+211. Avtomobillarni saqlash xonalari, yuvish xonalari, texnik xizmat ko'rsatish va texnik ta'mirlash xonalarida suvli (havo-isitish agregatlari bilan) yoki havoli (havoni kirituvchi ventilyatsiya bilan birgalikda) isitishni nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Xodimlarning alohida xonalarini isitish zarur bo'lganda, elektr isitish tizimidan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+212. Avtomobillar to'xtab turish joylarini isitishni hisoblashda avtoturargohga kiradigan avtomobillarni isitish uchun issiqlik sarfi hisobga olinishi, bunda avtomobillarning 1 h davomida kirishi mumkin bo'lgan maksimal soni hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobillarni saqlash joylarining yuqorisida joylashgan isitish quvuro'tkazgichlarida qulflash-rostlash armaturasini joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+213. Saqlash zonasiga 50 va undan ortiq avtomobillarni sig'diradigan avtoturargohlarning tashqi kirish va chiqish darvozalariga issiq havo chiqaradigan jihozlar (zaveslar) o'rnatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+214. Yopiq avtoturargohlarda avtomobillarni saqlash xonalarida zararli gazlarni aralashtirish va yo'qotish uchun tortuvchi-chiqaruvchi ventilyatsiyani GOST 12.1.005-2015 ga muvofiq assimilyatsiya hisoblash natijalari bo'yicha loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+215. Isitilmaydigan ochiq holatdagi yer usti avtoturargohlarida mexanik qurilmali tortuvchi ventilyatsiyani tashqi to'siqlardagi ochiq joy (proyem)lardan 20 m uzoqroq masofada joylashgan zonalar uchun loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+216. Avtoturargohlar ventilyatsiyasini hisoblashda quyidagi boshlang'ich ma'lumotlarni inobatga olish kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+individual (shaxsiy) transport avtomobillari to'xtab turish joylarida havo almashinuvi kirish va chiqishlar sonining o'rtacha qiymatini, mos ravishda avtomobil-o'rinlar umumiy sonining 2 va 8 foiziga teng bo'lgan holda hisoblash yo'li bilan aniqlash (uglerod oksidi (CO) konsentratsiyasini 20 mg/m
+3
+qabul qilish lozim);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xizmat avtomobillarini qisqa muddatli saqlash va umumiy foydalanishdagi avtoturargohlarning havo almashinuvi kirish va chiqishlar maksimal soni bo'yicha aniqlanish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+CO konsentratsiyasini odamlarning avtoturargohda bo'lish vaqtini (biroq 1 h dan ko'p bo'lmagan) hisobga olib, loyihaning texnologik qismida GOST 12.1.005-2015 ga muvofiq qabul qilinishi, bunda turar joy obyektlari binolariga ichki qurilgan yer osti avtoturargohlarida havo tortuvchi quvurni kirish quvuridan 20 foizga yuqoriroq qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ventilyatsiya tizimini CO konsentratsiyasini o'lchash datchiklaridan keladigan signallar bo'yicha ishga tushirilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+217. Havo tortuvchi havoo'tkazgichlarda ularning yong'inga qarshi to'siqlar bilan kesishadigan joylarga yong'inga qarshi klapanlar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+218. Xizmat ko'rsatiladigan qavat yoki xona tashqarisiga o'rnatiladigan va yong'inga qarshi to'siqlar bilan ajratiladigan tranzit havoo'tkazgichlarni
+SHNQ 2.04.05-22
+ga muvofiq o'rnatish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+219. Yong'in sodir bo'lganda havoni umumiy almashtiruvchi ventilyatsiya tizimidan foydalanmaslik lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+220. Tutunga qarshi himoya tizimlarini ishga tushirish tartibi (ketma-ketligi)da chiqaruvchi ventilyatsiyaning tortuvchi ventilyatsiyadan oldinroq ishga tushirilishi ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+221. Tutunga qarshi himoya tizimlarini boshqarish quyidagilar orqali amalga oshirilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in signalizatsiyasi (yoki yong'in o'chirishning avtomatik qurilmalari);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+masofadan turib – tutunga qarshi tizimlarni boshqarishning markaziy pulti;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtoturargohlarning qavatiga kirish joyiga, qavatlardagi zinapoya maydonchalariga (yong'in o'chirish kranlari joylashgan shkaflarga) o'rnatiladigan qo'lda ishga tushiriladigan tugmalar yoki mexanik qurilmalar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+222. Ko'p kvartirali uylarga ichki qurilgan avtoturargohlardagi ventilyatsiya shaxtalarining shovqin yutuvchanligi ularning tunggi vaqtda ishlashini inobatga olgan holda hisoblab aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+223. Isitilmaydigan, alohida boksli yer usti avtoturargohlarining bokslarida mustaqil tortuvchi ventilyatorlar o'rnatilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+224. Avtoturargohlarning avtomobillarni yuvish xonalari, texnik xizmat ko'rsatish va ta'mirlash postlari hamda izolyatsiyalangan rampalarning ventilyatsiyalarini avtomobillarni saqlash xonalaridan alohida loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobillarni yuvish xonalari, texnik xizmat ko'rsatish va texnik ta'mirlash postlari hamda rampalarning tortuvchi ventilyatsiyalarini xonalarning yuqori va pastki zonalaridan bir xil qismlarda o'tkazish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+225. Bir yong'in bo'linmasi doirasidagi avtomobil to'xtash joyida tutunga qarshi oqimli ventilyatsiya tizimlari va umumiy almashinuv ventilyatsiyasi tizimlari uchun tashqi havoning umumiy qabul qilish qurilmalarini o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, ventilyatsiya uskunalari xonasining to'siqlarini kesib o'tadigan joylarda umumiy almashinuv ventilyatsiyasining oqimli tizimlari havo quvurlariga yong'inga qarshi ochiq holatdagi klapanlar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+226. Avtoturargohlarning elektr shchit, kuchsiz tokli tizimlar uchun xonalar va yong'in bo'lmasi (otsek) hududida joylashgan yordamchi xonalarini shamollatishni ushbu xonalarda kichik o'lchamli tortuvchi ventilyatorlar o'rnatish orqali avtoturargoh (avtomobillar saqlash xonalarining B2-B4 toifalarida) havosi yordamida amalga oshirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, elektr shchit va kuchsiz tokli tizimlar xonalari devorlaridagi havo oqib o'tuvchi panjaralarga filtrlar o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+227. Avtomobil-o'rinlari 25 tadan ortiq bo'lgan yer osti avtoturargohlarining ventilyatsiya jihozlari 100 foiz zaxiraga ega bo'lishi kerak. 100 foizli zaxirani faqat tortuvchi ventilyatsiya uchun qo'llashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§. Elektr ta'minoti tarmoqlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+228. Avtoturargohlarning elektr ta'minoti tizimini va elektr-texnik qurilmalarini SHNQ 2.04.17-24 va EUTQlarga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+229. Avtoturargohlarning elektr ta'minoti quyidagi toifalarga taalluqli bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+I toifaga – yong'inga qarshi himoyada foydalaniluvchi elektr qurilmalari, avtomatik yong'in o'chirish va avtomatik signalizatsiya, tutunga qarshi himoya, yong'in-qutqaruv bo'limlarini tashish liftlari, yong'in haqida xabarlar uzatish tizimlari, yong'inga qarshi darvozalarning elektr yuritgichli mexanizmlari, avtomobillarning gaz ballonlarini saqlash xonalaridagi havo muhitini avtomatik nazorat qilish tizimlari uchun qurilmalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+II toifaga – liftlar va boshqa avtomobillarni ko'chirishga mo'ljallangan mexanizatsiyalashgan elektr yuritgichlar; darvozalarni qo'l yordamisiz ochish mexanizmlarining elektr yuritgichlari va avtoturargohlarni avariyaviy yoritish bo'yicha elektr yuritgichlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+III toifaga – avtoturargohlardagi texnologik uskunalarning elektr tokini iste'mol qiluvchi boshqa elektr qurilmalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+230. Yong'inga qarshi qurilmalarni elektr energiya bilan ta'minlaydigan elektr kabellarni bino (inshoot)ning kirish shchitlariga bevosita ulanishi, bunda ularni bir vaqtning o'zida tok qabul qiluvchi boshqa qurilmalarga ulashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+231. Yong'inga qarshi himoya tizimini elektr toki bilan ta'minlovchi liniyalarda mis simli olovbardosh kabellar qo'llanilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ularni elektr energiyasini qabul qiluvchi boshqa qurilmalarga qo'llashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+232. Avtomobillarni saqlash xonalarining yoritilishini
+SHNQ 2.01.05-24
+ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+233. Avariya vaqtida ishlaydigan (evakuatsiya) yoritish tarmog'iga quyidagilarni ulash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+har bir qavatdagi evakuatsiya chiqish joylarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillarning harakatlanish yo'llarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in o'chirish texnikasini ulash uchun biriktiruvchi boshcha (golovka)larni o'rnatish joylarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in o'chirishning birlamchi vositalarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tashqi gidrantlarning joylashish o'rinlarini (inshoot fasadida);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bino, inshoot fasadida raqamli belgilarni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in o'chirish nasos xonasini ko'rsatuvchi yoritiladigan elementlarni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+234. Avtoturargohlarda avtomobillarning harakatlanish yo'llari haydovchilarga qulaylik yaratish maqsadida chiroqli ko'rsatgichlar bilan jihozlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+235. Harakatlanish yo'nalishini ko'rsatuvchi chiroqli ko'rsatgichlarni burilish joylariga, yo'l qiyaliklarining o'zgargan joylariga, rampalarga, qavatlarga kirish joylariga hamda zinapoya kataklariga kirish va ulardan chiqish joylariga o'rnatish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Harakatlanish yo'nalishini ko'rsatuvchi chiroqli ko'rsatgichlar evakuatsiya yo'llaridagi va avtomobillar o'tish yo'llaridagi istalgan nuqtadan to'g'ridan-to'g'ri ko'rinuvchi chegarada pol yuzasidan 2 va 0,5 m balandlikda o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+236. Avtoturargohlar bino va inshootlarining fasadlarida yong'in o'chirish texnikasini ulash uchun mo'ljallangan gidrantlar o'rnatilgan joylarni ko'rsatuvchi yoritiladigan ko'rsatkichlar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu yoritiladigan ko'rsatkichlar yong'in avtomatikasi tizimlari ishga tushgan paytda avtomatik tarzda ishlab ketishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+237. Avtoturargohlardagi elektromobillarni quvvatlantirish joylarida, avtomobillarni bokslarda saqlashda quyidagi talablar hisobga olinishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quvvatlantirish joylari avtomobillar va odamlar uchun o'tish yo'llari bo'ylab joylashgan bo'lishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektromobillarni quvvatlantirish uchun foydalaniladigan elektr jihozlarining qobig'ini himoya qilish darajasi kamida IP 44 bo'lishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektr tarmoqlari differensial tok bilan boshqariladigan avtomatik himoya o'chirgichlari va qurilmalar bilan jihozlangan bo'lishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektromobillarning batareyalarini quvvatlantirish stansiyalari yong'indan himoya tizimlari ishga tushishi haqida signal qabul qilishi bilan avtomatik ravishda elektr ta'minoti o'chirilishi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+238. EQS larni loyihalashni GOST IEC 61851-1-2017 ga muvofiq amalga oshirish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Elektr ta'minoti tizimida himoya o'chirish tizimini loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+239. Elektr ta'minotini loyihalashda elektr uskunalarining avariya holatlarida kuchlanishi ortadigan metall qismlarini EUQT ga muvofiq yerlantirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Elektr uskunasini nollashda elektr tarmog'ining nolli simidan, qo'shimcha o'tkazilgan sim va elektr tarmog'ining po'lat quvurlaridan foydalanish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+240. Avtoturargohlarning bino va inshootlarini yashindan himoya qilish elementlarini EUTQ talablariga muvofiq amalga oshirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Himoyalash choralarini, shuningdek yashin qabul qiluvchi to'rlarni va ularning konstruksiyalarini qo'llash imkoniyatini EUTQga muvofiq, yashindan himoyaning talab etiladigan toifasiga bog'liq holda aniqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-§. Avtomatik yong'in o'chirish va yong'in signalizatsiyasi tizimlari
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+241. Avtoturargohlarda qo'llaniladigan yong'in haqida xabarlash, AYOO'Q va yong'in signalizatsiya tizimlari
+SHNQ 2.04.09-21
+ga muvofiq bo'lishi lozim.
+(241-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+242. Avtomatik yong'in o'chirish qurilmasining turi, o'chirish usuli va o't o'chirish vositalarining turlari SHNQ 2.04.09-21 ga muvofiq qabul qilinishi kerak.
+(242-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+243. Alohida bokslarga ega bo'lgan avtoturargohlarning har bir boksida yong'in o'chirish modulli qurilmalari qo'llanilganda, ushbu bokslar orasidagi o'tish yo'laklarida AYOO'Q o'rnatish talab etilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'tish yo'laklari har bir qavatda ko'chma (OP-50, OP-100 turlardagi) yong'in o'chirish vositalari bilan quyidagicha jihozlanishi kerak:
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qavatdagi o'tish yo'laklarining maydoni 500 m
+2
+bo'lganda – 1 ta;
+(243-bandning uchinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'tish yo'laklarining maydoni 500 m
+2
+dan katta bo'lganda – 2 ta.
+(243-bandning to'rtinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+244. Yarim avtomatlashtirilgan avtoturargohlarda suv bilan yong'inni avtomatik o'chirish qurilmasidan foydalanilganda, suv purkash moslamalari normativ jadallik bilan avtomobillarni saqlashning har bir sathida avtomobillarga suv sepilishini ta'minlashi lozim.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Suv purkash moslamalarining termik sezgir elementlari yoki suv sepish tizimi (issiqlik qulflari, avtomatik yong'in xabar berish uskunalari)ning ishga tushirilishini ta'minlovchi qurilmalarni SHNQ 2.04.09-21 ga muvofiq joylashtirish lozim.
+(244-bandning ikkinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ikki va undan ortiq qavatga ega yer osti avtoturargohlari quyidagi
+5-jadvalga
+muvofiq XBEBT bilan jihozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | 5-jadval
+Sig'imi | Avtomobil-o'rinlarining soni | XBEBT ning turi
+50 tagacha | 2
+50 dan 200 tagacha | 3
+200 dan ortiq | 4 yoki 5
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohning ichki qismidagi uglerod oksidi konsentratsiyasi avtomobillar eng ko'p kirib-chiqadigan vaqtdan o'rtacha 8 h oldin va keyin 50 ppm (yopiq to'xtash joylari uchun 25 ppm yoki undan kam) ostida saqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10-bob. Aloqa va signalizatsiya tarmoqlari (tizimlari)ga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+245. Avtoturargohlarning aloqa va signalizatsiya tizimlari SHNQ 2.04.17-24,
+SHNQ 2.01.02-04
+,
+SHNQ 2.04.09-21
+larga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+246. Aloqa va signalizatsiya tizimlarini loyihalashda yong'in otsek (bo'lma) lariga bo'lishni hisobga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+247. Avtoturargohlarning bino va inshootlarini quyidagi aloqa va signalizatsiya tizimlari bilan jihozlash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qo'riqlash signalizatsiyasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+umumiy foydalanishdagi telefon aloqasi tarmog'i;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+dispetcherlik (texnologik) aloqasi tizimi (texnik xonalar mavjud bo'lgan holda);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+nazorat va foydalanishni boshqarish (avtomobillarni kirish-chiqishini cheklash tizimi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+video kuzatuv;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muhandislik tizimlarini avtomatlashtirish va dispetcherlashtirish (CO konsentratsiyasini o'lchash);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in avtomatikasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in signalizatsiyasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xabar berish va evakuatsiyani boshqarish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+248. Avtoturargohlardagi navbatchi xodimlar xonalarida (dispetcherlik xonasi, NO'P) umumiy foydalanishdagi telefon aloqasi tarmog'i loyihalanishi kerak.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+249. Avtoturargohlarni loyihalashda loyihalash topshirig'iga muvofiq quyidagi texnik vositalar va tizimlarni nazarda tutishga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtoturargoh hududiga kirish-chiqish joylarini, avtoturargoh joylashtirilgan binoning boshqa funksional zonalariga o'tish joylarini, shuningdek loyihalash topshirig'ida belgilangan boshqa zonalar va xonalarga kirishni nazorat qilish va boshqarish tizimlari bilan jihozlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtotransport vositalarining kirish-chiqishini hisobga olish, turish vaqtini va to'lov miqdorini aniqlash, shuningdek to'lov amalga oshirilganligini qayd etish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bo'sh avtomobil o'rinlari to'g'risida axborot berish va haydovchilarni yo'naltirish.
+(249-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+250. Nazorat uskunalari qulflanadigan shkaflar (bokslar)ga joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+251. Nazorat uskunalarini aloqa va signalizatsiya tizimlari joylashgan xonalarga o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+252. Quyidagi zonalar va xonalarda videokuzatuv tizimi loyihalanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtoturargoh hududiga kirish-chiqish joylarida;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+lift xollarida (mavjud bo'lganda);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+loyihalash topshirig'i bilan ko'rsatilgan boshqa zonalar va xonalarda.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+253. Yopiq turdagi avtoturargohlarda uglerod oksidi (CO) konsentratsiyasini o'lchovchi, shuningdek xonadagi uglerod oksidi (CO) konsentratsiyasi darajasini nazorat qilish bo'yicha signal beruvchi uskunalarni o'rnatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11-bob. Nogironligi bo'lgan shaxslar uchun qulayliklar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+254. O'rindiqli aravachadan foydalanadigan nogironligi bo'lgan shaxslar avtomobillarini saqlash joylarining maydoni, saqlash joylarining soni, antropometrik parametrlari
+SHNQ 2.07.02-24
+ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+255. Nogironligi bo'lgan shaxslar uchun avtomobillarni saqlash joylarini yer usti avtoturargohlarining birinchi qavatiga, yer osti avtoturargohlarining yuqoridan birinchi qavatida kirish joyining yoki liftning yonida joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohlarda “Nogironlar” yo'l belgilari loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+256. Nogironligi bo'lgan shaxslarga xizmat ko'rsatish joylari binolarning evakuatsiya chiqishlaridan, qavatlaridan tashqariga chiqish joylaridan minimal masofalarda joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+257. Ikkinchi va undan yuqori qavatlardan evakuatsiya yo'li sifatida xizmat qiladigan rampa to'g'ridan-to'g'ri bino yoki inshootdan chiqish joyiga ulangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+258. Nogironligi bo'lgan shaxslarni o'z vaqtida evakuatsiya qilishni ta'minlash imkonsiz bo'lsa, unda evakuatsiya yo'llarida ular yong'in-qutqaruv bo'linmalari kelguniga qadar qolishlari mumkin bo'lgan xavfsizlik zonalari loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Evakuatsiya rejalarida xavfsizlik zonalarining joylashuvi ko'rsatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+259. Binolarga ichki qurilgan avtoturargohlar, yer osti avtoturargohlari binoning funksional qavatlari bilan o'rindiqli aravachadan foydalanadigan nogironligi bo'lgan shaxslar va ularga hamrohlik qiladiganlarga mo'ljallangan liftlar orqali bevosita bog'langan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu liftlar va ularga keladigan yo'llar maxsus belgilar bilan belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12-bob. Atrof-muhit muhofazasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+260. Avtoturargohlarning tomlari va yondosh hududlaridan yomg'ir va qor suvlarini ketkazish uchun jala suvlarini oqizish tizimi loyihalanishi kerak.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+261. Yer usti oqova suvlarini tozalash inshootlari SHNQ 2.04.22-25 ga muvofiq quyidagi avtoturargohlarda nazarda tutilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+100 tadan ko'p avtomobil o'rniga ega bo'lgan avtoturargohlarda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobil o'rinlari sonidan qat'i nazar, yer usti oqova suvlari suv obyektlariga chiqariladigan avtoturargohlarda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer usti oqova suvlari ichimlik suvi manbai sifatida foydalaniladigan, rekreatsiya yoki baliqchilik ahamiyatiga ega suv obyektlariga yoxud ularga bevosita oqib tushadigan suv chiqarish inshootlariga yo'naltiriladigan avtoturargohlarda.
+(261-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 6-avgustdagi 01/2-32-sonli
+buyrug'i
+(hisob raqami 413, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+262. Ushbu SHNQning
+50-bandida
+keltirilgan xonalardan chiqadigan xo'jalik-maishiy va texnologik oqova suvlarni shahar xo'jalik-maishiy oqova tizimiga, buni imkoni bo'lmaganda, bu suvlarni loyihalanayotgan tozalash inshootlariga va tozalangandan so'ng suv havzalariga oqizish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+263. Avtoturargohning yashil hududidagi ortiqcha suvlarni ushlab qolib tuproqqa singdirib yuborish uchun infiltratsion tizimlar (toshlar yoki boshqa g'ovakli materiallar yoki yomg'ir suvlarining tezligini kamaytiruvchi zich qilib ekilgan o'simliklar) o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+264. Avtoturargohlarni loyihalashda ularga tegishli hududlarni ko'kalamzorlashtirish va obodonlashtirish hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+265. Avtoturargohlar va avtotransport vositalarini vaqtincha saqlash maydonchalarini qattiq maishiy chiqindilar bilan ifloslanishining oldini olish maqsadida, qattiq maishiy chiqindilarni to'plash va vaqtincha saqlash uchun mo'ljallangan 1 yoki 2 ta maxsus chiqindi qutilarini kirish (chiqish) yo'lida o'rnatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.07-24 “Avtoturargohlar” shaharsozlik normalari va
+qoidalariga
+1-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtoturargohlarda avtomobil-o'rinlarining o'lchamlarini aniqlash uchun avtomobillarning tasnifi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobil sinfi (turi) | Avtomobillar o'lchamlari, kamida, mm | Minimal radiusi, mm
+Uzunligi, L | Eni, B | Balandligi, N
+Kichik | 3700 | 1600 | 1700 | 5500
+O'rtacha | 4300 | 1700 | 1800 | 6000
+Katta | 5160 | 1995 | 1970 | 6200
+Mikroavtobus | 5500 | 2380 | 2300 | 6900
+Mototransport | 2700 | 1000 | 1500 | 2700
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izohlar:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Avtomobillarni saqlash xonalariga qo'yish oraliqlari quyidagilardan kichik bo'lmagan o'lchamlarda (m) minimal yo'l qo'yiladigan xavfsizlik oraliqlarini hisobga olgan holda qabul qilinadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobilning bo'ylama tomonidan devorgacha bo'lgan oraliq — 0,8;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+devorga nisbatan parallel holatda joylashtirilgan avtomobillarning bo'ylama tomonlari orasidagi oraliq — 0,8;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobil bo'ylama tomoni va kolonna yoki devor pilyastrasi orasidagi oraliq — 0,5;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mototsikllar orasidagi oraliq — 0,05.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobillar quyidagi holatlarda joylashtirilganda avtomobilning old tomoni va devor yoki darvoza orasidagi oraliq:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+to'g'ri burchakli joylashganda — 0,7;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+burchak ostida joylashganda — 0,7.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobillar quyidagi holatlarda joylashtirilganda avtomobilning orqa tomoni va devor yoki darvoza orasidagi oraliq:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+to'g'ri burchakli joylashganda — 0,7;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+burchak ostida joylashganda — 0,7;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+oldinma-keyin joylashgan avtomobillar orasidagi oraliq — 0,6;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomobillar bokslarda saqlanganda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+B + 1600 mm — eni, L + 1400 mm — uzunligi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Avtomobil-o'rinlariga joylashtiriladigan avtomobillarning turlari (sinflari) loyihalash uchun berilgan topshiriqqa muvofiq aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Orqaga burilishning minimal tashqi o'lcham radiusi — avtomobilni orqaga burishning minimal radiusi (yoki avtomobil orqaga burilishining minimal diametri). Bu radius avtomobilning oldingi g'ildiragi izining tashqi chizig'i bo'yicha aniqlanadi. Ushbu qiymat kuzov (oldingi bamper) bo'yicha orqaga burilish radiusidan kichik bo'ladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Avtomobillar uchun avtoturargohlardagi avtomobil-o'rinlarining minimal o'lchamlari 5,5 x 2,5 m ni tashkil etadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.07-24 “Avtoturargohlar” shaharsozlik normalari va
+qoidalariga
+2-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Avtomobillarni qiya joylashtirish
+01-to'xtash joyining standart eni, 02-to'xtash joyining standart uzunligi, 03-konstruktiv elementlar bilan to'silgan bo'limning eni
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Avtomobillarni boshi berk maydonchada joylashtirish
+01-avtomobillarning aylanib olish joyi, 02-boshi berk tupikkacha bo'lgan masofa
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-rasm. Avtomobillarni parallel joylashtirish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-rasm. Kirish joyidagi shlagbaum
+01- shlagbaum, 02-kirish yoki chiqish, 03- yo'l
+Hujjatga taklif yuborish
+Taklif turini tanlang
+Hujjatga taklif
+Texnik xatolik
+Qonunchilikka taklif berish
+qoidalari
+bilan tanishdim

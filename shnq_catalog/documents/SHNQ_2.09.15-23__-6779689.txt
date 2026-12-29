@@ -1,0 +1,1246 @@
+============================================================
+ARCHHELP — SHNQ DOCUMENT
+============================================================
+CODE: SHNQ 2.09.15-23
+CATEGORY: warehouse
+LEX.UZ: https://lex.uz/uz/docs/-6779689
+TITLE: SHNQ 2.09.15-23 “Muzlatkichlar” shaharsozlik normalari va qoidalarini tasdiqlash toʻgʻrisida
+============================================================
+
+SHNQ 2.09.15-23 “Muzlatkichlar” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+SHNQ 2.09.15-23 “Muzlatkichlar” shaharsozlik normalari va qoidalari
+1-bob. Shaharsozlik normalari va qoidalariga havolalar
+2-bob. Atamalar va ta'riflar
+3-bob. Umumiy qoidalar
+4-bob. Hajmiy-rejaviy va konstruktiv yechimlar
+5-bob. To'suvchi konstruksiyalarga issiqlik-texnik talablar
+6-bob. Issiqlik va bug' izolyatsiyasi
+7-bob. Muzlatkichlar binolari asoslari gruntlarini muzli ko'pchishdan himoya qilish
+8-bob. Issiqlik ta'minoti, isitish va ventilyatsiya
+9-bob. Suv ta'minoti va kanalizatsiya
+Muzlatkichlar binolarining konstruktiv yechimlariga qarab yong'inga chidamlilik darajalari
+O'zbekiston Respupblikasi Qurilish va uy-joy kommunal xo'jaligi vazirining buyrug'i, 27.12.2023 yildagi 448-son
+Kuchga kirish sanasi
+24.01.2024
+Qo'shimcha axborot
+Asosiy rekvizitlar
+Kodifikatsiya
+Qayta ko'rib chiqilgan hujjatlar
+Hujjatni qayta ko'rib chiqishga asos bo'lgan hujjatlar
+Korrespondentlar
+Respondentlar
+Ulashish
+Telegram
+Facebook
+Twitter
+Instagram
+Hammasi
+Keyingi tahrirga havola
+Oldingi tahrirga havola
+QTUK bo'yicha indekslash
+QMQ bo'yicha indekslash
+O'zgartirishlar manbasi
+Rasmiy nashr manbasi
+Ko'rinish
+Рус
+Ўзб
+O'zb
+O'zb|Рус
+|
+[
+OKOZ:
+1.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.13.00.00 Shaharsozlik va arxitektura / 09.13.05.00 Shaharsozlik normativlari. Shaharsozlik hujjatlari. Ekspertiza]
+[
+TSZ:
+1.
+Iqtisodiyot / Arxitektura va qurilish]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirining
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+buyrug'i
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.15-23 “Muzlatkichlar” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+[O'zbekiston Respublikasi Adliya vazirligi tomonidan 2024-yil 23-yanvarda hisobga olindi, hisob raqami 229]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasining Shaharsozlik
+kodeksiga
+muvofiq buyuraman:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. SHNQ 2.09.15-23 “Muzlatkichlar” shaharsozlik normalari va qoidalari
+ilovaga
+muvofiq tasdiqlansin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. O'zbekiston Respublikasi davlat arxitektura va qurilish qo'mitasi raisining 1997-yil 13-maydagi 34-son buyrug'i bilan tasdiqlangan QMQ 2.09.15-97 “Muzlatkichlar” qurilish me'yorlari va qoidalari o'z kuchini yo'qotgan deb topilsin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Mazkur buyruq O'zbekiston Respublikasi Qishloq xo'jaligi vazirligi, Favqulodda vaziyatlar vazirligi hamda Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi bilan kelishilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Ushbu buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vazir B. ZAKIROV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Toshkent sh.,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2023-yil 27-dekabr,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+448-son
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kelishildi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qishloq xo'jaligi vaziri I. ABDURAHMONOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2023-yil 30-noyabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi raisi B. YUSUPALIYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2023-yil 21-noyabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Favqulodda vaziyatlar vaziri A. KULDASHEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2023-yil 14-dekabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2023-yil 27-dekabrdagi 448-son
+buyrug'iga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.15-23 “Muzlatkichlar” shaharsozlik normalari va qoidalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur shaharsozlik normalari va qoidalari (bundan buyon matnda SHNQ deb yuritiladi) oziq-ovqat mahsulotlarini sovitish, muzlatish hamda saqlash uchun mo'ljallangan xonalarni va muzlatkich binolarini (sovitiladigan omborxonalar) loyihalash tartibini belgilaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu SHNQ muzlatish majmuasiga kiritilgan texnologik sexlar, kompressor bo'limlari, xladoagent omborlari, sovitish minoralarini (gradirnya) loyihalashga nisbatan tatbiq etilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-bob. Shaharsozlik normalari va qoidalariga havolalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Mazkur SHNQda quyidagi shaharsozlik normalari va qoidalariga havolalar keltirilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.02-19 “Ishlab chiqarish binolari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.04.05-97 “Isitish, ventilyatsiya va konditsiyalash”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Elektr uskunalarining tuzilishi qoidalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.03-23 “ Omborxonalar. Loyihalash me'yorlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.01.04-18 “Qurilish issiqlik texnikasi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.02.01-98 “Bino va inshootlar asoslari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.01-22 “Loyihalash uchun iqlimiy va fizik-geologik ma'lumotlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.02-04 “Bino va inshootlarning yong'in xavfsizligi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.19-22 “Portlab-yonish va yong'in xavfi bo'lgan xonalar, bino va inshootlar hamda tashqi qurilmalar toifalarini aniqlash”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.01-03 “Shaharsozlik. Shahar va qishloq aholi punktlari hududlarini rivojlantirish va qurilishini rejalashtirish”.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-bob. Atamalar va ta'riflar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Ushbu SHNQda quyidagi atama va ta'riflardan foydalanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+“sendvich” panel —
+o'zakning tashqi tomonlarida joylashgan va unga yelimli qatlam yoki adgeziya yordamida ulangan ikkita metall qoplamadan iborat qurilish mahsuloti;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yuklash-tushirish rampasi
+— bino yoki inshootning yuklash-tushirish ishlarini bajarishga mo'ljallangan qismi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shamollatiladigan tagxona
+— bino ostidagi grunt yuzasi va birinchi yer usti qavatining orayopmasi orasidagi ochiq joy;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektr kabelli isitish tizimi —
+isitish seksiyalarini elektr ta'minoti tarmog'iga tashqi ulash uchun funksional ravishda o'zaro bog'langan isitish kabellari, umumiy maqsadli elektr uskunalari, kabel liniyalari va elektr simlari yig'indisi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tambur-shlyuz —
+gaz, bug', chang va boshqa zararli moddalarning bir xonadan ikkinchisiga kirishi imkoniyatini bartaraf etadigan hamda binolarda havo muhitining belgilangan parametrlarini saqlab turadigan maxsus qurilmalar bilan jihozlangan tambur;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muzlatkich
+— tez buziladigan mahsulotlarni sovitish, muzlatish, qayta ishlash va saqlash uchun mo'ljallangan xonalari bo'lgan havosi sun'iy sovitiladigan bino.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-bob. Umumiy qoidalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Muzlatkich binosi kameralar, transport yo'laklari, yuk platformalari va boshqa yordamchi xonalarni o'z ichiga oladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Muzlatkichlar binolari funksional maqsadiga ko'ra quyidagilarga bo'linadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muzlagan mahsulotlarni uzoq vaqt davomida saqlash uchun muzlatkichlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+savdo va umumiy ovqatlanish korxonalarini tez buziladigan mahsulotlar bilan ta'minlash uchun taqsimlovchi muzlatkichlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+oziq-ovqat sanoatida texnologik jihatdan oziq-ovqat mahsulotlariga ishlov berish va qayta ishlash bilan bog'liq ishlab chiqarish muzlatkichlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sabzavot va mevalarni saqlash uchun muzlatkichlar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Sovitiladigan kameralardagi havo harorati oziq-ovqat mahsulotlarini saqlashning texnologik normalariga muvofiq o'rnatiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Muzlatkich binosining sovitilgan hajmi muzlatilgan va sovitilgan mahsulotlarni saqlash kameralari hajmlarining yig'indisi sifatida aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Muzlatkich binosi va xonalarining portlash-yong'in va yong'in xavfi bo'yicha toifalari SHNQ 2.01.19-22 ga muvofiq loyihaning texnologik qismida belgilanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Muzlatkichlar binolarining konstruktiv yechimlariga qarab yong'inga chidamlilik darajalari mazkur SHNQning
+ilovasiga
+muvofiq belgilanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Muzlatkichlar binolarining yong'in xavfi sinfi sovitilayotgan hajmga qarab
+1-jadvalga
+muvofiq aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | 1-jadval
+Olovbardoshlik darajasi | Yong'in xavfi sinfi | Sovitilayotgan hajm, m 3
+ | | Muzlatkichlar bir qavatli binolari | Muzlatkichlar ko'p qavatli binolari
+I | S0, S1 | 20 ming m 3 dan yuqori
+II | S0, S1 | 2,5 ming m 3 dan 20 ming m 3 gacha
+III | C0, C1 | 2,5 ming m 3 gacha | -
+IV | S0, S1 | 20 ming m 3 dan yuqori stellajli karkasli | -
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Muzlatkichlar binolarida turli toifadagi xonalarni joylashtirish, evakuatsiya yo'llari va chiqish joylari, tashqi yengil olib qo'yiluvchi konstruksiyalar hamda tutun chiqarish qurilmalariga qo'yiladigan talablar SHNQ 2.01.02-04, SHNQ 2.09.02-19 va QMQ 2.04.05-97 ga muvofiq qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. Muzlatkichlar binolari elektr ta'minotining ishonchliligi 2-darajali va ular ikkita o'zaro bog'liq bo'lmagan manbalardan ta'minlangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Muzlatkich binosi va xonalarining portlab-yonish va yong'in xavfi bo'yicha elektr jihozlarini joylashtirish va himoya qilish darajasi Elektr uskunalarining tuzilishi qoidalari talablariga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-bob. Hajmiy-rejaviy va konstruktiv yechimlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Muzlatkich binolarini qurish uchun maydon, shuningdek turar-joy binolari, dam olish maskanlari chegaralarigacha bo'lgan sanitariya muhofazasi zonasi SHNQ 2.07.01-03 talablariga muvofiq tanlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Muzlatkichlar binolari asosiy va yordamchi xonalarining maydonlari oziq-ovqat sanoatining tegishli tarmoqlarini texnologik loyihalash normalariga muvofiq belgilanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. Bir qavatli va ko'p qavatli muzlatkichlar binolaridagi sovitiladigan xonalarning soni va yo'laklarning joylashishi loyiha hujjatlarining texnologik qismida xodimlarni evakuatsiya qilish talablarini hisobga olgan holda belgilanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Proyomlar o'lchamlari, o'tish yo'llari va yuk platformalarining kengligi yuklash-tushirish va transport vositalarining turini hisobga olgan holda loyihalashtiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15. Kimyoviy gazlarning atrof-muhit va inson sog'lig'iga salbiy ta'sirini oldini olish maqsadida loyiha hujjatlarining texnologik qismini loyihalashda quyidagi chora-tadbirlarni nazarda tutish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+moyni chiqarishdan oldin ammiakni olib tashlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kompressor to'xtaganda ammiakni olib tashlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zaryadlash xonasining ishlashi bilan bog'liq moddalar yoki suyuqliklarning tarkibini neytrallashtirish yoki kamaytirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ammiakning atmosferaga yoyilishini (favqulodda otilib chiqishida) oldini olish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muzlatish uskunasining barcha elementlarining yopiq siklda (atmosferaga ammiakning texnologik chiqindilarisiz) ishlashi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+16. Olovbardoshligi I va II darajali muzlatkichlar binolari (sovitiladigan omborxonalar) balandligi olti qavatli, olovbardoshligi boshqa darajadagi muzlatkichlar binolari (sovitiladigan omborxonalar) esa bir qavatli qilib loyihalashtiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+17. Ammiakli muzlatkich uskunalarining mashina va jihoz bo'limlari xonalari olovbardoshligi II va III darajali alohida bir qavatli shamollatiladigan tagxonasiz binolarda yoki muzlatkich binolariga taqab solingan binolarda joylashtirilishi hamda SHNQ 2.01.02-04ga muvofiq 1-toifadagi yong'inga qarshi devorlar bilan ajratilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ammiakli muzlatkich uskunalarining mashina va jihoz bo'limlari xonalarida jihozlar va nasoslar chuqurligi 2,5 m gacha bo'lgan ochiq o'raga o'rnatiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ochiq o'rada kamida ikkita narvon bo'lishi, o'raning chuqurligi 2 m dan ortiq bo'lsa, undan to'g'ridan-to'g'ri tashqariga chiqadigan yo'l bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ammiakli muzlatkich uskunalarining mashina bo'limlari xonalari kamida ikkita chiqish joyiga ega bo'lishi va ulardan biri to'g'ridan-to'g'ri tashqariga olib chiqishi lozim. Chiqish joylaridan birini tambur-shlyuz orqali mashina bo'limi yordamchi-maishiy xonalari yo'lagiga o'rnatilgan holda loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ammiakli muzlatkich uskunalarining mashina va jihoz bo'limlari xonasining polini qurilish hududining rejalashtirish belgisidan pastroq qilib loyihalashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18. Ishlab chiqarish va ma'muriy-maishiy binolari olovbardoshligi III darajali muzlatkichlar binolaridan 1-toifali yong'inga qarshi devorlar bilan ajratilishi lozim. Shuningdek, ishlab chiqarish va ma'muriy-maishiy binolari olovbardoshligi II darajali muzlatkichlar binolaridan 2-toifali yong'inga qarshi devorlar bilan ajratilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ishlab chiqarish, ma'muriy va maishiy xonalar muzlatkichlar binolarining boshqa xonalaridan yong'inga qarshi 1-toifa pardevorlar va 3-toifa orayopmalar bilan ajratilgan bo'lishi hamda tashqariga chiqadigan yo'lga ega bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+19. Muzlatkichlar binolarida evakuatsiya chiqishlaridan birini zinapoya katagidan bevosita yuk platformasiga yoki transport yo'lagi orqali amalga oshirilishi, temir yo'l platformasi esa kamida 1 m kenglikda chiqishga olib boradigan va maxsus belgiga ega piyodalar zonalari ajratilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yopiq yuk platformasidan tashqariga olib chiqadigan kamida ikkita yo'l bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20. Ko'p qavatli muzlatkichlar binolari temir yo'l va avtomobil platformalari tomonidan yuk liftlari bilan jihozlangan va bino qavatlaridan yuk platformalariga olib chiqadigan evakuatsiya zinapoya kataklariga ega bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+21. Yuklash-tushirish rampalari va platformalari SHNQ 2.09.12-09 ga muvofiq loyihalashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Temir yo'l transporti uchun platformaning balandligi rels boshi sathidan 1400 mm ga teng bo'lishi lozim. Temir yo'l bo'ylab barcha turdagi izotermik vagonlarning eshiklari ochilishini ta'minlash uchun platforma rels boshidan kengligi 560 m va balandligi 1100 mm bo'lgan tushirilgan qismga ega bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtotransport uchun yuk platformasining balandligi yuklash va tushirish maydoni yuzasidan 1200 mm ga teng bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yuklash va tushirish maydoni yuzasidan balandligi 200 mm bo'lgan platformalar o'rnatiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+22. Olovbardoshligi II va III darajali binolarga tutashgan yopiq platformalar va bostirmalarning konstruksiyalari yonmaydigan materiallardan tayyorlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yopiq platformalar QMQ 2.04.05-97
+ga muvofiq tutun chiqarish bilan loyihalashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+23. Past haroratli muzlatkichlarning sovitiladigan xonalariga tashqaridan yoki isitiladigan xonadan kirish tambur yoki isitilmaydigan xona orqali amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Elektr yoki pnevmatik uzatmali ochish va yopish mexanizmlariga ega eshiklar hamda darvozalar barcha hollarda qo'lda ochish moslamalari bilan ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Odamlarni evakuatsiya qilishga mo'ljallangan darvozalarda ostonasiz yoki balandligi 100 mm dan oshmaydigan ostonali binodan chiqish yo'nalishi bo'yicha ochiladigan eshiklar ko'zda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+24. Ishchilarni isitish uchun xonalar maxsus kiyimlarni isitish va quritish uchun shkaflar, devor va pol isitish panellari hamda qo'llarni isitish uchun moslama bilan jihozlangan bo'lishi lozim. Ko'p qavatli muzlatkichlar binolarida ushbu xonalar bir qavat o'tkazgan holda, bir qavatli muzlatkichlar binolarida esa ish joyidan 100 m dan uzoq bo'lmagan masofada joylashgan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25. Yuk ko'taruvchi va to'suvchi konstruksiyalarning materiallariga ko'ra, muzlatkichlar binolari (sovitiladigan omborxonalar) quyidagilarga bo'linadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+temir-beton va tosh konstruksiyalardan yasalgan, issiqlik izolyatsiyasi materiallari bilan qoplangan muzlatkichlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+“sendvich” panellardan foydalanilgan holda yengil metall va po'lat konstruksiyalardan tayyorlangan muzlatkichlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+“sendvich” panellar bilan qoplangan karkasli temir-beton konstruksiyalardan tayyorlangan muzlatkichlar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+26. Muzlatkichlarning ko'p qavatli binolari uchun to'sinsiz temir-beton konstruksiyalardan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+27. Muzlatkich binolari tashqi devorlarining temir-beton panellari hisobiy qishki harorat minus 30 °C gacha bo'lgan hududlar uchun sovuqqa chidamlilik markasi F 200 dan, suv o'tkazmaslik markasi W4 dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Panelning tashqi yuk ko'taruvchi temir-beton qatlamining qalinligi hisob-kitob bo'yicha, lekin kamida 120 mm qilib olinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Muzlatkichlar binolari yuk ko'taruvchi konstruksiyalari uchun sovuqqa chidamlilik va suv o'tkazmaslik bo'yicha beton markasi kamida quyidagicha bo'lishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+F150 va W4 — past haroratli muzlatkichlarda (harorat minus 5 °C dan past);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+F100 va W4 — sabzavot va mevalarni saqlash uchun muzlatkichlarda (harorat minus 5 °C va undan yuqori).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+28. Muzlatkich binolarining devorlari g'isht va tabiiy toshdan qurilganda, ularning sovuqqa chidamlilik markasi kamida F25 bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+29. Kameralar orasidagi pardevorlar loy-g'ishtdan yoki temir-betondan tayyorlanganda, ularning sovuqqa chidamlilik markasi F 75 dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Gaz bilan boshqariladigan meva va sabzavotlarni saqlash uchun kameralar (xonalar) to'siqlari “sendvich” panellarni karkasga mahkamlash orqali amalga oshiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ko'p qavatli muzlatkichlar binolarining orayopmalari va yuk ko'taruvchi ichki devorlari yig'ma yoki monolit temir-beton va metallardan loyihalaniladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sovitiladigan xonalarning devorlari va ustunlari, shuningdek, transport yo'laklari va vestibyullarning devorlari polda harakatlanadigan transport zarbalaridan balandligi kamida 500 mm bo'lgan to'siq bilan himoyalangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tashqi va ichki to'suvchi konstruksiyalarni o'rnatish uchun zichligi 100-120 kg/m³ issiqlik izolyatsiyasi qatlami bo'lgan uch qavatli “sendvich” panellardan foydalaniladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Panel qoplamalari qalinligi kamida 0,5 mm bo'lgan och ranglardagi korroziyaga qarshi qoplamali po'lat listlardan yasalgan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30. Muzlatkichlar binolarining rulon yoki mastikali tom qoplamalari kamida 1,5 % nishabga ega bo'lishi lozim. Ko'p qavatli muzlatkichlar binolarining tomlari suv ketkazish tizimi bilan ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+31. Sovuq xonalar, yo'laklar, vestibyullar va platformalardagi pol qoplamalari, sovuqqa chidamlilik markasi F 150 dan kam bo'lmagan og'ir betondan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ko'p qavatli muzlatkichlar binolarining sovitiladigan xonalaridagi pollar, shu jumladan 1-qavatning poli gidroizolyatsiya bilan ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+32. Ichki harorati manfiy bo'lgan muzlatkich binolari poydevor va pollarning asosi bo'lgan gruntlarning muzlashiga yo'l qo'ymasligini qurilish-iqlimiy zonalarni hisobga olgan holda loyihalash lozim. Bunda, gruntni sun'iy isitish tizimlari (elektr isitish, muzlamaydigan suyuqlik bilan isitish), shamollatiladigan tagxona qurilmasi va boshqa himoya tizimlaridan foydalanish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Manfiy haroratli xonalar, shuningdek ularga qo'shni yo'laklar, vestibyullar, liftli shaxtalar tagida gruntni muzlashdan himoya qilish tizimlari bilan ta'minlangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+33. Muzlatkichlar binolari uchun poydevorlarni gruntni sun'iy isitish bilan loyihalashda binolarning tashqi konturi bo'ylab gruntning mavsumiy muzlash chuqurligi QMQ 2.02.01-98 ga muvofiq qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+34. Shamollatiladigan tagxonaga ega muzlatkich binolari alohida turgan holda loyihalashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shamollatiladigan tagxona balandligi rejalashtirilgan grunt yuzasidan orayopma plitalarining pastki qismiga qadar kamida 0,6 m olinishi lozim. Shamollatiladigan tagxona ichida balandligi tagxona balandligining 1/3 qismidan ko'p bo'lgan to'sinlar bo'lmasligi lozim. Shamollatiladigan tagxonada sovitgich (xladagent)ni tashish uchun muhandislik tarmoqlari va quvurlarni joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Orayopma yuzasida kondensat hosil bo'lishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shamollatiladigan tagxona ustidagi yuk ko'taruvchi temir-beton orayopma konstruksiyalarining himoya qatlamining qalinligi tagxona tomondan kamida 20 mm bo'lishi kerak. Shamollatiladigan tagxona ustidagi temir-beton orayopma elementlari sovuqqa chidamliligi markasi F 300 dan kam bo'lmagan, suv o'tkazmaslik markasi W6 dan kam bo'lmagan betondan tayyorlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+35. Sovitilayotgan xonalar, yo'laklar va platformalardagi kolonnalar, platformalar, transport yo'laklari va vestibyullar devorlari, shuningdek metall panellardan yasalgan kameralarning devorlari yuklarni tashishda mexanik shikastlanishdan himoyalangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+36. Muzlatkich binolari yong'in xabarlagichlar, qo'riqlash signalizatsiya hamda xavfsizlik tizimi (“muzlatkich kamerasida odam”) bilan ta'minlanishi kerak. Barcha holatlarda signallarning chiqishi odamlar kun-u tun doimiy bo'ladigan xonalarida ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+37. Muzlatkichlar binolarida kemiruvchilar tomonidan buzilmaydigan materiallardan yasalgan bo'shliqlarsiz to'suvchi konstruksiyalar, yaxlit va bo'shliqsiz tashqi eshiklar, darvozalar va lyuk qopqoqlari, ventilyatsiya tizimi kanallari teshiklarini yopish uchun qurilmalar, pol sathidan 0,6 m balandlikda joylashgan devorlar va havo kanallaridagi ventilyatsion teshiklarni to'sish uchun po'latdan yasalgan (yacheykalarining kattaligi 12x12 mm dan katta bo'lmagan) to'r.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+38. Barcha sovitiladigan kameralarda eshiklarning kengligi va pol qoplamasi avtokarlarning kirishiga imkon berishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-bob. To'suvchi konstruksiyalarga issiqlik-texnik talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+39. Muzlatkichlar binolari tashqi devorlarining issiqlik o'tkazuvchanligiga qarshiligi
+2-jadvalga
+muvofiq olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-jadval
+Issiqlik o'tkazuvchanlikka qarshilik, m 2 o S/W, sovitiladigan xonalarda havo harorati, o S
+minus 30 | minus 20 | minus 10 | minus 5 | 0 | 5 | 12
+7,1 | 6,2 | 5,2 | 4,7 | 4,2 | 3,8 | 3,4
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: Go'sht kombinatlari muzlatkichli qayta ishlash xonalari tashqi devorlari issiqlik o'tkazuvchanlikka qarshiligi 1,1 koeffitsiyent bilan qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+40. Muzlatkichlar binolari sovitiladigan xonalarining ustidagi qoplamalari issiqlik o'tkazuvchanlikka qarshiligi
+3-jadvaldan
+olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-jadval
+Issiqlik o'tkazuvchanlikka qarshilik, m 2 o S/W, sovitiladigan xonalarda havo harorati, o S
+minus 30 | minus 20 | minus 10 | minus 5 | 0 | 5 | 12
+7,8 | 6,8 | 5,6 | 5,0 | 4,5 | 4,0 | 3,8
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: Chordoq orayopmalari issiqlik o'tkazuvchanlikka qarshiligi 0,9 koeffitsiyent bilan qabul qilinishi, biroq muzlatkichlar binolari tashqi devorlarnikidan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+41. Muzlatkichlar binolari sovitiladigan xonalarning ichki devorlari, pardevorlari va qavatlar orasidagi orayopmalarning issiqlik o'tkazuvchanlikka qarshiligi
+4-jadvaldan
+olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 4-jadval
+Issiqroq xonada havo harorati, °S | Issiqlik o'tkazuvchanlikka qarshilik R 0 tr , m 2 ·°S/W sovuqroq xonada havo harorati, °S
+ | minus 30 | minus 20 | minus 10 | minus 5 | 0 | 5
+Minus 30 | 1,7 | - | - | - | - | -
+Minus 20 | 2,9 | 1,7 | - | - | - | -
+Minus 10 | 4,4 | 3,5 | 1,7 | - | - | -
+Minus 5 | 5,2 | 4,3 | 3,0 | 1,7 | - | -
+0 | 5,6 | 4,7 | 3,5 | 3,0 | 1,7 | -
+5 | 6,0 | 5,2 | 4,2 | 3,5 | 3,0 | 1,7
+10 | 6,2 | 5,8 | 4,8 | 4,2 | 3,5 | 2,5
+20 | 6,8 | 6,5 | 5,6 | 4,7 | 3,8 | 3,0
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+42. Sovitiladigan xonalarni sovitilmaydigan va isitilmaydigan xonalardan ajratib turadigan ichki devorlar va pardevorlar issiqlik o'tkazuvchanlikka qarshiligi
+5-jadvaldan
+olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 5-jadval
+Sovitiladigan xonalarda havo harorati, °S | Issiqlik o'tkazuvchanlikka qarshilik R 0 tr , m 2 ·°S/W
+Minus 30 | 6,6
+Minus 20 | 5,6
+Minus 10 | 4,7
+Minus 5 | 3,9
+0 | 3,12
+5 | 2,8
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: Isitilmaydigan va sovitilmaydigan xonalarda shartli havo harorati 5 °S qabul qilingan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43. Gruntlardagi pollarning issiqlik o'tkazuvchanlikka qarshilik
+6-jadvaldan
+olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 6-jadval
+Sovitiladigan xonalarda havo harorati, °S | Issiqlik o'tkazuvchanlikka qarshilik, m 2 ·°S/W
+Minus 30 | 8,4
+Minus 20 | 7,2
+Minus 10 | 5,0
+Minus 1 | 3,6
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+44. Minus 4 °C va undan yuqori saqlash haroratidagi gruntlarda joylashgan sovitiladigan xonalarning pollari tashqi devorlarning perimetri bo'ylab 1,5 m kenglikda issiqlik o'tkazuvchanlikka qarshiligi tashqi devorlarning issiqlik o'tkazuvchanligiga qarshilikka teng bo'lgan issiqlik izolyatsiyasiga ega bo'lishi lozim. Minus 4 °C dan past haroratlarda esa butun pol yuzasi kamida 2,0 m
+2
+°C/ W issiqlik o'tkazuvchanlikka qarshilikka ega bo'lgan issiqlik izolyatsiyasiga ega bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45. Shamollatiladigan tagxona ustidagi orayopmalarning issiqlik o'tkazuvchanligiga qarshiligi
+7-jadvaldan
+olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-jadval
+Issiqlik o'tkazuvchanlikka qarshilik, m 2 o S/W, sovitiladigan xonalarda havo harorati, o S
+minus 30 | minus 20 | minus 10 | minus 5 | 0 | 5 | 12
+6,9 | 6,0 | 5,0 | 4,5 | 4,0 | 3,6 | 3,2
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: Chordoq orayopmalari issiqlik o'tkazuvchanligi qarshiligi 0,9 koeffitsiyent bilan qabul qilinishi, biroq muzlatkichlar binolari tashqi devorlarnikidan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+46. Minus 4 °C va undan yuqori haroratlarda mahsulotlarni saqlash xonalarining tashqi devorlari va qoplamalarining issiqlik o'tkazuvchanlikka qarshiligi QMQ 2.01.04-18 ga muvofiq aniqlanishi lozim. Saqlash xonalaridagi havo harorati texnologik loyihalash normalariga muvofiq, ichki havo harorati va to'suvchi konstruksiya ichki yuzasi harorati o'rtasidagi haroratning farqi esa
+8-jadvalga
+muvofiq olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 8-jadval
+Saqlanadigan mahsulotlarning nomlari | Harorat farqi, rtu, ° S:
+ | tashqi devorlar uchun | qoplamalar va chordoq orayopmalari uchun
+ | | 
+Kartoshka | 2,0 | 1,8
+Ildizmevali o'simliklar va poliz ekinlari | 2,0 | 1,8
+Piyoz | 2,6 | 2,3
+Olma | 2,0 | 1,8
+Uzum | 1,5 | 1,4
+Saqlash harorati minus 4 °S va yuqori bo'lgan boshqa mahsulotlar | 2,0 | 1,8
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+47. Havo harorati minus 4 °C va undan past bo'lgan sovitiladigan xonalarning to'suvchi konstruksiyalarining issiq tomonida namlik kondensatsiyasi paydo bo'lishi ehtimolini tekshirish lozim. Kondensatsiyaning yo'qligi issiqlik o'tkazuvchanligiga umumiy qarshilik qiymatida ta'minlanib,
+R
+0
+, m
+2
+°C/W quyidagi formula bo'yicha aniqlangandan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda
+t
+v
+— texnologik loyihalash normalariga muvofiq qabul qilingan ichki havoning hisobiy harorati, °S;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+n
+— yilning sovuq mavsumida tashqi havoning hisobiy harorati, SHNQ 2.01.01-22 bo'yicha 0,92 ta'minganlik bilan eng sovuq besh kunlik davrning o'rtacha haroratiga teng;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Δt
+n
+— ichki havo harorati va to'suvchi konstruksiyaning ichki yuzasi harorati o'rtasidagi harorat farqi, 0,8 (
+t
+v
+-t
+d
+)
+ga teng bo'lib, bu yerda
+t
+d
+— shudring nuqtasining harorati;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+α
+v —
+8,7 Vt/(m °C) ga teng qabul qilingan to'suvchi konstruksiya ichki yuzasining issiqlik uzatish koeffitsiyenti.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+48. Tashqi to'siq konstruksiyalarida bug' izolyatsiyasining bug' o'tkazuvchanligiga qarshiligi
+9-jadvaldan
+olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 9-jadval
+Qurilish hududida tashqi havoning namligi, gPa | Bug' izolyatsiyasining bug' o'tkazuvchanligiga qarshiligi, m 2 ·h·Pa/mg, sovitilayotgan xonalarda havo harorati, ° S.
+ | minus 10 va undan past | 9 dan 1 gacha
+14 gacha | 6,6 | 2,7
+14 dan 18 gacha | 9,3 | 4,6
+18 dan yuqori | 13,3 | 6,6
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izohlar:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. SHNQ 2.01.01-22 ga muvofiq eng issiq uch oy ichidagi o'rtacha namlik tashqi havoning hisoblangan namligi sifatida qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Havo harorati 1 °S bo'lgan sovitiladigan xonalar uchun bug' o'tkazuvchanlikka qarshilik QMQ 2.01.04-18 va SHNQ 2.01.01-22ga muvofiq qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+49. Muzlatkichlar binolaridagi ichki devorlar, pardevorlar va orayopmalar konstruksiyalarida bug' izolyatsiyasining bug' o'tkazuvchanligiga qarshiligi
+10-jadvaldan
+olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 10-jadval
+Issiqroq xonada havo harorati | Bug' izolyatsiyasining bug' o'tkazuvchanligiga qarshiligi, m 2 ·h·Pa/mg, sovuqroq xonalarda havo harorati, ° S
+° S | minus 30 | minus 20 | minus 10 | 0 | 12
+Minus 30 | - | - | - | - | -
+Minus 20 | 1.3 | - | - | - | -
+Minus 10 | 2.0 | 1.3 | - | - | -
+0 | 2.7 | 2.0 | 1.3 | - | -
+12 | 2.7 | 2.7 | 2.0 | 1.3 | -
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50. Gruntdagi pol konstruksiyalarda bug' izolyatsiyasining bug' o'tkazuvchanligiga qarshiligi
+11-jadvaldan
+olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 11-jadval
+Sovitiladigan xonada havo harorati, O S | Bug' izolyatsiyasining bug' o'tkazuvchanligiga qarshilik, m 2 · h ·Pa/mg.
+minus 30 | 10,0
+minus 20 | 5,3
+minus 10 | 4,0
+minus 4 | 4,0
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+51. Sovitiladigan xonalarda oraliq haroratlarda issiqlik o'tkazuvchanligiga qarshilik qiymatlari interpolyatsiya bilan aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-bob. Issiqlik va bug' izolyatsiyasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+52. To'suvchi konstruksiyalarning issiqlik izolyatsiyasi materiallari quyidagi talablarga javob berishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+issiqlik o'tkazuvchanlik koeffitsiyenti — 0,07 W/(m
+O
+C) dan oshmasligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suvni shimishi — 24 soat ichida hajm bo'yicha 5 % dan ko'p bo'lmasligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muzlashga chidamliligi — issiqlik almashinuvining kamida 25 siklida bo'lishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+biochidamlilik (chirishga olib keladigan bakteriyalar va zamburug'lar infeksiyasiga qarshi turg'unlik);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hidlarni tarqatmasligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+metall korroziyasiga olib kelmasligi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+53. Issiqlik izolyatsiyalash materiallarining issiqlik o'tkazuvchanligining koeffitsiyentlari B ish sharoitlari uchun
+QMQ 2.01.04-18
+ga muvofiq olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+54. To'suvchi konstruksiyalarni bug' va suyuq namlikdan himoya qilish uchun mo'ljallangan bug' va gidroizolyatsiya hamda germetiklash materiallari quyidagi talablarga javob berishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bug' o'tkazuvchanligi koeffitsiyenti 0,005 mg/(m·h·Pa) dan ko'p bo'lmasligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+manfiy, o'zgaruvchan va yuqori haroratlar ta'sirida qurilish konstruksiyalarining yuzalariga elastiklik va adgeziyasini saqlanishi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+55. Yong'in xavfi sinfi S1 bo'lgan bir qavatli binolarda devorlar va qoplamalarning issiqlik izolyatsiyasi Yo1 yonuvchanlik guruhidagi materiallardan bo'lganda, maydoni 1000 m² dan oshmaydigan yong'inga qarshi bo'linmalarga bo'linishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tosh va beton materiallardan yasalgan to'suvchi konstruksiyali muzlatkichlarning ko'p qavatli binolarini loyihalashda har bir qavatda yong'indan himoya qilish kamarlari Yo1 yonuvchanlik guruhiga tegishli materiallaridan foydalangan holda ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yong'inga qarshi kamarlar issiqlik o'tkazuvchanlik koeffitsiyenti 0,12 W/(m °S) dan oshmaydigan va suv yutilishi 24 soatda hajmning 5 foizdan oshmaydigan issiqlik izolyatsiyali yonmaydigan materiallardan tayyorlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yong'inga qarshi kamarlar olovbardosh konstruksiyalarga zich tutashishi lozim. Ularda teshik ochish va aloqa o'tkazishga yo'l qo'yilmaydi. Yong'inga qarshi kamarlarning bug' izolyatsiyasi yonmaydigan materiallardan tayyorlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Issiqlik izolyatsiyasi Yo1 yonuvchanlik guruhidagi materiallardan xonalar tarafdan qalinligi 20 mm shtukaturka qatlami yoki SHNQ 2.01.02-04 talablariga muvofiq to'suvchi konstruksiyalarning olovbardoshlik chegarasini va yong'indan xavfsizligini ta'minlovchi boshqa materiallar bilan himoyalangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ishlab chiqarish jarayonida himoyalanmagan issiqlik izolyatsiyasiga faqat maydoni 200 m² dan ortiq bo'lmagan bitta bo'linmada bo'lishi va loyihaning qurilish qismining ishchi chizmalarida ko'rsatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+56. Xonalar tarafidan kemiruvchilardan himoya qilish uchun issiqlik izolyatsiyasining tepasida, poldan 1 m balandlikda, katakchalari 12x12 mm dan katta bo'lmagan po'lat simdan ishlangan to'r o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-bob. Muzlatkichlar binolari asoslari gruntlarini muzli ko'pchishdan himoya qilish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+57. Ichki xonalarida manfiy havo harorati bo'lgan muzlatkichlar binolarining asos gruntlarini loyihalashda qurilish-iqlimiy zonalarida muzli ko'pchishdan himoya qilish ko'zda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Asos gruntlarini muzli ko'pchishdan himoya qilishning asosiy usullari:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+gruntlarni sun'iy isitish tizimlarini (elektr bilan isitish, havo bilan isitish, muzlamaydigan suyuqlik bilan isitish) tashkil etish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shamollatiladigan yoki ventilyatsiya qilinadigan tagxonani qurish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ichki havo harorati musbat bo'lgan shamollatiladigan tagxonalarni qurish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+58. Muzlatkich binosi kengligining kamida 1/3 chuqurligigacha poydevor tagligidan pastga yoyilgan ko'pchimaydigan asos gruntlari mavjud bo'lsa, ular muzli ko'pchishdan himoya qilinishi talab etilmaydi. Bunda, pollar ostidagi to'ldirish ko'pchimaydigan tuproq bilan amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+59. Gruntni elektr yordamida isitish elektr kabelli isitish tizimi asosida amalga oshiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+60. Elektr kabelli isitish tizimi ichki muhitning manfiy harorati bo'lgan birinchi qavat yoki shamollatiladigan tagxonaning barcha xonalarida, shu jumladan qo'shni vestibyullarda, yo'laklarda, lift shaxtalarida amalga oshiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+61. Elektr kabelli isitish tizimining elektr quvvati issiqlik-texnik hisob kitoblari natijalariga ko'ra, isitish quvvatini issiqlik o'tkazuvchi qo'shimchalarni poydevorlar, ustunlar va devorlarning konstruksiyalarini hisobga olgan holda o'rnatiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+62. Elektr kabelli isitish tizimi grunt haroratini avtomatik nazorat qilish uchun mustaqil tizimlarga ega alohida seksiyalarda amalga oshiriladi. Har bir seksiyani bitta kamera ostida yoki o'xshash harorat rejimlariga ega bo'lgan kameralar guruhi ostida loyihalash tavsiya etiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+63. Elektr kabelli isitish tizimining ishonchli va tejamkor ishlashi uchun masofaviy harorat datchiklari bo'lgan elektron termostatlar tomonidan amalga oshiriladigan grunt haroratini 2-3 °S oralig'ida avtomatik boshqarishni qo'llash lozim. Harorat datchiki bor termostatlar har bir seksiya uchun o'rnatiladi. Haroratni kuzatish va o'lchash asboblari o'lchashning ±0,5 °S aniqligini ta'minlashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+64. Elektr kabelli isitish tizimida isitgich sifatida oynali va zirhli isitish kabellari yotqiziladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+65. Elektr kabelli isitish tizimining ishonchliligi va chidamliligini oshirish uchun ishchi kabelga qo'shimcha ravishda zaxira kabel o'rnatiladi. Ishchi va zaxira kabellari bir-biridan mustaqil ravishda ishlashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+66. Suyuqlik isitish tizimi beton yoki sement-qumli styajkaga yotqizilgan metall plastik yoki tikilgan polietilendan tayyorlangan quvur-isitgichlar seksiyalarini hamda suyuqlikni isitish va sirkulyatsiyasi uchun uskunalarni o'z ichiga oladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+67. Isitish uchun solishtirma issiqlik sig'imi 2,0-4,0 kJ/g·°S, qovushqoqligi va kimyoviy agressivligi past, muzlash nuqtasi minus 15 — minus 20 °C bo'lgan suyuqliklar (etilenglikol va boshqalar)dan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+68. Seksiyalar suyuqlikni yetkazib berish va qaytarish uchun taqsimlash kollektorlariga yoki to'g'ridan-to'g'ri magistral quvurlarga teng gidravlik qarshilik tamoyiliga muvofiq ulanadi. Suyuqlikni to'plagichga o'zi oqib tushishini ta'minlash uchun quvurlar kamida 0,02 % nishablikda yotqiziladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+69. Suyuqlikni isitish uchun muzlatkich moslamasining kondensatsiya issiqligidan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+70. Isitgich quvurli plitaning o'rtacha harorati 1°C-3°C oralig'ida ushlab turiladi, seksiyalardagi suyuqlikning haroratini 0,5 m/s tezlikda 5 °C-10 °S darajada qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+71. Elektr kabelli isitish tizimining ishlashini tartibga solish va grunt haroratini nazorat qilish uchun quyidagilarni ta'minlash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+nasosning siklik ishlashi vaqtida isitish plitasining haroratini avtomatik ravishda ushlab turish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kondensatordagi suyuqlik yetarli darajada qizdirilmaganda bug' issiqlik almashtirgichga avtomatik ravishda bug' berish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+har bir isitish seksiyasining kirish va chiqish joylarida magistral quvurlardagi suyuqlik haroratini nazorat qilish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+72. Shamollatiladigan tagxona qurishda muzlatkich binosining tagida erimay qoladigan grunt hosil bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+73. Tagxonani shamollatish shamol bosimi ta'sirida kamida bitta yo'nalishda yelvizakli shamollatish ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Muzlatkich binoni qurilish maydonchasiga joylashtirishda shamollarning yo'nalishi va tezligini hisobga olish lozim. Shamollatishni ta'minlash uchun muzlatkich binosini alohida joylashtirib loyihalashtirish lozim. Sovitiladigan omborxonadan eng yaqin binolargacha bo'lgan masofa ushbu binolarning kamida uch barobar balandligiga teng bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+74. Agar shamollatiladigan tagxona balandligi (
+h
+p
+)
+rejalashtirilgan grunt yuzasidan orayopma konstruksiyasining pastki qismigacha kamida 0,6 m bo'lsa va binoning kengligi (
+V
+)
+tagxona tabiiy shamollatilishda
+h
+p
+/
+V
+≥ 0,015 nisbat bilan cheklansa, shamollatiladigan tagxona tashkil qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Agar ushbu shart bajarilmasa, shamollatiladigan tagxonaning tabiiy ventilyatsiyasi tashqi havo bilan majburiy ventilyatsiya qilish moslamasi bilan almashtirilishi lozim (ventilyatsiyalanuvchi tagxona).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+75. Shamollatiladigan tagxona ichida balandligi tagxona balandligining 1/3 qismidan katta bo'lgan balkalar bo'lishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shamollatiladigan tagxonaga sovitgich (xladagent)ni tashishga mo'ljallangan muhandislik tarmoqlarini va quvurlarni joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+76. Shamollatiladigan tagxona ustidagi temir-beton orayopma elementlari sovuqqa chidamlilik markasi F300 dan kam bo'lmagan va suv o'tkazmaslik markasi W6 dan kam bo'lmagan betondan yasalgan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+77. Shamollatiladigan tagxonadagi gruntlarning mavsumiy muzlashining hisobli chuqurligi QMQ 2.02.01-98 ga muvofiq belgilanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8-bob. Issiqlik ta'minoti, isitish va ventilyatsiya
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+78. Havo harorati va binolardagi havo almashinuvi karraliligi
+12-jadvalga
+muvofiq olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | 12-jadval
+Xona | Havo harorati, o S | Havo almashinuvi karraliligi
+oqib kelishi | so'rib olish | favqulodda so'rib olish
+Muzlatkichlar uskunalari mashina va jihoz bo'linmalari | | | 
+Ammiak | 16 | Hisobga ko'ra, lekin 2 dan kam emas | QMQ 2.04.05 ga muvofiq
+Freon | 16 | Hisobga ko'ra, lekin 3 dan kam emas | bir xil
+Ammiakli muzlatkichli sovitish moslamalari uchun muzlatkich taqsimlash xonasi (ko'p qavatli muzlatkichlar uchun vestibyuldagi alohida xonalarda, bir qavatli muzlatkichlarda antresollarda) | 5 | - | Kamida uchta (davriy faoliyat) | -
+Sovitilayotgan omborning zinapoya katagi | 5 | - | - | -
+Liftlarning mashina bo'limi | 5 | - | - | -
+Tortuvchi akkumulyator batareyalarini zaryadlash xonasi | 16 | EO'Q bo'yicha hisobga ko'ra tabiiy so'rib olish | -
+Elektrolit | 16 | Hisobga ko'ra | -
+O'ziyurar mashinalarni ta'mirlash xonasi | 16 | 2 | 2 | -
+Zaryad qurilmalari xonasi | 5 | Hisobga ko'ra | -
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+79. Ammiakli sovitish uskunalarining mashina va jihozlari bo'linmalari xonalaridan chiqarilayotgan havoni tozalash QMQ 2.04.05-97 ga muvofiq ta'minlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+80. Favqulodda ventilyatsiya qilinuvchi xonalarda (chiqishda) ham, ularning tashqarisida ham (tashqi eshiklarda) ishga tushirish moslamalariga ega bo'lishi, shuningdek ichki havodagi ammiak konsentratsiyasi ruxsat etilgan maksimal darajadan oshib ketganda avtomatik ravishda ishga tushishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+81. Ammiakli sovitish uskunalarining mashina va jihozlari bo'linmalari xonalarini so'rib oluvchi va favqulodda ventilyatsiyasi uchun ventilyatorlar hamda elektr motorlar portlashdan himoyalangan holda ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+82. Sabzavot va mevalarni saqlash uchun muzlatkichlar binolari havo haroratini nazorat qilish va avtomatik ravishda ushlab turish imkonini beruvchi asbob va qurilmalar, shuningdek nisbiy namlikni nazorat qilish asboblari bilan jihozlangan bo'lishi lozim. Devor va shiftlarning ichki yuzalarida namlik kondensatsiyasi hosil bo'lishiga yo'l qo'yilmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9-bob. Suv ta'minoti va kanalizatsiya
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+83. Muzlatkichlar binolari maishiy-ichimlik, ishlab chiqarish hamda yong'inga qarshi suv ta'minoti va kanalizatsiya tizimlari bilan jihozlangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+84. Muzlatkichlar binolarining sovitiladigan qismi (transport yo'lagiga ega sovitish kameralari) ichki yong'inga qarshi suv ta'minoti bilan ta'minlanmaydi. Tashqi yong'inni o'chirish uchun suv iste'moli V toifasidagi binolar kabi olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+85. Muzlatkichlar binolarida ichki ishlab chiqarish suv ta'minoti tarmoqlari ochiq yotqizilishi lozim. Muzlatkichlar binolarida suv ta'minoti tarmoqlarini yotqizishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+86. Muzlatuvchi uskunalar mashinalari va jihozlarini sovitish uchun quyidagi asosiy ko'rsatkichlarga ega texnik sifatli suvdan foydalaniladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+umumiy qattiqlik — 2-6 mg-ekv/l;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+erkin karbonat angidridning mavjudligi — 10-100 mg-ekv/l;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+vodorod ionlarining konsentratsiyasi — rN = 6,5-8;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+loyqalik — 2-5 mg/l;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+temir — 0,1-0,3 mg/l.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+87. Suv iste'moli va suvni chiqarish normalari, shuningdek suv harorati
+13-jadvalga
+muvofiq olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 13-jadval
+Ishlab chiqarish jarayoni | Birlik o'lchovlar | Suv ta'minoti | Kanalizatsiya
+ | | suv iste'moli normasi, l | suv harorati, °S | suv chiqarish normasi, l
+Kameralarda havo muzlatkichlarining erishi: | | | | 
+musbat harorat bilan | m 2 yuzaning | 10 | kam emas | 10
+manfiy harorat bilan | bir xil | - | - | 3
+Kondensator va kompressorlarni sovitish | Pasport ma'lumotlariga ko'ra agregat
+Yuvish: | | | | 
+pollarni; | m 2 | 3 | 50 gacha | 3
+ko'tarish-transport vositalarini (el. yuklovchilar el. karlar); | 1 mashina | 50 | 50 gacha | 50
+inventarni | m 2 yuzaning | 4 | 60 dan kam emas | 4
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: Havo muzlatkichlari uchun muzdan erish vaqti 0,5 soat.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+88. Suv sepish kranlari tuzlangan baliq mahsulotlari kameralarida, zaryadlash stansiyalarida, elektrolitlar va o'ziyurar transport vositalarini ta'mirlash xonalarida 500 m
+2
+pol maydoni uchun bitta kran miqdorida, lekin har bir qavatga kamida ikkita krandan, yuk platformalarida — har 25 m dan so'ng o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tuzlangan baliq mahsulotlari kameralarida va yuk platformalarida quruq quvurli suv ta'minoti nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+89. Muzlatkich qurilmalari uchun aylanma suv ta'minoti tizimlari ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Havo muzlatkichlaridan erib tushgan suv suvni qayta ishlash tizimida yoki boshqa texnologik ehtiyojlar uchun ishlatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+90. Maishiy va ishlab chiqarish oqova suvlari maishiy kanalizatsiyaga alohida chiqargichlar orqali tashlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ifloslantiruvchi moddalar mavjud bo'lgan oqova suvlarni suv obyektlariga oqizmaslik choralari ko'rilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suv obyektlariga, xo'jalik obyektlari va tabiiy resurslarga (yerlar, o'simlik va hayvonot dunyosi, foydali qazilmalar) zarar yetkazilishiga yo'l qo'yilmasligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suvni tejash choralari ko'rilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suvlarni muhofaza qilish bo'yicha texnologik, o'rmon-melioratsiya, agrotexnika, gidrotexnika, sanitariya tadbirlari amalga oshirilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suvlarning bulg'alanishi, ifloslanishi va kamayib ketishining oldini olish maqsadida lokal oqova suv tozalash qurilma (inshoot)lari tashkil qilinishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer usti va yer osti suvlari to'planadigan maydonlarning ifloslanishiga yo'l qo'ymasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+91. Yuk platformasini yuvishdan chiqqan oqova suvlar maishiy kanalizatsiyaga tashlanishi lozim. Chiqarishlarda gidroqulflarga ega bo'lgan quduqlar o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.15-23 “Muzlatkichlar” shaharsozlik normalari va
+qoidalariga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Muzlatkichlar binolarining konstruktiv yechimlariga qarab yong'inga chidamlilik darajalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Olovbardoshlik darajasi | Konstruktiv yechim
+I | Tabiiy va sun'iy tosh materiallardan, yonmaydigan materiallardan foydalangan holda beton yoki temir-betondan yasalgan yuk ko'taruvchi va to'suvchi konstruksiyali binolar. Olovbardoshlik chegarasi R120 bo'lgan yuk ko'taruvchi devorlar, ustunlar va boshqa yuk ko'taruvchi elementlar. Olovbardoshlik chegarasi R30 bo'lgan chordoqsiz qoplamalar (fermalar, to'sinlar, tayanchlar) qurilish konstruksiyalari
+II | Temir-beton yoki po'lat karkasli binolar. Yuk ko'taruvchi konstruksiyalar — devorlar, kolonnalar va R90 olovbardoshlik chegaralari bo'lgan boshqa elementlar. Yong'inga chidamliligi R15 bo'lgan chordoqsiz qoplamalar (fermalar, to'sinlar, tayanchlar) qurilish konstruksiyalari. Qoplama konstruksiyalari — Yo2 dan past bo'lmagan guruh isitgichiga ega bo'lgan uch qatlamli yig'ma temir-beton panellar yoki metall qoplamali va yonmaydigan materiallardan “sendvich” panellar.
+III | Karkasli konstruktiv sxemaga ega binolar. Yuk ko'taruvchi konstruksiyalar — R45 olovbardoshlik darajasi bo'lgan devorlar, ustunlar va boshqa to'suvchi elementlar. Olovbardoshlik darajasi kamida R15 bo'lgan chordoqsiz qoplamalar konstruksiyalari. Yong'inga qarshi ishlov berilgan, metall karkasli oziq-ovqat mahsulotlarini stellajli saqlash uchun baland bir qavatli muzlatkichlar. To'suvchi konstruksiyalar — metall qoplamali va Yo1 guruh kompleks panellar (sendvich panellar). O'tdan saqlaydigan ishlovli yog'ochli qoplama konstruksiyasi.
+IV | Karkasli konstruktiv sxemaga ega binolar. R15 olovbardoshlik darajasiga ega yuk ko'taruvchi devorlar va ustunlar, chordoqsiz qoplamalar konstruksiyalari. To'suvchi konstruksiyalar — Yo2 guruh issiqlik izolyatsiyali uch qavatli temir-beton panellar yoki metall qoplamali va Yo2 guruh kompleks panellar (sendvich panellar).
+Hujjatga taklif yuborish
+Taklif turini tanlang
+Hujjatga taklif
+Texnik xatolik
+Qonunchilikka taklif berish
+qoidalari
+bilan tanishdim

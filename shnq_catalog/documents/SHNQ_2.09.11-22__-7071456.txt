@@ -1,0 +1,1356 @@
+============================================================
+ARCHHELP — SHNQ DOCUMENT
+============================================================
+CODE: SHNQ 2.09.11-22
+CATEGORY: agricultural
+LEX.UZ: https://lex.uz/uz/docs/-7071456
+TITLE: SHNQ 2.09.11-22 “Quruq maʼdanli oʻgʻitlar va oʻsimliklarni kimyoviy himoyalash vositalari omborlari” shaharsozlik normalari va qoidalarini tasdiqlash toʻgʻrisida
+============================================================
+
+SHNQ 2.09.11-22 “Quruq ma'danli o'g'itlar va o'simliklarni kimyoviy himoyalash vositalari omborlari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+SHNQ 2.09.11-22 “Quruq ma'danli o'g'itlar va o'simliklarning kimyoviy himoyalash vositalari omborlari” shaharsozlik normalari va qoidalari
+1-bob. Shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+2-bob. Atamalar va ta'riflar
+3-bob. Umumiy qoidalar
+4-bob. Omborlarning bosh rejasi
+5-bob. Hajmiy-rejalashtirish va konstruktiv yechimlar
+6-bob. Yong'inga qarshi talablar
+7-bob. Suv ta'minoti va kanalizatsiya
+8-bob. Isitish va shamollatish
+9-bob. Elektrotexnik qurilmalar
+10-bob. Avtomatlashtirish
+O'g'itlarni taxlash talablari
+Pestitsidlarni taxlash talablari
+Birlashtirilgan (unifikatsiyalashtirilgan) qattiq agroximikatlarning ko'rsatkichlari
+O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirining buyrug'i, 25.07.2024 yildagi 01/2-34-son
+Kuchga kirish sanasi
+15.08.2024
+Qo'shimcha axborot
+Asosiy rekvizitlar
+Kodifikatsiya
+Qayta ko'rib chiqilgan hujjatlar
+Hujjatni qayta ko'rib chiqishga asos bo'lgan hujjatlar
+Korrespondentlar
+Respondentlar
+Ulashish
+Telegram
+Facebook
+Twitter
+Instagram
+Hammasi
+Keyingi tahrirga havola
+Oldingi tahrirga havola
+QTUK bo'yicha indekslash
+QMQ bo'yicha indekslash
+O'zgartirishlar manbasi
+Rasmiy nashr manbasi
+Ko'rinish
+Рус
+Ўзб
+O'zb
+O'zb|Рус
+|
+[
+OKOZ:
+1.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.14.00.00 Qishloq xo'jaligi / 09.14.13.00 Kimyolashtirish. O'simliklarni zararkunanda va kasalliklardan himoya qilish]
+[
+TSZ:
+1.
+Tabiiy resurslar / Atrof tabiiy muhitni muhofaza qilish]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirining
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Buyrug'i
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.11-22 “Quruq ma'danli o'g'itlar va o'simliklarni kimyoviy himoyalash vositalari omborlari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+[O'zbekiston Respublikasi Adliya vazirligi tomonidan 2024-yil 14-avgustda hisobga olindi, hisob raqami 272]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasining Shaharsozlik
+kodeksi
+, O'zbekiston Respublikasi Prezidentining 2020-yil 13-martdagi PF-5963-son “
+O'zbekiston Respublikasining qurilish sohasida islohotlarni chuqurlashtirishga doir qo'shimcha chora-tadbirlar to'g'risida
+”gi hamda 2020-yil 27-noyabrdagi PF-6119-son “
+O'zbekiston Respublikasi qurilish tarmog'ini modernizatsiya qilish, jadal va innovatsion rivojlantirishning 2021 — 2025-yillarga mo'ljallangan strategiyasini tasdiqlash to'g'risida
+”gi farmonlariga muvofiq buyuraman:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. SHNQ 2.09.11-22 “Quruq ma'danli o'g'itlar va o'simliklarni kimyoviy himoyalash vositalari omborlari” shaharsozlik normalari va qoidalari
+ilovaga
+muvofiq tasdiqlansin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Quyidagilar o'z kuchini yo'qotgan deb topilsin:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi davlat arxitektura va qurilish qo'mitasi raisining 1996-yil 6-noyabrdagi 102-son
+buyrug'i
+bilan tasdiqlangan QMQ 2.09.11-97 “Quruq ma'danli o'g'itlar va o'simliklarni kimyoviy himoyalash vositalari omborlari” qurilish me'yorlari va qoidalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi davlat arxitektura va qurilish qo'mitasi raisining 2017-yil 28-apreldagi 142/1-son buyrug'i bilan tasdiqlangan QMQ 2.09.11-97 “Quruq ma'danli o'g'itlar va o'simliklarni kimyoviy himoyalash vositalari omborlari” qurilish me'yorlari va qoidalariga kiritilgan 1-son o'zgartirishlar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Mazkur buyruq O'zbekiston Respublikasi Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vazirligi, Qishloq xo'jaligi vazirligi, Favqulodda vaziyatlar vazirligi hamda Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi bilan kelishilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Ushbu buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vazir birinchi o'rinbosari S. XIDOYATOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Toshkent sh.,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 25-iyul,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+01/2-34-son
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kelishildi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vaziri I. ABDURAHMONOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 12-iyul
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qishloq xo'jaligi vaziri A. ABDUXAKIMOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 1-iyul
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Favqulodda vaziyatlar vaziri A. KULDASHEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 18-iyun
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi raisi B. YUSUPALIYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 14-iyun
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2024-yil 25-iyuldagi 01/2-34-son
+buyrug'iga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.11-22 “Quruq ma'danli o'g'itlar va o'simliklarning kimyoviy
+himoyalash vositalari omborlari” shaharsozlik normalari va qoidalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur shaharsozlik normalari va qoidalari (bundan buyon matnda SHNQ deb yuritiladi) yangi quriladigan va rekonstruksiya qilinadigan quruq ma'danli o'g'itlar, o'simliklarning kimyoviy himoyalash vositalari (bundan buyon matnda pestitsidlar deb yuritiladi) omborlarini loyihalashga oid talablarni belgilaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu SHNQning talablari o'tkir ta'sir qiluvchi zaharli moddalar omborlariga nisbatan tatbiq etilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-bob. Shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Ushbu SHNQda quyidagi shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar keltirilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.19-22 “Portlab-yonish va yong'in xavfi bo'lgan xonalar, binolar va tashqi qurilmalar toifalarini aniqlash”;
+SHNQ 2.01.02-04 “Bino va inshootlarning yong'in xavfsizligi”;
+SHNQ 2.09.02-19 “Ishlab chiqarish binolari”;
+SHNQ 2.09.04-09 “Ma'muriy va maishiy binolar”;
+SHNQ 2.09.17-21 “Sanoat korxonalarining bosh rejalarini loyihalash”;
+SHNQ 2.09.03-23 “Omborxonalar. Loyihalash me'yorlari”;
+SHNQ 2.04.09-07 “Bino va inshootlarning yong'in avtomatikasi”;
+SHNQ 2.09.21-22 “Yong'in-qutqaruv depolari va postlari”;
+SHNQ 2.04.02-19. “Suv ta'minoti. Tashqi tarmoqlar va inshootlar”;
+SHNQ 2.04.07-22 “Issiqlik tarmoqlari”;
+SHNQ 2.03.13-24 “Pollar”;
+QMQ 2.03.11-96 “Qurilish konstruksiyalarini korroziyadan himoya qilish”;
+SHNQ 2.09.01-19 “Qishloq xo'jaligi korxonalarining bosh rejalari”;
+QMQ 2.04.01-98 “Binolar ichki vodoprovodi va kanalizatsiyasi”;
+QMQ 2.04.05-97 “Isitish, ventilyatsiya va konditsiyalash”;
+QMQ 2.04.13-99 “Qozonxonalar qurilmalari”;
+SHNQ 2.04.17-19 “Turar joy va jamoat binolarini elektr jihozlari”;
+QMQ 2.01.05-19 “Tabiiy va sun'iy yoritish”;
+Elektr uskunalarining tuzilishi qoidalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 003-93 “O'zbekiston aholi punktlarini rejalashtirish va rivojlantirishning sanitariya qoidalari va me'yorlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 035-95 “Atrof muhit obyektlari va oziq-ovqat mahsulotlarida pestitsidlarning gigiyenaga oid me'yorlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 0067-24 “Pestitsidlarni zaharliligi va xavfliligiga ko'ra tasniflarga ajratishga doir gigiyenik talablar”
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 2.1.4.1074-01 “Ichimlik suvini markazlashtirilgan tartibi. Suvni sifatiga bo'yicha gigiyenik talablar sifat nazorati”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 12.2.012-75 “Ishlab chiqarish ishlari xavfsizligini ta'minlash uchun qurilmalar”.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-bob. Atamalar va ta'riflar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Ushbu SHNQda quyidagi atama va ta'riflardan foydalanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quruq ma'danli o'g'itlar
+— o'simliklarning, o'sishi, tuproqlarning hosildorligini oshiruvchi mayda donador, kristalsimon, kukun, changsimon ko'rinishdagi ozuqa moddalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+pestitsidlar
+— zararli organizmlarga qarshi kurashish uchun qo'llaniladigan moddalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+relsli ombor
+— temir yo'l transportidan mahsulotni qabul qilib olish va uni temir yo'l transportiga va avtotransport vositalariga uzatib berishga mo'ljallangan bino.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Ushbu SHNQda quyidagi qisqartmalar qo'llanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHH
+— sanitariya-himoya hududlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+AMTB
+— atrof muhitga ta'sirini baholash.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-bob. Umumiy qoidalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Temir yo'l transporti va suv orqali kemalarda keltirilgan quruq ma'danli o'g'itlar (keyingi o'rinlarda o'g'itlar deb yuritiladi) hamda pestitsidlarni omborlarga qabul qilib olish, ularni tashuvchi transportlarga uzatib berish qulay bo'lishi uchun omborxona binolarini temir yo'l yoki bandargoh (pristan)larga yaqin joyda joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. O'g'itlar va pestitsidlar omborlarining loyihalari qurilish maydonchasining tabiiy iqlim, muhandislik-geologik sharoitlarini hisobga olib ishlab chiqilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'g'itlar va pestitsidlar omborlarini qurish va loyihalash SanQvaN 0003-93 hamda SanQvaN 0006-20, SanQvaN 0067-24 talablariga muvofiq amalga oshirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. O'g'itlar va pestitsidlar omborlarini aholi punktlarining sanitariya-himoya zonalaridan tashqarida joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. O'g'itlar va pestitsidlar omborlarini muhofaza etiladigan tabiiy hududlar, suv havzalarining sanitariya-himoya zonalarida joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Yangi yoki rekonstruksiya qilinayotgan o'g'itlar xamda pestitsidlar omborlarini SHNQ 2.09.02-19 talablariga muvofiq joylashtirish va loyihalashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Qurish hamda ishga tushirish jarayonida kam chiqindili yoki chiqindisiz texnologiyalar, shuningdek zararli chiqindilar va chiqindilarni ushlab qolish, zararsizlantirish xamda yo'q qilish choralarini qo'llash orqali ifloslantiruvchi moddalar chiqarilishini kamaytirish choralarini ko'rish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. O'g'itlar va pestitsidlar omborlari bino va xonalarining toifalari SHNQ 2.01.19-22
+talablariga
+muvofiq hisob-kitoblar asosida loyihaning texnologik qismida belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. O'g'itlar va pestitsidlar omborlarining olovbardoshlik darajasi, yong'in xavfliligining sinfi SHNQ
+2.01.02-04
+talablariga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. O'g'itlar va pestitsidlar omborlarini kuchsiz yonuvchi Yo1 materiallardan loyihalash SHNQ
+2.01.02-04
+talablariga muvofiq amalga oshirilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. O'g'itlar va pestitsidlar omborlari (estakadalar, galereyalar, kanallar, bunkerlar, siloslar, tunnellar) SHNQ 2.09.02-19 ga muvofiq loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. O'g'itlar va pestitsidlarni ommaviy saqlash uchun omborlar bunker va gumbaz ko'rinishida bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15. Bunker omborlarini vertikal hajmli, dumaloq (silos) yoki to'rtburchak kesimli hamda uning balandligiga teng yoki kengligi (diametri) dan kattaroq bo'lishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunkerlar temir-beton yoki po'latdan tayyorlanishi, unga oziqalar yuqoridan kamar konveyer yordamida tushirish moslamasidan foydalanmasdan amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunker omborlari kam miqdordagi o'g'itlarni saqlash uchun mo'ljallangan bo'lib, bir necha ming tonnali qilib loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+16. Zamonaviy qurilish texnologiyalari quyidagilarni ta'minlashi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+devorlarning yuqori yuk ko'tarish qobiliyatini (devorlarga ashyolarni 10 metrdan oshiq balandlikda to'plash hamda saqlash hajmining yuqori qiymatlariga erishish imkonini berishi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ko'chma demontaj va yig'ish imkonini berishini.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18. O'g'itlar va pestitsidlar uchun mo'ljallangan omborlar binolarining umumiy maydoni tashqi devorlar (tashqi devorlar proyeksiyasi bo'yicha), tunnellar, maydonchalar, antresollar, rampalar va binolarga o'tish joylarini (yer ustidagi va yerto'la qavatlarini hisobga olib) maydonlarining umumiy yig'indisi sifatida aniqlanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+19. Idishlarga joylashtirilmagan o'g'itlarni pavilion ko'rinishidagi omborlarning polida uyum (to'plam) ko'rinishida joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20. Relsli omborlarda bo'linmalarning enini kamida 9,0 m, tarqatish joyida esa kamida 4,5 m bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+21. O'g'itlarni alohida saqlanishini ta'minlash uchun idishlarga joylanmagan o'g'itlarning har bir turini yoki bir necha silos bankalarda, bunkerlarda yoki pavilon ko'rinishidagi omborlarning bo'linmalarida joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+22. O'g'itlar uyumi (to'plami)ning sirti ombor tomyopmasining tagidan 0,2 m pastga qilib joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+23. O'g'itlar va pestitsidlarni omborlarda joylashtirishda mazkur SHNQning
+1
+va
+2-ilovalarida
+keltirilgan talablarga muvofiq amalga oshirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+24. Idishlarga joylangan o'g'itlarni yassi (tekis) yoki ustunsimon ishlab chiqarish idishida omborning polida yoki javonlarda joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25. Omborlardan tarqatish joylarida qoplarga joylangan o'g'itlarni ishlab chiqarish idishlaridan foydalanmasdan taxlanishini inobatga olib loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+26. O'g'itlar va pestitsidlar uchun ombor binolarini loyihalashda mazkur SHNQdan hamda SHNQ
+2.01.02-04
+da belgilangan yong'inga qarshi talablarga rioya qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+27. Konteynerlarga joylangan o'g'itlarni (ammiakli selitra bundan mustasno), ochiq maydonchalarda saqlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+28. Idishlariga joylangan yoki joylanmagan ammiakli selitra yopiq omborlarda saqlanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+29. Ammiakli selitra yoki boshqa portlash va yong'indan xavfli o'g'itlar bilan ishlar bajariladigan omborlarda quyidagi yong'in xavfsizligini ta'minlovchi talablarni inobatga olgan holda loyihalanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+dvigatellarning tutin chiqaruvchi quvurlarini uchqun o'chirgichlar bilan jihozlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochiq alangalanadigan o'g'itlardan foydalanish imkoniyatini cheklash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ishlarni bajarish joylarini yong'inni o'chirishni birlamchi vositalari bilan jihozlash.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30. Ammiakli selitraning g'aramlari va bo'linmaning devorlari orasidagi kenglik 1,0 m dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+31. O'g'itlar va pestitsidlar omborlarida ishlovchi ishchi, xizmatchi xodimlar uchun yordamchi-ma'muriy va maishiy binolar va xonalar SHNQ 2.09.04-09 talablariga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+32. Chuqursimon omborlarda ishlovchilarning soni bir semenada 25 kishidan ortiq bo'lmaganda, isitilmaydigan hojatxona va ombor binosida ishchilarni kiyimlarini saqlash uchun shkaflar hamda qo'l yuvgichlar loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+33. Chang hosil bo'ladigan omborlar, binolar, inshootlar, shuningdek o'g'itlarni aralashtirish joylari avtomobil va temir yo'llardan (kirish yo'llari bundan mustasno) kamida 60 m masofada va shamolning asosiy (ustuvor) esish yo'nalishini hisobga olgan holda joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+34. Ochiq holda o'rnatish mumkin bo'lgan texnologiya va energetikaga oid asbob-uskunalarni (aralash o'g'itlar tayyorlaydigan asbob uskunalarni o'rnatish, ortilgan yuklarni tushirish va yuklarni ortish qurilmalari) o'rnatish uchun ochiq maydonchalar bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+35. O'g'itlarni uyum ko'rinishida va idishda saqlash uchun ombor binolarini, zichlanmaydigan o'g'itlarni (donalangan o'g'itutlar, fosforit, ohaktosh, dolomit uni va boshqalarni) saqlash uchun esa silos va uning qutilarini loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+36. Chuqursimon omborlarda zichlanmaydigan o'g'itlarni (fosforit, ohaktosh yoki dolomit uni) 1000 t dan ortiq bo'lmaganda, ombor binosining alohida xonasida saqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+37. Omborxonalarda o'g'itlarning turi va saqlash usuliga bog'liq ravishda ichki pardevorlar bilan ikki qismga bo'lishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+38. Pestitsidlar uchun omborxona maydoni 500 m
+2
+gacha bo'lganda o'g'itlar uchun ombor binolari loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+39. Pestitsidlarni katta maydonda saqlashda ularni saqlash uchun alohida ombor binolari loyihalanishi, bunda 0 °S dan yuqori haroratlarda saqlanishi lozim bo'lgan pestitsidlar uchun isitiladigan omborxonalar bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+40. Pestitsidlar omborlaridagi barcha shiyponlar yonmaydigan materiallardan loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+41. Ammiakli selitrani saqlash uchun ombor binolari bir qavatli va olovbardoshlik darajasi II dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+42. Ammiakli selitra uchun omborxonalarda boshqa moddalar va materiallarni saqlashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43. Qoplangan ammiakli selitraning g'aramlarini umumiy og'irligi 700 t dan oshmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Texnikalar o'tishi uchun g'aramlar orasidagi masofa 1,5 m, o'tish joylari 1,0 m dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+44. O'g'itlar va pestitsidlarni xossalari bo'yicha tegishli bo'limlarda joylashtirib loyihalanishi, bunda har bir bo'limda pestitsid va o'g'itlarni vazifasi, nomlanishi, preparatlik shakliga ko'ra saqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45. Omborlarni loyihalashda quyidagilarni inobatga olish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ombordagi texnologiyaga oid jarayonlarni kompleks mexanizatsiyalash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+noxush sanitariya sharoitlarini vujudga keltirishi mumkin bo'lgan (idishlar, asbob-uskunalar, pollar va to'suvchi qurilmalarni yuvishda) xavfli va zararli ishlab chiqarish omillarining manbalari hisoblanuvchi chiqindilarni o'z vaqtida chiqarib tashlash va zararsizlantirish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-bob. Omborlarning bosh rejasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+46. Omborlarning yer maydoni va mavjud bo'lgan obyektlarni kengaytirish uchun yer maydonida quyidagilar hosil bo'lishini hisobga olgan holda rejalashtirish kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aeroiqlim xususiyatlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hududning relefi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tabiiy shamollatilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+atmosferada tashlamalarning tarqalishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tuman va atmosfera havosi ifloslanishining darajalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+47. Qoniqarsiz aeroiqlim sharoitga ega bo'lgan hududlarda ushbu SHNQning
+1-jadvalida
+keltirilgan I va II-sinf korxonalarini SanQvaN 0350-2017, SanQvaN 0067-24 ga muvofiq joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+48. Sanitar himoya hududi (bundan buyon matnda SHH deb yuritiladi) o'lchamlari hamda ishlab chiqarish sinflari SanQvaN № 0350-17, SanQvaN 0067-24 ga muvofiq olinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+49. Korxonalarni rekonstruksiya qilish paytida ular aholi turar joylariga yaqin joylashganda SHHlar hajmini texnik-iqtisodiy asoslantirgan holda o'zgartirishlar kiritilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50. O'g'itlar va pestitsidlar relsli (temir yo'l) va bandargoh (port) omborlarining bosh rejalarini loyihalash SHNQ 2.09.17-21 ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Chuqursimon omborlarning bosh rejalarini SHNQ 2.09.01-19 ga muvofiq loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+51. O'g'itlar va pestitsidlar saqlanuvchi omborlarni loyihalashda turar joylar, ma'muriy va sanoat binolarini shamol yo'nalishiga teskari qilib joylashtirish, bunda o'g'itlar va pestitsidlarning hidlari ushbu binolarga shamol orqali tarqalmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+52. O'g'itlar va pestitsidlar omborlari, binolari va inshootlarining orasidagi masofalar olovbardoshlik darajasiga bog'liq holda SHNQ 2.09.01-19 ga muvofiq qabul qilish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+53. Omborxona binolarining tashqi devorlarini perimetri bo'yicha nishab yo'lka (otmostka)ning eni, bino tom yopmasini devoridan konsol qilib chiqarilgan qismining enini 0,3 m, nishabligini esa 0,05 — 0,1 bo'lgan to'shamalar loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+54. Relsli (temir yo'l) omborlarida pestitsidlar va o'g'itlarni qabul qilish maydonini joylashtirishda, shiyponning ostida ushbu maydondan va unga tutashgan hududdan (yo'lkadan) eni 15 m bo'lgan yomg'ir suvlari chiqarib yuboradigan kanalizatsiya quvuri bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+55. O'g'itlar va pestitsidlar omborxonalari loyihasining bosh rejasini ishlab chiqishda SHNQ 2.09.01-19 ga muvofiq AMTB inobatga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+56. Superfosfat o'g'itlar saqlanuvchi omborlarning SHH masofasi SanQvaN 0350-17 va SanQvaN 0067-24 hamda quyidagi
+1-jadvalga
+muvofiq aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 1-jadval
+T/r | Obyektlar | SHH, m | Sinfi
+1. | Omborlar: kimyo ishlab chiqarish inshootlari va obyektlari | 1000 | I
+2. | superfosfat o'g'itlar ishlab chiqaruvchi korxonalar | 1000 | I
+3. | pestitsidlar ishlab chiqaruvchi korxonalar | 1000 | I
+4. | 500 tonnadan ortiq zaharli kimyoviy moddalarni saqlash uchun | 500 | II
+5. | 50 tonnadan ortiq zaharli kimyoviy moddalarni saqlash uchun | 300 | II
+6. | o'g'itlar va 50 tonnadan ortiq zaharli kimyoviy moddalarni saqlash uchun | 300 | III
+7. | fosforli (apatit) konsentratlarni tushirish joylari va 150 ming.t/yil fosforli un uchun mo'ljallangan ochiq omborlar | 300 | III
+8. | o'g'itlar va 50 tonnagacha zaharli kimyoviy moddalarni saqlash uchun omborlar o'g'itlar va o'simliklarni himoya qilish vositalari uchun omborlar | 100 | IV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+57. O'g'itlar va pestitsidlarni saqlash bo'yicha ombor binolari va inshootlaridan korxonalar va boshqa obyektlarni bino va inshootlarigacha bo'lgan masofa SanQvaN 0035-95 ga hamda SanQvaN № 0006-20, SanQvaN 0067-24 ga muvofiq aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+58. O'g'itlar va pestitsidlar omborlarining binolari va inshootlarini joylashtirishni sanitariya, yong'in, zilzila, ekologiya va texnologiya hamda maydonchaning iqlimiy va relyef sharoitlarini hisobga olib belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-bob. Hajmiy-rejalashtirish va konstruktiv yechimlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+59. O'g'itlar va pestitsidlar uchun ombor binolarini bir qavatli, eni va balandligi bir xil bo'lgan parallel joylashgan tarxda to'g'ri to'rtburchak shaklida loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+60. Omborxona binolarining o'zaro balandliklaridagi farq 1,2 m dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+61. Ko'p qavatli ombor binolarini loyihalashtirish texnik-iqtisodiy asoslangan bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+62. Bir qavatli ombor binolarini loyihalashda quyidagi talablarga rioya qilish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+oraliqlari 12 m, 18 m va 24 m, pestitsidlar uchun binolarda oraliq 6 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tayanchlar (ustunlar) qadam oralig'i 6 m, chetki qator bo'yicha 3 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+balandliklar (poldan tayanchdagi yuk ko'taruvchi qurilmaning tagigacha) 6 m, 8,4 m va 10,8 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ammiakli selitra uchun (tagliksiz maxsus qoplarda saqlanganda) va pestitsidlar uchun ombor binolarida 3,6 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'g'itlar uchun maydoni 1200 m
+2
+dan ortiq bo'lmagan ombor binolarini balandligi 4,8 m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+63. Tashqi va ichki yuk ko'taruvchi devorlarning materiallari texnik topshiriqqa asosan qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+64. Ombor binolarining, asbob-uskunalarning hajmlari va o'g'itlar hamda pestitsidlarni taxlash, omborlarning ichida harakatlanuvchi mexanizmlarning balandliklari SHNQ 2.09.02-19 ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+65. O'g'itlar va pestitsidlarni saqlash binolarining yong'inga qarshi devorlar oralig'i SHNQ 2.09.21-22 hamda quyidagi
+2-jadvalga
+muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | 2-jadval
+Omborlar toifasi | Olovbardoshlik darajasi | Binolardagi yong'inga qarshi devorlari orasidagi qavatning maydoni, m 2
+bir qavatli | ikki qavatli | ko'p qavatli
+A | II | 2500 | | 
+B | II | 3500 | | 
+V | II | 5000 | 3500 | 2500 (3)
+ | III | 1500 | 1000 | 
+ | IV | 1000 | 500 | 
+ | V | | | 
+D | II | cheklanmagan
+ | III | 2500 | 1500 | 
+ | IV | 1000 | 500 | 
+ | V | | |
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh. Ushbu jadvalda keltirilgan qavs ichidagi son yo'l qo'yilgan eng ko'p qavatlar sonini bildiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+66. Ombor binolaridan odamlarni evakuatsiya qilish yo'llari (evakuatsiya chiqishlarning soni va joylashuvi, ish joylaridan chiqishgacha bo'lgan masofa, o'tish joylari, yo'laklar, eshiklarning o'lchamlari) SHNQ 2.01.02-04 va SHNQ 2.09.02-19 larga muvofiq qabul bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+67. Omborchi, hisobchi (buxgalter) va operatorlarning ish joylarini o'g'itlar va pestitsidlar saqlash texnologiyasining talablari asosida bevosita omborxonalarda joylashtirish va balandligi 1,8 m oynali pardadevorlar bilan to'silgan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+68. O'g'itlar va pestitsidlar uchun omborxonalarining portlash va yong'in xavfi toifalari SHNQ 2.01.19-22 ga muvofiq aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+69. SHNQ 2.01.19-22 ga muvofiq “A” va “B” toifali omborxonalarni yerto'la va yarim yerto'la (sokol) qavatlarida joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+“V” toifali yerto'la va yarim yerto'la qavatlari avtomatik yong'in o'chirish qurilmalari bilan jihozlangan bo'lishi, bunda ushbu qavatlarning maydoni 3000 m
+2
+dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+70. Ammiakli selitra uchun ombor binolarining yuk ko'taruvchi konstruksiyalarini temir-betondan loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ammiakli selitra ombor binolarini yog'och konstruksiyalardan loyihalashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+71. Natriyli va kalsiyli selitralarni hamda yog'och qurilmalarni ushbu o'g'itlar bilan bevosita tutashuviga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+72. Pestitsidlar uchun isitiladigan ombor binolari va xonalarining devorlarini, yengil betonlar (serg'ovak va g'ovak) hamda g'isht va tabiiy toshdan loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+73. SHNQ 2.01.19-22 ga asosan portlab-yonuvchi va yonuvchan pestitsidlarni saqlash uchun omborxonalar konstruktiv yong'in xavfi K0 sinfli va boshqa xonalarni olovbardoshligi EI45 dan kam bo'lmagan devorlari bilan ajratilgan bo'lishi hamda ushbu devorlardagi eshiklarning olovbardoshligi EI30 dan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+74. Ammiakli selitrani (suvga chidamli nitrat bundan mustasno) 1500 t dan ortiq bo'lmagan miqdorda saqlash uchun omborxonalarni boshqa xonalardan, shuningdek o'g'itlar va pestitsidlar uchun mo'ljallangan omborxonalarni yonmaydigan materiallardan ishlangan yaxlit (darchalarsiz) olovbardoshligi R45 dan kam bo'lmagan to'siqlar bilan ajratilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+75. Olovbardoshlik darajasi IV va yong'indan xavflilik sinfi S2 bo'lgan bir qavatli omborlarda umumiy maydoni 300 m
+2
+dan ortiq bo'lmagan “A” va “B” toifali xonalarni joylashtirishga yo'l qo'yilishi, bunda ushbu xonalar yong'inga qarshi 1-turdagi to'siqlar va 3-turdagi orayopmalar bilan ajratilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+76. Ombor binolarining tomiga to'siqlar, yong'in narvonlari va tomga chiqish yo'llari SHNQ 2.09.02-19 ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+77. “A” va “B” toifalarga mansub binolarda yengil olib (yechib) qo'yiladigan to'suvchi konstruksiyalarni loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yengil olib qo'yiluvchi konstruksiyalar sifatida deraza oynalari va fonarlardan foydalanilishi, bunda oynavand maydon yetarli bo'lmaganda po'lat, alyuminiy listlar bilan qoplangan konstruksiyalar va sovuq o'tkazmaydigan materiallardan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+78. Bir qavatli, olovbardoshlik darajasi II va III bo'lgan, ko'p qavatli javonlari bilan jihozlangan ombor binolarida yong'in vaqtida tutunni chiqarib tashlovchi qurilmalar, shaxtalar QMQ 2.04.05-97 ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+79. SHNQ 2.09.21-22 talablari muvofiq yong'in xavfliligi Yo3 va Yo4 guruhlariga mansub materiallardan tayyorlangan yorug'lik o'tkazuvchi elementli zenit fonarlari, olovbardoshlik darajasi I, II va III, yong'in xavflilik sinfi S0 bo'lgan binolarda “G” va “D” toifadagi xonalarda va mayda shag'aldan iborat himoya qatlami bo'lgan material qo'llanilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunday fonarlarning yorug'lik o'tkazuvchi elementlarining maydoni umumiy qoplamali maydonning 15 foizdan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+80. Ammiakli selitrani 1500 t dan ko'p bo'lmagan miqdorda saqlash uchun omborxonalarni (suvga turg'un bo'lgan selitra bundan mustasno) boshqa xonalardan, o'g'itlar va pestitsidlar uchun omborxonalardan, yaxlit (darchalarsiz) yong'inbardoshligi kamida 0,75 bo'lgan yonmaydigan pardevorlar bilan ajratishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+81. O'g'itlar uchun omborxonalarni qismlarga yoki o'g'itlar uyumining ushbu xonalarni tashqi devorlaridan ajratuvchi pardevorlari yog'ochdan, selitra uchun omborxonalarda esa temir-betondan loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+82. Pardevorlar balandligi 0,6 m ga karrali va ushbu pardevorlar oldidagi o'g'itlar g'aramining balandligidan kamida 0,2 m ga ortiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+83. SHNQ 2.09.17-21 ga asosan o'g'itlar va pestitsidlar uchun isitilmaydigan ombor binolarining tom yopmalarini to'lqinsimon profnastil, rulonli to'lqinsimon tunuka materiallardan (panjara taxtalar yoki stropilalar bo'yicha) taxtalar orasidagi bo'ylama va ko'ndalang birikmalarni zichlash bilan loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+84. Ichki havoning musbat haroratlarida saqlanishi lozim bo'lgan pestitsidlar uchun isitiladigan ombor binolari va xonalarining tom yopmalarini sovuq o'tkazmaydigan (teploizolyatsiya) materiallardan loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+85. O'g'itlar va pestitsidlar uchun ombor binolarini ichki novlarsiz enini 72 m dan ortiq bo'lmagan qilib loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tom qoplamasining chiqarmasi (tashqi devorlar sirtidan) kamida 0,3 m, o'g'itlar tashqi devorlar bilan tutashuvchi binolarda esa kamida 0,7 m bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+86. O'g'itlar va pestitsidlar uchun ombor binolarining pollarini loyihalash SHNQ 2.03.13-24 ga hamda mazkur SHNQning talabalariga muvofiq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+87. Agressiv muhitga ega xonalardagi pollarning kimyoviy chidamli qoplamalari uchun materiallar QMQ
+2.03.11-96
+ga muvofiq tanlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+88. O'g'itlar uchun (ammiakli selitra bundan mustasno) ombor binolarining pollarini asfalt-betondan loyihalanishi, ammiakli selitra uchun esa ombor binolarida kislotabardosh qoplamali uchqun o'tkazmaydigan pollar bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+89. Pestitsidlar uchun omborxonalardagi pollar kislotalar va ishqorlar eritmalari ta'siriga chidamli bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Pestitsidlar uchun xonalarda asfalt-betonli pollarni loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+90. A, B va V toifalariga oid bino va inshootlar, shuningdek o'g'itlar va pestitsidlar omborlarini boshqa bino va inshootlarga nisbatan shamolga teskari qilib joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ammiakli selitra uchun omborxonalarda chuqurchalar, sun'iy ariqlar, novlar poldagi boshqa chuqurliklarni qurishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+91. O'g'itlar va pestitsidlar uchun ombor binolarini sathi qurilish maydonchasidagi sizot suvlarining xavfli kapillyar ko'tarilish sathidan va binolarga tutashuvchi qismlarini rejalashtirilgan sathdan kamida 0,2 m ga yuqori bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+92.
+SHNQ 2.03.13-24
+ga muvofiq pestitsidlar uchun mo'ljallangan omborxona polining sathi yuk platforma (rampa)lariga ega bo'lgan binolarda o'g'itlar uchun mo'ljallangan omborxonalar polining sathi platforma sathidan 0,02 m yuqori bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+93. Yog'ingarchiliklarni va talk suvlarini (yomg'ir, qor, dul) omborxonaga kirib ketishini oldini olish uchun omborxona polining sathi, yuk ko'tarish platformasining sathidan past bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+94. Temir yo'l transportini yuk ko'tarish platformasining balandligi 1520 mm izli temir yo'l relsining yuqori qismining belgilangan belgisi bilan 1,1 m qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+95. Atomobil transportini yuk ko'tarish platformasini balandligini yuk ortish yoki yukni tushirish maydoniga kirish yo'lining yuzidan 1,2 m teng qilib loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+96. Temir yo'l relsli omborlaridagi suyuq agroximikatlarni quyish joy (punkt)lari quyidagilar bilan to'liq ta'minlanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yuqori quyilish joylarida estakadaning balandligi 3,5 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+eni 1,5 m dan kam bo'lmasligi, bunda uning uzunligi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bitta qo'yilish ustunli bo'lsa 6 m dan kam bo'lmagan;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ikki va undan yuqori qo'yilish ustunli bo'lganda ustunlarning har tomonidan oraliq masofalari 3 m dan oshmagan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+97. Estakadalarni o'rnatishda, temir yo'l izlarini joylashuvini, uning tashqi o'lchamlarini va temir yo'l sisternalaridan foydalanishda xavfsizlik talablariga rioya etilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+98. O'g'itlar uchun omborxona binolarini yuk ko'taruvchi devorlarining kapillyar namlanishga qarshi gidroizolyatsiya loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+99. Yukli platformalariga (rampalariga) ega binolarda o'g'itlar uchun ombor xonalarining polining sathi platforma sathidan 0,02 m dan yuqori bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+100. O'g'itlar va pestitsidlar uchun ombor binolarining darvozalarini ikki yoqlama ochiladigan qilib loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ishchi xodimlarni evakuatsiya qilish va avtomobil transporti uchun mo'ljallangan ikki yoqlama ochiladigan, suriladigan darvozalar orqali binodan chiqish yo'nalishi bo'yicha ochiladigan eshiklar (ostonasiz yoki balandligi 0,1 m dan ortiq bo'lmagan ostonali) bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+101. SHNQ 2.09.04-09 ga asosan o'g'itlar uchun omborxona binolaridagi derazalarni (pol ustida harakatlanuvchi mexanizmlar qo'llanilganda) tashqi devorning yuqori qismida, pestitsidlar uchun ombor binolari va xonalarida esa qatnov yo'llarini yoritilishini hisobga olib temirdan yasalgan stellajlar (javonlar) orasida joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.05-19 ga asosan tabiiy yoritilganlik koeffitsiyenti yonboshdan yoritilishida 0,1 ha teng qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+102. Pestitsidlar uchun omborxonalardagi derazalarni kamida 20 foizi ochiladigan tavaqali qilib loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+103. O'g'itlar uchun omborxona binolari va xonalarini texnik asoslab berilganda yoritish tirqishlarsiz loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+104. Ombor binolaridagi kolonnalar va darvoza kesakisi nometall materiallardan bo'lganda, transportlarni to'la yuk bilan intensiv harakatlanishi natijasida ularni mexanik shikastlanishlaridan himoyalangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+105. O'g'itlar va pestitsidlar uchun mo'ljallangan ombor binolarini inshootlarini loyihalashda, ularning konstruksiyalarini SHNQ 2.03.11-96ga muvofiq korroziyadan hamda kuchli ta'sir etuvchi agroximikatlarning ta'siridan himoya qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+106. Ammiakli selitralar saqlanadigan omborlarda yaxlit ombor binolarida uskunalarga xizmat ko'rsatish, ishlab chiqarish ishlarini xavfsiz bajarilishi ta'minlovchi maydonchalar, shuningdek ko'priklar GOST 12.2.012-75 ga muvofiq to'shama va balandligi 0,15 m yon devorlarga (chekkalarga) ega bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+107. O'g'itlar uchun omborxona binolariga temir yo'llarning kirishi, yuk platformalari (rampalari), transport vositalarining o'tish uchun panduslarini SHNQ 2.09.03-23ga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+108. Ammiakli selitra ombor binolarida temir yo'llarning kirishiga yo'l qo'yilmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-bob. Yong'inga
+qarshi talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+109. O'g'itlar va pestitsidlar omborxonalari uchun SHNQ 2.04.09-07 ga muvofiq avtomatik yong'in o'chirish va signalizatsiya vositalari loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Maydoni 100 m
+2
+dan 500 m
+2
+gacha bo'lgan pestitsidlar saqlash uchun omborxonalar avtomatik yong'in signalizatsiyasi bilan jihozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+110. Maydoni 500 m
+2
+dan ortiq bo'lgan omborxonalarda SHNQ 2.01.02-04 ga muvofiq quyidagilar bajarilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+alangalanish harorati 120 °S dan past bo'lganda pestitsidlarni saqlash xonalari avtomatik yong'in o'chirish tizimi bilan jihozlanishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+alangalanish harorati 120 °S dan yuqori bo'lganda pestitsidlarni saqlash xonalari avtomatik yong'in signalizatsiyasi tizimi bilan jihozlanishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xonaning maydoni olovbardoshlik chegarasi kamida R45 bo'lgan devorlar oralig'ida aniqlanishi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+111. SHNQ 2.01.02-04 ga muvofiq qadoqlangan o'g'itlarni, ammiakli selitrani saqlash uchun maydoni 4000 m
+2
+gacha bo'lgan omborlar yong'in signalizatsiyasi, maydoni kattaroq bo'lgan omborlar avtomatik yong'in o'chirish qurilmasi bilan jihozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+112. Omborxonalar avtomatik yong'in o'chirish qurilmalari bilan jihozlanganda mazkur SHNQning
+2-jadvalida
+keltirilgan qavatlar maydonini 100 foizga ko'paytirishga yo'l qo'yiladi (olovbardoshlik darajasi IV va V bo'lgan binolar bundan mustasno).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+113. Yong'in sodir bo'lgan vaqtida avtomatik yong'in o'chirish qurilmasi yoki yong'in signalizatsiyasi ishlab ketilganda bir vaqtning o'zida barcha havo almashtirish tizimlari avtomatik ravishda o'chirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+114. Suyuq agrokimyoviy moddalarni saqlash omborlarida portlovchi gaz aralashmalari to'planishi mumkin bo'lgan yerto'lalarni va yer osti kanallarini o'rnatishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+115. Boshi berk temir yo'llar va estakadani loyihalashda, yong'in sodir bo'lgan vaqtida sisternalarni ajratilishini ta'minlash uchun yo'lning hisobiy uzunligini tayanch brus tomoniga 20 m ga uzaytirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+116. Omborlar hududi va binolarida yong'inni o'chirishning birlamchi vositalari va yong'inga qarshi uskunalarni joylashtirilishi SHNQ 2.09.21-22 ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+117. Odamlarni yong'indan xabardor va evakuatsiya qilishni boshqarish tizimlari SHNQ 2.04.09-07 ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-bob. Suv ta'minoti va kanalizatsiya
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+118. O'g'itlar va pestitsidlar omborlarining ichki suv ta'minoti va kanalizatsiya quvurlarini SHNQ 2.04.02-19 va QMQ 2.04.01-98 larga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+119. Pestitsidlar uchun ombor binolari va xonalarida ishlab chiqarish toifasiga ko'ra suv ta'minot tizimini SHNQ 2.04.02-19 ga muvofiq suv quvurlari bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+120. Ombor joylashgan hududda suv quvurlarining markazlashgan tizimlari bo'lmaganda, ombor suv quvurlarini yaqin mahalliy manbalardan ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+121. Korxonada suv ta'minotining aylanma hamda takroriy tizimlarini tashkil etish orqali ishlab chiqarish ehtiyojlari uchun ichishga yaroqsiz suvlardan foydalanilishi, bunda o'g'itlar uchun omborxonalarda ishlab chiqarish suv quvurlari nazarda tutilmasligiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+122. Omborlarining ishlab chiqarish ehtiyojlari uchun suvning sarfi va talab qilinuvchi suvning erkin bosimini texnologiyaga va asbob-uskunaning texnik tavsifiga muvofiq qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+123. SHNQ 2.04.02-19 ga muvofiq ishlab chiqarish suv quvurlari bilan jihozlangan pestitsidlar uchun omborlar va binolari hamda xonalarida diametri 20 mm, ta'sir radiusi 30 m va sochilishdagi bosimi kamida 5 m bo'lgan (pol va javonlarni yuvish uchun) jo'mraklar o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+124. Omborxona tarkibida suyuq ammiak va konservantlar joylashganda agressiv suyuqliklar xizmatchilarga tekkanda, ushbu suyuqlikni tezlik bilan yuvish uchun suvni yuqori bosimda tez oqizadigan dush va avariya holati uchun hajmi 200 l dan kam bo'lmagan suv idishi bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+125. Xizmatchilarga ammiak va konservantlar agressiv suyuqliklar tegish ehtimoli mavjud joylarda avariya holati uchun dushlar loyihalanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+126. Pestitsidlarni saqlash uchun xonalardagi pollar va javonlarni, idishlar va transport vositalarini yuvishdan hosil bo'lgan ishlab chiqarish oqova suvlarni korxonaning tozalash inshootida neytrallashtirilib va zararsizlantirilib, ushbu SHNQning
+121-bandida
+keltirilgan tizimlarga qayta foydalanish uchun berilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8-bob. Isitish va shamollatish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+127. O'g'itlar va pestitsidlar uchun ombor binolari va inshootlarini quyidagilarga muvofiq loyihalash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+isitish va shamollatish havoni shamollatish va sovitishni — SHNQ 2.04.05-97 ga;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qozonxona qurilmalarini — QMQ 2.04.13-19 ga;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+issiqlik tarmoqlarini — SHNQ 2.04.07-22 ga.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+128. O'g'itlar va pestitsidlar omborlarining issiqlik ta'minotini texnik iqtisodiy asoslanganda QMQ 2.04.13-19 ga muvofiq qozonxonalar loyihalanishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+129. Pestitsidlar 0 S dan yuqori haroratda saqlanadigan omborxonalarda, pestitsidlar sifatini tekshirishga mo'ljallangan tajriba o'tkazish xonalari, qadoqlash va qayta idishlarga joylash xonalarini isitish vositalari bilan jihozlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+130. O'g'itlar va pestitsidlar omborxonalarida (yuqori uchuvchan pestitsidlar bo'limidan tashqari), bir soatda bir marta havo almashinuvini ta'minlovchi tabiiy shamollatishni nazarda tutiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+131. Loyihaning texnologiyaga oid qismining talablariga asosan pestitsidlar uchun omborxonalarda, xamda pestitsidlarni qadoqlash va qayta idishga joylash xonalarida avariya holati ro'y berganida omborxonani tezlik bilan shamollatish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+132. Meteorologik sharoitlarni ichki havoning harorati, nisbiy namligi va harakatlanish tezligini omborxonalarning isitilishi va shamollatishini loyihalashda ushbu SHNQning
+3-jadvaliga
+muvofiq qabul qilish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+133. SHNQ 2.01.19-22 ga muvofiq omborxonalarda va ulardagi tashish yo'laklarida hosil bo'lgan yoki ajralib chiqqan portlovchi va portlab-yonishga xavfli chang va moddalarni chiqarib tashlash uchun mahalliy so'rish tizimlarini loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shamollatish qurilmalari ombor binosining tashqarisiga joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+134. Shamollatish tizimida avariya holati yuz berganda, xonada zaharli moddalarning ajralib chiqishi ro'y berganida, shamollatish tizimini mexanik usulida boshqarish qurilmasi orqali bajarilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+135. Ifloslangan oqova suvlarini yig'uvchi rezervuarga yuborilishi, bunda keyinchalik uni o'g'it sifatida ishlatish yoki sanitar xizmati tomonidan ruxsat berilgan joylariga olib borish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+136. Isitish asboblarini loyihalashda QMQ 2.04.05-97 talablariga muvofiq silliq yuzali qo'l yetishi qiyin bo'lmagan, belgilangan joyga o'rnatish (va tirqishlarsiz) lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | 3-jadval
+T/r | Xonalarning nomi | Yilning sovuq va o'tish davrlarida xonalardagi sharoitlar
+havoning harorati ° S | nisbiy namlik, foiz yuqori emas | havoning harakatlanish tezligi, m/s, yuqori emas
+1. | O'g'itlar uchun omborxonalar va pestitsidlar uchun isitilmaydigan xonalar | normalanmaydi | 0,3
+2. | Pestitsidlar uchun omborxonalar | 8 — 10 | 75 | 0,4
+3. | Pestitsidlarni qadoqlash va qayta idishga joylash xonalari: | | | 
+ | a) pestitsidlarni saqlash vaqti davomida | 8 — 10 | 75 | 0,4
+ | b) pestitsidlarni qadoqlash va qayta idishga joylash ishlari vaqti davomida | 16 — 18 | 60 | 0,3
+4. | pestitsidlar sifatini tekshirish uchun tajribaxonalar | 20 — 22 | 60 | 0,3
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: Ushbu jadvalda keltirilgan xonalardagi havoning hisobiy ko'rsatkichlari yilning iliq davriga nisbatan tatbiq etilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9-bob. Elektrotexnik qurilmalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+137. Elektr qurilmalar va ularni o'rnatish SHNQ 2.01.05-19 ga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+138. O'g'itlar va pestitsidlar omborlarining elektr ta'minoti SHNQ 2.01.05-19 ga muvofiq uchinchi toifadagi ishonchlilik bo'yicha hisoblanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+139. Chuqursimon omborlarni elektr ta'minoti SHNQ 2.01.05-19 ga muvofiq qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+140. A, B, V, toifadagi omborxonalarda joylashgan barcha elektr qurilmalarini binodan tashqarida yonmaydigan devorda yoki alohida tayanchdagi plombalanuvchi moslamali metall shkafda o'rnatiluvchi umumiy to'xtatish apparati (rubilnik) yordamida to'xtatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+141. O'g'itlar va pestitsidlar uchun omborxonalarning yashindan himoyalanishi Elektr uskunalarining tuzilishi qoidalariga muvofiq amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Omborlar yashindan himoyalanishning uchinchi toifasiga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Pestitsidlar va o'g'itlarni saqlash uchun ombor binolarida ishonchlilik darajasiga ko'ra, avtomatik yong'indan himoya qilish tizimlarini elektr ta'minoti SHNQ 2.01.05-19ga muvofiq I toifadan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+142. Elektr yoritgichlarning o'chirgichlari va shamollatgichlarning ishga tushirgichlarini ombor devorlarining tashqi tomonida metall shkaf (quti)larning ichida o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+143. Omborxona ishchilarning ish joylarida qo'shimcha elektr yoritgichlarni inobatga olib loyihalash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+144. Yuk platformalarida (rampalarida) temir yo'l vagonlarini yoritish uchun SHNQ 2.01.05-19 ga muvofiq ko'chma yoritgichlarni ishga tushirishda 42 W gacha kuchlanishga mo'ljallangan shtepselli rozetkalar loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+145. O'g'itlar omborlarini SHNQ 2.01.05-19 ga muvofiq yoritish va kuchli elektr simli kabellar yoki temir quvur ichidan o'tkazilgan sim ko'rinishida loyihalanishi, bunda ular o'g'itlarni agressiv ta'siridan himoyalangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+146. Pestitsidlar omborining magistral yoritish va shamollatish uskunalarini SHNQ 2.01.05-19 ga asosan ombor devorlarining tashqi tomoni bo'yicha metall quvurlar orqali o'tkazish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+147. Elektr qurilmalarini SHNQ 2.04.17-19 ga muvofiq metall qismlari va yerga tutashma o'tkazgichlar o'g'itlar va pestitsidlar bilan o'zaro tutashib qolmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10-bob. Avtomatlashtirish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+148. Pestitsidlarni qadoqlash va qayta idishlarga joylash xonalarda nisbiy harorat va namlik o'g'itlarni texnologiyaga muvofiq ta'minlab turish uchun avtomatlashtirish vositalarini o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+149. Zararli moddalar davriy ravishda ajralib chiquvchi omborxonalarning ishchi zonalarining havosida yig'iladigan zararli moddalarni avtomatik tarzda nazorat qilish asbob uskunalarini va asosiy shamollatgich ishdan to'xtab qolganda, avariya paytida shamollatgichni avtomatik tarzda ishga tushiruvchi moslamani loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+150. SHNQ 2.01.02-04 va SHNQ 2.09.21-22 larga muvofiq avtomatik tarzda o't o'chirish tizimlari va yong'inga oid signalizatsiya ishlab ketganida shamollatishning barcha tizimlari avtomatik tarzda ishlab turishini inobatga olib loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+151. O'g'itlardan ifloslangan mashinalar, mexanizmlar va ishlatilgan asbob uskunalarni, shuningdek to'kiladigan va sochiladigan o'g'itlarning joylarini SanQvaN 1.2.2584-18, SanQvaN 0067-24 ga muvofiq maxsus neytrallashtiruvchi reagentlar yordamida zararsizlantirilish joylari bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qayta ishlanuvchi mahsulotlar kanalizatsiya sistemasini maxsus trubalar orqali to'plovchi (yig'uvchi) rezervuarlariga yuborilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+152. Transport vositalarini yuvish, shuningdek zararsizlantirish va texnologik dasgohlarnini (purkaydigan, sepaydigan aralashmalarni (rastvorlarni) tayyorlovchi mobil agregatlar) ombordagi o'g'itlardan alohida saqlanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+153. Binoning o'zida agroximikatlardan ifloslangan mashinalar va mexanizmlarni yuvishdan oqib chiqayotgan ifloslangan suvlarni kanalizatsiya sistemasini maxsus quvurlar orqali alohida yig'uvchi sig'im (rezervuar)larga yuborilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+154. Kanalizatsiya tozalash inshootlari yer ustida joylashganda, suvni filtrlovchi uskunalarni yig'uvchi sig'im (rezervuar)larning ichiga, ular chuqurlikda joylashtirilganda esa suv chiqarish joyida suvning yerga kirishiga yo'l qo'yilmaslik kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+155. Bino va inshoot havosini tozalash uchun mexanik shamollatishda, ifloslangan havo atmosferaga tarqalmasligi uchun SanQvaN 2.1.61032-18, SanQvaN 0067-24 va SHNQ 2.04.05-97 ga muvofiq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+156. Ombor bo'linmalarida (ularni to'ldirishdan oldin), qabul qilish va jo'natish joylarida va yo'laklarda o'g'itlar va o'simliklarni kimyoviy himoyalash vositalarining to'kilgan joylarini quruq tozalash, keyin yesa mexanizatsiyalashgan vositalar yordamida changni tozalashni ta'minlash inobatga olib loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+157. Omborlardan va gazni qayta yuklash joylaridan atmosferaga mexanik ventilyatsiya tizimlari orqali chiqarilgan, tarkibida mineral o'g'itlar va kimyoviy meliorantlarning chang zarralari bo'lgan havo me'yorlariga muvofiq tozalanishi inobatga olib loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+158. Omborxonalar atroflarida yashil belbog' tashkil etib loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+159. Birlashtirilgan (unifikatsiyalashtirilgan) qattiq agroximikatlarning ko'rsatkichlari mazkur SHNQning
+3-ilovasida
+keltirilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.11-22 “Quruq ma'danli o'g'itlar va o'simliklarning kimyoviy himoyalash vositalari omborlari” shaharsozlik normalari va
+qoidalariga
+1-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'g'itlarni taxlash talablari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+T/r | Yuklarning turi | Ta'minlash, joylash usuli | Taxlash usuli | Taxlashning eng yuqori balandligi, m (qatlam)
+1. | Portlash yonish xossalariga ega o'g'itlar (ammiakli selitra va boshqalar) idishga joylangan | qog'oz yoki polietilen qoplar yumshoq konteynerlar | g'aram yassi taglik ustunli taglik javonlar taxlam | 1,8 m (8 — 10 qatlam) 2,0 m (2 qatlam) 4,4 m (4 qatlam) 5,5 m dan ortiq emas 2,0 m (2 qatlam)
+2. | Portlash-yonishdan xavfsiz xossalarga ega o'g'itlar, idishga joylangan | qog'oz yoki polietilen qoplar konteynerlar | g'aram taxlam yassi taglik ustunli taglik javonlar g'aram taxlam | 3,0 m (20 qatlam) 3,0 m (3qatlam) 4,4 m (4 qatlam) 11,8 m dan ortiq emas 3,0 m (2-3 qatlam)
+3. | Portlash-yonishdan xavfsiz xossalarga ega o'g'itlar, idishga joylanmagan | sochma | burt silos, bunker | 20 m dan ortiq emas 20 m dan ortiq emas
+4. | Kukun ko'rinishidagi o'g'itlar | sochma | silos, bunker | 20 m dan ortiq emas
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qattiq yoki yumshoq konteynerlarni joylashda g'aram taxlamdagi qatlamlar sonini ulardan foydalanish bo'yicha texnik shartlar talablariga muvofiq aniqlash va bajarish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yumshoq konteynerlarni g'aram taxlamini joylashda qatlamalar soni foydalanish bo'yicha texnik shartlar talablariga muvofiq kelishi, biroq mazkur ilovada keltirilgan miqdorlardan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Silos va bunkerlarda taxlash balandligini texnikaviy-iqtisodiy hisoblar asosida va mexanizmlarning berilgan balandlikka materiallarni tik yo'nalishda uzatish imkoniyatlarini inobatga olib aniqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Javonlar va tagliklar (poddon) qurilmalarini yonmaydigan materiallardan loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.11-22 “Quruq ma'danli o'g'itlar va o'simliklarning kimyoviy himoyalash vositalari omborlari” shaharsozlik normalari va
+qoidalariga
+2-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Pestitsidlarni taxlash talablari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+T/r | Idishning turi | Idish birligining sig'imi, l (kg) | Taxlash va saqlash usuli, texnologiyaga oid idish | Qatlamlar soni, dona
+1. | Yog'och baraban | 20 | yassi taglik | 3
+2. | Metall baraban | 50 | yassi taglik | 3
+3. | Metall baraban | 50 | ustunli taglik | 4
+4. | Po'lat bochka | 100 va ortiq | ustunli taglik | 3
+5. | Qog'oz qop | 10,15,20 | ustunli taglik | 4
+6. | Yog'och bochka | 20 | yassi taglik | 3
+7. | Qog'oz qop | 30 | yassi taglik | 3
+8. | Po'lat kanistra | 20 | yassi taglik | 2
+9. | Po'lat kanistra | 20 | ustunli taglik | 4
+10. | Yog'och yashik | 30 | yassi taglik | 3
+11. | Karton quti | 20 | ustunli taglik | 4
+12. | Shisha idish (butil) | 20 | polda, yog'och tagliklar bilan | 1
+13. | Shisha idish (butil) | 20 | javonning birinchi qavatida | 1
+14. | Po'lat balon | 30,50 | ustunli taglik | 1
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Javonlarning balandligi va g'aram taxlamlar orasidagi avtoqatnov yo'llarining (o'tish yo'llarining) eni qabul qilingan avtomexanizatsiyani hajm o'lchamlariga muvofiq kelishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Pestitsidlarni (poddon)tagliklarsiz polda saqlashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Javonlar tokchalarida pestitsidlarni qoplarga, qutilarga, xaltalarga, bankalarga, yashiklarga va sig'imi 20 litrgacha kanistrlarga joylagan xolda saqlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Javonlar va tagliklar qurilmalari yonmaydigan materiallardan bajarilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.11-22 “Quruq ma'danli o'g'itlar va o'simliklarning kimyoviy himoyalash vositalari omborlari” shaharsozlik normalari va
+qoidalariga
+3-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Birlashtirilgan (unifikatsiyalashtirilgan) qattiq agroximikatlarning ko'rsatkichlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'g'itlarni nomi | Hajmiy og'irligi, kgf/m 3 | Tabiiy qiyalik burchagi (ichki ishqalashi burchagi), gradus | O'g'itlarni ishqalanish koeffitsiyenti
+metall | beton | yo'nilmagan yog'och
+Ammiakli selitra | 840 | 25 | 0,3 | 0,5 | 0,4
+Karbamid | 650 | 35 | 0,2 | 0,4 | 0,9
+Natrili selitra | 1400 | 35 | 0,3 | 0,5 | 0,4
+Azotli o'g'itlarni barcha turlari (ammikli selitralar, karbamidli, natrili yelitralardan tashqari) | 1000 | 35 | 0,3 | 0,5 | 0,4
+Fosforit uni | 1800 | 40 | 0,3 | 0,5 | 0,4
+Martenli va apatitli konsentratli fosfatli shlak | 2000 | 40 | 0,3 | 0,5 | 0,4
+Fosforli o'g'itlarni barcha turlari (fosforit uni, martenli va apatitli konsentratli fosfatli shlakdan tashqari) | 1200 | 35 | 0,5 | 0,5 | 0,4
+Kaliyli o'g'itlarni barcha turlari | 1400 | 35 | 0,3 | 0,5 | 0,3
+Ohaktosh va dolomit uni | 1700 | 35 | 0,3 | 0,5 | 0,4
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Turli xildagi o'g'itlarni saqlash uchun mo'ljallangan omborxona binolari va inshootlarini loyihalashtirishda, noqulay sharoitda bo'lgan har bir o'g'itlarni xususiyatlarini inobatga olinishi lozim.
+Hujjatga taklif yuborish
+Taklif turini tanlang
+Hujjatga taklif
+Texnik xatolik
+Qonunchilikka taklif berish
+qoidalari
+bilan tanishdim

@@ -1,0 +1,27 @@
+ARCHHELP BOT
+
+ISHGA TUSHIRISH (kompyuterda): start_bot.bat ni ikki marta bosing. Oyna ochiq turguncha bot ishlaydi.
+Oynada "ARCHHELP ishga tushdi: @..." yozuvi chiqsa, hammasi joyida.
+
+FAYLLAR
+  main.py                    botni yig'ib ishga tushiradi
+  archhelp/umumiy.py         /start, majburiy obuna, umumiy qidiruv
+  archhelp/bilim.py          Revit va AutoCAD bo'limlari
+  archhelp/hisob.py          hisoblagichlar
+  archhelp/shnq.py           ShNQ / QMQ qidiruvi
+  archhelp/modellar.py       rasm bo'yicha 3D model topish
+  archhelp/ai.py             AI yordamchi
+  archhelp/admin.py          /stats va /xabar (faqat admin)
+  archhelp/menyu.py          tugmalar
+  knowledge/                 Revit va AutoCAD ma'lumotlari
+  shnq/shnq_baza.db          ShNQ qidiruv bazasi
+  malumot/                   foydalanuvchilar bazasi va bot.log
+
+ADMIN BUYRUQLARI
+  /stats   statistika
+  /xabar   xabarga javob qilib yozilsa, o'sha xabarni hammaga yuboradi (oldin tasdiq so'raydi)
+
+YANGI ShNQ QO'SHISH: shnq_catalog ga hujjat qo'shilgach, python shnq_bazasini_qurish.py
+YANGI 3D MODELLAR: pip install -r requirements-vosita.txt, keyin python telegram_model_search.py (Telegram akkaunt kerak, faqat kompyuterda)
+
+.env va *.session fayllarini hech kimga bermang.

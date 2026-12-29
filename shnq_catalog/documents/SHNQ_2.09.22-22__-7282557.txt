@@ -1,0 +1,3542 @@
+============================================================
+ARCHHELP — SHNQ DOCUMENT
+============================================================
+CODE: SHNQ 2.09.22-22
+CATEGORY: special
+LEX.UZ: https://lex.uz/uz/docs/-7282557
+TITLE: SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan gaz omborlari. Loyihalash talablari” shaharsozlik normalari va qoidalarini tasdiqlash toʻgʻrisida
+============================================================
+
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan gaz omborlari. Loyihalash talablari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+ILOVA
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik normalari va qoidalari
+1-bob. Shaharsozlik normalari va qoidalari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+2-bob. Atamalar va ta'riflar
+3-bob. Umumiy qoidalar
+4-bob. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarini joylashtirish
+5-bob. Yer osti rezervuarlari qurilish maydonlarining muhandislik-geologik sharoitlariga qo'yilgan talablar
+6-bob. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining majmuasi
+1-§. Tosh tuzidagi yer osti rezervuarlari
+2-§. Musbat haroratli jinslarda kon usulida qurilgan yer osti rezervuarlari
+7-bob. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yer usti majmuasi
+8-bob. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining texnologik jihozlari
+1-§. Neft, neft mahsulotlari va suyultirilgan uglevodorod gazini tuzli suv, gaz yoki suv bilan almashtirish usulida ishlatish uchun mo'ljallangan yer osti rezervuarlari
+2-§. Saqlash neft, neft mahsulotlari va suyultirilgan uglevodorod gazi almashtirmasdan yer osti rezervuarlaridan foydalanish.
+3-§. Sho'r suv omborlari
+4-§. Yer usti texnologik qurilmalar
+9-bob. Atrof-muhit muhofazasi
+1-ILOVA
+Och rangli neft mahsulotlarini saqlash muddatlari
+2-ILOVA
+Tosh tuzidagi yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari og'zini germetiksizlantirishda neft mahsulotlari va suyultirilgan uglevodorod gazini chiqarish hajmini aniqlash
+3-ILOVA
+Ekranlash xususiyatiga ko'ra tog' jinslarining tasnifi
+4-ILOVA
+Miqdorlarning asosiy harfiy belgilari
+5-ILOVA
+Yer osti rezervuarlarning minimal chuqurligini aniqlash
+6-ILOVA
+Tosh tuzidagi yer osti rezervuarlari barqarorligini aniqlash usuli
+7-ILOVA
+Qo'shni texnologik quduqlar o'rtasidagi masofani aniqlash
+8-ILOVA
+Mahsulotni filtrlash shartlariga muvofiq rezervuar tomidagi himoya tuz ustuni o'lchamini hisoblash (suv qatlami yo'qligida)
+9-ILOVA
+Sho'r suvni chuqur suv qatlamlariga yuborish bo'yicha inshootlarning texnik tavsiflarini aniqlash
+10-ILOVA
+Germetik tutashtirgichlar konstruksiyasi va lahimlarni germetiklash materiallari
+11-ILOVA
+3,8 x 3,8 m yondashuv lahimlar kesimida germetik δ tutashtirgichlar qalinligining r yuklamaga bog'liqligi grafigi
+12-ILOVA
+Shaxtasiz rezervuarlar texnologik quduqlarining issiqlik izolyatsiyasi qalinligini hisoblash
+13-ILOVA
+Musbat haroratli jinslarda tog'-kon usulida qurilgan yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari yer osti inshootlarining ventilyatsiya tizimlariga qo'yilgan talablar
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining buyrug'i, 27.11.2024 yildagi 01/2-83-son
+Kuchga kirish sanasi
+26.12.2024
+Qo'shimcha axborot
+Asosiy rekvizitlar
+Kodifikatsiya
+Qayta ko'rib chiqilgan hujjatlar
+Hujjatni qayta ko'rib chiqishga asos bo'lgan hujjatlar
+Korrespondentlar
+Respondentlar
+Ulashish
+Telegram
+Facebook
+Twitter
+Instagram
+Hammasi
+Keyingi tahrirga havola
+Oldingi tahrirga havola
+QTUK bo'yicha indekslash
+QMQ bo'yicha indekslash
+O'zgartirishlar manbasi
+Rasmiy nashr manbasi
+Ko'rinish
+Рус
+Ўзб
+O'zb
+O'zb|Рус
+|
+[
+OKOZ:
+1.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.10.00.00 Sanoat / 09.10.14.00 Ximiya va neft-kimyo sanoati;
+2.
+11.00.00.00 Atrof tabiiy muhit va tabiiy resurslar / 11.03.00.00 Yerdan foydalanish va muhofaza qilish / 11.03.05.00 Yerdan foydalanishni va muhofaza qilish sohasini rejalashtirish va me'yorlash]
+[
+TSZ:
+1.
+Iqtisodiyot / Arxitektura va qurilish]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'ZBEKISTON RESPUBLIKASI QURILISH VA UY-JOY KOMMUNAL XO'JALIGI VAZIRINING
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+BUYRUG'I
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan gaz omborlari. Loyihalash talablari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasining
+Shaharsozlik kodeksi
+, O'zbekiston Respublikasi Prezidentining 2020-yil 13-martdagi PF-5963-son “
+O'zbekiston Respublikasining qurilish sohasida islohotlarni chuqurlashtirishga doir qo'shimcha chora-tadbirlar to'g'risida
+”gi hamda 2020-yil 27-noyabrdagi PF-6119-son “
+O'zbekiston Respublikasi qurilish tarmog'ini modernizatsiya qilish, jadal va innovatsion rivojlantirishning 2021 — 2025-yillarga mo'ljallangan strategiyasini tasdiqlash to'g'risida
+”gi farmonlariga muvofiq buyuraman:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan gaz omborlari. Loyihalash talablari” shaharsozlik normalari va qoidalari
+ilovaga
+muvofiq tasdiqlansin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Mazkur buyruq O'zbekiston Respublikasi Favqulodda vaziyatlar vazirligi, Energetika vazirligi, Tog'-kon sanoati va geologiya vazirligi, Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vazirligi hamda Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi bilan kelishilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Ushbu buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vazir Sh. XIDOYATOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Toshkent sh.,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 27-noyabr,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+01/2-83-son
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kelishildi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi Favqulodda vaziyatlar vaziri A. KULDASHEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 12-noyabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi tog'-kon sanoati va geologiya vaziri B. ISLAMOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 6-noyabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi energetika vaziri
+J. MIRZAMAHMUDOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 29-oktabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vaziri
+A. ABDUXAKIMOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 24-oktabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi raisi
+B. YUSUPALIYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 8-oktabr
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2024-yil 27-noyabrdagi 01/2-83-son
+buyrug'iga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik normalari va qoidalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur shaharsozlik normalari va qoidalari (bundan buyon matnda SHNQ deb yuritiladi) neft, neft mahsulotlari va suyultirilgan uglevodorod gazlarni saqlash uchun mo'ljallangan yer osti omborlarini loyihalashga oid talablarni belgilaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu SHNQning talablari yer osti lahimlari mavjud bo'lgan quyidagi yer osti suyultirilgan uglevodorod gaz omborlariga nisbatan tatbiq etilmaydi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+metall va temir-beton;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+oddiy butan uchun past haroratli muz jinsli;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+siqilgan gazlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+komuflet portlatish usuli bilan quriladigan;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+texnologik qurilmalar sifatida ishlatiladigan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-bob. Shaharsozlik normalari va qoidalari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Ushbu SHNQda quyidagi shaharsozlik normalari va qoidalari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar keltirilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.02-04 “Binolar va inshootlarning yong'in xavfsizligi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.07-21 “
+Yuklamalar va ta'sirlar
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.09-19 “Cho'kish xavfi yuqori bo'lgan gruntli hududlar hamda ularda quriladigan bino va inshootlarni loyihalash”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.02.02-20 “Gidrotexnika inshootlarining zaminlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.01-24 “
+Beton va temir-beton konstruksiyalar
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.05-23 “
+Po'lat konstruksiyalar. Loyihalash talablari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.03.11-96 “Qurilish konstruksiyalarini korroziyadan himoya qilish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.01-22 “Binolarning ichki suv ta'minoti va oqova suvlarni chiqarib yuborish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.03-24 “Oqova suvlarni chiqarib yuborish. Tashqi tarmoqlar va inshootlar. Loyihalash talablari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.05-22 “
+Isitish, ventilyatsiya va konditsiyalash
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.07-22 “
+Issiqlik tarmoqlari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.08-22 “
+Gaz ta'minoti. Loyihalash talablari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.09-22 “Bino va inshootlarning yong'in avtomatikasi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.10-22 “Shartli bosimi 10 MPa gacha bo'lgan texnologik po'lat quvur o'tkazgichlarni loyihalash”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.11-22 “Plastik quvurlaridan texnologik quvur o'tkazgichlarni loyihalash bo'yicha yo'riqnoma”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.06-22 “
+Magistral quvurlar
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.06.02-23 “Gidrotexnika tunnellari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.06.04-21 “Gidrotexnika inshootlariga bo'ladigan yuklanish va ta'sirlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.06.05-23 “
+Grunt materiallaridan to'g'onlar
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.06.06-21 “Beton va temir-beton to'g'onlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.06.08-21 “Gidrotexnika inshootlarining beton va temir-beton konstruksiyalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.01-23 “Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.02-23 “Korxonalarning ishlab chiqarish hamda ma'muriy-maishiy bino va inshootlari. Loyihalash talablari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.19-22 “
+Neft va neft mahsulotlari omborxonalari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 9.602-2016 “Korroziya va eskirishdan himoya qilish yagona tizimi. Yerosti inshootlari. Korroziyadan himoya qilishga qo'yilgan umumiy talablar” (
+rasmiy manba: Yedinaya sistema zashiti ot korrozii i stareniya. Soorujeniya podzemnie. Obshiye trebovaniya k zashite ot korrozii
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 8420-2022 “Lok-bo'yoq materiallari. Shartli yopishqoqlikni aniqlash usullari” (
+rasmiy manba: Materiali lakokrasochnie. Metodi opredeleniya uslovnoy vyazkosti
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 9544-2015 “Quvur armaturasi. Qulflar germetikligi me'yorlari” (
+rasmiy manba: Armatura truboprovodnaya. Normi germetichnosti zatvorov
+).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-bob. Atamalar va ta'riflar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Mazkur SHNQda quyidagi atamalar va ularning ta'riflari qo'llanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zumpf
+— kon lahimining, shaxta stvoli oldi hovlisining pastki qismida joylashgan va yuklash va tushirish uchun mo'ljallangan ko'tarish qurilmasini (skip yoki ko'p qavatli klet) joylashtirish uchun, shuningdek oqib tushayotgan suvni yig'ish uchun mo'ljallangan shaxta stvolining bir qismi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti rezervuari —
+tog' konlari va kon-sig'imlaridan tashkil topgan hamda suyuqlik va gazlarni quyish, uzatish va saqlash uchun mo'ljallangan suv o'tkazmaydigan inshoot;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shaxta rezervuari —
+yer osti tog' konini burg'ilash, portlatish usulida quriladigan tog' jinslaridagi rezervuar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sho'r suv saqlash ombori —
+sho'r suvni saqlash uchun mo'ljallangan sig'im.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-bob. Umumiy qoidalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari majmuasi tarkibiga kiruvchi yer osti rezervuarlari quyidagi turlarga bo'linishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tosh tuzida burg'ilash quduqlari orqali geo-texnologik jihatdan qurilgan shaxtasiz rezervuarlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+musbat haroratli jinslarda va kon usulida qurilgan shaxtali rezervuarlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+past haroratli sun'iy muzlatilgan jinslarda qurilgan past haroratli rezervuarlar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Och rangli neft mahsulotlarini tosh tuzida qurilgan yer osti rezervuarlarida saqlash muddatlari ushbu SHNQning
+1-ilovasiga
+muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Sun'iy tarzda muzlatilgan tog' jinslarida qurilgan past haroratli muz jinsli yer osti rezervuarlaridan propan, propilenni to'yingan gaz bug'larining 1,02⋅102 Pa dan 1,05⋅105 Pa (765 dan 788 mm Ng gacha) gacha bosimda va unga mos qaynash haroratida saqlash uchun foydalanilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Yer osti rezervuarlarni maxsus qurilgan yoki foydali qazilmalarni qazib chiqarish va boshqa kon ishlarini o'tkazish natijasida paydo bo'lgan lahimlarda O'zbekiston Respublikasining “Yer qa'ri to'g'risida”gi Qonuni talablarini inobatga olgan holda joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarini loyihalash, shuningdek rezervuar turini tanlashni mavjud kon lahimlarining muhandislik-geologik tadqiqotlari va tekshirish natijalariga asosan amalga oshirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarini foydali qazilmalarni ishlab chiqaruvchi korxonaning kon hududi yaqinida yoki hududida joylashishida ularning yer osti va yer usti inshootlari xavfsizligini ta'minlovchi himoya devorlari bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Himoya devorlarining o'lchamlari SHNQ 2.01.09-19 talablariga muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining hajmiy-rejalashtirish sxemalari o'rab turgan tosh qatlamlaridan samarali (quvvatdan maksimal va maydondan minimal) foydalanishni, shuningdek ochuvchi va yordamchi lahimlarning minimal hajmi va uzunligini ta'minlashi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining hajmiy-rejalashtirish sxemalarini tanlash quyidagilarni inobatga olgan holda amalga oshirilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qurilish joyining kon-geologik sharoitlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining maqsadi va vazifasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+belgilangan yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining sig'imi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+saqlanishi mo'ljallangan neft, neft mahsulotlari va suyultirilgan uglevodorod gazi turi va ularning hajmiy nisbati;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+asosiy texnologik qurilmalarning (mahsulot nasoslari, quvurlar, nazorat-o'lchash asboblari) turi va soni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+saqlanadigan neft, neft mahsulotlari va suyultirilgan uglevodorod gazning xususiyati (suyuq, yopishqoq);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rezervuarlardagi bug' fazasining bosimi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+neft, neft mahsulotlari va suyultirilgan uglevodorod gazini saqlash harorati;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rezervuarni qurish texnologiyasi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Yer osti rezervuarlari quduqlarining konstruksiyasi, ularni quduqlar (oraliq mustahkamlash quvurlari, putur yetkazmaydigan jismoniy usullar bilan sinovdan o'tkazilgan payvandlangan birikmalar) kesib o'tganda, mahsulotning suv qatlamlariga oqib o'tmasligini ta'minlashi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Ichimlik suvi ta'minoti uchun foydalaniladigan suvlarni o'z ichiga olgan suv qatlamlarining rejimini nazorat qilish uchun loyihada burg'ilash quduqlari orqali, tosh tuzida gidrotexnika usulida, musbat haroratli tog' jinslarida — kon usulida qurilgan yer osti rezervuarlari maydonida gidro-kuzatuv quduqlarini loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. Gidro-kuzatuv quduqlari yer osti rezervuarlari qurilishi boshlanishidan oldin burg'ilanishi, jihozlanishi va sinovdan o'tkazilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yer usti bino va inshootlari QMQ 2.03.11-96, SHNQ 2.04.05-22, SHNQ 2.09.02-23, SHNQ 2.09.19-22, SHNQ 2.04.08-22 hamda SHNQ 2.07.01-23, shuningdek yong'in haqida xabarlashni va odamlarni evakuatsiya qilishni boshqarish, ularning yer usti binolar va inshootlarini yashindan himoyasi SHNQ 2.01.02-04 talablariga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-bob. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarini joylashtirish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+16. Yer osti neft, neft mahsulotlari va omborlari SHNQ 2.09.19-22 talablariga, suyultirilgan uglevodorod gaz omborlarini esa SHNQ 2.04.08-22 talablariga muvofiq joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti inshootlari amaldagi va rejalashtirilgan yer osti hamda yer usti suv ta'minoti manbalarining sanitariya muhofaza hududining II zonasidan tashqarida, ularning kengayishi istiqbollarini hisobga olgan holda joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+17. Neft va neft mahsulotlarini saqlash uchun mo'ljallangan, shifti lahimning ikkita maksimal oralig'i (kengligi, diametri)dan oshadigan chuqurlikda joylashgan barcha turdagi yer osti rezervuarlarining quduqlari, stvollari, ishlab chiqarish quduqlarining boshidan yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlariga tegishli bo'lmagan binolar, inshootlar va boshqa obyektlargacha, shuningdek yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining bino va inshootlarigacha bo'lgan minimal masofalar SHNQ 2.09.19-22 talablariga muvofiq qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18. Suyultirilgan uglevodorod gazini saqlash uchun mo'ljallangan barcha turdagi yer osti rezervuarlarning quduqlari, stvollari, ishlab chiqarish quduqlari boshidan yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlariga tegishli bo'lmagan bino va inshootlar va boshqa obyektlargacha bo'lgan minimal masofalar ushbu SHNKning 1-jadvaliga muvofiq, yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yer usti majmuasi bino va inshootlarigacha bo'lgan minimal masofa esa ushbu SHNKning 2-jadvaliga muvofiq olinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer usti majmuasining ushbu SHNKning
+1
+va
+2-jadvallarida
+keltirilmagan bino va inshootlaridan boshqa binolar, inshootlar va yer osti suyultirilgan uglevodorod gaz omborlariga tegishli bo'lgan va tegishli bo'lmagan obyektlargacha bo'lgan masofalar SHNQ 2.04.08-22 talablariga muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+19. Gazni yoqish uchun mo'ljallangan sham quvuridan (svecha quvuridan) har qanday portlab-yonish va yong'in xavfi toifasidagi bino va inshootlargacha bo'lgan masofa kamida 100 m bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining sig'imidan qat'iy nazar ulardan umumiy tarmoq avtomobil yo'llariga yoki ularga kirish yo'laklariga ikkita chiqish yo'li loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+21. Yer osti rezervuarlarining texnologik quduqlari, shaxta stvollari va foydalaniladigan quduqlarining og'zi (boshi) hamda past haroratli muz jinsli suyultirilgan uglevodorod gazi rezervuarlari yonmaydigan materiallardan tayyorlangan, balandligi kamida 2 m bo'lgan to'siqlar bilan o'ralishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'raladigan maydon o'lchami ta'mirlash (quduqlarining og'zi hamda kommunikatsiyalarni montaj va demontaj qilish, quvurlarni tushirish va ko'tarish) ishlarini o'tkazish ehtimolini hisobga olib belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tosh tuzidagi shaxtasiz yer osti rezervuarlar quduqlari og'zining to'siqlarini to'siq va devor maydonlarining nisbatidan kelib chiqqan holda to'silgan maydon ichida yoki uning tashqarisida joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+22. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari joylashadigan maydondagi yer osti lahimlarining ta'sir zonasida yer yuzasining siljishini kuzatish uchun reperlarni o'rnatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+23. Past haroratli muz jinsli rezervuarlardan metall suyultirilgan uglevodorod gazi rezervuarlarigacha bo'lgan minimal masofa ushbu SHNQning
+3-jadvaliga
+muvofiq qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 1-jadval
+Bino va inshootlar | Masofa, m
+Shaxtasiz (tosh tuzidagi) rezervuarlar quduqlarining boshidan o'lchangan | Past haroratli muz jinsli rezervuarlardan, shaxtasiz hamda shaxtali (musbat haroratli jinslardagi) rezervuarlar quduqlari boshidan o'lchangan sig'imi
+50 ming m 3 gacha | 50 ming m 3 dan yuqori
+Maishiy binolar | 500 | 300 | 500
+Turar joy binolari | 300 | 250 | 300
+Qo'shni korxonalarning bino va inshootlari | 250 | 200 | 250
+O'rmonlar: | | | 
+a) ignabargli | 100 | 50 | 50
+b) qattiq yog'ochli | 30 | 20 | 30
+Temir yo'llar: | | | 
+a) stansiyalar | 500 | 300 | 500
+b) razyezdlar va platformalar | 100 | 60 | 80
+c) ikki stansiya oralig'i (peregon) | 80 | 40 | 50
+Avtomobil yo'llari | | | 
+a) I — III toifa | 60 | 30 | 50
+b) IV va V toifa | 50 | 25 | 25
+Torf, pichan, tolali moddalar, somon omborlari hamda torfning ochiq joylari | 100 | 100 | 100
+Havo elektr uzatish liniyalari | EQTQ ga ko'ra | EQTQ ga ko'ra | EQTQ ga ko'ra
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izohlar:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Tosh tuzidagi shaxtasiz lahim texnologik qudug'i boshidan o'lchangan masofani quduq atrofidagi to'siqning ichki yuzasidan hisoblash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'siq hajmini ushbu SHNQning
+2-ilovasiga
+muvofiq aniqlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Past haroratli muz jinsli lahimlardan o'lchangan masofani to'siqning tuproq bilan tutashgan tashqi yuzasidan hisoblash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Yer osti lahimlari stvoli va quduqlaridan o'lchangan masofa ularning markaziy o'qlaridan hisoblanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 2-jadval
+Bino va inshootlar | Masofa, m
+Shaxtasiz (tosh tuzidagi) rezervuarlar quduqlari boshidan o'lchangan | Past haroratli muz jinsli rezervuarlardan o'lchangan | Shaxtasiz rezervuarlar quduqlarining boshidan o'lchangan
+To'kish-quyish shoxobchalari | 100 | 100 | 50
+Temir yo'l oqizish-quyish estakadalari, idishlarga solingan neft mahsulotlari uchun omborlar | 40 | 40 | 20
+Avtotsisternalar uchun quyish-to'kish qurilmalari, mahsulot nasos stansiyalari, kompressor, ishlab chiqarish oqava suvlarni chiqarib yuborish nasos stansiyalari, gazlarni bug'latish va qorish uchun quyish, qadoqlash va tarqatish qurilmalari | 40 | 40 | 20
+Suv quvurlari va yong'in o'chirish nasos stansiyalari, yong'in-qutqaruv depo va postlari, yong'inga qarshi suv havzalari (ombor lyukigacha yoki suv havzasidan suvni chiqarish joyigacha) | 40 | 40 | 40
+Olovbardoshlilik darajasi I, II bo'lgan bino va inshootlar | 60 | 60 | 50
+Boshqa bino va inshootlar | 40 | 30 | 40
+Sho'r suv saqlash omborlari (ochiq) | 40 | - | -
+Rezervuar to'siqlari | 15 | 15 | 15
+Havo elektr uzatish liniyalari | EQTQ ga ko'ra | EQTQ ga ko'ra | EQTQ ga ko'ra
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izohlar:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Tosh tuzidagi shaxtasiz lahim texnologik qudug'i boshidan o'lchangan masofani quduq atrofidagi to'siqning ichki yuzasidan hisoblash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'siq hajmini ushbu SHNQning
+2-ilovasiga
+muvofiq aniqlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Past haroratli muz jinsli lahimlardan o'lchangan masofani to'siqning tuproq bilan tutashgan tashqi yuzasidan hisoblash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Yer osti lahimlari stvoli va quduqlaridan o'lchangan masofa ularning markaziy o'qlaridan hisoblanishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | 3- jadval
+Metal l rezervuar | Rezervuarlarning umumiy sig'imi , m 3 | Masofa , m
+Yer usti | 500 gacha 500 dan 1000 gacha | 150 200
+Yer osti | 500 gacha 500 dan 1000 gacha 1000 dan 2000 gacha | 75 100 150
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-bob. Yer osti rezervuarlari qurilish maydonlarining muhandislik-geologik sharoitlariga qo'yilgan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+24. Yer osti rezervuarlarini barcha morfologik turdagi (qatlam, qatlam-linzasimon, linzasimon, gumbaz va shtok) tuz konlarida qurishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, vertikal quduqlar orqali yer osti rezervuarlarini qurish uchun tuz konining quvvati kamida 10 m ni, vertikal-gorizontal hamda qiya-gorizontal quduqlar orqali esa, texnik-iqtisodiy asoslardan kelib chiqqan holda kamida 5 m bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25. Yer osti rezervuarlarining joylashish chuqurligi 60 dan 2500 m gacha loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+26. Tosh tuzidagi erimaydigan jinslarning rezervuar chuqurligining joylashish oralig'ida tarqoq qo'shimchalar miqdori 35 foizdan oshmasligi (massasiga ko'ra), NaCl miqdori esa kamida (massasiga ko'ra) 64 foizni tashkil etishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+27. Tosh tuzidagi bitta erimaydigan jinslar qatlamining yer osti rezervuarlari joylashgan chuqurlik oralig'idagi qalinligi 2,5 m dan oshmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+28. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari chuqurligi oralig'idagi tosh tuzi tarkibida kaliy, magniy va boshqa tez eriydigan tuzlarni hamda bitumoid, oltingugurt va gaz qo'shimchalarini saqlamasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+29. Yer osti rezervuarlarini qurish jarayonidan olinadigan qurilish sho'r suvini chuchuk suv va yer osti suvlari qatlamlaridan hamda 35 g/L dan ortiq mineralizatsiyalashgan iste'mol uchun foydalanilmaydigan (yaroqsiz) yer osti suvlaridan suv to'siqlari bilan mustahkam izolyatsiyalangan chuqur suv qatlamlariga quyishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30. Qurilishda sho'r suvi oqizish ko'zda tutilgan suv qatlamlarining o'tkazuvchanlik parametri 10
+-11 m3
+(10 m⋅D) dan past bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+31. Sho'r suv qazib oluvchi korxonalarning yer osti lahimlari mazkur SHNQning
+23
+,
+27
+va
+46-bandlariga
+va quyidagi shartlarga muvofiq bo'lganda, ulardan yer osti saqlash rezervuari sifatida foydalanishga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quduqlar va yer osti lahimlar germetik bo'lsa (sho'r suv olishda foydalanilgan quduqlar 25 yildan ko'proq vaqt oldin burg'ilangan bo'lganda, ularni kichikroq diametrli mustahkamlash quvur birikmalari bilan qo'shimcha mahkamlash kerak);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+lahim tomi ustida qalinligi kamida 10 m bo'lgan tuz ustuni mavjud bo'lganda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qo'shni inshootlar orasidagi tuz ustunining kengligi tuz konini ishlatish loyihasida keltirilgan o'lchamga teng yoki undan katta bo'lsa.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+32. Bitta quduq orqali 2,5 m dan katta qalinlikdagi erimaydigan jinslar qatlamlari bilan ajratilgan bir nechta tuz qatlamlari mavjud bo'lganda, neft, neft mahsulotlari va suyultirilgan uglevodorod gazi faqat yuqori qatlamda hosil bo'lgan lahimda saqlanishi va ushbu lahimning maksimal diametri ularni saqlash oralig'idagi sho'r suvni qazib chiqarish kameralari uchun loyiha bilan belgilangan diametrdan katta bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+33. Lahimlarni III mustahkamlik toifasidagi o'tkazmaydigan jinslarda qurishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+34. Lahimlarni saqlash mo'ljallangan neft, neft mahsulotlari va suyultirilgan uglevodorod gazi uchun o'tkazmaydigan tog' jinslarida yoki suv bosimli yoriqsimon jins massalarida joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tog' jinslarining neft, neft mahsulotlari va suyultirilgan uglevodorod gaziga nisbatan ekranlash (o'tkazmaslik) xususiyatini ushbu SHNQning
+3-ilovasiga
+muvofiq aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+35. Lahimlarni joylashtirishga yo'l qo'yiladigan tog' jinslarining neft, neft mahsulotlari va suyultirilgan uglevodorod gazi uchun o'tkazmaydigan qalinligining quvvati
+m
+kamida quyidagicha bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+m
+r
+— lahim tomi ustidagi o'tkazmaydigan jinslarning minimal yo'l qo'yiladigan qalinligi, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+i — lahim tuprog'ining qiyaligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+s — lahim uzunligi, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+m
+g
+, — lahim tuprog'i ostidagi o'tkazmaydigan jinslarning minimal yo'l qo'yiladigan qalinligi, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mr, mg — lahimlarning barqarorligiga ko'ra belgilanishi, biroq har biri 5 m dan kam bo'lmagan holda qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+36. Formulalarning harfli belgilari mazkur SHNQning
+4-ilovasiga
+muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+37. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari sifatida ishlatib bo'lingan chuqur tosh massivlaridan foydalanishga yo'l qo'yiladi, bunda ularning joylashish chuqurligi ushbu SHNQning
+33 — 36-bandlariga
+muvofiq bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Har qanday konfiguratsiyadagi ishlatilgan kon lahimlarini, ularni ochish usulidan qat'i nazar, yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlariga aylantirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Rezervuarlar sifatida foydalanishga yaroqsiz lahimlar boshqa lahimlardan germetik to'siqlar bilan ajratilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-bob. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining majmuasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Tosh tuzidagi yer osti rezervuarlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+38. Yer osti rezervuarlarini chuqurlik bo'ylab bitta darajada yotqizish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+39. Yer osti rezervuarlarining minimal yotqizish chuqurligi ushbu SHNQning
+5-ilovasiga
+muvofiq belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+40. Mustahkamlik shartlari bo'yicha rezervuarning maksimal kengligi (diametri)ni ushbu SHNQning
+6-ilovasida
+keltirilgan usuli bo'yicha hisoblab chiqishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+41. Yer osti rezervuarida himoya ustuni mavjud bo'lganda, harorat ta'sirida neft, neft mahsulotlari va suyultirilgan uglevodorod gazi hajmining o'zgarishi hisobiga yer osti rezervuaridan foydalanish koeffitsiyenti quyidagicha qabul qilinishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+neft hamda neft mahsuloti rezervuarlari uchun — 0,985;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suyultirilgan uglevodorod gazi rezervuarlari uchun — yer osti rezervuarining oraliq himoya ustuni pastki uchidan yuqoridan hisoblangan sig'imi uchun — 0,95.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+42.
+Yer osti rezervuarida himoya ustuni mavjud bo'lmaganida, harorat ta'sirida neft, neft mahsulotlari va suyultirilgan uglevodorod gazi hajmining o'zgarishi yer osti rezervuaridan foydalanish koeffitsiyenti quyidagicha qabul qilinishiga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+neft va neft mahsulotlari rezervuarlari uchun — 0,95;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suyultirilgan uglevodorod gazi rezervuarlari uchun — 0,9.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43. Qo'shni texnologik quduqlarning og'izlari o'rtasidagi masofa mazkur SHNQning
+7-ilovasiga
+muvofiq aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yondosh quduqlarning boshlari o'rtasidagi minimal masofa 50 m bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+44. Yer osti suvlarining tuz qatlamiga kirishiga yo'l qo'ymaydigan suv to'siqlari mavjud bo'lmaganda, rezervuar tomida qalinligi hisob-kitoblar bilan asoslangan tosh tuzi himoya ustunlari qoldirilishi kerak. Bunda, hisob-kitoblarni mazkur SHNQning
+8-ilovasida
+keltirilgan formulaga muvofiq amalga oshirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45. Quduq boshi atrofida balandligi 1 m dan kam bo'lmagan va tepasi bo'ylab kengligi kamida 0,5 m bo'lgan to'siq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'siqning hajmi va quduq og'zi zararlanganda, toshib chiqishi mumkin bo'lgan suyuqlik qiymatini ushbu SHNQning
+2-ilovasida
+keltirilgan formulaga muvofiq hisoblashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+46. Saqlanayotgan neft, neft mahsulotlari va suyultirilgan uglevodorod gazlarini yer osti rezervuarlaridan siqib chiqarish uchun sho'r suvdan foydalanish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari sig'imini oshirish rejalashtirilganda foydalanishda to'yinmagan sho'r suvdan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+47. Texnologik quduq konstruksiyasi quyidagilarni ta'minlashi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti rezervuarining germetikligini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochilgan yer osti suv qatlamlarini ishonchli ajratish va izolyatsiyalashni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti rezervuarlarini loyihada belgilangan parametrlarga muvofiq qurish va ishlatishni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+48. Texnologik quduqlarni burg'ilash loyihasida geologik sharoitlarni, erimaydigan qo'shimchalarning kimyoviy tarkibini, miqdorini hamda tuzning fizik-mexanik xususiyatlarini aniqlash uchun loyihalanayotgan rezervuarni taxminiy joylashish oralig'idan va undan 50 m balanddan yaxlit namunalar (kern) olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Texnologik quduqlarni burg'ilash jarayonida suv qatlamlarining holatini aniqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+49. Quduq o'qining vertikaldan og'ishi o'rtacha og'ishlar chegarasidan chiqmasligi, bunda uning hosilasi quduq usti orqali vertikal o'tish bilan 1° C burchakni hosil qilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Quduqning o'rtacha og'ishlar konusi chegarasidan 4° C dan ortiq chiqmagan alohida oraliqlarda og'ishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50. Quduqning mustahkamlash quvurlari konstruksiyasi muayyan kon-geologik sharoitlardan kelib chiqib qabul qilinishi va konduktor hamda asosiy mustahkamlovchi quvurdan iborat bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Murakkab geologik kesim va suv qatlamlari sharoitida oraliq mustahkamlash quvurlaridan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Barcha mustahkamlash quvurlarining atrofidagi bo'shliq butun chuqurligi bo'ylab quduq boshigacha sementlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+51. Oqishga moyil bo'lgan jinslarning yotish oralig'ida, mustahkamlash ustuniga tashqi yuklama butun tosh bosimi bo'ylab aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Korroziya jihatdan faol muhitlarda quduqlarni mustahkamlash uchun ustunlarni to'plashda, quvurlarni quyidagi himoya qilish choralarini amalga oshirilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+korroziyaga qarshi qoplamalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektr ta'siridan himoya qilish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ingibitorlar (reaksiyani sekinlantiradigan modda) yoki maxsus po'latlardan tayyorlangan quvurlardan foydalanish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+52. Asosiy mustahkamlovchi quvur diametri mazkur SHNQ talablari va ishlatish davrida kichik diametrli mustahkamlash quvuri bilan quduqni qo'shimcha mustahkamlash imkoniyatini hisobga olgan holda aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+53. Ishchi osma ustun quvurlarining diametri ishlatish davrida sho'r suv va saqlanadigan neft, neft mahsulotlari va suyultirilgan uglevodorod gazi harakatining gidravlik qarshiligining tengligi shartidan kelib chiqib, osma ustunlar quvurlarining diametri esa rezervuarlarni qurish uchun tuzni eritish paytida suv va sho'r suv harakati gidravlik qarshiligining tengligi shartidan kelib chiqib aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+54. Maxsus dempferlash qurilmasi bilan jihozlanmagan osma ustunlardagi suyuqliklarning harakat tezligi quyidagi 4-jadvalda keltirilgan qiymatlardan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 4- jadval
+Osma ustunlar diametr i , mm | Osma ustunlardagi suyuqliklarning harakatlanish tezligi , m / s , rezervuardagi erkin osilgan ustunlarning uzunligi , m
+100 | 150 | 200
+114; 127; 140; 146; 168 178; 194; 219; 245 | 3,5 4,0 | 2,5 3,0 | 1,5 2,0
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+55.
+Mustahkamlash quvuri tosh tuzi qatlami qalinligiga ko'milishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+56. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari tomi va asosiy mustahkamlash quvuri boshmog'i o'rtasida uzunligi 5 — 15 m gacha bo'lgan mustahkamlanmagan qism qoldirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+57. Yer osti rezervuarni ishlatish davri uchun asosiy ishchi quvur rezervuar tubidan 1,5 m dan kam bo'lmagan balandlikda o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+58. Yer osti suyultirilgan uglevodorod gaz omborlari uchun sho'r suv konlarini, birgalikda ishlaganda esa yer osti neft, neft mahsulotlari omborlari uchun ikkita bir xil osma quvurlar o'rnatilishi, bunda markaziy ishchi quvur boshmog'i tashqi himoya ishchi quvuri boshmog'idan pastda o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Osma ishchi ustunlar o'rtasidagi bo'shliqdan rezervuarning suyuqlikka to'lishini nazorat qilish va suyuqlikning toshib ketishini oldini olishda foydalanilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Osma ishchi ustunlarning boshmoqlari o'rtasidagi masofa nazorat tizimi ishga tushgan vaqt davomida va mahsulotni haydash avtomatik tarzda to'xtatilganda, lahimning to'lib toshishining oldini olishi sharti bilan aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+59. Tosh tuzidagi yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining lahimlarini qurishda, tuzni quduqqa haydalayotgan suvda sirkulyatsion eritilishi va shu bilan bir vaqtda hosil bo'lgan sho'r suvni yer ustiga siqib chiqarilishi ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tuzlarning erishi paytida lahim shaklini nazorat qilish uchun quduqqa erimaydigan neft mahsuloti, siqilgan gaz yoki havo kiritish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+60. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining lahimlari bitta quduq oralab joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+61. Lahimlarni bitta quduq oralatib qurishda quyidagi tuzni suvda eritish texnologik sxemalaridan biri tanlanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+pastdan yuqoriga har bir bosqichda tashqi ishchi quvurni siljitish bilan (ushbu SHNQning 1, a rasmi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+pastdan yuqoriga tashqi ishchi quvurni siljitmagan holda (1, b-rasm);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+eritkichni teshilgan quvur orqali uzatish bilan (1, v rasm);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yuqoridan pastga, erituvchi lahimning yuqori qismida eritmagichni asta-sekin to'planishi bilan (1, g-rasm);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+“aralash” sxema, hovuzning pastki qismi “pastdan yuqoriga” sxemasi bo'yicha, yuqori qismi esa “yuqoridan pastga” sxemasi bo'yicha quriladi (1, d-rasm);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+“suv bosgan tomchilar” energiyasidan foydalanib lahimning pastki qismiga maxsus o'rnatgichlar orqali eritkichni kiritish bilan (1, e-rasm).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. I — V yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarini qurishning texnologik sxemalarining bosqichi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+62. Lahimlarni ikkita quduq oralatib qurishda (mazkur SHNQning 1, j rasm) suvning erkin hamda birgalikda uzatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Lahimlarni gidro-o'yish (gidrovrub) bilan yoki maxsus qurilmalar yordamida birlashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+63. Lahimni qurish sxemasining variantlarini taqqoslash asosida quyidagilarni inobatga olgan holda amalga oshirilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tanlangan sxemani muayyan kon-geologiya sharoitlarida qo'llash texnik imkoniyati;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rejalashtirilgan qurilish muddatlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+lahim shakli va sig'imi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+lahimning mustahkamlik shartiga muvofiq yo'l qo'yiladigan o'lchamlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+erimaydigan qo'shimchalar miqdori, ularning turi hamda neft, neft mahsulotlari va suyultirilgan uglevodorod gazining tozaligiga ta'siri.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+64. Tosh tuzidagi yer osti sho'r suv omborlarini neft, neft mahsulotlari va suyultirilgan uglevodorod gazini saqlash lahimlariga o'xshash tarzda loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+65. Neft, neft mahsulotlari va suyultirilgan uglevodorod gazini saqlash uchun mo'ljallangan tosh tuzidagi yer osti sho'r suv ombori va lahim bitta quduqda joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+66. Tosh tuzidagi yer osti sho'r suv omborlaridan sho'r suvni ajratib olishda quyidagilar ko'zda tutilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suv yordamida siqib chiqarish bilan yer osti sho'r suv ombori sig'imini oshirib borish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+siqilgan gaz bilan siqib chiqarish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+cho'ktirma nasoslar yoki boshqa maxsus qurilmalar bilan;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti lahimlari hamda yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining joylashish belgilarining turlichaligi hisobiga.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+67. Sho'r suvni yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari maydonidan chiqarib tashlash uchun quyidagi usullardan birini qo'llash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sho'r suvni ishlatib bo'lingan kon lahimlariga chiqarib tashlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sho'r suvni tabiiy parlatish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sho'r suvni neft konlarining suv yetkazish tizimlariga uzatish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sho'r suvni chuqur suv qatlamlariga chiqarish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sho'r suvni tashqi akvatoriyalarga chiqarib tashlash.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tegishli texnik-iqtisodiy asos mavjud bo'lganida bir vaqtning o'zida sho'r suvni chiqarib tashlash usullaridan bir nechtasidan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+68. Sho'r suvni chiqarib tashlash bo'yicha majmua inshootlarni quyidagilarni o'z ichiga oladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sho'r suv o'tkazgichlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+nasos stansiyalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+buferli lahimlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tozalash inshootlari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sho'r suvni chiqarib tashlash usuliga ko'ra, uni chiqarish inshootlari majmuasiga bostirma quduqlar va sho'r suv uchun bug'latish xaritalarini ham kiritishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+69. Sho'r suvni erimaydigan qo'shimchalardan tozalash inshootlarini loyihalash SHNQ 2.04.03-24 talablariga muvofiq amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+70. Sho'r suv o'tkazgichlarini SHNQ 2.04.03-24, SHNQ 2.04.10-22 hamda SHNQ 2.04.11-22 talablariga muvofiq loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+71. Sho'r suvni chuqur suv qatlamlariga quyish inshootlarining texnik tavsiflari ushbu SHNQning
+9-ilovasiga
+muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+72. Sho'r suvni chuqur suv qatlamlariga quyish uchun yangi loyihalashtirilayotgan va mavjud bo'lgan (qidiruv quduqlari, ishlatib bo'lingan neft — gaz quduqlari) quduqlardan foydalanish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+73. Chuqur suvli qatlamlarga “sho'r suv tashlash” loyihasida bosimli quduqlarning haqiqiy qabul qilish qobiliyatini loyihada ko'zda tutilgan darajada saqlash uchun ularning qabul qilish qobiliyatini tiklashni rejalashtirish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+74. Sho'r suvni chuqur suv qatlamlariga chiqarish uchun mo'ljallangan haydash quduqlari quyidagilarni ta'minlashi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yutuvchi suv qatlamini yuqorida joylashgan chuchuk va boshqa yer osti suvlarini saqlovchi suv qatlamlaridan ishonchli izolyatsiya qilishni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yutuvchi suv saqlovchi qatlamni samarali ochish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bostirma quduqning qabul qiluvchanligini tiklash bo'yicha ishlarni amalga oshirish imkoniyati;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quduq usti bosim va quduqqa quyilayotgan sho'r suv iste'molini o'lchash imkoniyati.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+75. Sirt va yer osti suvlarining ifloslanishi va tuproqning sho'rlanishini oldini olishda har bir bostirma quduq yonida bostirma quduqlarning qabul qiluvchanligini tiklash jarayonida yuzaga chiqarib olingan sho'r suvni chiqarish uchun filtrlashga qarshi to'siq bilan himoyalangan tindirish quduqlarini loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+76. Sho'r suvni tabiiy bug'latishni bug'latish qurilmalarini o'rnatish uchun kam qiymatli (sho'rlangan, qumli) yerlar mavjud bo'lgan qurg'oq (adir iqlimli) hududlarda amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+77. Yer osti rezervuarlarini qurish tugallanganidan so'ng, sho'r suvni chiqarish inshootlari majmuasidan foydalanish imkoniyatsiz bo'lganda yoki keyingi ishlatish maqsadga muvofiq bo'lmaganda, ular yo'q qilinishi hamda buzilgan yerlar qayta tiklanishi (rekultivatsiya) kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§. Musbat haroratli jinslarda kon usulida qurilgan yer osti rezervuarlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+78. Lahim-sig'im sifatida kamera turidagi gorizontal yer osti lahimlari loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+79. Ochish sxemasini tanlashda ochuvchi lahimlar soni minimal bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+80. Yo'lak ochishda ularning og'zi lahim-sig'imlarda saqlanayotgan neft, neft mahsulotlari va suyultirilgan uglevodorod gazi sathidan yuqori joylashishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu talabga rioya etish imkoni mavjud bo'lmaganda yo'laklar hamda yondosh lahimlarida qo'shimcha germetik to'siq (tutashtirgich)larni tiklash va lahim-sig'imlarning favqulodda germetiksizlanishida neft, neft mahsulotlari va suyultirilgan uglevodorod gazining yer ustiga oqib chiqishini oldini oluvchi choralar ko'rilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+81. Lahimlarini qazish paytida transport turiga ko'ra yer osti lahimlari tuprog'ida bo'ylama qiyaliklar ko'zda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+82. Lahimlar o'rtasidagi to'siqlar kengligi mustahkamlik hisob-kitoblari bo'yicha qabul qilinishi, biroq qazilgan lahim kengligining uch baravaridan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+83. Juftlangan lahimlardagi ustunlar orasidagi masofa qazish texnologiyasiga ko'ra qabul qilinishi, biroq qazilgan sig'im to'siqlar kengligining ikki baravaridan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+84. Maxsus lahimlarda qazish uskunasini yashirish uchun tokchalarni qurishga yo'l qo'yiladi. Bunda, o'ra chuqurligi imkon qadar minimal (jihoz o'lchamlariga ko'ra) bo'lishi, o'ralar bilan tutash lahim o'rtasidagi to'siqlar kengligi hisoblanganidan kichik bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+85. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining devor zumpflari lahimning eng quyi nuqtalarida joylashishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+86. Zumpflar soni himoyalangan lahimlar soniga mos bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Juftlangan lahimlarda bitta zumpf bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+87. Bir vaqtning o'zida bir nechta xil neft, neft mahsulotlari va suyultirilgan uglevodorod gazini saqlashga mo'ljallangan yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarida maxsus kollektor lahim loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+88. Havo o'tkazuvchi va texnologik quvurlarni yotqizish uchun yer ustidan lahimga tomon burg'ilangan quduqlardan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+89. Bir necha xil yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarida cho'ktirma bo'lmagan nasoslardan foydalanish uchun maxsus kameralar, kollektor yoki yonma-yon lahimlarda yer osti nasos stansiyalari loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+90. Bir necha xil yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarida cho'ktirma nasoslarni yer ustidan lahimning devor zumpflariga tomon burg'ilangan quduqlarda o'rnatish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+91. Bir xil yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarida cho'ktirma bo'lmagan nasoslardan foydalanishda nasos stansiyalarini bevosita ochuvchi lahimlar yaqinidan o'tuvchi va ularga tutash lahimlar yoki kameralarda joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Cho'ktirma nasoslardan foydalanishda ularni bevosita vertikal stvollarda yoki texnologik quduqlarda joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+92. Lahimlarni qazish uchun zarur bo'lgan maxsus qurilish lahimlari (kirish yo'laklari, ustunlar, turli maqsadlarga mo'ljallangan kameralar, quduqlar), ochiq qoldirilishi yoki ish sharoitlari (havo aylanishi, xavfsizligi) og'irlashganida tutashtirgichlar bilan izolyatsiyalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+93. Maxsus qurilish lahimlarining soni minimal bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+94. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining ochuvchi lahimlari ko'ndalang kesimining maydoni quyidagi shartlardan kelib chiqib, minimal qabul qilinishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+doimiy ishlatiladigan uskunani joylashtirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tog'-kon qazish uskunasini joylashtirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zarur havo miqdorini uning tezligi 8 m/s dan yuqori bo'lmagan sharoitda o'tkazish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+eng katta o'lchamlardagi uskuna yoki uning tugunlarni chuqurlikka tushirish imkoni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+95. Ochuvchi lahimlar kesimi o'lchamini ularda turg'un (statsionar) uskunani joylashtirishda quyidagilar hisobga olinishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+vertikal va 45° dan katta egik burchakli qiya lahimlar yoki odamlarning erkin o'tishi uchun gorizontal va 45° dan kichik burchakli qiya lahimlar uchun zina bo'limlarini mehnat muhofazasi va texnika xavfsizligi qoidalari talablariga muvofiq qurish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+vertikal va qiya lahimlarda odamlar hamda yuklarni ko'tarish qurilmalarini ko'zda tutish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+vertikal lahimlarda uzun o'lchamli predmetlarni tushirish-ko'tarish uchun bo'shliqlar qoldirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+majburiy havo aylantirish quvurlarini yotqizish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ta'mirlash-tiklash ishlarini o'tkazish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+neft, neft mahsulotlari va suyultirilgan uglevodorod gazining quvurlari va kabellarni yotqizish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+96. Vertikal quduqlar ustida kerakli chuqurlikda quvur hamda kabellarni kiritish-chiqarish uchun darchalarni loyihalash va quyidagilarni inobatga olish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+vertikal stvolga quvur va kabellarni quduq ustidan pastki nuqtadan kiritish hamda chiqarish stvolga sirt suvlari hamda tuproq suvlarining kirib kelishiga to'sqinlik qiluvchi zichlashtiruvchi moslamalar orqali;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quvurlarning bir qismini quduq ustidan yuqori nuqtadan kiritishga yo'l qo'yiladi, biroq suv ta'minoti quvuri va har qanday maqsadlarga mo'ljallangan kabellar faqat quduq ustidan pastki nuqtadan kiritilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suv chiqarish quvurlarini quduq ustidan yuqori nuqtadan chiqarishga yo'l qo'yiladi, biroq undagi suvni stvolga yaqin suv qabul qilish quduqlariga chiqarib tashlash shartiga rioya etish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+97. To'liq yoki qisman neft, neft mahsulotlari va suyultirilgan uglevodorod gazini saqlash uchun foydalaniladigan ochuvchi lahimlar saqlanayotgan neft, neft mahsulotlari va suyultirilgan uglevodorod gazini va suvni o'tkazmaydigan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+98. Suv o'tkazmaydigan mahkamlagich turi bilan mustahkamlangan ochuvchi lahimlarda quyidagi talablardan kelib chiqib oqimni cheklash choralari ko'rilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochuvchi lahimlarga keluvchi qoldiq suvlar oqimining hajmi uning har 100 m uchun 1 m
+3
+/h dan oshmasligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+barcha turdagi ochuvchi lahimlarda suvning erkin tomishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+99. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining vertikal va qiya stvollari zumpflarining hajmi qurilish davrida kutilayotgan yer osti suvlarining oqimiga ko'ra belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Zumpflardan yagona suv to'plagich sifatida foydalanishda ularning hajmi ikki soatda kutilayotgan suv oqimi uchun hisoblanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+100. Gorizontal turdagi germetik to'siqni vertikal stvolning pastki qismida o'rnatishda tayanch halqani to'siqning ustida, o'tkazmaydigan jinslar qalinligi tomidan kamida 5 m pastda o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+101. Kuchli suv oqimli yoriqsimon massivda yer osti rezervuarini qurishda tayanch halqa yuqori mustahkamlik xususiyatiga ega jinslar maydonidagi tutashtirgichdan yuqorida o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Cho'ktirma va cho'ktirma bo'lmagan nasosli yer osti rezervuari rasmi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-qazilgan sig'im, 2-zumpf, 3-germetik tutashtirgich, 4-cho'ktirma bo'lmagan nasoslar, 5-nasos kamerasi, 6-kirish lahimi, 7-kollektor lahimi, 8-neft, neft mahsulotlari va suyultirilgan uglevodorod gazini quyish quvurlari, 9-neft, neft mahsulotlari va suyultirilgan uglevodorod gazini olish quduqlari, 10-stvol, 11-texnologik quduq, 12-cho'ktirma nasos
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+102. Lahimlar tomining joylashish chuqurligi saqlanadigan neft, neft mahsulotlari va suyultirilgan uglevodorod gazining turi va yer osti rezervuarida kutilgan, aniqlangan ichki bosimga ko'ra belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+103. Lahimlarning ko'ndalang kesimi o'lchamlari muayyan kon-geologik sharoitlar uchun maksimal tarzda, lahim balandligining kengligiga nisbatan kattaligi ehtimoli bilan qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Lahimning o'lchami va shakli uni butun ishlatish davrida yuqorida joylashgan jinslarning siljish ehtimolini istisno qilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+104. Lahimlarning foydali (mahsulot bilan to'ldirish uchun mo'ljallangan) hajmlarini aniqlash rezervuardan foydalanish koeffitsiyentini inobatga olgan holda amalga oshirilishi lozim. Bunda, neft va neft mahsulotlari uchun ko'pi bilan 0,97, suyultirilgan uglevodorod gazlari uchun esa — ko'pi bilan 0,9 etib qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+105. Lahimlar mahkamlagichsiz yoki ankerli mahkamlagichdan foydalangan holda loyihalashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tekis yuk ko'taruvchi ustunlar geologik buzilishlar mavjud bo'lgan maydonlarda tamponlash bilan birga, mustahkamlash va o'tkazuvchanligini kamaytirish uchun loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+106. Mahkamlanmagan lahimlar va yordamchi lahimlarning o'lchamlarini hamda mustahkamligini SHNQ 2.01.07-21 talablariga muvofiq hisoblash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+107. Uzoq muddatli yuklamalar tarkibida lahimlardagi neft, neft mahsulotlari va suyultirilgan uglevodorod gazlarining ichki bosimini hisobga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Doimiy va vaqtinchalik yuklamalar hamda ta'sirlarni (ichki bosim yuklamasidan tashqari) SHNQ 2.06.02-23 talablariga muvofiq aniqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+108. Saqlanayotgan neft, neft mahsulotlari va suyultirilgan uglevodorod gazining ichki bosimidan kelib chiquvchi vaqtinchalik yuklamalarni ularning gidrostatik bosimi va ularning maksimal belgilangan haroratdagi bug'larning egiluvchanligidan kelib chiqib aniqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mahkamlagichlarni hisoblashni SHNQ 2.06.02-23 talablariga muvofiq amalga oshirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+109. Devor zumpflari monolit beton bo'lagi bilan mahkamlanishi va metall payvand gardish (obechayka)lar bilan silliqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+110. Yer osti suyultirilgan uglevodorod gaz omborlarida cho'ktirma nasoslardan foydalanishda devor zumpflari hajmi cho'ktirma nasoslarni lahimlarni germetiksizlantirmasdan chiqarib olishda texnologik quduqlarni to'ldirish uchun zarur bo'lgan suv hajmining ikki baravaridan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+111. Yer osti suvlarining doimiy oqimisiz ishlatiladigan yer osti rezervuarlarida neft, neft mahsulotlari va suyultirilgan uglevodorod gazining devor zumpfiga to'liq oqib kelishini ta'minlash uchun V 7,5 beton sinfidan past bo'lmagan monolit betondan tayyorlangan tekis pollar ko'zda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+112. Kollektor va yondosh lahimlarini ularda texnik uskunani joylashtirishni shuningdek odamlarning o'tishi hamda uskunani tashish yo'laklarini hisobga olgan holda minimal uzunlik va kesim bilan loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+113. Kollektor lahimlaridagi ko'ndalang kesim maydoni tezligi 8 m/s yuqori bo'lmagan miqdordagi havoning aylanishi bo'yicha tekshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+114. Kollektor va yondosh lahimlarini mahkamlash zarurati o'xshash lahimlarga mos ravishda amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+115. Kollektor va neft, neft mahsulotlari va suyultirilgan uglevodorod gazining quvurlari yotqiziladigan yondosh lahimlarida kamida V 7,5 sinfiga mansub monolit betondan tayyorlangan tekis pollar ko'zda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+116. Favqulodda vaziyatlarda odamlarni ko'tarish uchun texnologik, ventilyatsiya va maxsus quduqlardan foydalanishda ularning diametri qutqaruv ko'tarish zinasining (yoki boshqa o'xshash moslama) o'lchamini hisobga olgan holda belgilanishi, biroq 600 mm dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+117. Ishlatish quvurlari sifatida mustahkamlash quvurlaridan foydalanishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+118. Germetik tutashtirgich yondosh lahimlarida o'rnatilgan holda, yer osti rezervuarlarining vertikal stvollari nasoslar o'rnatilgan joydan qat'iy nazar, quyidagi chuqurlikda jihozlanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25 m gacha — zina bo'linmasi va yuk bo'lmasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25 m dan ortiq zina bo'linmasi, mexanik yuk va odam ko'targich.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+119. Stvoldagi gorizontal lahim yoki kamera bilan tutashish darajasidagi yuk bo'lmasi (agar u bevosita stvolga yopishgan bo'lsa) yer yuzasi bilan tovush-chiroqli xabarlagichga ega qabul qilish maydonchasi bilan jihozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+120. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarini ishlatish davrida mexanik odamlar va yuklarni ko'targich sifatida liftli ko'targich qo'llanilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+121. Lift ko'targichining yuk ko'taruvchanligi tashilayotgan uskuna yoki uning qismlarining eng yuqori og'irligiga ko'ra belgilanishi, biroq 3500 N (350 kgf) dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+122. Lift yer ustidan, lift xonasidan turib boshqarilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+123. Kuchli suv oqimli yoriqsimon jinslarda qurilgan yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarida lahimlardagi suvni chiqarib tashlash uchun suv yo'li bo'lishi va to'liq avtomatlashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+124. Lahimlarni izolyatsiyalash germetik tutashtirgichlar yordamida ta'minlanishi, ular neft, neft mahsulotlari va suyultirilgan uglevodorod gazi bilan to'ldirilgan lahimlarni boshqa lahimlar yoki tashqi muhitdan ajratib turishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+125. Germetik tutashtirgichlar quyidagilarni ta'minlashi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+saqlanayotgan neft, neft mahsulotlari va suyultirilgan uglevodorod gazi bosimiga bardosh berishini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+saqlanayotgan neft, neft mahsulotlari va suyultirilgan uglevodorod gazi uchun sig'diruvchi jinslarga tutash joylarda ham o'tkazmaydigan bo'lishini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zarur quvur va kommunikatsiyalarning o'tishini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+lahimlar atrofida tutashtirgichlar o'rnatilgan joylardagi jinslarning yuqori o'tkazuvchan zonalarini yopishni (ushbu zona o'lchamlari qurilish davrida tajriba-sinov orqali aniqlanishi kerak).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tutashtirgichlar konstruksiyasi va ular tayyorlangan materiallar ushbu SHNQning
+10-ilovasiga
+muvofiq qabul qilinishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+126. Vertikal va qiya stvollarda o'rnatilgan germetik tutashtirgichlarni jinslarning o'tkazmaydigan quvvati bo'ylab o'tib bo'lingan hududlarda joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Stvollarda mahsulot o'tkazmaydigan mahkamlagich mavjud bo'lganida, tutashtirgichlarni uning istalgan qismida joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bir necha turdagi yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarida germetik tutashtirgichlarni kollektor va yondosh lahimlarida joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+127. Jinslarning o'tkazmaslik quvvati yetarli darajada bo'lganida, germetik tutashtirgichlarni bug' fazasida, kirish (kollektor) lahimlari yoki “ko'r” stvollarning qiya uchastkalarini yaratish orqali bevosita saqlanayotgan mahsulotlarning suyuq fazasi tomonidan siqilmaydigan tarzda joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+128. Germetik tutashtirgichlar hisob-kitoblari chegara holatlar usuli SHNQ 2.03.01-24 hamda SHNQ 2.03.05-23 talablariga muvofiq olib borilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+129. Yuklama bo'yicha ishonchlilik koeffitsiyentlari, ish holatlari va sharoitlari, hamda betondagi yoriqlarni ochilishi chegara kengligi SHNQ 2.06.02-23 talablariga muvofiq qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+130. Mustahkamlik hisob-kitoblari lahimlarda yuzaga kelishi mumkin bo'lgan maksimal haroratda ularda saqlanayotgan neft, neft mahsulotlari va suyultirilgan uglevodorod gazi bug'larining zichligi hamda nasos stansiyasi yoki yondosh lahimidagi bug'larning favqulodda portlashiga olib keluvchi kuchli yuklamaga ko'ra aniqlanuvchi bosimda amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+131. Germetik tutashtirgichlarning devorlari bir tekis taqsimlangan yuk ortilgan plitalar sifatida egilishga mo'ljallanishi va qo'shimcha hisob-kitoblar bilan tekshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+132. Dastlabki devor qalinligini tanlash uchun chegara holatlar bo'yicha hisob-kitoblar ushbu SHNQning
+11-ilovasiga
+muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+133. Quduq quvurlarining tashqi bo'shlig'i, ochuvchi lahimlarning mahkamlagich atrofi (agar ular neft, neft mahsulotlari va suyultirilgan uglevodorod gazini saqlash uchun ishlatilsa), germetik tutashtirgichlar konturi hamda sig'diruvchi jinslarning yoriqsimon zonalarini tamponlashni o'z ichiga olgan lahimlarni germetiksizlantirish uchun neft, neft mahsulotlari va suyultirilgan uglevodorod gazi o'tkazmaydigan aralashmalar hamda ushbu SHNQning
+10-ilovasida
+keltirilgan materiallardan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-bob. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yer usti majmuasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+134. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yer usti majmuasi tarkibiga neft va neft mahsulotlari hamda suyultirilgan uglevodorod gazini qabul qilish, saqlash va tarqatish texnologik jarayonlarining xususiyatlaridan kelib chiqqan holda asosiy ishlab chiqarish maqsadlariga mo'ljallangan va yordamchi bino va inshootlar hamda maydon ichi muhandislik tarmoqlari kirishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Muayyan yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yer usti majmuasi tarkibiga kiruvchi bino va inshootlar ro'yxati uning hajmi va belgilangan maqsadiga ko'ra tuzilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+135. Yer usti majmuasi bino va inshootlarini quyidagi guruhlarga birlashtirish (bloklash) lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining stvol qismi yoki quduq boshi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+nasos va kompressor stansiyalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+operatorlik nazorati, podstansiyalar, ustaxonalar, laboratoriyalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ma'muriy-xo'jalik xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in-qutqaruv va harbiylashtirilgan qo'riqlash xizmatlarining garajlari, bino va inshootlari, o'tish yo'laklari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+temir yo'l quyish-to'kish estakadalari va ular bilan bog'liq boshqa inshootlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+neft, neft mahsulotlari hamda suyultirilgan uglevodorod gazi uchun yer usti parklar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suv ta'minoti, kanalizatsiya tarmoqlari va boshqa muhandislik kommunikatsiyalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+136. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yer usti bino va inshootlari (yer usti rezervuarlar, mahsulotni idishlarda saqlash bino va inshootlari, temir yo'l quyish-to'kish estakadalari, to'kish joylari va pirslari, quyish, qadoqlash va tarqatish punktlari, nasos va kompressor stansiyalari, ma'muriy-xo'jalik bino-xona yoki inshootlari va boshqalar) SHNQ 2.09.02-23, SHNQ 2.09.19-22, SHNQ 2.01.02-04 hamda SHNQ 2.04.08-22 talablariga muvofiq loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+137. Neft, neft mahsulotlari va suyultirilgan uglevodorod gazini quyish va to'kish, suvni tindirish, past haroratda saqlashda ularni sovitish, kelishi va olinishi barqaror bo'lmagan sharoitlarda barcha turdagi omborlarni barqaror ishlashini ta'minlash bo'yicha texnologik amaliyotlarni bajarish uchun yer usti (bufer) rezervuarlari ko'zda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+138. Yer usti rezervuarlari hajmi va sonini yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarini ish rejimi, quyish va to'kish unumdorligidan kelib chiqib amalga oshirilgan texnik-iqtisodiy hisob-kitoblar asosida belgilash, biroq har bir neft, neft mahsulotlari va suyultirilgan uglevodorod gazining turi uchun kamida ikkita rezervuar bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+139. Past haroratli yer osti suyultirilgan uglevodorod gaz omborlari uchun umumiy hajmi yer ustida 1000 m
+3
+gacha va yer ostida — 2000 m
+3
+gacha bo'lgan bosimli metall (bufer) rezervuarlaridan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bitta silindrik metall rezervuarning hajmi 200 m3 dan oshmasligi, undagi bosim esa 1,6 MPa (16 kgf/sm2)dan yuqori bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tegishli texnik-iqtisodiy asoslash mavjud bo'lganida, past haroratli yer osti suyultirilgan uglevodorod gaz omborlari hududida o'rnatiladigan bufer rezervuarlari hajmini SHNQ 2.04.08-22 da keltirilgan qiymatlargacha oshirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+140. Suyultirilgan uglevodorod gazining yer osti rezervuarlarini joylashtirishda yong'in-qutqaruv texnikasini har bir rezervuarning yoniga borish imkoniyati ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+141. Suyultirilgan uglevodorod gazining quvurlar bo'ylab harakatlanishi uchun uglevodorod gazlari muhitida ishlashga mo'ljallangan nasoslar, kompressor va muzlatish agregatlari bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+142.
+Nasos stansiyalarida bufer rezervuarlari mavjud bo'lganda, past va yuqori bosimli ikkita guruh nasoslar loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+143. Suyuqlik to'kilishi va kondensat hosil bo'lishining oldini olish uchun bug'latish qurilmalari kuchli bug' isitkichlar bilan ta'minlangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+144. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining quvurlari SHNQ 2.04.10-22, SHNQ 2.04.11-22, SHNQ 2.09.19-22 hamda SHNQ 2.04.08-22 talablariga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+145. Yotqizish shartlariga ko'ra muz hosil bo'lishi va gidratlar to'kilishi mumkin bo'lgan sho'r suv o'tkazgichlari uchun quyidagi yechimlardan biri amalga oshirilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quyish to'xtatilganidan so'ng sho'r suvni to'kib tashlash imkoniyati mavjudligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sho'r suv va quvur issiqlik izolyatsiyasini isitish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sho'r suvni doimiy majburiy aylanishini ta'minlash.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+146. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining vertikal stvollarida joylashgan quvurlar uchun gidravlik zarbalar paydo bo'lishining oldini oluvchi moslamalar o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+147. Neft, neft mahsulotlari va suyultirilgan uglevodorod gazini muzlatish qurilmalaridan yer osti rezervuarlarigacha tashish uchun mo'ljallangan quvurlar yonmaydigan materiallardan tayyorlangan issiqlik izolyatsiyasi bilan jihozlanishi hamda ushbu SHNQning
+12-ilovasiga
+muvofiq bajarilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+148. Yopishqoq va tez qotuvchi neft va neft mahsulotlarini quyish uchun mo'ljallangan yer usti quvurlari issiqlik izolyatsiyasi va isitish moslamasi bilan loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+149. Quvurlarning tashqi yuzasini korroziyadan himoyalash quyidagicha amalga oshirilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer ostidan o'tuvchi quvurlar uchun — GOST 9.602-2016 talablariga muvofiq;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer ustidan o'tuvchi quvurlar uchun — SHNQ 2.05.06-22 talablariga muvofiq;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+isitish moslamasi bilan ta'minlangan quvurlarni yotqizishda — SHNQ 2.04.07-22 talablariga muvofiq.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+150. Texnologik quvurlarga o'rnatilgan yopish armaturasi neft, neft mahsulotlari va suyultirilgan uglevodorod gazini sizib chiqishi yoki quvurlardagi bosimning pasayishida alohida bo'g'inlarning o'chirilishini ta'minlaydigan avtomatlashtirilgan qurilma bilan ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+151. Nasos, kompressor xonalari va bug'lar to'planib qolishi mumkin bo'lgan boshqa xonalar havodagi gaz bug'lari portlashga xavfli miqdorlarda, alangalanishning pastki chegarasidan ko'pi bilan 20 foiz to'planganida ishga tushuvchi xabarlagich bilan jihozlangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+152. Suyultirilgan uglevodorod gazi va tez yonuvchan suyuqlik quvurlariga o'rnatilgan yopish va nazorat po'latdan tayyorlanishi hamda GOST 9544-15 ga muvofiq germetiklik bo'yicha birinchi sinfga mos kelishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+153. Sho'r suv omborlari (rassoloxranilisha)ni SHNQ 2.02.02-20, SHNQ 2.06.05-23, SHNQ 2.06.06-21 hamda SHNQ 2.06.08-21 talablariga muvofiq loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+154. Sho'r suv omborlarini loyihalashda quyidagi turlardan biri tanlanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochiq — yer usti (quyma to'g'onlar yordamida hosil qilingan), yarim ko'milgan (qisman o'ralash va qisman to'g'onlarni to'ldirish hisobiga hosil bo'luvchi ) va ko'milgan (sho'r suv omborining to'liq chuqurligi ko'rinishidagi, himoya to'g'onlarisiz);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yopiq — yer usti temir-beton yoki metall rezervuarlar ko'rinishida (istisno tariqasi-da, kichik hajmdagi sho'r suvni saqlash yoki yarim cho'l zonasida sho'r suv omborni joylashtirish zarur bo'lgan hollarda);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti — quduq orqali yoki kon usulida tosh tuzini eritish orqali paydo qilingan chuqurlik ko'rinishidagi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+155. Sho'r suv omborining hajmi yer osti omborining hajmiga teng bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tegishli texnik-iqtisodiy asoslash mavjud bo'lganda sho'r suv ombori hajmini qisqartirishga yo'l qo'yiladi. Biroq, barcha holatlarda ham u eng yirik yer osti rezervuarining hajmidan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarini sho'r suv konlari bilan birlashtirishda, hajmi texnik-iqtisodiy asoslash asosida belgilanadigan bufer shaklidagi sho'r suv omborlari ko'zda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+156. Sho'r suv omborining qirg'og'i bo'ylab sho'r suv oqib chiqishi ustidan nazoratni o'rnatish uchun gidro-kuzatish quduqlari bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+157. Sho'r suv omborlari gidro-himoya ekranlarining filtrlash koeffitsiyenti 10
+-11
+m/s dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+158. Sho'r suv ombori to'g'onining nishab qiyaligi SHNQ 2.06.05-23 ga muvofiq hisoblanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sho'r suv omborining ichki qirralarining qiyaligini plyonkali ekranni yotqizish texnologiyasidan kelib chiqib 1:2,5-1:3 belgilash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'g'onlarning ichki nishablari SHNQ 2.06.04-21 ga muvofiq to'lqinlar ta'siridan himoyalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'g'on cho'qqisining kengligi ish va foydalanish shart-sharoitlariga ko'ra belgilanishi, biroq 3 m dan kam bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+159. Sho'r suv omborlarining chuqurligi bug'lanish va atmosfera yog'inlari miqdorini, shuningdek sho'r suv omborining “o'lik” hajmi, loyqalanish va ish sharoitlaridan kelib chiqib belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+160. Sho'r suv omborlarining asosiy o'lchamlarini iqlim sharoitlariga ko'ra har bir muayyan maydon uchun alohida belgilash kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yog'ingarchilikdan bug'lanish ko'p bo'lgan hududlarda — sho'r suv omborlari chuqurligini oshirish hisobiga minimal o'lchamlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bug'lanishdan yog'ingarchilik ko'p bo'lgan hududlarda — tuproq ishlarining eng foydali hajmiga ko'ra.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+161. Ochiq turdagi sho'r suv omborlarida operativ sho'r suvning hajmi va konsentratsiyasini barqarorlashtirish bo'yicha yechimlar ko'zda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+162. Sho'r suv ombori hududi to'siq bilan o'ralgan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+163. Sho'r suv ombori cho'l yoki yarim cho'l zonalarida joylashganida, sho'r suv ombori to'g'onining dala nishablari poliakrilamid bilan (8 foiz poliakrilamid va 92 foizdan suvdan iborat) ishlov berish orqali va keyinchalik o'simlik qoplamini ekish bilan shamol eroziyasidan himoyalangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+164. Bino va inshootlarning tashqi tarmoqlari va muhandislik uskunalari (suv quvurlari, oqova suvlarni chiqarib yuborish, isitish tizimi, ventilyatsiya, elektr ta'minoti va boshqa kommunikatsiyalar)ni loyihalash SHNQ 2.04.01-22, SHNQ 2.04.03-24, SHNQ 2.04.05-22, SHNQ 2.04.07-22, SHNQ 2.09.19-22 hamda SHNQ 2.04.08-22 talablariga muvofiq amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+165. Musbat haroratli barqaror tog' jinslaridagi yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining shamollatish tizimini loyihalash SHNQ 2.04.05-22 va mazkur SHNQning
+13-ilovasi
+talablariga muvofiq amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+166. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining elektr qabul qilgichlarining toifalari elektr ta'minotining ishonchliligi jihatidan quyidagicha bo'lishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti neft va neft mahsulotlari omborlari uchun — SHNQ 2.09.19-22 talablariga muvofiq;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti suyultirilgan uglevodorod gaz omborlari uchun (yong'inga qarshi va mahsulot nasos stansiyalari) — birinchi toifa.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+167. Elektr qurilmalardan foydalanishdagi xavfsizlik nuqtai nazaridan yer osti suyultirilgan uglevodorod gaz omborlarining sanoat bino va inshootlari SHNQ 2.04.08-22 talablariga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+168. Portlab yonish va yong'in xavfi bo'lgan yer osti saqlash xonalar va inshootlarda ishchi va avariya yoritishni, foydalanilayotgan quduqlar va burg'u quduqlari og'izlarida esa portlashdan himoyalangan yoritish bilan jihozlangan ishchi yoritishni ko'zda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169. yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari quyidagi aloqa va signalizatsiya turlari bilan ta'minlangan bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomatik telefon stansiyasi orqali o'tgan ma'muriy-xo'jalik telefon aloqasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari dispetcherining temir yo'l uzeli bilan to'g'ridan-to'g'ri aloqasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarning operator xonasidagi baland ovozli sanoat aloqasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yong'in va qo'riqlash xabarlagichi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+radio aloqa.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+170. Barcha turdagi yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yer usti bino va inshootlarining yong'in o'chirish tizimlarini SHNQ 2.04.01-22, QMQ 2.04.02, SHNQ 2.09.19-22, SHNQ 2.04.08-22 hamda SHNQ 2.04.09-22 talablariga muvofiq loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+171. Yer osti suyultirilgan uglevodorod gaz omborlari uchun yong'inga qarshi suv ta'minoti tizimini loyihalashda, yonayotgan yer osti rezervuardan ikkita normativ masofadan yaqinroq joylashgan yer osti past haroratli muz jinsli rezervuarlarning to'siqlarini sovitish uchun kerakli suv sarfi 0.05 L/ (m
+2
+⋅s)dan kelib chiqqan holda hisoblanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+172. Taxminiy sovitish vaqti 3 h ga teng deb qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+173. Yong'in o'chirish deposining alohida isitiladigan xonasida ko'pik hosil qiluvchi moddaning 3 karrali zaxirasi o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+174. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yong'inga qarshi suv ta'minoti tarmog'i halqa shaklida loyihalashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari yaqinida yong'inga qarshi suv quvurlari eritilgan tuproqda yotqizilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+175. Suyultirilgan uglevodorodli gazini saqlash past haroratli tog' jinsli yer osti rezervuarlarning tashqi yong'inga qarshi suv ta'minoti yuqori bosimli yong'inga qarshi suv quvurlari orqali ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Suv sarfi 20 l/s dan ko'p bo'lmaganda tegishli texnik-iqtisodiy asoslash bilan suv havzasidan yoki past bosimli gidrantlardan suv yetkazib berishni ta'minlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+176. Suyultirilgan uglevodorodli gazini saqlash yer osti past haroratli tog' jinsli rezervuarlar orayopmalarini sovitish uchun mayda zarrali suv yetkazib beradigan turg'un tizim nazarda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+177. Orayopmasining kesimi 15 m dan ortiq bo'lgan rezervuarlar uchun turg'un qurilmalar orqali suv purkab berilishi ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+178. Bosimli metall rezervuarlarni tashqi yong'in o'chirish tizimi uchun suv sarfi SHNQ 2.04.08-22 talablariga muvofiq aniqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8-bob. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining texnologik jihozlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Neft, neft mahsulotlari va suyultirilgan uglevodorod gazini tuzli suv, gaz yoki suv bilan almashtirish usulida ishlatish uchun mo'ljallangan yer osti rezervuarlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+179. Neft, neft mahsulotlari va suyultirilgan uglevodorod gazini tuzli suv, gaz yoki suv bilan almashtirish usulida ishlatiladigan yer osti rezervuarlari quduqlarining og'izlari quyidagilarni ta'minlashi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qurilish jarayonida — quduqlarga suv va erituvchi bo'lmagan moddalarni tuzli suv berish bilan bir vaqtda alohida quyish, suyuqliklarni turli quyish rejimlariga o'tkazish, quduqlarga geofizik qurilmalarni o'tkazish, suv va sho'r suv hamda erituvchi bo'lmagan liniyalardagi bosim va haroratni o'lchash, suv, sho'r suv va erituvchi bo'lmaganlardan namuna olish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+foydalanishda — bir vaqtning o'zida sho'r suv (gaz) berish bilan neft, neft mahsulotlari va suyultirilgan uglevodorod gazini va aksincha, quduqlarga geofizik qurilmalarni o'tkazish, mahsulotning yer usti sho'r suv quvurlariga tushishining oldini olish, suyultirilgan uglevodorod gazini bosh qismining neft, neft mahsulotlari va suyultirilgan uglevodorod gazini va sho'r suv (suv) qismi orqali sham quvuriga avariyaviy chiqarish, barcha kommunikatsiyalardagi bosim va haroratni o'lchash, mahsulot, sho'r suv (suv) va gaz(siqib chiqaruvchi agent)dan namuna olish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+180. Barcha turdagi yer osti rezervuarlarning quduqlarining og'izlari qurish va ishlatish paytida ularning tugunlaridan foydalanilishini hisobga olgan holda oson yig'iladigan va ajratiladigan shaklda loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+181. Haroratning pasayishi va sho'r suvning qo'shimcha to'yinishidan rezervuarlarda saqlanayotgan neft, neft mahsulotlari va suyultirilgan uglevodorod gazini va sho'r suvning hajm jihatdan qisqarishini qoplash uchun rezervuarlar avtomatik tarzda sho'r suv bilan to'ldiruvchi qurilmalar bilan ta'minlangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+182. Yer osti suyultirilgan uglevodorod gaz omborlarining sho'r suv quvurlari sho'r suvda erigan yoki unga tushgan suyultirilgan uglevodorod gazini ajratish va shamga (svecha) chiqarish qurilmasi bilan ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+183. Yer osti rezervuarlaridan suyultirilgan uglevodorod gazini nasossiz usulda olishda gaz suyuqlik va bug'-gaz aralashmalari hamda suyultirilgan uglevodorod gazlardan suvni ajratish qurilmalari (degazatorlar, adsorberlar, gaz separatorlari) o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+184.
+Gaz bilan siqib chiqarish orqali neft, neft mahsulotlari va suyultirilgan uglevodorod gazi olinadigan rezervuarlar ulardagi bosim ishchi bosimdan 10 foizdan yuqori darajaga oshganda, bug' fazasini chiqarib tashlanishini ta'minlovchi himoya klapanlari bilan jihozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§. Saqlash neft, neft mahsulotlari va suyultirilgan uglevodorod gazi almashtirmasdan yer osti rezervuarlaridan foydalanish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+185. Neft, neft mahsulotlari va suyultirilgan uglevodorod gazini boshqa muhit bilan almashtirmasdan ishlatiladigan yer osti rezervuarlarining texnologik jihozlanishi quyidagilarni ta'minlashi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+neft, neft mahsulotlari va suyultirilgan uglevodorod gazini quyish va olish, suvni haydash, mahsulot va suv darajasini o'lchash (minimal va maksimal darajalar signalizatsiyasi bilan), bosim ortishi (yoki past haroratli muz jinsli suyultirilgan uglevodorod gazining rezervuarlarida pasayishi) hamda mahsulotlarning suyuq va bug' fazalari haroratini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avariyaviy suyultirilgan uglevodorod gazining bosimini sham quvuriga chiqarilishi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+186. Yopishqoq va yuqori ko'taruvchan neft, neft mahsulotlari va suyultirilgan uglevodorod gazining yer osti rezervuarlaridan chiqarish uchun texnik-iqtisodiy asoslanganda, umumiy va mahalliy isitish tizimlaridan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+187. Neft, neft mahsulotlari va suyultirilgan uglevodorod gazini rezervuarga to'g'ri quyilishini ta'minlash uchun lahim-sig'imlar ichida taqsimlash qurilmalarini o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+188. Yer osti quvurining neft, neft mahsulotlari va suyultirilgan uglevodorod gazi yer osti rezervuariga quyiladigan vertikal va gorizontal qismlari ajratiladigan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, cho'ktirma nasoslar elektr dvigatellari isitiladigan xonalarda yoki isitish qalpoqlari ostida joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§. Sho'r suv omborlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+189. Sho'r suv omborlari ularga neft mahsulotlari va sho'r suv bilan suyultirilgan uglevodorod gazlarning tushishini oldini olish qurilmalari bilan jihozlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+190. Ochiq turdagi yer usti sho'r suv omborlari sho'r suv hajmi va konsentratsiyasini barqarorlashtirish qurilmasi bilan jihozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu qurilmalar yog'ingarchilik miqdori bug'lanish miqdoridan katta bo'lganida suv bilan aralashgan tuzli eritmani ajratib olish va bug'lanish yog'ingarchilikdan ustun bo'lganida, tuzli eritma oynasi sirtiga chuchuk suv qo'shish imkonini ta'minlashi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§. Yer usti texnologik qurilmalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+191. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yer usti texnologik qurilmalarini o'rnatishda SHNQ 2.04.08-22 hamda SHNQ 2.09.19-22 talablariga amal qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining texnologik jarayonlarini avtomatlashtirish va tele-mexanizatsiyalash tizimi qabul qilib bo'linayotgan va tarqatilayotgan mahsulotni avtomatik hisobga olish, bug'-gaz muhitidagi harorat, bosimni va yer osti rezervuarlaridagi neft, neft mahsulotlari va suyultirilgan uglevodorod gazi darajasini qayd qilishni ta'minlashi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+192. Beqaror jinslardan tashkil topgan yutuvchi suv qatlamlariga sho'r suvni quyishni loyihalashda, nasos stansiyalarida asosiy nasoslardan tashqari sho'r suvni chiqarish paytida bostirma quduqlardagi ortiqcha bosimni ushlab turish uchun 5 — 10 m
+3
+/h quvvatga ega qo'shimcha nasoslar ham bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+193.
+Bosim bilan yuborish (haydash)da bosimi hisoblangan ko'rsatkichlardan 15 foiz 5 dan ortiq yuqori bo'lgan nasoslarni o'rnatishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+194. Sovitish qurilmalarining quvvati va soni gazni chiqarish quvvatiga va saqlash davrida uning bug'lanish tezligiga ko'ra belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+195. Sovitish qurilmasidagi sovutgich sifatida past haroratli rezervuarda saqlanadigan suyultirilgan uglevodorod gazdan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+196. Tegishli texnik-iqtisodiy asoslash bilan boshqa sovutgichlardan foydalaniladigan texnologik sovitish sxemalaridan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+197. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari yer qa'ri, tuproq, atmosfera va suvga minimal ta'sir darajasi ta'minlaydigan hududlarda joylashgan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+198. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborining barcha elementlari va ularni ishlatish texnologiyasi tabiiy muhitga minimal ehtimoldagi texnogen ta'sirni ta'minlashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+199. Suv qatlamlarini rejimi, qurilish sho'r suvi quyilishining ta'sirini kuzatish uchun, yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborining yer osti inshootlari joylashgan zonada, shuningdek yer usti sho'r suv omborlari va sho'r suvni bug'latish kartalarida gidro-kuzatuv quduqlari ko'zda tutilishi va ular burg'ilangan, jihozlangan yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarini qurishdan oldin sinab ko'rilgan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+200. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari maydonida ularini qurish va ishlatish paytida yer osti ishlarining ta'sir zonasida yer yuzasi deformatsiyalarini o'lchash uchun reperlarni o'rnatish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+201. Shaxta rezervuarlari uskunalari dastlabki to'ldirish paytida neft va neft mahsulotlarining bug'-havo aralashmasining atmosferasiga chiqarilishining oldi olinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+202. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari to'liq yoki qisman tugatilganda, rezervuarlar, yer usti texnologik uskunalar, inshootlar, binolar aholining xavfsizligini ta'minlaydigan va atrof-muhitga salbiy ta'sir ko'rsatmaydigan holatga keltirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9-bob. Atrof-muhit muhofazasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+203. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarini qurish uchun mo'ljallangan yer maydonlari atrof-muhit muhofazasi talablarini inobatga olgan holda tanlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+204. Yer osti suvlarining yo'nalishining o'zgartirishi oqibatida hududdagi daraxt va butalarning qurib qolmasligi oldini olish hamda yashil maydonlarga zarar yetkazmaslik, hosil bo'ladigan chiqindilarning (qattiq-maishiy chiqindilar, qurilish chiqindilari) o'z vaqtida bartaraf etilishi (olib chiqib ketish, utilizatsiya), changlar tarqalishini kamaytirish chora-tadbirlari loyiha hujjatlarida belgilanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+1-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Och rangli neft mahsulotlarini saqlash muddatlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Och rangli neft mahsulotlari | Qoplab turuvchi tosh tuzining haroratida ruxsat etilgan saqlash muddatlari, yil, S
+15 dan — 20 gacha | 20 dan — 26 gacha | 26 dan — 30 gacha
+Aviatsiya benzini | 5 | 5 | 3
+Etil bo'lmagan avtomobil benzini | 11 | 9 | 5
+Dizel yoqilg'isi | 12 | 10 | 8
+Reaktiv dvigatellar yoqilg'isi | 5 | 5 | 3
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+2-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tosh tuzidagi yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari og'zini germetiksizlantirishda neft mahsulotlari va suyultirilgan uglevodorod gazini chiqarish hajmini aniqlash
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Saqlanayotgan mahsulotni chiqarish hajmi Ve, m
+3
+ni quyidagi formulaga asosan aniqlashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(3)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+∆
+p —
+yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari og'zini germetiksizlantirishda rezervuarning ichki bosimi, Ra;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ϵ —
+rezervuarning mahsulot bilan to'lganlik darajasi (birlik ulushida);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+c
+b —
+to'yingan sho'r suv uchun sho'r suv siqilishining izotermik koeffitsiyenti, 1/Pa ni 2,3⋅10-10 1/Pa ga teng qabul qilishga yo'l qo'yiladi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+c
+p
+— sho'r suv siqilishining izotermik koeffitsiyenti, 1/Pa ni (8 — 12) 10-10/Pa ga teng deb qabul qilish mumkin bo'lib, bunda koeffitsiyent qiymatidan pastki qiymatlar dizel yoqilg'isiga, yuqorilari esa benzinga tegishli.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+c
+p
+— suyultirilgan uglevodorod gazlar uchun mavjud ma'lumotlarga ko'ra qabul qilinadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+K
+s
+— rezervuar konturidagi kuchlanish konsentratsiyasi koeffitsiyenti quyidagilarga teng bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sfera yoki sferaga yaqin shakldagi rezervuarlar uchun — 1,5;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quduq o'qi bo'ylab cho'zilgan rezervuarlar uchun (silindr yoki unga yaqin shakldagi) — 2;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+E — tosh tuzining elastiklik moduli (Tosh tuzi uchun E=1,8x10
+10
+Pa. ga teng qabul qilish mumkin), Pa.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh. To'siq hajmini hisoblashda to'kilgan suyuqlikning maksimal hajmiga to'kilgan suyuqlik darajasini qirg'oq cho'qqisining yuqori belgisida 0,2 m past olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+3-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ekranlash xususiyatiga ko'ra tog' jinslarining tasnifi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tog' jinslarining himoyalash qobiliyati | Suvga to'yingan tog' jinslarini yorib o'tish bosimi, MPa (kgs/sm 2 ) | Gaz bo'yicha o'tkazuvchanlik koeffitsiyenti ϵ 10 5 , mkm 2 ( ϵ 10 5 , mD) | Tog' jinsining suvga to'yinganlik koeffitsiyenti, %
+Yuqori | 7 (70)dan yuqori | (1) gacha | 85 va undan ortiq
+Oshgan | 4(40) dan 7(70) gacha | 10 (10) dan 1(1) gacha | 85 va undan ortiq
+O'rtacha | 1,5(15) dan 4(40) gacha | 10 2 (10 2 ) dan 10 (10) gacha | 85 va undan ortiq
+Tushgan | 0,5(5) dan 1,5(15) gacha | 10 3 (10 3 ) dan 10 2 (10 2 ) gacha | 85 va undan ortiq
+Past | 0,1(1) dan 0,5(5) gacha | 10 4 (10 4 ) dan 10 3 (10 3 ) gacha | 85 va undan ortiq
+Juda past | 0,01 (0,1) dan 0,1(1) gacha | 10 5 ( 10 5 ) dan 10 4 (10 4 ) gacha | 25 va undan ortiq
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izohlar:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Tog' jinslarining gaz o'tkazuvchanligi va suvga to'yinganligi koeffitsiyentlari muhandislik-geologik tadqiqotlar davomida aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Tog' jinslarining yaroqliligini baholash suvga to'yingan jinslar orqali o'tish bosimining qiymatiga ko'ra amalga oshirilishi, bunda o'tish bosimi lahimdagi loyihaning texnologik qismi bilan belgilangan ortiqcha bosimdan kam bo'lmasligi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+4-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Miqdorlarning asosiy harfiy belgilari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+h — yer osti rezervuari balandligi, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+V — yer osti rezervuari hajmi, m
+3
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Nd — yer yuzasidan quduq tubigacha masofa, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+N — yer yuzasidan rezervuar tomigacha bo'lgan masofa, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g — og'irlik kuchining tezlashishi, m/s
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Rb — sho'r suv zichligi, kg/m
+3
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Rp — mahsulot zichligi, kg/m
+3
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Rr — jinslarning o'rtacha zichligi, kg/m
+3
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+5-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti rezervuarlarning minimal chuqurligini aniqlash
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. O'tkazmaydigan jinslardagi yer osti rezervuarlarni qurishda Nmin, m, ortiqcha bosim bilan ishlovchi yer osti rezervuarlari tomining minimal joylashish chuqurligini quyidagi formulaga muvofiq aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(1)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+max
+— mahsulotning maksimal Pa bosimi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shaxtasiz rezervuarlar uchun asosiy mustahkamlash quvurining boshmog'i darajasida qabul qilinadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+musbat haroratli jinslarda tog'-kon usulida quriladigan rezervuarlar uchun — rezervuarning tomi darajasida;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+n — ish sharoiti koeffitsiyenti quyidagicha qabul qilinadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1,0 — muzlik jinslaridagi shaxtasiz rezervuarlar uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+0,9 — tuz usti qatlam qattiq o'tkazmaydigan jinslar bilan ifodalangan sokin qatlam yoki linzasimon qatlam yotgan tosh tuzidagi rezervuarlar uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+0,8 — musbat haroratli tog' jinslarida tog'-kon usulida qurilgan rezervuarlar uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+0,7 — boshqa holatlarda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+α — quduqning mustahkamlanmagan qismining rezervuarlar uchun qabul qilingan uzunligi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tosh tuzidagi rezervuarlar uchun — mazkur SHNQning
+59-bandiga
+muvofiq;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+musbat haroratli jinslarda tog'-kon usulida qurilgan rezervuarlar uchun nolga teng;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+r
+— lahimlar tomidan baland joylashgan jinslarning o'rtacha zichligi, kg/m3;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(2)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+pi — tegishli qatlamlarning jinslari zichligi, kg/m3;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mi — qatlamlar quvvati, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+n — qatlamlar soni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kuchli yer osti suvli yoriqsimon massivda musbat haroratli jinslarda tog'-kon usulida qurilgan rezervuarlari tomining joylashish chuqurligi yer osti suvlarining lahim-sig'imga bosimi rezervuarning ichki bosimidan kamida 0,05 MPa (0,5 kgf/cm2)ga yuqori bo'lishligidan kelib chiqib tanlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Neft va neft mahsulotlari uchun musbat haroratli jinslarda qurilgan yer osti rezervuarlarining lahim-sig'imlari tomining joylashish chuqurligi quyidagi holatlarda aniqlanishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+omborlarni o'tkazmaydigan jinslarda qurishda — lahim-sig'imlarni tomining mustahkamligini ta'minlash bilan maksimal darajada, biroq 20 m dan kam bo'lmagan masofaga yer yuzasiga yaqinlashtirish shartidan, kelib chiqib;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+omborlarni yoriqsimon suv massivida qurishda — lahim-sig'im tomini yerosti suvlarining mahalliy statik darajasidan 5 m dan past bo'lmagan darajada joylashishi shartidan kelib chiqib.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+6-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tosh tuzidagi yer osti rezervuarlari barqarorligini aniqlash usuli
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti rezervuarining barqarorligi quyidagi shakl va geometrik o'lchamlarni tanlash bilan ta'minlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rezervuarning to'liq bo'lmagan yuzasi chegaradan tashqari sohasi (CHSD) deformatsiyalanishi kerak bo'ladi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+har bir CHSD berilgan V
+max
+\ qiymatdan oshmaydi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+CHSD ning maksimal o'lchami rezervuar yuzasiga mos yo'nalishda 0,04 l dan oshmaydi va bunda l — rezervuarning kengligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tog' jinslari massividagi cho'zuvchi bosim jins mustahkamligidan oshmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Jins massivining bosimli holati va CHSD holati tog' jinslari mexanikasi bo'yicha tosh tuzi holatini hisoblash quyidagi formula orqali aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(1)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(2)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mazkur ilovaning 1 va 2-formulalarida:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+σ
+1
+— tegishli bosimlar intensivligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+σ
+i
+∞
+— σ
+v
+asosiy bosimning berilgan yig'indisining davomli mustahkamligi chegarasiga muvofiq tegishli bosim intensivligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ϵ
+i
+— siljish deformatsiyasi intensivligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ϵ
+i
+∞
+—
+σ
+1
+=
+σ
+i
+∞
+hamda cheksiz katta vaqt qiymatidagi siljish deformatsiyasi intensivligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+E — deformatsiya moduli;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+v — Puasson koeffitsiyenti;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ϵ
+v
+— hajmiy deformatsiya;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+σ
+1,
+σ
+1,
+σ
+1
+— asosiy bosimlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ϵ
+1,
+ϵ
+2,
+ϵ
+3
+— asosiy deformatsiyalar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+CHSD
+ϵ
+i
+siljish deformatsiyasi intensivligining qiymati
+ϵ
+i
+∞
+qiymatidan oshiq bo'lgan jins massivini o'z ichiga oladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(1) va (2) tenglamalarining parametrlari σ
+1
+∞
+,
+ϵ
+i
+∞
+E, v tosh tuzi namunalarini asosiy σ
+v
+, Pa, bosimlar doimiy yig'indisining sirg'aluvchan sharoitdagi davomiy sinovlari (700 h) natijalarini quyidagi formulaga muvofiq hisoblangan qayta ishlash orqali aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+σ
+v
+= 2gp
+r
+N
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+p
+r
+— rezervuar tomidan yuqori joylashgan jinslarning o'rtacha zichligi, kg/m3.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tosh tuzini deformatsiyalash jarayonida namuna hajmining ortishi kuzatiladigan σ
+i
+, ning eng katta qiymati — σ
+i
+∞
+qiymatdir.
+ϵ
+i
+∞
+parametrini hisoblash uchun, davomli (100 h dan yuqori) ta'sir natijasida σ
+i
+tegishli bosimlar intensivligi buzilganida — tajriba-sinov orqali
+ϵ
+i
+qiymatini aniqlash zarur. Bunda
+ϵ
+i
+∞
+kattaligi quyidagi formulaga muvofiq hisoblanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Deformatsiya moduli va Puasson koeffitsiyenti σ
+i
+= σ
+i
+∞
+sinovlar davomida olingan bir zumlik bo'ylama va ko'ndalang deformatsiyalarga ko'ra aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Silindrik rezervuarning l, m kengligini quyidagi formulaga muvofiq aniqlashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(3)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+V
+adm —
+tom atrofining ruxsat etilgan CHSD v hajmi, m3;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+V
+r
+— kengligi l=1 bo'lgan rezervuar uchun quyidagi formulaga muvofiq aniqlanadigan tom atrofi CHSD hajmi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(4)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a,β
+— o'lchamsiz δ kattalikdan kelib chiqib qiymatlari jadvalda keltirilgan, quyidagi formula bo'yicha aniqlanadigan o'lchamsiz
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(5)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+va ularning h balandligining l kenglikka nisbati (jadvalga qarang).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+h/l | δ | a*10 5 | β
+3 va undan ortiq | 1,105 1,073 1,04 | 29,6 19,1 4,9 | 4,8 5,13 6,19
+1 | 1,105 1,073 1,04 | 22.3 10 1.1 | 4,63 5,32 7,23
+ | 1,105 1,073 1,04 | 4.5 1.5 0.72 | 6,41 7,34 7,37
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu ilovaning 4-formulasi bo'yicha hisoblangan Vr qiymat 1,37⋅10-3 dan kichik bo'lsa, Vr, = 1,37⋅10-3 qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Jadvalda keltirilganidan farq qiluvchi δ qiymatlarda ushbu ilovaning 4-formulasi bo'yicha ikkita eng yaqin δ uchun CHSD hajmlari hisoblab chiqilishi, tekis interpolyatsiya orqali zaruriy Vr qiymat topilishi va ushbu ilovaning 3-formulasi bo'yicha rezervuarning kengligi aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+7-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qo'shni texnologik quduqlar o'rtasidagi masofani aniqlash
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qo'shni a, m, texnologik quduqlar og'zi o'rtasidagi masofani quyidagi formula bo'yicha hisoblash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(1)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+r — yer osti rezervuari radiusi*, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+z — yer osti rezervuarlarining shakliga ko'ra ular o'rtasidagi to'siqning minimal o'lchamini hisobga olgan koeffitsiyent bo'lib, quyidagi yer osti rezervuarlari uchun teng deb qabul qilinadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sharsimon shakldagi — 2;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quduq o'qi bo'ylab cho'zilgan, aylanuvchi jismlar ko'rinishidagi — 2,5;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+n — shakl hosil qilishdagi xatolarni hisobga olgan, quyidagiga teng qabul qilinadigan koeffitsiyent:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tuzni erish sxemasi uchun yuqoridan pastga — 0,1;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tuzni erish sxemasi pastdan yuqoriga — 0,5;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aralash va boshqa sxemalar — 0,2;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+k — rezervuar devorlaridan quduq o'qigacha masofani hamda tuzni eritish jarayonida hosil bo'lgan rezervuar shaklining ehtimoliy nosimmetrikligini hisobga olgan, jadvalga muvofiq aniqlangan koeffitsiyent.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qo'shni rezervuarlar turli o'lchamga ega bo'lsa, formuladagi r qiymat kattaroq radiusga teng qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti rezervuari tomining shaklini gumbazsimon yoki konussimon va rezervuar tomini diametri 30 m bo'lgan yuqori yassi qismidan boshlab loyihalashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+M orfologi k jihatdan kon turi | Erish sxemasida koeffitsiyent qiymati
+Yuqoridan pastga | Pastdan yuqoriga | Aralash va boshqa
+Qatlam | 2,2 | 2,7 | 2,4
+Qatlam-linzasimon | 2,2 | 2,7 | 2,4
+Gumbaz- shtok simon | 2,5 | 3,5 | 3,0
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qalin tuz konlarida quduqlar og'zi o'rtasidagi masofani rezervuarlarning ikki yoki ko'p yarusli joylashishi hisobiga qisqartirishga yo'l qo'yiladi. Bunda, qo'shi yer osti rezervuarlarining to'siqlari kattaligi eng qisqa masofa bo'yicha formula talablariga muvofiq bo'lishi, rezervuar devoridan qo'shi quduqqacha bo'lgan masofa esa kamida 50 m ni tashkil etishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti omboridan mahsulotni to'yingan sho'r suv yoki suv bilan siqib chiqarish zarur bo'lganida, ishlatish jarayonida yer osti rezervuarini qo'shimcha yuvishni hisob-kitob qilish va uning yakuniy konfiguratsiyasini aniqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+8-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mahsulotni filtrlash shartlariga muvofiq rezervuar tomidagi himoya tuz ustuni o'lchamini hisoblash (suv qatlami yo'qligida)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Rezervuarning tomidagi tuz ustunining qalinligi — m, ni quyidagi formulaga muvofiq aniqlashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+biroq, konstruktiv sabablarga ko'ra kamida 20 m etib qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ϵ
+— ustun chegarasidagi quvur tashqarisidagi sement halqasining o'tkazuvchanlik koeffitsiyenti, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A — ustun chegarasidagi quvur tashqarisidagi sement halqasining o'rtacha maydoni, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Nr — yer yuzasidan kamera hosil bo'ladigan tosh tuz qatlami tomigacha bo'lgan masofa, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Pb — qatlam suyuqligining toz tuzi qatlami tomi darajasidagi statik bosimi, Pa;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a
+— umumiy saqlash vaqtiga nisbatan mahsulotni rezervuarga quyish vaqtini hisobga olgan koeffitsiyent (birlik ulushida);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Pr — texnologik quduqning markaziy ustunidagi gidravlik qarshilik va mahsulotni rezervuarga quyish jarayonida sho'r suvni harakatlanishida boshdagi qarshi bosim yig'indisi, Pa;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+n
+— saqlanayotgan mahsulotning dinamik yopishqoqligi, Pa ⋅ s;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q
+p
+— saqlanayotgan mahsulotning tuz ustuni doirasida quvur tashqarisidagi sement halqa orqali yo'l qo'yilgan hajmiy sarfi, m3/s, amaldagi yer osti suvlarini ifloslanish muhofaza qilish sanitariya qoidalari, normalari va gigiyena normativlariga muvofiq aniqlanishi lozim (hisob-kitoblarda Q
+p
+= 4⋅10-11 m
+3
+/s yo'l qo'yiladi).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti rezervuarining mustahkamligi shartlariga ko'ra tuz ustunining o'lchami, saqlanayotgan mahsulotni mustahkamlash quvurining tashqi sement halqasi orqali filtrlash shartlari bo'yicha tuz ustuni o'lchamidan katta bo'lsa, katta qiymat qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+9-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sho'r suvni chuqur suv qatlamlariga yuborish bo'yicha inshootlarning texnik tavsiflarini aniqlash
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Yuborilayotgan sho'r suv tarkibida yo'l qo'yiladigan erimaydigan qo'shimchalar (EQ)ning miqdori quyidagi 1-jadvalga muvofiq uning o'tkazuvchanligi va yutuvchi qatlam kollektori turiga ko'ra aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | 1-jadval
+Suv qatlami kollektori | O'tkazuvchanlik koeffitsiyenti, 10 — 12 m 2 | Sho'r suvda yirikligi 0,02 mm/s gacha bo'lgan gidravlik o'lchamdagi EQ ning yo'l qo'yiladigan miqdori , mg/l
+Yoriqli | 1,0 va undan ortiq 0,5 — 1,0 0,5 dan kam | 150 100 15
+G'ovakli sementlangan | 0,5 va undan ortiq 0,25 — 0,5 | 50 25
+G'ovakli bo'shashgan | 0,5 va undan ortiq 0,25 — 0,5 | 25 15
+Barcha turdagi | 0,25 dan kam | 10
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Sho'r suvni EQdan tozalash usulini tanlashda quyidagi 2-jadvalga rioya qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | 2- jadval
+Tozalanmagan sho'r suvdagi gidravlik yirikligi 0,02 mm/s gacha bo'lgan EQ ning yo'l qo'yiladigan miqdori, mg/l | Tozalangan (yuborilayotgan) sho'r suvda EQ ning yo'l qo'yiladigan miqdori, mg/l | Tavsiya etilgan sho'r suvni tozalash usuli
+200 dan ortiq 125 — 200 125 — 200 65 — 125 | 150 dan kam 50 — 100 25 — 50 10 — 25 | Koagulyatsiya tindirish Koagulyatsiya Filtrlab tindirish
+65 dan kam | 25 dan ortiq 15 — 25 10 — 15 | tindirish Koagulyatsiya Filtrlab tindirish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Siqilgan δ
+m
+shlamda qo'shimchalarning (qattiq faza) o'rtacha konsentratsiyalanishi quyidagi 3-jadvalga muvofiq dastlabki sho'r suvdagi EQ miqdoriga ko'ra qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | 3-jadval
+Dastlabki sho'r suvdagi EQ lar miqdori, mg/l | Siqilgan shlamning o'rtacha konsentratsiyasi , kg/ m 3
+24 h | 720 h
+100 gacha | 10 | 25
+100 — 400 | 10 — 20 | 25 — 65
+400 — 1000 | 20 — 100 | 65 — 200
+1000 — 2500 | 100 — 400 | 200 — 600
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Sho'r suvning birinchi tindirilishi 6 h dan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tindirish kartalaridagi cho'kish zonasining chuqurligi 1,5 m dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Sho'r suvni tozalash unga navbatma-navbat sho'r suvning 6 — 8 gacha pN qiymatlardagi temir sulfati (FeSO4), natriy silikati (Na2SiO3) va poliakrilamid (PAA) suvli eritmalarni kiritish orqali amalga oshirilishi kerak. Boshqa pN qiymatlarida sho'r suvni neytrallashtirish ko'zda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Yakka bostirma quduqning qs, m
+3
+/(h⋅MPa) solishtirma qabul qiluvchanligini quyidagi formulaga muvofiq hisoblash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(1)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+α — quduq tubi zonasini tiqilib qolishi hisobiga bostirma quduqning qabul qiluvchanligining pasayishi koeffitsiyenti, 0,25 ga teng qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ϵ
+— suv qatlam o'tkazuvchanligi koeffitsiyenti, m
+2
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+m — ochiq suv saqlovchi jinslar quvvati, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+n
+b
+— qatlam sharoitidagi sho'r suvning dinamik yopishqoqligi, Pa — s;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ᴂ — pyezo-o'tkazuvchanlik koeffitsiyenti, m
+2
+/sut;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t — o'rtacha sho'r suvni quyish davomiyligi, sut;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+r
+s
+— quduqning sho'r suvni qabul qiluvchi qismining radiusi, m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Sho'r suvni yakka quduqqa bostirishda yo'l qo'yilgan
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(2)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+rr — quv qatlami tomi jinslarining o'rtacha zichligi, kg/m
+3
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+N
+r
+— suv qatlamining ochilgan oralig'i tom qismining chuqurligi, m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Pb — suv qatlamidagi statik qatlam bosimi, Pa.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Sho'r suvni chiqarishda bostirma quduqlarning taxminiy sonini aniqlashda ular o'rtasidagi o'zaro gidravlik ta'sirni hisobga olish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Quduqdagi, ∆
+ij
+bosim o'zgarishining kamayishini quyidagi formulaga muvofiq hisoblash kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(3)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+i, j — quduqlar raqami;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+r
+ij
+— i, va j quduqlari orasidagi masofa, m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Sho'r suvdagi bostirma quduqlarning taxmini soni quyidagi formulaga asosan aniqlanishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(4)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q — talab etilgan sho'r suv quyish unumdorligi, m3/h.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. p ≤ 2 bo'lsa, bitta zaxira quduqni ko'zda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Yuqori bosimli sho'r suv quvurlaridagi hisoblangan R
+r
+, P
+a
+bosimni quyidagi formulaga muvofiq aniqlanish kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+p
+= p
+h
++P
+br
++P
+loc
+(5)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+h
+— bostirma quduq ustida ruxsat etilgan maksimal bosim, P
+a
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+br
+P
+loc
+— sho'r suv quvuridagi muvofiq tekis va mahalliy Pa qarshilik gidravlikaning formulalariga muvofiq hisoblanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Bostirma quduq ustidagi maksimal ruxsat etilgan R
+h
+, R
+a
+bosimni quyidagi formulaga muvofiq hisoblash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(6)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+λ — gidravlik qarshiliklar koeffitsiyenti, 0,024 ga teng qabul qilinadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+v — sho'r suvning harakatlanish tezligi, m/s (ko'pi bilan 2 m/s qabul qilinadi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+r — sho'r suv quyiladigan bostirma quduq kanalining gidravlik radiusi, m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Sho'r suvni quyish uchun mo'ljallangan nasos qurilmasining unumdorligini tuzning yer osti erish unumdorligiga teng qabul qilish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. Nasos qurilmasining bostirish bosimini 5-formulaga muvofiq hisoblash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15. Sho'r suvni bostirma quduqlarga quyish uchun nasosning pasportiga muvofiq bostirish bosimi hisoblangan bosimdan 10 foizdan ortiq bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+10-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Germetik tutashtirgichlar konstruksiyasi va lahimlarni germetiklash materiallari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Lahimlarni germetiklash uchun germetik tutashtirgichlarning quyidagi konstruksiyalarini ko'zda tutish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+konturli gidro-zatvorli beton tutashtirgichlar (1-rasm) — neft va neft mahsulotlari uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ikkitalik gidro-zatvorli beton tutashtirgichlar (2-rasm) — suyultirilgan uglevodorod gazi uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ikkitalik metall tutashtirgichlar (3-4-rasmlar) — suyultirilgan uglevodorod gazi uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bittalik beton tutashtirgichlar — neft va neft mahsulotlari uchun.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tutashtirgichlarda germetik lyuk bilan to'silgan, aniq diametri kamida 600 mm bo'lgan teshik ko'zda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Konturli gidro-zatvorli beton tutashtirgichlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-lahim, 2-bosim devori, 3-konturli gidro-zatvor sohasi, 4, 5-izolyatsiyalovchi suyuqlikni quyish va aralashtirish uchun mo'ljallangan quvurlar tizimi, 6-yassi metall bo'lagi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Ikki qavat gidro-zatvorli beton tutashtirgichlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-lahim-sig'im, 2-germetik tutashtirgichning bosim devori, 3-izolyatsiyalovchi suyuqlikka ega gidromuhar sohasi, 4-shtroba, 5-gidro-zatvordan havoni chiqarish quvuri, 6-gidro-zatvorni to'ldirish quvuri
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-rasm. Yuqori qismda joylashgan ikki qavatli metall tutashtirgich
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-stvol, 2-mustahkamlash quvurida joylashgan metall tutashtirgichlar, 3-quduq usti, 4-mahsulot o'tkazmaydigan eritma,5-mustahkamlash quvuri, 6-lahim-sig'im, 7-zumpf
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-rasm. Stvolning pastki qismida joylashgan ikki qavatli metall tutashtirgich
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-stvolning tayanch halqasi, 2-halqali metal yoqalar, 3-metall tutashtirgichlar, 4-mahsulot o'tkazmaydigan eritma, 5-metall payvandlangan qobiq, 6-temir beton ko'ylak, 7-lahim-sig'im, 8-zumpf
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Germetik tutashtirgichlar uchun material sifatida beton, temir-beton (po'lat bo'lagi bilan aralashtirish zarur bo'lganida) va metall ko'zda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Germetik tutashtirgichlarni qurish uchun foydalaniladigan betonlar quyidagi xususiyatlarga ega bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+siqilish uchun V 35n mustahkamlik sinfi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'qdan tortish uchun Bt 2,4 mustahkamlik sinflari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+F 100 muzga chidamlilik rusumi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+W 12 dan past bo'lmagan suvga chidamlilik rusumi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10 — 8 mkm
+2
+(10 — 5mD) dan oshmaydigan gaz o'tkazuvchanlik koeffitsiyenti;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+0,80 dan kam bo'lmagan uglevodorod muhitiga agressiv qarshilik koeffitsiyenti.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Betonni tayyorlash uchun ushbu ilovaning
+3-bandida
+keltirilgan talablarni hisobga olgan holda tortuvchi sement hamda turli kimyoviy qo'shimchalar asosida yoki ularni jalb qilgan holda tayyorlangan beton va eritmalardan foydalanishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Gidro-zatvorlar bo'shlig'ini to'ldirish uchun bentonit kukuni asosidagi loyli izolyatsiyalovchi suyuqliklardan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Gidro-zatvor bo'shliqlarini to'ldirish bosqichma-bosqich amalga oshirilishi va izolyatsiyalovchi suyuqliklar turli xil suv berish xususiyatiga ega bo'lishi (loyli eritmalarning suv berishini o'lchash asbobi bo'yicha 2 — 6 sm
+3
+va 15 — 18 sm
+3
+) va bo'linib ketmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izolyatsiyalovchi suyuqlikka qo'shimcha sifatida suyuq shisha, karboksimetil-sellyuloza, ishqor, gilan qo'shimchalaridan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Gidro-zatvor bo'shlig'idagi izolyatsiyalovchi suyuqlik bosimi lahim-sig'imlarda saqlanayotgan mahsulotlar bosimidan 0,05 — 0,1 MPa (0,5 — 1,0 kgf/sm
+2
+) ga yuqori bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Quvurlarning tashqi bo'shlig'i, lahimlarning mahkamlash maydoni, biriktirgichlar konturi va yorilgan zonalarni tamponlashda turli qo'shimchalar bilan tayyorlangan sement va qatronlar asosidagi eritmalardan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Sement asosidagi tamponlash eritmalariga quyidagi talablar qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2 kunlik egilishga chidamlilik — kamida 2,7 MPa (27 kgf/sm
+2
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+gaz o'tkazuvchanlik koeffitsiyenti — ko'pi bilan 10 — 8 mkm
+2
+(10 — 5mD);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kengayish deformatsiyalari — kamida 4 va ko'pi bilan 14 mm/m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+uglevodorod muhitlariga qarshi agressiv chidamlilik koeffitsiyenti — kamida 0,85.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qatronlar asosidagi tamponlash eritmalariga quyidagi talablar qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+gaz o'tkazuvchanlik koeffitsiyenti — ko'pi bilan 10 — 8 mkm
+2
+(10 — 5mD);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yopishqoqlik — 14 — 18 s ( GOST 8420-22 bo'yicha);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+uglevodorod muhitlariga qarshi agressiv chidamlilik koeffitsiyenti — kamida 0,85;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qisqarmaslik.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+11-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3,8 x 3,8 m yondashuv lahimlar kesimida germetik δ tutashtirgichlar qalinligining r yuklamaga bog'liqligi grafigi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(erkin tayangan plitalar hisob-kitoblari asosida)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+I — V 25 sinf beton uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+II — V 30 sinf beton uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+III — V 40 sinf beton uchun.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+12-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Shaxtasiz rezervuarlar texnologik quduqlarining issiqlik izolyatsiyasi qalinligini hisoblash
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Texnologik quduqning issiqlik izolyatsiyasining minimal yo'l qo'yilgan (jinsni muzlagan holatda saqlab turish shartidan kelib chiqib) qalinligi d, m, ni quyidagi tenglama bo'yicha aniqlash lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tph, — suvning muzga faza o'tish harorati, °S;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tr — muzlik jinslarining tabiiy harorati, °S;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tp — mahsulotning to'ldirish davridagi o'rtacha harorati, °S;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+erfx — jadval shakliga berilgan Gauss xatolari funksiyasi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Quyidagi formulalarga muvofiq aniqlanadigan b va V koeffitsiyentlar:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(2)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(3)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a
+i
+— issiqlik izolyatsiyasining issiqlik tarqatish koeffitsiyenti, m
+2
+/s;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Q — rezervuarni to'lish tezligi, m3/s;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+λ — issiqlik izolyatsiyasining issiqlik o'tkazuvchanlik koeffitsiyenti, W/ (m⋅°S);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+c
+i
+— issiqlik izolyatsiyasining hajmiy issiqlik sig'imi, Dj/(m
+3
+⋅°S );
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+λ
+r
+— muzlik jinslarining issiqlik o'tkazuvchanlik koeffitsiyenti, W/(m⋅°S);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sr — muzlik jinslarining hajmiy issiqlik sig'imi, Dj/ (m
+3
+⋅°S).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tenglama grafik — analitik usulda yechilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+0,01 — 0,2 m diapazonida 0,02 — 0,05 m qadami bilan d, m qiymatlarini hisobga olgan holda hisoblash yo'li bilan tenglamaning o'ng tomon qismi aniqlanishi va uning grafigi tuzilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hisoblash bilan tenglamaning chap qismi aniqlanishi va abssissa o'qiga to'g'ri chiziq, parallel o'q ko'rinishida avvalgi grafikka o'tkazilishi kerak. Tenglamaning chap va o'ng qismlari grafiklarining kesishish nuqtasi uning yechimi bo'lib, texnologik quduqning issiqlik izolyatsiyasining yo'l qo'yilgan minimal qalinligini aniqlab beradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.22-22 “Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari. Loyihalash talablari” shaharsozlik
+normalari va qoidalariga
+13-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Musbat haroratli jinslarda tog'-kon usulida qurilgan yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlari yer osti inshootlarining ventilyatsiya tizimlariga qo'yilgan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Ochuvchi, kollektor va yondosh lahimlari hamda yer osti nasos stansiyalarida sun'iy ta'minot va tortish ventilyatsiya tizimlari bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Barcha ta'minot va tortish ventilyatorlari uchun zaxira tizimlar ko'zda tutilgan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Bir necha turdagi neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarida har xil turdagi mahsulotlarni quyish uchun yer osti nasos kameralariga xizmat ko'rsatuvchi tortish ventilyatsiyalarini o'zaro birlashtirilishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Havo almashtirish soat tezligi quyidagicha qabul qilinadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti nasos kameralari va biriktirgich zonalarida — 20;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+stvol va kollektor lahimlarida — 6.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Etilli mahsulotlarni saqlashda yuqorida ko'rsatilgan havo almashtirish soat tezligi 50 foizga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Ochuvchi va elektron kollektor lahimlarining ta'minot ventilyatsiyasi havoni to'g'ridan-to'g'ri stvolga uzatish orqali amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Lahimlarning toza havo o'tkazish uchun mo'ljallangan qismi ko'tarish-tushirish vositalari, zinapoyalar bo'limi, texnologik va ventilyatsiya quvurlari egallagan maydonlarni chiqarib tashlangan holda qabul qilinishi, bunda lahimlardagi havoning harakatlanish tezligi 8 m/s dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Havoning yer osti kameralariga yetkazib berishda, havoning ushbu xonalarning ishchi muhitiga yetkazib berilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Yer osti nasos kameralarida mavsumiy ventilyatsiya tizimiga qo'shimcha tarzda saqlanayotgan mahsulotlarning bug'lari chiqish mumkin bo'lgan joylarda mahalliy so'rish tizimlari bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Yer osti neft, neft mahsulotlari va suyultirilgan uglevodorod gaz omborlarining yer osti qismida havo aylanishini ta'minlovchi ventilyatorlar yer ostidagi maxsus xonalarda o'rnatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ventilyatorlarni yoqish va o'chirish dispetcherlik xonasidan turib masofadan amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Barcha ventilyatsiya qurilmalari ularning o'z-o'zidan ishga tushishini istisno qilish uchun texnologik qurilma yordamida bloklangan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Tortuvchi havo o'tkazgichlar yo'ldosh havo oqimlarini kirib kelishi ehtimolini minimallashtirish uchun, minimal miqdordagi ajraluvchi birikmalar bilan payvandlash orqali ulanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Omborlarning yer osti lahimlarida loyihaviy havo namligi va issiqligini ta'minlash uchun ventilyatsiya tizimini isitish va tozalash tizimlari ko'zda tutilishi kerak.
+Hujjatga taklif yuborish
+Taklif turini tanlang
+Hujjatga taklif
+Texnik xatolik
+Qonunchilikka taklif berish
+qoidalari
+bilan tanishdim

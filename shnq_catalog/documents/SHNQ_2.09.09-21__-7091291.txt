@@ -1,0 +1,3458 @@
+============================================================
+ARCHHELP — SHNQ DOCUMENT
+============================================================
+CODE: SHNQ 2.09.09-21
+CATEGORY: agricultural
+LEX.UZ: https://lex.uz/uz/docs/-7091291
+TITLE: SHNQ 2.09.09-21 “Donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlari” shaharsozlik normalari va qoidalarini tasdiqlash toʻgʻrisida
+============================================================
+
+SHNQ 2.09.09-21 “Donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+ILOVA
+SHNQ 2.09.09-21 “Donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlari” shaharsozlik normalari va qoidalari
+1-bob. Shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+2-bob. Atamalar va ta'riflar
+3-bob. Umumiy qoidalar
+4-bob. Hajmli-rejalashtirish va konstruktiv yechimlar
+1-§. Ishlab chiqarish binolari
+2-§. Siloslar va silos korpuslari
+3-§. Ombor binolari
+4-§. Boshqa binolar va inshootlar
+6-bob. Yuklar va ta'sirlar
+7-bob. Konstruksiyalar hisobi
+1-§. Temir-beton siloslar devorlari
+2-§. Po'lat siloslar
+3-§. Siloslarning voronkalari va tubliklari
+4-§. Silos tagidagi qavatlar kolonnalari
+5-§. Asoslar va fundamentlar
+6-§. Omborlar
+8-bob. Suv ta'minoti va kanalizatsiya
+1-§. Oqova tizimlari
+9-bob. Isitish, ventilyatsiya va issiq suv ta'minoti
+10-bob. Elektr ta'minoti va elektrotexnika qurilmalari
+11-bob. Avtomatlashtirish. Umumiy talablar
+1-§. Texnologik jarayonlarni avtomatlashtirish
+12-bob. Aloqa va signalizatsiya
+13-bob. Yong'inga qarshi choralar
+14-bob. Atrof-muhit muhofazasi
+1-ILOVA
+Belgilar
+2-ILOVA
+Sochiluvchan materiallarning asosiy tavsifnomalari
+3-ILOVA
+a 4 bosimni oshirish va g c silos tubi, balkalari va voronkalari plitalari konstruksiyalarining ishlash shartlari koeffitsiyentlari mohiyatlari
+4-ILOVA
+Donni pol quvurlari yordamida shamollatish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining buyrug'i, 08.08.2024 yildagi 01/2-44-son
+Kuchga kirish sanasi
+04.09.2024
+Qo'shimcha axborot
+Asosiy rekvizitlar
+Kodifikatsiya
+Qayta ko'rib chiqilgan hujjatlar
+Hujjatni qayta ko'rib chiqishga asos bo'lgan hujjatlar
+Korrespondentlar
+Respondentlar
+Ulashish
+Telegram
+Facebook
+Twitter
+Instagram
+Hammasi
+Keyingi tahrirga havola
+Oldingi tahrirga havola
+QTUK bo'yicha indekslash
+QMQ bo'yicha indekslash
+O'zgartirishlar manbasi
+Rasmiy nashr manbasi
+Ko'rinish
+Рус
+Ўзб
+O'zb
+O'zb|Рус
+|
+[
+OKOZ:
+1.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.13.00.00 Shaharsozlik va arxitektura / 09.13.02.00 Shaharsozlik va arxitektura sohasini boshqarish. Arxitektura va shaharsozlik faoliyati sohasini litsenziyalash]
+[
+TSZ:
+1.
+Iqtisodiyot / Arxitektura va qurilish]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+buyrug'i
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.09-21 “Donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+[O'zbekiston Respublikasi Adliya vazirligi tomonidan 2024-yil 29-avgustda hisobga olindi, hisob raqami 279]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasining Shaharsozlik
+kodeksi
+, O'zbekiston Respublikasi Prezidentining 2020-yil 13-martdagi PF-5963-son “
+O'zbekiston Respublikasining qurilish sohasida islohotlarni chuqurlashtirishga doir qo'shimcha chora-tadbirlar to'g'risida
+”gi hamda 2020-yil 27-noyabrdagi PF-6119-son “
+O'zbekiston Respublikasi qurilish tarmog'ini modernizatsiya qilish, jadal va innovatsion rivojlantirishning 2021 — 2025-yillarga mo'ljallangan strategiyasini tasdiqlash to'g'risida
+”gi farmonlariga muvofiq buyuraman:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. SHNQ 2.09.09-21 “Donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlari” shaharsozlik normalari va qoidalari
+ilovaga
+muvofiq tasdiqlansin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. O'zbekiston Respublikasi davlat arxitektura va qurilish qo'mitasi raisining 2009-yil 5-fevraldagi 18-son buyrug'i bilan tasdiqlangan SHNQ 2.09.09-09 “Donni saqlash va ishlov berish korxonalari, binolari va inshootlari”
+qurilish me'yorlari va qoidalari
+o'z kuchini yo'qotgan deb topilsin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Mazkur buyruq O'zbekiston Respublikasi Favqulodda vaziyatlar vazirligi, Energetika vazirligi, Qishloq xo'jaligi vazirligi, Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vazirligi hamda Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi bilan kelishilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Ushbu buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vazirning birinchi o'rinbosari Sh. XIDOYATOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Toshkent sh.,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 8-avgust,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+01/2-44-son
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kelishildi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi raisi B. YUSUPALIYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 27-iyun
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Qishloq xo'jaligi vaziri I. ABDURAHMONOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 5-iyul
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Energetika vaziri J. MIRZAMAHMUDOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 6-avgust
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vaziri A. ABDUXAKIMOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 15-iyul
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Favqulodda vaziyatlar vaziri A. KULDASHEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2024-yil 17-iyul
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2024-yil 8-avgustdagi 01/2-44-son
+buyrug'iga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.09-21 “Donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlari” shaharsozlik normalari va qoidalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu shaharsozlik normalari va qoidalari (bundan buyon matnda SHNQ deb yuritiladi) donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlarini (bundan buyon matndan bino va inshootlar deb yuritiladi) loyihalashtirish, qurish, rekonstruksiya qilish, mukammal va joriy ta'mirlashga oid talablarni belgilaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-bob. Shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Mazkur SHNQda quyidagi shaharsozlik normalari va qoidalari, sanitariya qoidalari, normalari va gigiyena normativlari hamda texnik jihatdan tartibda solish sohasidagi normativ hujjatlarga havolalar qo'llanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.01-22 “
+Loyihalash uchun iqlimiy va fizikaviy-geologik ma'lumotlar
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.02-04 “
+Bino va inshootlarning yong'in xavfsizligi
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.01.03-19 “Seysmik hududlarda qurilish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.01.05-19 “
+Tabiiy va sun'iy yoritish
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.01.07-96 “
+Yuklar va ta'sirlar
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.02.01-19 “Bino va inshootlarning asoslari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.03.01-96 “Beton va temir-beton konstruksiyalar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.05-23 “
+Po'lat konstruksiyalar. Loyihalash talablari
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.13-19 “Pollar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.04.01-98 “
+Binolar ichki vodoprovodi va kanalizatsiyasi
+”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.02-19 “Suv ta'minoti. Tashqi tarmoqlar va inshootlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.04.03-19 “Kanalizatsiya.Tashqi tarmoqlar va inshootlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.04.05-97 “Isitish, ventilyatsiya va konditsiyalash”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.09-07 “Binolar va inshootlarning yong'inga qarshi avtomatikasi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.02-22 “Qurilish obyektlarini nogironligi bo'lgan shaxslar hamda keksalar ehtiyojini inobatga olgan holda loyihalashtirish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.01-19 “Qishloq xo'jaligi korxonalarining bosh rejalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.02-19 “Ishlab chiqarish binolari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+QMQ 2.09.03-02 “Sanoat korxonalarining inshootlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.04-09 “Korxonalarning ma'muriy va maishiy binolari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.17-21 “Sanoat korxonalarining bosh rejalarini loyihalash”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.02-21 “Zich silikat betondan beton va temir-beton konstruksiyalar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SP 2.13130.2009 “Yong'inga qarshi himoyalash tizimlari. Himoya obyektlarning olovbardoshligini ta'minlash”
+(rasmiy manba: Sistemi protivopojarnoy zashiti. Obespecheniye ognestoykosti obyektov zashiti)
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'z DST 133:2024 “Ichimlik suvi. Gigiyenik talablar va sifatini nazorat qilish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 21.408-93 “Texnologik jarayonlarni avtomatlashtirish bo'yicha ishchi hujjatlarini bajarish qoidalari”
+(rasmiy manba: Sistema proyektnoy dokumentatsii dlya stroitelstva. Pravila vipolneniya rabochey dokumentatsii avtomatizatsii texnologicheskix protsessov)
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 28984-91 “Qurilishda o'lchamlarning modulli koordinatsiyasi. Asosiy qoidalar”
+(rasmiy manba: Modulnaya koordinatsiya razmerov v stroitelstve. Osnovnie polojeniya)
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST R 54257 “Qurilish konstruksiyalari va zaminlarining ishonchliligi. Asosiy qoidalar va talablar”
+(rasmiy manba: Nadejnost stroitelnix konstruksiy i osnovaniy. Osnovnie polojeniya i trebovaniya)
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 2.2.1/2.1.1.1200-03 “Sanitar-himoyalash zonalari hamda korxonalar, inshootlar va boshqa obyektlarning sanitar tasnifi”
+(rasmiy manba: Sanitarno-zashitnie zoni i sanitarnaya klassifikatsiya predpriyatiy, soorujeniy i inix obyektov)
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SanQvaN 2.1.4.1074-01 “Ichimlik suvi. Ichimlik suvi ta'minoti markazlashtirilgan tizimlarining suv sifatiga gigiyenik talablar”
+(rasmiy manba: Pityevaya voda. Gigiyenicheskiye trebovaniya k kachestvu vodi sentralizovannix sistem pityevogo vodosnabjeniya. Kontrol kachestva)
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-bob. Atamalar va ta'riflar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Ushbu SHNQda quyidagi atama va ta'riflardan foydalanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bino
+— funksional maqsadiga qarab odamlar yashashi yoki bo'lishiga va har xil turdagi ishlab chiqarish jarayonlarini bajarishga mo'ljallangan, tayanch, to'sma yoki har ikkala maqsadga xizmat qiluvchi konstruksiyalardan iborat qurilish tizimi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+inshoot
+— har xil turdagi ishlab chiqarish jarayonlarini bajarish, moddiy qimmatliklarni joylashtirish va saqlash, odamlarning vaqtincha bo'lishi (harakatlanishi), shuningdek uskunalar yoki kommunikatsiyalarni joylashtirish (o'tkazish, ulash) uchun mo'ljallangan, tayanch, to'sma yoki har ikkala maqsadga xizmat qiluvchi konstruksiyalardan iborat hajmiy, yassi yoki chiziq tarzidagi qurilish tizimi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tegirmonlar
+— mexanik, pnevmatik va aerozol bilan jihozlangan qurilmalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+silos —
+sochiluvchan don mahsulotlarini saqlashga mo'ljallangan vertikal silindrik yoki prizmatik idish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elevator
+— donni tozalash qurilmalari va agregatlari bilan jihozlangan qabul qilish, saqlash va qayta ishlash inshooti.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-bob. Umumiy qoidalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Bino va inshootlarning olovbardoshlik darajasi SHNQ 2.01.02-04 ga muvofiq loyihalashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Bino va inshootlarni SanQvaN 2.2.1/2.1.1.1200-03 ga muvofiq loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Bino va inshootlarni loyihalashtirishda quyidagi talablarga rioya qilish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bino va inshootlarning zarur mustahkamligini, bikrligini va fazoviy o'zgarmasligini ta'minlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qurilish maydonida joylashgan bino va inshootlarni konstruksiyalarini turlarini, qurilish mahsulotlari va xom ashyo (material)lar umum maydonchaning unifikatsiyasini ta'minlash.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Bino va inshootlarni portlash, portlash-yong'in va yong'in xavfsizligi SHNK 2.01.19-22 talablari asosida loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Bino va inshootlar hamda chorvachilik, parrandachilik xo'jaliklari o'rtasidagi masofalar SHNQ 2.09.01-19 ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Bino va inshootlarini nogironligi bo'lgan shaxslar uchun loyihalash SHNQ 2.07.02-22 ga muvofiq amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Qishloq aholi punktlarida qurilayotgan bino va inshootlarning yer uchastkasini rejalashtirish SHNQ 2.09.01-19 ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. Yordamchi va qo'shimcha maqsaddagi bino va inshootlar SHNQ 2.09.01-19 talablari asosida loyihalashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Bino va inshootlarda yong'in-qutqaruv mashinalarining harakatlanishi SHNQ 2.09.21-22 ga asosan belgilanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Don omborlarining pol sathi SHNQ 2.03.13-24 talablariga muvofiq loyihalashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Bino va inshootlarning avtomobil yo'llarini SHNK 2.05.02-07 talablari asosida loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-bob. Hajmli-rejalashtirish va konstruktiv yechimlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. Donni saqlash va qayta ishlash uchun bino va inshootlarning hajmiy-rejaviy yechimlari texnik topshiriqqa asosan amalga oshiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15. Elevatorlarning hajmiy-rejaviy yechimlarida don quritish inshootlarini saqlash rezervuarlari bilan bog'liq donni transportirovka qilish texnik topshiriqqa asosan amalga oshiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+16. Ishlab chiqarishning “B” toifasiga ega xonalar, shuningdek elevatorlar ishchi binolarining ishlab chiqarish xonalari, tegirmonlarning don tozalash bo'limlari, silos korpuslarining silos usti va silos ostidagi qavatlarining tashqi to'siqli konstruksiyalarini yengil konstruksiyalardan loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+17. Ma'muriy binolarning konstruksiyalari (deraza, eshik va boshqalar) QMQ 2.03.06-97 ga muvofiq bajarilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18. Bino va inshootlarni loyihalashtirishda yuk ko'taruvchi va to'siq konstruksiyalari uchun qurilish materiallari mazkur SHNQning
+16-bandiga
+asosan, shuningdek yong'inga qarshi, issiqlik-texnika, konstruktiv va me'morchilik yechimlarini hisobga olib tanlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+19. Bino va inshootlarning xonalarini yoritish SHNQ 2.01.05-19 ga asosan loyihalashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20. Yuk ko'taruvchi va to'suvchi konstruksiyalari uchun temir-beton (yig'ma va monolit) va po'lat konstruksiyalardan foydalanilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Ishlab chiqarish binolari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+21. Ishlab chiqarish binolarini loyihalash SHNQ 2.09.02-19 va GOST 28984 ning talablariga muvofiq amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+22. Donni qayta ishlaydigan bino va inshootlar (tegirmonlar, yorma, kombikorm sexlari va zavodlari)ning ishlab chiqarish binolari texnik topshiriqqa asosan loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+23. Ishlab chiqarish binolarini kam quvvatli kichik sexlarini loyihalashtirishda ishlab chiqarish texnologiyasiga qarab ishchi xonalarining balandliklari texnik topshiriqqa asosan bajarilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+24. Kombikorm binolarini birga qo'shib qurilgan ishlab chiqarish xonalariga ega silos inshooti shaklida loyihalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25. Karkasli binolarga po'lat silos (bunker)larni, shuningdek ularning markazidan o'tadigan, binoning butun kengligi bo'ylab joylashgan, 3x3 m o'qlar to'riga ega temir-beton siloslarni qo'shib qurish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+26. Silos ostidagi kolonnalar to'rini 6x3 m ga teng etib qabul qilishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+27. Siloslar sig'imi 200 m
+3
+dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+28. Texnik topshiriqqa asosan binolarning oraliq masofalari 12 m ga teng qilib loyihalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+29. Ishlab chiqarish binosini doira shaklida (diametri 12 m va undan ortiq) loyihalashga yo'l qo'yiladi, unga don siloslari o'rnatilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30. Ishlab chiqarish binolarida yig'ma temir-beton zinapoya va yo'lovchilar uchun liftni (binoning balandligi 15 m yuqori bo'lganda) loyihalash nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+31. Zinapoya joyiga tutun kirmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+32. Zinapoyalar o'lchamlarini loyihalashtirish SHNQ 2.01.02-04 talablari asosida bajarilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+33. Maydonchalar va antresollarga olib boradigan ochiq zinapoyalar marshlari kengligini 0,7 m gacha kamaytirishga, marshlar qiyaligini — 1,5:1 gacha, zinapoyadan muntazam foydalanilmaganida — 2:1 gacha oshirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+34. Balandligi 10 m gacha bo'lgan uskunalarni ko'zdan kechirish uchun kengligi 0,6 m gacha bo'lgan vertikal bir marshli zinapoyalarni nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+35. Zinapoyani bino tashqarisida ham loyihalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+36. Yo'lovchi lifti bilan jihozlangan bino bilan qavatma-qavat bog'langan ishlab chiqarish binosidan liftgacha masofa 150 m dan, doimiy ishlovchilar soni 200 kishidan oshmaganda liftni nazarda tutmaslikka yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+37. Ishlab chiqarish binolarida yuk tashish liftlarini loyihalashtirish SHNQ 2.01.02-04 talablari asosida bajarilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+38. Evakuatsiya va chiqish yo'llari binolar xonalaridagi barcha odamlarni xavfsiz evakuatsiya qilishni ta'minlashi kerak. Bunda, ushbu yo'llarni loyihalash SP 2.1.13130 ga muvofiq amalga oshiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+39. Evakuatsiya yo'llariga ishlab chiqarish uskunalarini o'rnatish, shuningdek ularning yig'ilib turishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+40. Har bir ishlab chiqarish binolarida evakuatsiya va chiqish yo'llari soni kamida ikkitani tashkil etishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+41. Ikki va undan yuqori qavatlarda ikkinchi evakuatsiya chiqish yo'li sifatida “V” yoki “B” toifali xonalarga ega binolar tashqi ochiq zinapoya bilan ta'minlanishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+42. Ishlab chiqarish binolarida elektrtexnika uskunalarini joylashtirish va kabellarni o'tkazish SHNQ 2.04.17-19 ga muvofiq amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43. Elektr xonalarni texnik qayta jihozlash paytida ularni “B” toifali binolar ostiga (avariyalarda yonuvchi chang chiqishi bilan) joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+44. Ishlab chiqarish binolarining pollari, to'siqlari, devorlari va bostirmalarini kovaklarsiz qilib loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Dispetcherlik xonalarida olib-qo'yiladigan pollarni qo'llashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45. Donni qayta ishlash sexlari va bo'limlarining barcha xonalarida changyutgichlar yordamida mexanizatsiyalashtirilgan tozalashni nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+46. Eshiklar, darvozalar va derazalarning ochiq joylariga tirqishlar va choklarni berkitadigan prokladkalar qo'yilishini nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+47. Ishlab chiqarish binolarini (shu jumladan, bloklashtirilgan) don omborlari (silos korpuslari va don omborlari) bilan birlashtirishda don omborlari xonalarini ishlab chiqarish binolaridan ajratib turadigan to'siqli transportyorli galereyalar nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu to'siqlardan odamlar o'tishi uchun o'tish joylarining eshik tirqishlarida eng kamida 0,6 h olovbardoshlik darajasiga ega zichlagichlar bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'siqlarning o'zi esa olovbardoshlik darajasining eng kamida 0,75 h lik darajasiga ega o'tda yonmaydigan materiallardan ishlangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+To'siqli konstruksiyalarning barcha tutash joylari tirqishlarsiz bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Konveyerlarni o'tkazish joylari loyihaning texnologik qismida ishlab chiqiladigan avtomatik yong'inga qarshi klapanlar yoki shchitlar bilan himoyalangan bo'lishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+48. Ishlab chiqarish binolari ichidagi texnologik uskunalar joylashgan maydonchalar, priyamkalarning to'siqlari balandligi 0,9 m dan iborat po'lat panjaralardan ishlanishi, bunda to'siqlar poldan kamida 150 mm gacha balandlikkacha yaxlit bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+49. Pollar qoplamalari tiplarini SHNQ 2.03.13-19 ga muvofiq va ishlab chiqarish texnologiyasi talablarini hisobga olib loyihalanishi kerak, bunda changli ishlab chiqarishli xonalarda pollarning oson tozalanadigan va chang chiqarmaydigan tipdagi qoplamalarni nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50. “B” toifali ishlab chiqarishga ega ishlab chiqarish binolarining birinchi qavatida texnologik uskunalarni joylashtirish uchun ochiq priyamkalarni qurishga yo'l qo'yiladi, bunda priyamkalar chuqurligi 1,5 m dan, ularning umumiy maydoni esa — xona maydonining 30 % dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§. Siloslar va silos korpuslari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+51. Don va uning qayta ishlanadigan mahsulotlarini saqlash uchun mo'ljallangan temir-beton yoki po'latdan yasalgan silos va silos korpuslari ushbu SHNQga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+52. Silos korpuslarini yong'inga bardoshlilikning II darajali xizmat binolari bilan tutashtirilishiga yo'l qo'yiladi. Bu holda silos va unga tutash binolar poydevorlarining cho'kishidagi farqni hisobga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+53. Diametri 12 m dan ortiq siloslar alohida loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+54. Silos ustidagi xonalar va konveyer galereyalari yonmaydigan guruh materiallaridan tayyorlangan yengil devor to'siqlari yordamida ishlab chiqilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+55. Balandligi 10 m dan ortiq bo'lgan silos korpuslarining tashqi devorlari perimetri bo'ylab yonmaydigan guruh materiallaridan kamida 0,6 m balandlikdagi tomda panjarali to'siqlar nazarda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+56. Alohida turgan siloslar va silos korpuslarini loyihalashtirishda quyidagilarni qabul qilish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bloklashtirilgan temir-beton markazlar orqali siloslarning silos korpuslariga o'tadigan bo'luvchi o'qlar to'rlari — 3x3, 6x6, 9x9 va 12x12 m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+alohida turgan doiraviy siloslarning sirtqi diametrlari 6, 9, 12, 18 va 24 m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ikkita va undan ortiq silos osti qavatlariga ega tegirmon-yorma va kombikorm korxonalarining xomashyo va tayyor mahsulotlar saqlanadigan silos korpuslarida ishlab chiqarish binolari tipidagi singari 6x3 m lik kolonnalar to'riga ega karkasni qabul qilishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Turli o'lchamlardagi siloslarning optimal o'zaro nisbati ularning sig'imidan to'liq foydalanish sharti bilan qabul etilishi kerak, bunda katta diametrli siloslarni qo'llanilishi maksimal bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Siloslar sig'im o'lchamlari quyidagi nisbatda olinishi kerak (korxonada mavjud bo'lganlarni hisobga olgan holda):
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+200 tonnagacha — 5 %;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+600, 800, 1400 va 1800 tonnagacha — 10 %;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3000 tonna va undan ortiq — 55 %.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tegirmon-yorma va kombikorm korxonalarining siloslarini 3x3 m lik bo'luvchi o'qlar to'rlari bilan qabul qilish kerak. Ushbu siloslarni qo'shimcha ichki devorlar bilan qismlarga ajratishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Diametri 12 m bo'lgan siloslar hajmi tegishli asos bilan oshirilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Temir-beton silos korpuslar rejadagi siloslarning joylashishi mazkur SHNQning 2-rasmida nazarda tutilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+57. Uzunligi 48 m gacha bo'lgan temir-beton silos korpuslari deformatsion choklarsiz loyihalashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Asosdagi gruntning barcha turlarida, qoziqli fundamentlar qo'llanilishidan tashqari, silos korpusi uzunligining uning kengligi va balandligiga nisbati kamida 2 bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Siloslarning bir qatorda joylashtirilishida bunday nisbatni 3 gacha ko'paytirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Texnik topshiriqqa asosan korpus uzunligi va ko'rsatilgan nisbatlar ko'paytirilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+58. Zinapoya xonalari va sirtqi evakuatsiya zinapoyalari bilan jihozlangan boshqa binolar va inshootlarga olib boradigan transportyor galereyalari silos korpuslarining silos ustidagi qavatlaridan evakuatsiya chiqishlari sifatida qo'llanilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a | b | v
+ | | 
+a — yassi tubli va zabutkali | b — yassi tubli, po'lat voronkali va zabutkali | v — zabutkasiz voronkali
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-rasm. Siloslar kesimlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+h — siloslar devorlari balandligi; h
+1
+— yuqori zonaniki; h
+2
+— ikkinchi zona balandligi; h
+3
+— pastki zona balandligi; h
+mt
+— o'rta zona balandligi; d — silosning ichki diametri
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+59. Bir inshoot qilib birlashtirilgan yoki o'zaro bir-biri bilan va elevatorlarning ishchi binolari, shuningdek don mahsulotlarini qayta ishlaydigan ishlab chiqarish binolari bilan galereyalar orqali tutashgan silos korpuslarida zinapoya xonalari qurilmasligiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Elevatorlarning ishchi binosida va silos korpuslarida tashqi evakuatsion ochiq po'lat zinapoyalar nazarda tutilishi lozim. Ular silos korpuslarida silos ustidagi qavatning tomigacha yetib turishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Silos ustidagi qavat xonasining eng olis qismidan eng yaqindagi tashqi zinapoyagacha yoki zinapoya xonasigacha masofa 75 m dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ishlab chiqarish binolari bilan qavatma-qavat bog'langan silos korpuslarida ushbu binolarning zinapoyalariga olib boradigan tashqi o'tish balkonlari orqali yoki 20 m dan ortiq balandlikda zinalardan boshlab 1,8 m gacha bo'lgan balandlikkacha yaxlit to'siqlar bilan yopilgan tashqi zinapoyalar orqali evakuatsion chiqish joylarini nazarda tutishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-rasm. Silos korpuslarni rejalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+60. Siloslar devorlarining yig'ma elementlari tutashgan joyni atmosfera yog'ingarchiliklaridan himoya qilishni (tutashgan joyning o'zining konstruksiyasi yoki zichlovchi himoya qoplamalari yordamida) nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+61. Yig'ma temir-beton kvadrat siloslarni loyihalashtirishda hajmli bloklar ishlatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+62. Siloslar ichki devori yuzasiga ishlov berilishi don mahsulotlarini oqib tushishiga yordam berishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+63. Siloslar devorlarining tashqi tomoni ochiq ranglarga bo'yalishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bo'yash uchun materiallarni tashqi muhitning agressiv ta'sirini hisobga olib tanlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+64. Yig'ma temir-beton silos devorlari qalinligini butun devor silliq bo'lganida kamida 80 mm etib, tashqi qirralari bo'lgan devorlarda (kamida 60 mm lik) — kamida 40 mm, zinapoya xonalariga to'siq bo'lib xizmat qiladigan devorlarda — kamida 100 mm etib nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+65. Silos korpuslari, alohida turgan siloslar, silos ustidagi galereyalar, noriyalar, transportyor galereyalari (olovbardoshlik darajasining II darajasiga ega bino va inshootlar uchun) olovbardoshlik darajasining kamida 0,25 h bo'lgan po'lat konstruksiyalardan loyihalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+66. Siloslarni sirg'aluvchi opalubkada quriladigan monolit temir-betondan loyihalashtirishda devorlar qalinligini kamida 150 mm, balkalar kengligini — kamida 200 mm, armaturalashni ikki tomonlama qilib, choklardagi gorizontal armaturani payvandlamasdan — o'tkazish uzunligini kamida 60 diametrli qilib nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+67. Siloslarni loyihalashtirishda don mahsulotlarining chiqishidagi bosim qurilmalarini nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yuklash va tushirishni osonlashtirish uchun (saqlash texnologiyasini hisobga olib) aralash siloslar devorlarida teshik joylarni qurish yo'li bilan kvadrat siloslarni guruhlarga birlashtirish (ichki silos orqali) (3-rasm) ni nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Silosning barcha ustki plitalari silos devorlariga mahkam tutashishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+68. Silos va silos korpuslar yig'ma devorlarining barcha halqa yoki quti elementlari vertikal bo'yicha o'zaro ulangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yig'ma elementlar orasidagi bog'lanish gorizontal choklarda (20-30 mm qalinlikda) sement eritmani yopishishi, elementlar bo'g'imlariga o'rnatilgan armaturalarda biriktirish, biriktirish (zakladnoy) qismlarini payvandlash yo'li yoki boltlar o'rnatish orqali amalga oshiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Biriktirish (zakladnoy) qismlari bilan biriktirish maxsus asos mavjudligida (cho'zuvchi va katta siljituvchi kuchlar paydo bo'lganda, masalan zilzila (seysmik) ta'sirlarda) qo'llashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Egri chiziqli elementlarning vertikal choklarnin (stik)larining ishonchliligini oshirish maqsadida aylana siloslarning yig'ma devorlarini gorizontal kesishda vertikal bog'lanishini ta'minlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vertikal chok (stik)lardagi yig'ma elementlar orasidagi bog'lanishni boltli kavramalar, biriktirish (zakladnoy) qismlarini payvandlash va zo'riqtirilgan armaturalarni siqish orqali ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Armatura markalari va sinfini tanlashda, ta'sir etadigan yuklarning tasnifiga va hisobiy haroratiga qarab, SHNQ 2.03.02-20 talablari hisobga olinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-rasm. Sochiluvchan materialning silosdan chiqarilishi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a — tushirish quvuri orqali; b — yulduzcha orqali; v — ichki silos orqali.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1 — passiv silos; 2 — faol silos; 3 — tushirish quvuri; 4 — siloslar devorlaridagi va tushirish quvuridagi teshiklar; 5 — yulduzcha; 6 — o'zi tushiradigan quvur; 7 — konveyer.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+69. Betonning himoya qatlamini ishchi armaturagacha aylana silos devorlarida kamida 25 mm va kvadrat silos devorlarida esa kamida 20 mm qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+70. Po'latdan silos devorlarini loyihalash SHNQ 2.03.05-23 ga muvofiq amalga oshiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Silos uchun ruxlangan po'latdan foydalanish kerak. Boshqa turdagi po'latlar uchun korroziyadan himoya qilishni nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+71. Siloslar tubini (to'g'ridan-to'g'ri yoki halqali to'sinlar orqali) ostki silos qavat ustunlariga tayangan po'lat yoki yig'ma temir-beton voronkalar shaklida loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Agar silos devorlari poydevor plitasining yuqori sathidan surma opalubkada barpo etilsa, unda tubi ustunlarga yoki devorlarning qalin joylari (pilyasterlari)ga suyanishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Diametri 6 m gacha bo'lgan siloslarning tubi ostki silos qismining devorlariga tiralgan to'sinlar bilan loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ostki silosli tunnellar bilan gruntda tublarni o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Siloslarning chiqish (vipusk) teshiklari markazda joylashgan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Agar bir nechta chiqish (vipusk) teshiklarni o'rnatish zarur bo'lsa, ular silosning o'qlariga nisbatan simmetrik joylashishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ostki silos qavatining ustunlari to'g'ri burchakli panjaraga joylashtirilishi kerak. Ustunlarning halqasimon joylashishiga ham yo'l qo'yiladi (4-rasm).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ostki silos qavatning ustunlari stakanlarga o'rnatiladigan monolit (yaxlit) yoki yig'ma podkolleniklar yig'ma temir-betonli loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-rasm. Ostki silos qavat ustunlarining joylashish sxemalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+72. Ustki silos xonasi mavjud bo'lmaganda alohida turgan dumaloq siloslarning yopmalari hamda diametri 12 m dan ortiq bo'lgan siloslar qobiq ko'rinishida loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yong'inga chidamli yengil devor to'siqlari ustki silos xonalar uchun ishlatilishi kerak. Yig'ma temir-beton konstruksiyalaridan foydalanishga ham yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ustki silos yopmalarni silos devorlariga tayangan yig'ma temir-beton plitalaridan loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Plitalarni temir-beton yoki po'lat to'sinlarda tayanishiga yo'l qo'yiladi. texnik Topshiriqqa asosan surma opalubkani ishchi polidan foydalangan holda monolit ustki silos plitani o'rnatishga ruxsat etiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+73. Siloslar va silos korpuslarining loyihalari siloslarni birlamchi va foydalanish paytidagi yuklash va tushirish rejimiga, bu inshootlardagi cho'kishlarni kuzatib borish bo'yicha ko'rsatmalarga va reperlar o'rnatilishini nazarda tutishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§. Ombor binolari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+74. Don omborlari binolarini rejada to'rtburchak shaklida bir qavatli, balandliklarni o'zgarishsiz, birxillashtirilgan hajmli-rejalashtirish parametrlarini quyidagicha loyihalashtirish zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+oraliqlar — 6, 12 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tayanchlar qadami — 6 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xonalarning devorlar yonidagi balandligi — 3,6 m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18 va 24 m lik oraliqlarga ega bo'lgan bir oraliqli qubbali don omborlarini loyihalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Don uyumining tepasidan qoplamaning tutib turuvchi konstruksiyalarining pastigacha bo'lgan masofani kamida 0,5 m etib qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+75. Don omborlari binosining yong'inga qarshi devorlar o'rtasidagi maydonni SHNQ 2.01.02-04 talablariga muvofiq etib, lekin ko'pi bilan 3000 m
+2
+hajmida qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+76. Don omborlaridagi darvozalarni ikki tabaqali qilib loyihalashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Don to'laligicha o'zi oqib tushadigan qiya polli don omborlarida, shuningdek aerojyoloblar bilan jihozlangan don omborlarida binoning ikki chekkasida joylashgan ikkita darvozani nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Gorizontal pollarda darvozalar soni loyihaning texnologik qismida belgilanadi, lekin kamida ikkita etib nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+77. Don omborlarini yorug'lik o'tadigan joylarsiz loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+78. Qiya polli don omborlarini shunday loyihalashtirish kerakki, bunda donni ombordan yuklab chiqarishda ishchilarning uyum ustiga chiqishiga yo'l qo'ymaslik kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+79. Gorizontal polli don omborlarida tunnellar to'sig'idagi ochiq joylar ustida donni chiqarish uchun aylana kesimli statsionar panjarali kolonkalar o'rnatishni nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+80. Don saqlash omborlarini loyihalashda yig'ma temir-beton va yog'och konstruksiyalar hamda mahalliy qurilish materiallaridan foydalanish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+81. Don omborlarini olovbardoshlik darajasining II darajasidan past qilmasdan loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+82. Don omborlari qoplamasini donning tabiiy qiyalik burchagiga mos keladigan 1:1.2 qiyalik bilan to'lqinsimon asbotsement listlardan loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Suv o'tkazmaslikni ta'minlash uchun texnik topshiriq asosida izolyatsiya sifatida tomga yopiladigan materialli prokladkali yaxlit taxta to'shama ustidan asbestotsement listlar qo'yilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+III va IV iqlimli tumanlar uchun QMQ 2.01.01-22 ga muvofiq don omborlari qoplamasini asbotsementli to'lqinsimon listlardan loyihalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+83. Devorlar, to'shamalar va pollar kovaklarsiz bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Don omborlari devorlarining ichki yuzalari silliq (chiqib turgan joylarsiz, o'yiqlarsiz, gorizontal qirralarsiz, kamarlar va tirqishlarsiz), tozalash va dezinfeksiya qilish uchun ochiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Binolar qurilish konstruksiyalari materiallari, konstruksiyalarga ishlov berish hamda ularni chirish va yonishdan himoya qilish uchun ishlatiladigan moddalar saqlanadigan don yoki urug' uchun zararsiz bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Don saqlash binolarining yuk ko'taruvchi devorlarida suv o'tkazmaslik (gidroizolyatsiya) uchun qalinligi 20 mm bo'lgan 1:2 lik sement qorishmasi nazarda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+84. Don omborlari uchun tomning chetga chiqib turishi (devorning sirtqi yuzasidan) kamida 0,7 m bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+85. Don omborlari pollarining to'shama qalinligini 25 mm va idishli yuklar omborlarida to'shama qalinligini 50 mm etib loyihalashtirish kerak. Pollar to'shamalarida qatron va qatronli materiallar ishlatilishiga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+86. Don omborlari loyihalarida devorlarga don uyumining eng ko'p balandligini cheklovchi yorqin chiziqlar va yozuvlar yozib qo'yilishi haqidagi ko'rsatmalar bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+87. Idishli yuklar (un, kombikorm solingan qoplar va paketlar) shaklidagi tayyor mahsulot omborlarini bir qavatli yoki ko'p qavatli (olti qavatgacha) etib loyihalashtirish kerak. Kombikorm korxonalarining xomashyo omborlarini bir qavatli qilib loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+88. Bir qavatli omborlar uchun ustunlar to'ri 9x6, 12x6 va 18x6, devorlar balandligi 6,0 va 7,2 m ni tashkil etadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+89. Ko'p qavatli omborlar uchun ustunlar to'ri 6x6 m va qavatlar balandligi 4,8 m, yuqori qavat uchun — ustunlar to'ri 12x6 va 18x6 m ni tashkil etadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+90. Idishli yuklar ombori binosining birinchi qavati yon tomonida akkumulyatorli yuklagichlar uchun zaryadlash stansiyasini joylashtirishga yo'l qo'yiladi. Bunda, bir vaqtda zaryadlanadigan batareyalar soni ko'pi bilan beshta bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Zaryadlash xonasidagi to'siqli konstruksiyalar kamida 0,75 h lik o'tga chidamlilikka ega bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Zaryadlash stansiyasi boshqa ombor xonalaridan yong'inga qarshi devorlar va bostirmalar bilan ajratilishi hamda alohida chiqish joyiga ega bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+91. Idishli yuklar omborlarining ko'p qavatli binolari ichida chiqish joylari oldidan tambur-shlyuzlarni qurib yuk liftlarini nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tambur-shlyuz o'lchamlari tashiladigan yuk o'lchamiga mos bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+92. “V” toifali ishlab chiqarishli idishli yuklar shaklidagi tayyor mahsulot omborlarining deraza o'rinlarini shishabloklar bilan to'ldirish, bunda shu o'rinlarda tutunni chiqarib yuborish uchun mexanizatsiyalashgan tarzda ochiladigan kamida 1,2 m
+2
+maydonga ega ochiladigan deraza framugalarini qurish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Teshik o'rinlarning jami maydoni ombor polining eng kamida 0,3 % qismidan iborat etib qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+93. Idishli yuklar omborlarining tashqi devorlarini yig'ma temir-beton panellaridan loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+94. Idishli yuklar omborlari bostirmalarini yig'ma-monolit qilib, yig'ma temir-beton plitalar ustidan monolit temir-beton qatlamni qurish lozim. Bostirmalarning yuklagichlar g'ildiraklari bosimi ta'sir etmaydigan uchastkalarini yig'ma temir-beton qilib loyihalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§. Boshqa binolar va inshootlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+95. Portlab-yonish va yong'in xavfi bo'yicha “B” toifali ishlab chiqarishlar qoshidagi temiryo'l va avtomobil transportidan sochiluvchan materiallarni tushirish uchun qabul qilish inshootlarini xona hajmining 1 m
+3
+ga kamida 0,03 m
+2
+lik ochiq joylarga ega chuqurlashtirilgan xonalarda joylashgan bunkerlari bilan loyihalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ishlab chiqarish binolarini don va xomashyo tushirish inshootlari bilan tunnellar orqali bog'lashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+96. Transportyor galereyalari va tunnellar o'lchamlari QMQ 2.09.03-02 va ishlab chiqarish texnologiyasi talablariga muvofiq qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Transport galereyalari va tunnellardan kamida ikkita chiqishni nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yonuvchi materiallardan tayyorlangan (don omborlari uchun) konstruksiyalarga ega transport gallereyalaridan chiqishlar orasidagi masofa kamida 100 m dan bo'lishi kerak. Yonmaydigan materiallardan tayyorlangan transport gallereyalari uchun chiqishlar orasidagi masofa 200 m gacha oshirilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tunnelning uzunligi 120 m dan ortiq bo'lganida har bir 100 m dan keyin kanallarga olib boradigan balandligi 1,5 m va kengligi 0,7 m lik oraliq chiqish joylarini nazarda tutishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tunnelning oxiridan galereyadan eng yaqin evakuatsiya chiqishigacha bo'lgan masofa 25 m dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tunnellar boshqa bino va inshootlar bilan bevosita bog'lanmasligi kerak. Har bir tunnel yer ustidan chiqib turadigan, ochiq joyli yoki maydoni tunnel hajmining 1 m
+3
+ga kamida 0,06 m
+2
+lik maydonga ega oson olib tashlanadigan to'siq bilan jihozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+97. Elevatorlarning ishchi binolarini silos korpuslari bilan bog'laydigan silos ustidagi va silos ostidagi galereyalarda yengil to'siqli konstruksiyalarni (profillangan po'lat ruxlangan yoki asbestotsement listlardan) nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+98. Ishchi binolarni silos korpuslari bilan yoki silos korpuslarini o'zaro bir-biri bilan bog'laydigan galereyalar va tunnellarni loyihalashtirishda, cho'kish choklarining o'lchamlarini belgilashda aralash bino va inshootlarning hisob-kitob bilan aniqlanadigan notekis cho'kishlar natijasida nisbiy og'ishini hisobga olish lozim (vertikal va gorizontal bo'yicha ikki yo'nalishda).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+99. Ishlab chiqarish binolarini tunnellar orqali don va xomashyoni tushirish inshootlari bilan bog'lashga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Chuqurlashtirilgan xonalarda faqat orayopmalarda ochiq joylarni (proyomi) tashkil etishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+100. Xizmat ko'rsatuvchi xodimlar uchun yordamchi xonalarni SHNQ 2.09.04-09 ga asosan alohida turgan binolarda joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+101. Yordamchi xonalarni ishlab chiqarish binolarining yonidagi imoratda “G”, “D” yoki “V” toifalaridagi ishlab chiqarishlar joylashtiriladigan tomonida (tegirmonlarning don tozalash bo'limlaridan tashqari) joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+102. Ishlab chiqarish binolarida dispetcherlik xonasi, ishchilar isinadigan xona, valserez ustaxonasi va yordamchi xonalarni joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+103. Elevatorning ishchi binosi qavatlarida joylashtiriladigan ishchilar isinadigan xonalarni yonmaydigan konstruksiyalardan kamida 1,5x1,5 m va ko'pi bilan 4 m
+2
+o'lchamli qilib loyihalashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+104. Hojatxonalarni (birinchi qavatdan tashqari) tegirmonlar, kombikorm zavodlari va un omborlarining ishlab chiqarish korpuslarida joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+105. Donni va unli xomashyoni tushirish uchun yerosti xonalarining to'siqli konstruksiyalari I toifa namligi darajasida loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-bob. Yuklar va ta'sirlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+106. Donni saqlash va qayta ishlash uchun bino va inshootlar konstruksiyalari QMQ 2.01.07-96 va QMQ 2.01.07-96 ga 1-sonli o'zgartirishlarga, QMQ 2.01.03-19 talablariga muvofiq hisoblab chiqilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+107. Mustahkamlik bo'yicha hisob-kitobda sochiluvchan don mahsulotlarining siloslar, bunkerlar va don omborlari devorlariga va tubiga bosimi yuzasidan kuchli bosim bo'yicha ishonchlilik koeffitsiyentini 1,3 ga, ishchi binolariga shamolning kuchli bosimi uchun — 1,3 ga, havoning va harorat ta'sirlari oqibatidagi kuchli bosim uchun — 1,1 ga teng etib qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Alohida siloslarning konussimon tomlariga qorning kuchli bosimini S=0,4 koeffitsiyenti bilan qabul qilish, ushbu bosimni tomning butun maydoni yoki tom maydonining yarmiga tegishli bo'ladi, deb hisoblash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+108. Ishlab chiqarish va ombor binolari va inshootlari, maydonchalar va galereyalar to'siqlarining hisob-kitobini loyihaning texnologik qismiga binoan uskunalar va omborlanadigan materiallarning kuchli bosimlarini hisobga olib bajarish kerak, lekin u bosim bo'yicha 1,2 ga teng ishonchlilik koeffitsiyentini (birinchi guruhning eng katta holatlari uchun) hisobga olganda 2000 Pa (200 kgf/m
+2
+) lik normativ bosimdan kam bo'lmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Xonalarni to'suvchi konstruksiyalar hisobi (orayopmalar, yopmalar, siloslarning nishabli tublari va voronkalar, devorlar, to'siqlar) chang havo aralashmasidan avariya, portlash sodir bo'lishligi mumkinligini hisobga olgan holatida to'siqni maydon bo'yicha teng tarqalgan maxsus yuk Ra ga va LKS ish sharoitidan qarab qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+109. Sochiluvchan materiallar salmog'i g, ularning ishqalanish burchagi j va bu materiallarning silos devoriga ishqalanish koeffitsiyenti f ni tavsiya etiladigan mazkur SHNQning
+1-ilovasiga
+muvofiq qabul qilish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+110. Sochiluvchan don mahsulotlarini uyumning yuqorisidan boshlab z chuqurlikda perimetr bo'yicha siloslar devorlariga bir tekisda taqsimlangan normativ gorizontal bosimi
+quyidagi formula bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (1)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+r
+— silosning ko'ndalang kesimining quyidagi formula bo'yicha aniqlanadigan gidravlik radiusi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A, U
+— silosning ko'ndalang kesimining maydoni va perimetri;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+l
+— sochiluvchan materiallarning quyidagi formula bo'yicha aniqlanadigan yonlama bosimi koeffitsiyenti:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(don uchun
+l
+=0,44 etib qabul qilishga yo'l qo'yiladi)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+e —
+natural logarifm asosi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+112. Sochiluvchan materiallarning halqali bosim zonasining balandligi silos diametrining ¼ qismiga teng bo'lgan aylana siloslar devorlariga halqali gorizontal bosimi siloslar devorlarining butun perimetri bo'ylab bir tekisda taqsimlangan deb qabul qilinadi. Zona balandligi bo'yicha har qanday holatni egallashi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Halqali gorizontal bosimning normativ mohiyati
+quyidagi formula bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (2)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a
+1
+— bosimning joyida oshirilishining
+116-band
+talablariga binoan qabul qilinadigan koeffitsiyenti.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+113. Aylana siloslar devorlariga lokal gorizontal bosim silosning ikkita bir-biriga diametral qarama-qarshi joylashgan tomonlarida joylashgan ikkita maydonchasi bo'yicha taqsimlangan deb qabul qilinadi. Maydonchalar o'lchami
+ga teng qilib belgilanadi (d — silosning ichki diametri). Maydonchalar balandligi va perimetri bo'yicha har qanday holatni egallashi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Lokal gorizontal bosimning normativ mohiyati
+formulasi bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (3)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a
+2
+— bosimning joyida oshirilishining
+116-band
+talablariga binoan qabul qilinadigan koeffitsiyenti.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+114. Agar diametri 12 m lik va undan katta bo'lgan silosdan sochiluvchan don mahsulotlari devor yonidan chiqarilib, silos devori yonida sochiluvchan material oqimining voronkasi hosil bo'ladigan bo'lsa, unda chiqarish teshigi ustidagi ushbu ko'rsatilgan yukni silosning butun devoriga gorizontal bosimining pasayishini hisobga olish kerak, bunda gorizontal bosimning taqsimlanishi sxemasi 5-rasm bo'yicha qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Diametri 12 m lik va undan katta bo'lgan siloslarga yuklash yoki ulardan olib chiqishda gorizontal bosimni sochiluvchan don mahsulotining uning yuqori konusi perimetri bo'yicha har xil darajasini hisobga olib belgilash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+115. Sochiluvchan don mahsulotlarining aylana temir-beton siloslar, qayrilib ishlaydigan qattiq qirrali po'lat siloslar devorlariga gorizontal bosimi (1) formula bo'yicha aniqlanadigan tekis bosim va (3) formula bo'yicha aniqlanadigan lokal bosim summasiga teng etib qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sochiluvchan don mahsulotlarining qirralar bilan kuchaytirilmagan aylana po'lat listli siloslar devorlariga gorizontal bosimi perimetr bo'yicha bir tekisda taqsimlangan va (1) va (2) formulalar bo'yicha aniqlanadigan bosim summasiga teng deb qabul qilinadi. Bunda, silosdan sochiluvchan don mahsulotlar asosiy massasining tushirilishi markaziy chiqarish joyi orqali simmetrik o'qli oqim bilan bajarilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-rasm. Gorizontal bosimning tarqalish sxemasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a — silos kesimi; b — reja; v — bosim epyurasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+116. (2) va (3) formulalarda a
+1
+va a
+2
+koeffitsiyentlarining sonli mohiyatlari 1-jadvalga binoan qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | | | 1-jadval
+Koeffitsiyent | Silosning “h” balandligining “d” diametriga nisbati
+10 | 5 | 2,5 | 1,67 | 1,25 | 0,83 | 0,625
+a 1 | 1,80 | 1,50 | 1,20 | 0,90 | 0,70 | 0,50 | 0,30
+a 2 | 1,25 | 1,00 | 0,50 | 0,25 | 0,12 | 0,06 | 0,03
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+h — silos tepasidan voronka yoki zabutka tepasigacha bo'lgan balandlik (1-chizmaga qarang)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+d — silos diametri
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+h/d oraliq nisbatlari uchun a
+1
+va a
+2
+koeffitsiyentlari mohiyatlarini interpolyatsiya bo'yicha belgilashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+117. Kvadrat hamda to'g'ri burchakli siloslar va yulduzchalar devorlariga tilimi gorizontal bosim balandlik bo'yicha ularning har qanday joyida devorlarning butun perimetri bo'yicha bir tekisda taqsimlangan deb qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tilimdagi bosimning normativ mohiyati quyidagi formula bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (4)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a
+3
+— kvadrat silos yoki yulduzchaning butun perimetri bo'yicha teng taqsimlangan sochiluvchan materialning joydagi bosim koeffitsiyenti.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tomonlari 3-4 m dan bo'lgan kvadrat siloslar va diametri 6-12 m, balandligi h
+³
+15 m bo'lgan tutashtirilgan siloslar yulduzchalari uchun a
+3
+mohiyati eng kamida 0,20 ga teng etib qabul qilinadi, balandligi h
+³
+15 m bo'lganida — 0,1 ga teng etib qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tomonlari 4 m dan katta bo'lgan kvadrat siloslar uchun a
+3
+mohiyati tajriba ma'lumotlari bo'yicha, lekin eng kamida 0,20 etib qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+118. Sochiluvchan don mahsulotlarning 3x3 m lik o'lchamli kvadrat, diametri 6-12 m lik aylana va shunga o'xshagan ko'p qirrali siloslar devorlariga gorizontal bosimning o'zgaruvchanligi devorlarning chidamliligini sikl assimetriyasi koeffitsiyentini oldingi bosimli devorlarda R
+s
+=0,85 va oldingi bosimsiz konstruksiyalar uchun R
+s
+=R
+b
+=0,7 deb hisob-kitob qilib hisobga olish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+119. Sochiluvchan materialning silos devorlariga ishqalanish kuchi bilan beriladigan vertikal bosimining normativ mohiyati
+quyidagi formula bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (5)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+120. Siloslar tubidagi sochiluvchan materialning vertikal normativ bosimi
+quyidagi formula bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (6)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a
+4
+— ushbu SHNQning
+3-ilovasi
+bo'yicha qabul qilinadigan koeffitsiyent.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+121. Pnevmatik chiqarish tizimlar, faol ventilyatsiya va harakatsiz sochiluvchan don mahsulotlarini gazlashtirish (qaynaydigan qatlamni hosil qilmasdan) ishlarida havo yoki gazning silos bosimini oshirishida sochiluvchan don mahsulotlari bosimidan tashqari yana havo yoki gazning silos devorlari va tubiga ortiqcha bosimi ham hisobga olinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+122. Havo qaynaydigan qatlamni hosil qilib (gomogenizatsiya) bosimni ko'taradigan siloslar uchun qaynab turgan qatlam doirasida devorlar va tubiga normativ bosim sochiluvchan materialdan va siqilgan havodan suyuqlikning 0,6
+g
+ga teng salmoqli gidrostatik bosimi sifatida belgilanadi, bunda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g — sochiluvchan material salmog'i mazkur SHNQning
+1-ilovasida
+belgilangan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, gemogenizatsiya jarayonida sochiluvchan don mahsulotlari salmog'ining kamayishi sababli uning darajasi oshishini hisobga olish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+123. Tashqi havo haroratining sutka davomida o'zgarishi va devor qalinligi bo'yicha haroratning o'zgarib turishini sochiluvchan materialning tutashtirilgan yoki alohida turgan siloslarning tashqi devorlariga qo'shimcha gorizontal bosimi bilan almashtirishga yo'l qo'yiladi, uni perimetri va balandligi bo'yicha bir tekisda taqsimlangan deb hisoblash mumkin. Ushbu bosimning normativ mohiyati
+quyidagi formula bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (7)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+T
+1
+— sirtqi havo haroratining sutkalik amplitudasi, Gidrometdavqo'm ma'lumotlari bo'yicha qabul qilinadi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+E
+m
+— sochiluvchan materialning qisilishi deformatsiyasi moduli; don siloslari uchun E
+m
+mohiyatini quyidagi formula bo'yicha aniqlashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+E
+m
+= 250(R
+h
+n
+)
+0,63
+, MPa
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(E
+m
+= 586(R
+h
+n
+)
+0,63
+, kgf/sm
+2
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+E
+c
+— siloslar devorlari materialining egiluvchanligi moduli; temir-beton devorlar uchun tirqishlarni hisobga olib E
+c
+— 10000 MPa (100000 kgf/sm
+2
+) etib qabul qilishga yo'l qo'yiladi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+K
+1
+—
+siloslarning po'lat va monolit temir-beton devorlari uchun 2 va yig'ma temir-beton devorlar uchun 1 ga teng etib qabul qilinadigan koeffitsiyent;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+d
+1
+— devorlar materialining chiziqli haroratli deformatsiyasi koeffitsiyenti;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+d — silosning ichki diametri;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t — devorlar qalinligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+n
+— ko'ndalang deformatsiyalarning boshlang'ich koeffitsiyenti (Puasson koeffitsiyenti), don mahsulotlari uchun 0,4 ga teng etib qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bosimni quyidagi formula bo'yicha aniqlashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (7a)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda: K
+t1
+— quyidagilarga teng etib qabul qilinadigan koeffitsiyent: 0,4 — siloslarning po'lat devorlari uchun; 0,2 — monolit temir-beton devorlar uchun qalinligi kamida 15 sm bo'lganida va 0,1 — devorlar qalinligi 15 sm va undan ortiq bo'lganida.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mohiyati silosning pastki zonasida (1) formula bo'yicha qabul qilinadi.
+ni (7) va (7a) formulalari bo'yicha aniqlashda beton quyishdagi va quyoshning notekis isitishidan bo'ladigan qo'shimcha kuchlar hisobga olinmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+(7) formulada kvadrat siloslar uchun
+d
+ning o'rniga l — qarama-qarshi devorlar o'rtasidagi yorug'likdagi masofa etib qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+124. Sochiluvchan materialning siloslarning tubi yoki voronkalarining gorizontga nisbatan
+a
+burchagi ostidagi qiya yuzasiga normativ bosimi quyidagi formulalar bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+voronkalar yoki tub yuzasiga normal bosim
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (8)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+voronkalar yoki tub yuzasiga tegishli bosim
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (9)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+125. Don tushirish quvurlari va aralash siloslar hamda yulduzchalar orqali chiqariladigan aylana va kvadrat siloslar devorlariga gorizontal bosim
+110 — 124-bandlar
+talablarini hisobga olib, a
+1
+, a
+2
+va a
+3
+koeffitsiyentlarini R
+s
+koeffitsiyentiga, R
+b
+koeffitsiyentini g
+0
+=1,2 koeffitsiyentiga ko'paytirib aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+126. Sochiluvchan materialning o'lcham silos diametrining 0,15 qismidan ortiq bo'lmagan
+tushirish quvuri devorlariga normativ gorizontal bosimini (1) formulasi bo'yicha koeffitsiyent
+g
+ext
+=1,5 ga ko'paytirib aniqlashga yo'l qo'yiladi (diametri 6-18 m lik siloslar uchun).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Elektrotermometrlar ilgaklariga ta'sir qiladigan ishqalanish kuchlarini mazkur SHNQning
+1-ilovasida
+berilgan ishqalanish koeffitsiyentiga ko'paytirilgan
+bosim sifatida aniqlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+127. Sochiluvchan materiallarning gorizontal notekis bosimining qisqa muddatli qismi (2) — (4) formulalari bo'yicha aniqlanadigan tegishli halqali, lokal va tilimli bosimlarning 0,7 qismiga teng deb qabul qilinadi; notekis bosimning boshqa qismi, shuningdek (1) formulasi bo'yicha aniqlanadigan bosim uzoq muddatli gorizontal bosimlar deb qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-bob. Konstruksiyalar hisobi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+128. Sanoat bino va inshootlarining yuk ko'taruvchi konstruksiyalari GOST R 54257 talablariga javob berish kerak. Shu bilan birga konstruksiya uskunalariga
+106 — 108-bandlariga
+muvofiq yuklar va ularning birikmalarni, shuningdek dinamik ta'sirlarni hisobga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ishlab chiqarishning B toifasidagi xonalar (orayopmalar, to'ldirilgan montaj ochiq joylarni kiritgan holda, ichki devorlar, to'siqlar), shuningdek elevator, ustki silos va pastki silos qavatlarning ishchi binolar (siloslarning nishabli tubliklari (dnisha) va voronkalari) qolgan qisqa muddatli yuklarni hisobga olmagan holda xona ichidagi konstruksiya yuzasi bo'yicha teng tarqalgan qabul qilinadigan
+215-bandi
+bo'yicha maxsus yuk ta'siridan mustahkamlikka hisoblash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yig'ma monolit orayopma hisobida qurilish vaqtida va monolitdan so'ng konstruksiyaning ish jarayonidagi sharoitlarga muvofiq yuklar va hisobiy sxemalarning o'zgarishini hisobga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+129. Qurilish jarayonida va yaxlitlangandan so'ng konstruksiyalarni ishlash sharoitiga muvofiqligini, yig'ma — yaxlit(monolit)li orayopmalarni hisoblashda, yuklarni o'zgaruvchanligini va hisobiy tuzilishini hisobga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Temir-beton siloslar devorlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+130. Temir-beton siloslar devorlari tutib turish qobiliyati (mustahkamligi) QMQ 2.03.01-96 ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Siloslar devorlarini hisob-kitob qilishda yuklar va ta'sirlarning asosiy majmui hisobga olinadi. Havo bosimi va harorat ta'sirlaridan kuchni kuchli bosimlar majmui koeffitsiyentiga ko'paytiriladi, u — 0,9 ga, shamolniki — 0,8 lik koeffitsiyentga teng bo'ladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+131. Har xil sochiluvchan materiallarni saqlash mumkin bo'lgan siloslar devorlarini ushbu sochiluvchan don mahsulotidan paydo bo'ladigan maksimal bosimga qarab hisoblash kerak. Tegirmon-yorma va kombikorm korxonalarining barcha siloslarini don bosimiga qarab hisoblashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+132. Sochiluvchan materiallar bosimining temir-beton siloslar devorlariga ta'siri siloslar devorlarining kengligini hisobga olib aniqlanadi. Aylana tutashtirilgan siloslar devorlarining vertikal kesimlaridagi kuchlarni hisob-kitob qilishda ushbu siloslarni devorlari qobiqning konturi bo'ylab doimiy kesishuvchi alohida turgan yopiq silindrik qobiqlar deb hisoblash kerak, bunda yulduzchalar bosimi kuchi alohida hisobga olinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Aylana siloslar devorlaridagi kuchni ortotrop silindrik qobiq ishining tarang bosqichida, ularda tirqishlar paydo bo'lmasidan aniqlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+133. Chetlarida devorlar bilan sharnirli bog'langan, diafragmaning gorizontal yuzalari qattiq bo'lgan aylana temir-beton siloslar devorlarining vertikal kesimlaridagi balandligi birligiga hisob-kitobdagi cho'zuvchi kuch N ni va hisob-kitobdagi qayiruvchi moment M ni (1-chizmaga qarang) quyidagi formulalar bo'yicha aniqlashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (10)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (11)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+f
+— bosim bo'yicha ishonchlilik koeffitsiyenti, mustahkamlik va tirqishlar hosil bo'lishini hisob-kitob qilishda 1,3 ga teng va deformatsiyalar, tirqishlar ochilishi va yopilishi bo'yicha hisob-kitob qilishda 1 ga teng;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+s
+— ish sharoitlari koeffitsiyenti, 1 ga teng etib qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Materiallarning lokal bosimlari ta'sirini hisobga oladigan α
+1
+va α
+2
+koeffitsiyentlari quyidagi formulalar bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ξ
+1
+va ξ
+2
+— devorlarning nisbiy qalinligini hisobga oladigan va quyidagi formulalar bo'yicha aniqlanadigan koeffitsiyentlar:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t — qirrasiz silos devorlari qalinligi yoki qirrali devorlarning keltirilgan qalinligi (inersiya momentlari tengligi bo'yicha);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+nom —
+2-jadval bo'yicha devorlarning nominal qalinligi
+.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+S
+1
+— bosim vaqtini hisobga oladigan koeffitsiyent, quyidagilarga teng qilib olinadi: 1 — to'liq bosim ta'sirida; 0,7 — bosimning qisqa muddatli qismi ta'sirida va 0,3 —
+127-bandga
+binoan bosimning uzoq muddatli qismi ta'sirida.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Koeffitsiyent S
+1
+=1 bo'lganida a
+1
+va a
+2
+mohiyatlari tegishlicha 6 va 7-chizmalarida keltirilgan grafiklar bo'yicha belgilanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | | | 2-jadval
+Silos diametri, m | 3 | 6 | 12 | 18 | 24
+t nom devorlarining nominal qalinligi, sm | 16 | 18 | 24 | 27 | 30
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-rasm. α
+1
+koeffitsiyentning qiymati
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-rasm. (11) va (17) formulalar bo'yicha hisoblangan α
+2
+momentlar koeffitsiyentning qiymati
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+134. Diametri 6 va 12 m bo'lgan, devorlar bilan sharnirli bog'langan, diafragmaning gorizontal yuzasida qattiq aylana temir-beton siloslar devorlarini quyidagi formula bo'yicha aniqlanadigan markaziy cho'zuvchi bo'ylama kuch N ga h
+1
+, h
+2
+va h
+3
+balandliklardagi zonalarda (1-chizmaga qarang) hisoblab chiqishga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (12)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a
+1
+— mohiyati h
+2
+va h
+3
+balandliklari doirasida 1-jadval bo'yicha qabul qilinadigan, h
+1
+balandliklari doirasida — 0,5 ga teng deb olinadigan koeffitsiyent.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+s
+— ish sharoitlari koeffitsiyenti, 1 ga teng etib qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+h
+³
+30 m bo'lganida h
+1
+=h
+2
+= h
+3
+=5 m; h ning kichik mohiyatlarida h
+1
+,h
+2
+va h
+3
+zonalar balandligi h/6 ga teng etib qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+135. Ko'p qirrali siloslar devorlarini hisob-kitob qilishda (to'g'ri burchaklilaridan tashqari) bo'ylama cho'zuvchi kuchlar diametri ko'p qirrali silosning to'rtta gidravlik radiuslariga teng bo'lgan aylana silos kabi (10) formulasi bo'yicha aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ko'p qirrali silosning qirralaridagi oraliq va tayanchga oid qayiruvchi momentlar (11) va (17) formulalari hisoblangan summa sifatida aniqlanadi. (17) formulasida R
+h
+n
+=0 etib va masofani ko'p qirrali silosning ichki qirrasiga teng — l qilib qabul qilish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+136. Aylana va ko'p qirrali bloklashtirilgan siloslar aralash siloslar to'ldirilmagani holda yulduzchalar to'ldirilganida (8a-rasm) ushbu siloslar devorlarining yulduzcha devorlarida paydo bo'ladigan kuchlar summasiga, shuningdek yulduzcha va aralash silos to'ldirilgan hollar (8b-rasm). Bunday to'ldirish hollarida devorlarni tirqishlar hosil bo'lishi va ochilishi holatiga hisob-kitob qilmaslikka va ularga harorat ta'sirlarini hisobga olmaslikka yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yulduzchaning to'ldirilishida uning devorlarida yuz beradigan bo'ylama kuchni hisobga olmaslikka yo'l qo'yiladi, qayiruvchi moment mohiyatini esa quyidagi formula bo'yicha aniqlashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (13)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+α
+3
+— 8v-chizmada ko'rsatilgan
+j
+burchagiga qarab tayanch va oraliq momentlar uchun 3-jadval ma'lumotlariga ko'ra qabul qilinadigan koeffitsiyent.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+—
+110-band
+bo'yicha aniqlanadigan yulduzcha devoridan sochiluvchan materialning normativ gorizontal bosimi; siloslar qatorlashib joylashganida silos korpuslari yulduzchalari uchun
+etib qabul qilishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+— formula (1) bo'yicha silosdagi bosim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8-rasm. Yulduzchaning hisob-kitoblariga
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a — yulduzchaning to'ldirilishi; b — yulduzchaning va silosning to'ldirilishi; v — ψ burchagining belgilanishi; g — yulduzcha devorlarining qo'shimcha armaturalanishi: 1 — tayanch armatura; 2 — oraliq armatura
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yulduzchani va silosni to'ldirishda (8b-chizmaga qarang) bo'ylama kuchni va bukuvchi moment quyidagi formulalar bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (14)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (15)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bir-biriga tegadigan joylarida tutashgan yig'ma siloslarga ega silos korpuslari uchun (13) formulada koeffitsiyent
+g
+s
+ni sirtqi siloslar uchun 1,25 ga va ichki siloslar uchun 2,5 ga teng etib qabul qilishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+137. Markazidan boshqa joyda yuklanadigan yoki tushiriladigan diametri 12 m va undan katta bo'lgan siloslar devorlarini uning yuqori konusining perimetri bo'yicha sochiluvchan don mahsulotlarining turli darajasini hisobga olib belgilanadigan kuchlarni o'rganish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+138. Kvadrat temir-beton siloslari devorlarining vertikal kesimlaridagi sochiluvchan materialning gorizontal bosimlaridan hosil bo'ladigan hisob-kitobdagi cho'zuvchi bo'ylama kuch N ni va hisob-kitobdagi qayiruvchi kuch M ni quyidagi formulalar bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (16)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (17)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+β
+1 —
+oraliq qayiruvchi moment uchun 1/24 ga teng koeffitsiyent, 1/12 — monolit siloslarning tayanch momenti uchun, yig'ma silosli silos korpuslari uchun — uzellardagi birikmalarning konstruktiv yechimiga bog'liq bo'lgan devorlarning ishlanishi qattiqligini hisobga olib belgilanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tutashtirilgan yoki bittalik siloslarning tashqi devorlarini hisob-kitob qilishda qo'shimcha qayiruvchi momentlar M
+t
+(kvadrat va ko'p qirrali siloslar uchun) va harorat ta'sirlaridan cho'zuvchi bo'ylama kuchlar N. Bu kuchlarni quyidagi formulalar bo'yicha aniqlashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (18)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (19)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (20)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+t —
+bosim bo'yicha ishonchlilik koeffitsiyenti, mustahkamlikni hisob-kitob qilishda 1,1 ga va deformatsiyalar, tirqishlarning ochilishi va yopilishi bo'yicha 1 ga teng bo'ladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Aylana siloslar devorlarining
+134-bandga
+binoan hisoblanadigan yuqorigi va pastki uchastkalari uchun harorat ta'sirlarini hisobga olmaslikka yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+139. To'g'ri burchakli siloslar devorlarini hisob-kitob qilishda (1) formula bo'yicha bosimdan bukilish devorlar o'qlaridagi oraliqning 1/200 qismidan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Aralash siloslar turli vaqtda bo'shatilganida ikkinchi guruhning eng so'nggi holatlari bo'yicha hisob-kitoblarda QMQ 2.03.01-96 bo'yicha aniqlangan tirqishlarning ochilishi va bukilishning kengligi mohiyatini S
+var
+koeffitsiyentiga ko'paytirish kerak. S
+var
+mohiyati
+d
+s
+=200 MPa (2000 kg/sm
+2
+) da 1,1 ga va
+d
+s
+=270 MPa(2700 kg/sm
+2
+) da 1,2 ga teng deb qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+140. Sochiluvchan materiallarning gorizontal bosimlarni pasaytirishga doir tadbirlarni amalga oshirishda don tushirish quvurlari orqali yoki aralash siloslar va yulduzchalar orqali tushiriladigan siloslar devorlarida sochiluvchan materiallarning gorizontal bosimlaridan kuchlarni (10), (11), (16) va (17) formulalar bo'yicha aniqlashga yo'l qo'yiladi, α
+1
+, α
+2
+, va
+koeffitsiyentlarini (balandliklar uchun h
+2
+va h
+3
+— (12) formuladagi koeffitsiyent a
+1
+) 0,3 ga teng bo'lgan pasaytiruvchi koeffitsiyent
+g
+1
+ga ko'paytirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+141. Siloslar devorlaridagi butun blok sifatidagi bloklashtirilgan siloslarning qayrilishidan paydo bo'lgan qo'shimcha kuchlarni tarang asosdagi siloslar blokini hisob-kitob qilish bilan aniqlash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+142. Siloslar devorlarining hisob-kitobida ish sharoitlari koeffitsiyentlarini QMQ 2.03.01-96 talablariga muvofiq aniqlash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sirg'aluvchan opalubkada tiklanadigan siloslar devorlari uchun sochiluvchan materiallarni to'ldirish doirasida armaturaning ish sharoitlari koeffitsiyenti
+g
+s
+=0,9, betonning ish sharoitlari koeffitsiyenti
+g
+b
+=0,75. Eng so'nggi koeffitsiyentga R
+b
+va R
+bt
+ni ko'paytirish kerak.
+g
+b
+=0,75 bo'lganida — bosim harakati vaqtini hisobga oladigan koeffitsiyent
+g
+b2
+1 ga teng deb qabul qilinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+143. Vertikal armaturaning kesishish maydoni QMQ 2.03.01-96 da ko'rsatilgan minimaldan kam bo'lgan temir-beton siloslari devorlarini
+142-bandda
+keltirilgan ish sharoitlari koeffitsiyentiga ega beton konstruksiyalari sifatida qisishga hisoblab chiqish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 3-jadval
+d,m | h,m | Tayanchlar | Oraliqlar
+0 | 5 | 10 | 15 | 20 | 22,5 | 0 | 5 | 10 | 15 | 20 | 22,5
+6 | 30 | 0,186 | 0,153 | 0,124 | 0,100 | 0,083 | 0,057 | 0,116 | 0,092 | 0,072 | 0,057 | 0,042 | 0,029
+6 | 15 | 0,150 | 0,125 | 0,100 | 0,080 | 0,066 | 0,057 | 0,093 | 0,075 | 0,060 | 0,045 | 0,035 | 0,029
+12 | 30
+12 | 15 | 0,075 | 0,060 | 0,057 | 0,057 | 0,057 | 0,057 | 0,040 | 0,037 | 0,029 | 0,029 | 0,029 | 0,029
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: Silos diametri 9 m bo'lganida
+a
+3
+koeffitsiyentining mohiyati interpolyatsiya bilan aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+144. Sochiluvchan don mahsulotlarining uyumning yuqori qismidan Z chuqurlikda silosning devoriga ishqalanishidan gorizontal ko'ndalang kesim perimetri uzunligi birligiga hisob-kitobdagi vertikal bo'ylama kuch N ni quyidagi formula bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (21)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Siloslar devorlarining qisilishga chidamliligini hisob-kitob qilishda aralash siloslarning yuklanishini hisobga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tushirish quvurlari devorlarida va elektrotermometrlar ilgaklarida hosil bo'ladigan bo'ylama kuchlarni (21) formulasi bo'yicha aniqlashga yo'l qo'yiladi, natija koeffitsiyent
+g
+ext
+=1,5 ga ko'paytiriladi. Tushirish quvurlari uchun yana quvur ichidagi sochiluvchan materialning ishqalanish kuchini ham hisobga olish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+145. Siloslar devorlarining siqilishga chidamliligini hisob-kitob qilishda siqilishning maksimal kuchlarini devorlarning silos tubi plitasiga, balkalar yoki fundament plitasiga tayanadigan joylarida aniqlash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Siloslar devorlari pastki zonasining siqilishga chidamliligini hisob-kitob qilishda sochiluvchan materiallarning vaznidan hisob-kitobdagi bosim 0,9 ga teng bo'lgan koeffitsiyentga ko'paytiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+146. Diametri 12 m dan ortiq temir-beton siloslar devorlarining gorizontal va vertikal armaturasini hisob-kitob qilishda, shamolning bosim kuchini ham hisobga olish lozim, bunda to'ldirilgan silosdagi silos qobig'ining radial deformatsiyalarini to'ldirish reaksiyasini hisobga olib aniqlash kerak. Bunda sochiluvchan materialni S to'shama koeffitsiyentli liniyali-bosiladigan asos sifatida ko'rib chiqish lozim. Bu koeffitsiyentni quyidagi formula bo'yicha aniqlash kerak bo'ladi:
+, bunda: E
+m
+123-band
+bo'yicha aniqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+147. Siloslar devorlari
+bo'lganida bunker devorlari sifatida bosim kuchiga tekshirib ko'rilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sochiluvchan materialning uyumning yuqori qismidan Z chuqurlikda bunker devorlariga bosimi quyidagi formula bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (22)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§. Po'lat siloslar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+148. Po'lat aylana siloslar devorlari ham temir-beton aylana siloslar devorlariga bo'lgani kabi kuchli bosimlar va ta'sirlar majmuiga qarab hisoblab chiqish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+149. Halqali qayiruvchi momentlarni qabul qilmaydigan aylana po'lat siloslarning devorlarida sochiluvchan materiallarning gorizontal bosimlaridan hisob-kitobdagi cho'zuvchi halqali bo'ylama kuchni quyidagi formula bo'yicha aniqlashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (23)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Gorizontal kesimlardagi siqilish kuchlariga mustahkamlik va barqarorlik SHNQ 2.03.05-23 ko'rsatmalariga muvofiq va koeffitsiyent
+g
+s
+=1,0 bo'lganida donning ichki bosimining tutib turuvchi ta'sirini hisobga olib o'rganilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+150. Silos devorlari balandligi
+bo'lganida
+147-banddagi
+ko'rsatmalarga amal qilish kerak, bunda silos devorlari qo'shimcha ravishda sochiluvchan materialning silos devoriga ishqalanishining vertikal kuchlarini hisobga olib barqarorlikka
+ning o'rniga (22) formulasi bo'yicha aniqlanadigan
+qabul qilinadigan (5) formulasi bo'yicha o'rganiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+151. Silos shakli o'zgaradigan joylar, jumladan silindrik qism konussimon qism yoki yassi tublik bilan kesishadigan zona, bosimlar keskin o'zgaradigan joylar SHNQ 2.03.05-23 bo'yicha qo'shimcha joylardagi kuchlanishlarga (eng so'nggi effekt)ga tekshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§. Siloslarning voronkalari va tubliklari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+152. Siloslarning konussimon voronkalarining hisob-kitobini gorizontal halqali cho'zilish va o'qdagi hosila atrofida harakat qiladigan cho'zilishga qarab bajarish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Konussimon voronkadagi hisob-kitobdagi cho'zuvchi bo'ylama kuchlarni — meridional kesimdagi gorizontal N
+h
+ni va voronkani hosil qiluvchi atrofida halqali kesimda gorizontga nisbatan α burchagi ostida harakat qiladigan N
+r
+ni (9-chizma) quyidagi formulalar bo'yicha aniqlash kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (24)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (25)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+f1
+— silos voronkasining o'zining vazni bosimi bo'yicha ishonchlilik koeffitsiyenti;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g — voronka devori maydon birligining o'z vazni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+G
+1
+— voronkaning kesim tekisligidan pastda joylashgan sochiluvchan materialli qismi vazni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+s
+ish sharoitlari koeffitsiyentining mohiyatlari mazkur SHNQning
+3-ilovasida
+berilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+153. Piramidal voronkalar qirralarini (8) formulasi bo'yicha aniqlanadigan bosimdan joydagi bukilishga (qirra yuzasidan) voronkaning vertikal va gorizontal kesimlaridagi cho'zuvchi bo'ylama kuchlar bilan birgalikda hisoblab chiqish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Piramidal kvadrat voronka qirrasi yonidagi gorizontal cho'zuvchi kuchni (24) formulasi, piramidal kvadrat voronka qirrasi atrofidagi cho'zuvchi kuchni esa — (25) formulasi bo'yicha aniqlash kerak, bunda dz ning o'rniga voronkaning ko'rib chiqilayotgan kesimdagi qirrasini, “
+p
+“ kattaligining o'rniga esa 4 ni qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+154. Tublik balkalarini silosning devorlari va tubi (yoki voronka) orqali beriladigan bosimga qarab hisoblash kerak, bunda siloslar devorlaridan bosim g
+1
+balkaga l
+1
+uzunligiga bir tekisda taqsimlangan shaklda beriladi (10-chizma).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+2
+tubligidan bosim, shuningdek l
+1
+>
+l
+0
+bo'lganida siloslar devorlaridan bosim balka perimetri bo'ylab bir tekisda taqsimlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9-rasm. Konussimon voronkaning hisobiy sxemalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a — voronka o'lchamlarining ifodalanishi; b — gorizontal cho'zuvchi kuchni aniqlash uchun rasm; v — meridional kuchni aniqlash uchun rasm (qiyalik bo'ylab)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10-rasm. Kuchning balkadan ustunga berilishi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+1
+— silos devoridan bosim; g
+2
+— (voronka) tubidan bosim; l
+1
+— silos devorining balkaga tayanishining hisob-kitobli uzunligi; h — balkaning balandligi; b — ustun kallagi kengligi; l
+0
+— ustunlar o'qlari o'rtasidagi masofa
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+155. Yassi qiya tubliklarni va tubliklar balkalarini hisob-kitob qilishda kuchlarni sochiluvchan materiallar bosimini (8) va (9) formulalari bo'yicha hisobga olib va ushbu SHNQning
+3-ilovasida
+keltirilgan ish sharoitlari koeffitsiyenti gs ni aniqlash kerak bo'ladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+156. Siloslarning tarang asosdagi blokini hisob-kitob qilishda siloslar tubidagi qo'shimcha kuchlarni
+141
+va
+158-bandlar
+ko'rsatmalariga muvofiq belgilash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§. Silos tagidagi qavatlar kolonnalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+157. Silos tagidagi qavatlar kolonnalarini fundamentga qurilgan stoykalar sxemasi bo'yicha, silos tubiga amalda mahkamlanishni hisobga olib hisoblash kerak, bunda kolonnalarning hisob-kitobdagi uzunligini kolonnalarning ularning tagligidan kapitelning yuqorisigacha bo'lgan balandlikdan kam qilmasdan qabul etish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Temir-beton ustunlardagi armatura tarkibining maksimal foizi 3% dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+158. Silos tagidagi qavat ustunlarini ularga siloslarni yuklashning har xil chizmalarida tushadigan maksimal kuchlarga qarab hisoblash kerak (silos korpuslarining to'liq yoki qisman to'ldirilishida), bunda sochiluvchan don mahsulotlari vaznidan tushadigan
+107
+va
+109-bandlarga
+binoan aniqlanadigan hisob-kitobdagi yuk 0,9 ga teng bo'lgan koeffitsiyentga ko'paytiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+159. Agar silos ostidagi qavat kolonnalari sirg'aluvchan opalubkada betonlanadigan bo'lsa, unda ularni siloslar devorlariga tublikdan quyidagi formula bo'yicha aniqlanadigan h
+z1
+balandlikkacha betonlash kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (26)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+N — silos tagidagi qavat kolonnasidagi bo'ylama kuch;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+1
+— 11-chizmadagi shtrixlangan maydon;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+b
+— betonning bosimga hisob-kitobdagi qarshiligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+bt
+— betonning cho'zishga hisob-kitobdagi qarshiligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+n
+1
+— kolonnaga tutashgan siloslar devorlari soni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+h
+z
+— ni quyidagi formula bo'yicha aniqlashga yo'l qo'yiladi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (27)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bu yerda:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+l
+an
+— QMQ 2.03.01-96 bo'yicha armatura ankerovkasi uzunligi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Silos tagidagi qavatning yig'ma temir-beton kolonnalarning mustahkamligini hisob-kitob qilishda QMQ 2.03.01-96 talablariga muvofiq hisobga olinadigan tasodifiy ekssentrisitetni kamida 2,5 sm etib qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11-rasm. Silos ostidagi qavatning suriluvchi opalubkada beton qilinadigan ustunning siloslar devoriga joylashtirilishi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-§. Asoslar va fundamentlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+160. Bino va inshootlarning asoslari va fundamentlarini loyihalashtirish SHNQ 2.02.01-19 va ushbu SHNQga muvofiq amalga oshiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+161. Fundamentlarni yaxlit plitalar shaklida quyishda ularning silos ostidagi qavat poli belgisidan boshlanadigan chuqurligini hisob-kitobdagi muzlash chuqurligining kamida yarmiga teng masofada olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+162. Plitalar betonlashtirilganidan so'ng kamida 3 oydan keyin sochiluvchan don mahsulotlari bilan to'ldiriladigan silos korpuslarining monolit plitalarini hisob-kitob qilishda beton klassini to'ldirish muddatlarini hisobga olib tanlash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+163. Silos korpuslari va elevatorlar ishchi binolarining asoslarini deformatsiyalar bo'yicha hisob-kitob qilishda liniyali deformatsiyalanadigan yarim makon shaklidagi hisob-kitob sxemasini qo'llash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ko'rsatilgan bino va inshootlarga nisbatan liniyali deformatsiyalanadigan qatlam shaklidagi hisob-kitob sxemasini qo'llanishga tegishlicha asoslash bo'lganida yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+164. Silos korpuslarining asoslari va fundamentini hisob-kitob qilishda sochiluvchan materialning hisob-kitobdagi vaznini 0,9 lik qo'shimcha pasaytiruvchi koeffitsiyent bilan qabul qilish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+165. Diametri 3 — 12 m lik aylana siloslar va 3x3 lik kvadrat siloslarga ega silos korpuslari fundament plitalarining asos ostidagi tuproqqa bosimini korpusning to'liq to'ldirishning 2/3 qismiga bir tomonlama qilib to'ldirilishidagi bosimlarning to'g'ri burchakli epyura bo'yicha taqsimlanishini hisobga olib aniqlashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+166. SHNQ 2.02.01-19 da ko'rsatilgan o'rtacha cho'kish va og'ishlarning eng katta mohiyatlari tegishlicha asoslanganida ko'paytirilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Silos ostidagi bir necha qavatlarga ega silos korpuslari uchun fundament plitalari og'ishishi kamida 0,002 bo'lishi, o'rtacha cho'kish — 16 sm dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Alohida turgan po'lat siloslar uchun cho'kishlarning nisbiy farqi ko'pi bilan 0,004 bo'lishi, o'rtacha cho'kish — 15 sm dan oshmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+167. Silos korpuslari kolonnalari ostidagi alohida turgan fundamentlarning cho'kishlarini har bir fundament uchun siqiladigan qalinlikning yuqori qismi doirasidagi fundament cho'kishlari bilan ushbu qalinlikning boshqa qismi uchun shartli yaxlit plitaning cho'kishlari summasi sifatida qabul qilishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+168. Silos korpuslari fundamentlarining vaqtinchalik bosim kuchidan og'ishini aniqlashda gruntning bundan oldin kamida 2 oy davomida bir tekisdagi boshlang'ich bosim bilan siqilishini hisobga olish kerak.
+57-bandga
+muvofiq bunda grunt deformatsiyasi moduli
+ni quyidagiga teng etib qabul qilish kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (28)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bunda: E
+mt
+— tuproq deformatsiyasining qisiladigan qalinlik doirasidagi o'rtacha moduli;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+k
+e
+— grunt deformatsiyasi moduli oshishining koeffitsiyenti, u quyidagilarga teng deb qabul qilinadi: qumli tuproq uchun — 1,5; oquvchanlik ko'rsatkichi J
+L
+£
+0.25 bo'lgan changli-loyli grunt uchun — 1,3; oquvchanlik ko'rsatkichi J
+L
+£
+0,5 bo'lgan changli-loyli grunt uchun — 1,2; boshqa turdagi grunt uchun — 1,0.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-§. Omborlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+169. Don omborlarining don mahsulotlari bosimi ta'sir qiladigan tutib turuvchi devorlari va fundamentlarini tayanch devorlar sifatida hisoblash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+170. Don omborlari devorlarining darvozalarga tegib turgan uchastkalarini darvozaning ochiq joylariga vaqtincha qo'yilgan shchitlar orqali don mahsulotlariga ta'sir etadigan bosimini hisoblash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+172. Don omborlarining donli mahsulotlarning gorizontal bosimi tushadigan fundamentlarini siljishga ta'sir qilishini ham o'rganish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+173. Idishli yuklar omborlarining bostirma plitalarini ularga akkumulyatorli yuklagichlar g'ildiraklaridan tushadigan kuchga ta'sirini ham o'rganish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8-bob. Suv ta'minoti va kanalizatsiya
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+174. Donni saqlash va ishlov berish binolari va inshootlarining ichki vodoprovodi va kanalizatsiyasi QMQ 2.04.01-98, SHNQ 2.04.02-19, QMQ 2.04.03-19 ga muvofiq loyihalashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+175. Korxonalardagi suv ta'minotini suv yetkazib berishning ishonchliligi bo'yicha ikkinchi toifali etib qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yong'inga qarshi suv ta'minotini suv havzalari yoki rezervuarlaridan oladigan qilib qurilganida uchinchi toifani qabul qilishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+176. Donni qayta ishlash korxonalarining ishlab chiqarish ehtiyojlari uchun suv sifati O'z DST 950-2000 talablariga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+177. Korxonalarning tashqi o't o'chirishi uchun suvning hisob-kitobdagi sarfini ishlab chiqarishning yong'in xavfsizligi bo'yicha toifasi, binolar yoki inshootlar hajmi va ularning olovbardoshlik darajasiga qarab QMQ 2.04.02-19 ga muvofiq belgilash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+178. Yong'inga qarshi devorlar bilan ajratilgan don omborlari guruhining tashqi o't o'chirilishi uchun suvning hisob-kitobdagi sarfini 4-jadval bo'yicha belgilash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 4-jadval
+olovbardoshlik darajasi | Bir yong'inga l/s suv sarflanganida don omborlari guruhi sig'imi, ming t. (ming m 3 )
+10 | 15 | 20
+II | 50 gacha (135,5 gacha) | 50 dan ortiq (135,5 dan ortiq) | -
+III | 25 gacha (68,0 gacha) | 25 dan ortiq (68,0 dan ortiq) | -
+IV, V | 15 gacha (36,5 gacha) | 15 dan 25 gacha (36,5 dan 60 gacha) | 25 dan ortiq (60,0 dan ortiq)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+179. Texnologik ehtiyoj uchun suvning sifati SanQvaN 2.1.4.1074-01 talablariga javob berishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+180. Ichki yong'inga qarshi vodoprovodni qurish zaruratini ishlab chiqarishning yong'in xavfsizligi bo'yicha toifasi, binoning olovbardoshlik darajasi hajmiga qarab bajarish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+181. Yong'in o'chirish nasoslari, shuningdek nasos stansiyasidagi nasos-dozatorlar soni kamida ikkita (shu jumladan, bitta rezerv) bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+182. Don mahsulotlarini qayta ishlaydigan ishlab chiqarish binolaridagi maishiy xonalarning issiq suv ta'minotini tegishlicha texnik-iqtisodiy asoslash bo'lganida elektr bilan isitishni qo'llab loyihalashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+183. Elevatorlar, don omborlari, xomashyo va tayyor mahsulotlar korpuslarining isitilmaydigan bino va inshootlarida ichki yong'inga qarshi vodoprovod qurilishini nazarda tutmaslik kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Isitilmaydigan binoda joylashgan isitiladigan ishlab chiqarish xonalarini ularning hajmiga qarab QMQ 2.04.01-98 ga muvofiq jihozlash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+184. Tegirmon-yorma va kombikorm sanoati korxonalarining ishlab chiqarish ehtiyojlariga suv sarfini texnologik topshiriq va texnologik loyihalashtirish normalariga muvofiq qabul qilish kerak. Texnologik sarflar uchun bir soatlik notekislik koeffitsiyentini 1 ga teng etib qabul qilish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+185. Donni saqlash va ishlov berish xonalarida o'tkaziladigan sovuq suvning ichki vodoprovod tarmoqlarini loyihalashtirishda quvurlarning kondensat tushmaydigan qilib yonmaydigan materiallardan termoizolyatsiyasini nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+186. Donni saqlash va qayta ishlash binolari va inshootlarida, shuningdek yordamchi xonalarda o't chiqishining oldini olish va yo'qotishga doir avtomatik uskunalarni SHNQ 2.04.09-07 ga binoan loyihalashtirish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+187. Korxonalarning xo'jalik-ichimlik va ishlab chiqarish vodoprovodlari bilan birlashtirilishiga SHNQ 2.04.02-19 ga binoan yo'l qo'yilmaganida mustaqil yong'inga qarshi vodoprovodning qurilishi mumkin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+188. Rezervuarlar yoki suv havzalarida daxlsiz yong'inga qarshi va avariyali zaxiralarni qayta tiklashning maksimal muddati 72 h dan ko'p bo'lmasligi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+189. Yong'inga qarshi va birlashgan yong'inga qarshi-ishlab chiqarish-xo'jalik vodoprovodlarining nasos stansiyalari ishlash ishonchliligiga ko'ra I toifaga, ishlab chiqarish-xo'jalikniki — II toifaga, xo'jalikniki — III toifaga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+190. Elevatorning gidrantlardan 50 m dan yuqorida joylashgan ishchi binosida nasoslar yordamida o't o'chirish uchun eng yuqori nuqtadagi kompakt oqimni 5 l/s hisob-kitobli sarfi bilan kamida 10 m etib qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+192. Tegirmonlarning ishlab chiqarishdan oqova suvlari tarkibini loyihaning texnologik qismi bo'yicha qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Oqova tizimlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+191. Bino va inshootlar QMQ 2.04.03-19 ga binoan maishiy va ishlab chiqarish kanalizatsiyasining ajralgan tarmoqlarini nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ishlab chiqarishdan oqova suvlari sarfini tegishli ishlab chiqarish ehtiyojlariga suv sarfiga teng etib qabul qilish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+193. Donni qayta ishlaydigan ishlab chiqarish xonalarida ho'llab tozalashdan oldin hamma chang changyutgichlar yordamida tozalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ho'llab tozalash nazarda tutiladigan xonalar pollarida traplarni nazarda tutish kerak. Pollarning traplarga nisbatan qiyaligini, odatda, beton bo'lmagan choksiz pollarda 0,5
+¸
+1 %, beton pollarda 1,0
+¸
+2 % etib qabul qilish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+194. Un, yorma va kombikormlarni ishlab chiqarish va saqlash xonalarida maishiy kanalizatsiyaning gorizontal quvuro'tkazgichlarini o'tkazishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+195. Donni qayta ishlash korxonalarida ishlab chiqarishdan oqova suvlarning maishiy kanalizatsiyaga chiqarib tashlashdan oldingi lokal tozalanishi texnologik sxemaga binoan nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+196. Korxonalardagi yomg'ir suvlari kanalizatsiyasini QMQ 2.04.03-19 ga muvofiq nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+197. Laboratoriyalarda sovuq suv keltirilgan rakovinalarni nazarda tutish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Olib kelinadigan suvli variant uchun vodoprovod va kanalizatsiya tarmoqlariga ulamasdan qo'l yuvgichlarni o'rnatishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9-bob. Isitish, ventilyatsiya va issiq suv ta'minoti
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+198. Bino va inshootlar xonalaridagi havoning hisob-kitobdagi parametrlarini har bir aniq holatda texnologik loyihalashtirish normalari, geofizik va iqlimiy parametrlarni hisobga olib qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+199. Ishlab chiqarish changi tarkibi ko'p bo'ladigan binolar, xonalarda isitish asboblarining silliq yuzaliligini nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+200. Ishlab chiqarish binolarida ishlab chiqarish xonalarining kirib keladigan ventilyatsiyasi bilan qo'shilgan havo bilan isitish va hamma yordamchi xonalarda markaziy suv bilan isitish tizimi qurilishi nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+201. Ishlab chiqarish xonalarida ish vaqti bo'lmagan paytda 5 °S dan past bo'lmagan navbatchi isitishni tutib turish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+202. Bino va inshootlarning isitish va ventilyatsiya tizimida issiqlik tashuvchi sifatida issiq suv ishlatilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+203. Elevator, silos korpuslari, xomashyo, tayyor mahsulotlar va don omborlarining ishchi binolarini isitishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+204. Joylardagi isitish asboblariga ega isitish tizimlaridagi issiqlik tashuvchi va ventilyatsiya qurilmalarining haroratini QMQ 2.04.05-97, I o'zgartirish, 10-jadvalga muvofiq qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+205. Tashqaridan oqib keladigan havoni changdan tozalashni (texnologiya talablariga muvofiq) don tozalash, maydalash, chiqarish (qadoqlash), oqlash sexlari (bo'limlari) va kombikorm sexlari xonalarida nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Havo bilan isitish uchun tashqaridan keladigan havoni havo filtrlarida tozalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+206. Elektr shchitlari xonalarida ortiqcha issiqlikni chiqarib yuborishga mo'ljallangan mexanik kirituvchi va chiqaruvchi ventilyatsiyani nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+207. Elektr shchitlari va dispetcherlik xonalariga beriladigan oqib keluvchi havo havo filtrlarida tozalanishi lozim. Ventilyatsiya kameralari germetik bo'lishi va filtrlarga xizmat ko'rsatish joylariga ega bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yilning sovuq va o'tish davrlarida elektr shchitlari xonalaridagi havoning retsirkulyatsiyasini nazarda tutishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+208. Elevatorlar va don omborlarining o'tish tunnellarida havo bir marta almashadigan chiqaruvchi ventilyatsiyani nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+209. Ventilyatsiya, havoni shamollatish va havo bilan isitish tizimlarining havo o'tkazgichlarining aylanma kesimliligini qo'llash kerak. To'g'ri burchakli kesimli havo o'tkazgichlarni vertikal stoyaklar uchun qo'llash zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+210. Don va uning chiqitlarini olib o'tish va ishlov berish operatsiyalari bajariladigan obyektlarda o'zi oqib ketadigan va havo bilan o'tkazgich qurilmalar metalldan yoki boshqa yonmaydigan materiallardan tayyorlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+211. Ishlab chiqarish xonalariga havo o'tkazgichlar kiradigan joylarda ularga texnik-iqtisodiy asoslashga qarab mexanik yoki avtomatik olovni tutib qoladigan klapanlar o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+212. Donning faol shamollatilishini tashqaridan keladigan havo bilan, qishki davrda — tashqaridan keladigan havoni isitish yo'li bilan nazarda tutish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Urug'lar uyumini faol shamollatadigan qurilmalar bilan jihozlangan ombor xonalarida xonalarga faol ventilyatsiya tizimi bo'yicha keladigan havoni chiqarib yuborish uchun chiqaruvchi ventilyatsiyani nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+213. Zamin quvurlari yordamida donni shamollatish tizimidan foydalanish fermer xo'jaliklarida donni to'g'ri sharoitda saqlashga imkon beradi. Bunga sovitish, qisman quritish va profilaktik havo almashinuvi orqali erishiladi (mazkur SHNQning
+4-ilovasiga
+qarang).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+214. Texnologik va maishiy ehtiyojlarga suvni tayyorlash uchun bug'ning texnologik iste'molchilaridan qoladigan kondensat issig'idan foydalanishni nazarda tutish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+215. Donni saqlash va qayta ishlash bino va inshootlarini loyihalashtirishda aspiratsiya tizimlari orqali atmosferaga chiqarib yuboriladigan, don uni, kombikormlar changi bilan zararlangan havoning ikki bosqichli chang tutuvchi qurilmalardan foydalanib tozalanishi nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10-bob. Elektr ta'minoti va elektrotexnika qurilmalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+216. Barcha bino va inshootlarning elektr (tok) qabul qilgich (priyomnik)lari elektr ta'minotining ishonchliligi bo'yicha 2-toifasiga kiritiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Nasos stansiyalariga ega obyektlarning elektr ta'minoti toifasi ularning ishonchliligi toifasidan past bo'lmasligi kerak, elektr manbalarining birida SHNQ 2.04.02-19 talablarini hisobga olib faqat nasos stansiyasining ehtiyojlarini qondiradigan quvvat bilan qabul qilishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+217. Bino va inshootlarning elektr qurilmalarini loyihalashtirish atrof-muhitdagi shart-sharoitlarni va xonalar hamda elektr qurilmalarining portlash xavfsizligi, yong'in xavfsizligi va odamlarni elektr toki urishi xavfsizligi bo'yicha tasniflanishini hisobga olib bajarilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+218. Hisoblashda talab koeffitsiyenti, quvvat koeffitsiyenti xamda kuch va yorituvchi elektr quvvati yuklamalaridan tig'iz davrda (maksimumda) foydalanish yillik soatlari soni 5-jadvalga muvofiq olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 5-jadval
+Korxonalar, binolar, xonalar (sexlar yoki bo'limlar) va uskunalar | Koeffitsiyentlar | Elektr kuchlanishli bosimlarning bir yilda ishlatiladigan eng ko'p soni
+Talab koeffitsiyenti | Quvvat koeffitsiyenti
+Un ishlab chiqaruvchi korxonalar | | | 
+Navli un tortuvchi | 0,7-0,75 | 0,8 | 7200
+Oboyli un tortuvchi | 0,75-0,8 | 0,8 | 7200
+Yorma ishlab chiqaruvchi korxonalar | 0,65-0,7 | 0,8 | 7200
+Kombikorm ishlab chiqaruvchi korxonalar | 0,55-0,65 | 0,8 | 7200
+Chiqitlar sexlari | 0,5-0,4 | 0,75 | 3000
+Tayyor mahsulot omborlari | 0,4-0,5 | 0,75 | 5000
+Zaryadlash stansiyalari | 0,7-0,75 | 0,8 | 3000-3500
+Elevatorlar | 0,45-0,75 | 0,75 | 5000
+Santexnika ventilyatsiyasi | 0,7 | 0,8 | 4000-5000
+Havoli kompressor stansiyalari | 0,7-0,8 | 0,8 | 6000
+Ta'mirlash-mexanika ustaxonalari | 0,25 | 0,75 | 3000
+Mexanizatsiyalashtirilgan omborlar | 0,4-0,5 | 0,75 | 2000
+Qozonxonalar va nasosxonalar (yong'inga qarshi nasoslardan tashqari) | 0,5-0,6 | 0,75 | 2000
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izohlar: 1. Ma'lumotlar mavjud bo'lganida hisob-kitoblarni foydalanish va maksimum koeffitsiyentlari usuli bo'yicha bajarish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Talab koeffitsiyentlari transformator podstansiyalari 0,4 kV shinalaridagi iste'mol quvvatini hisob-kitob qilish uchun keltirilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+219. Binolar va inshootlarning sun'iy yoritilishini loyihalashtirishda quyidagilarni nazarda tutish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-jadvalga muvofiq vizual ish va xonalar yoritilishining toifalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tegirmonlar, yorma zavodlarining ishlab chiqarish xonalari va dispetcherlik xonalari uchun lyuminessentli lampali chiroqlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kombikorm zavodlari xamda boshqa binolar va xonalar uchun yorug'lik chiqaradigan diodli va energiya tejovchi lampalar (DRL lampalarini qo'llanishga yo'l qo'yiladi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ta'mirlashda yoritish uchun — olib yuriladigan chiroqlar, shtepselli bo'linmalar va statsionar pasaytiruvchi transformatorlarga ulangan 36 V kuchlanishli maxsus tarmoq. Bunday maqsadlar uchun akkumulyatorli fonarlarni qo'llashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yoritish normalari va vizual yoritish toifalarini 6-jadvalga muvofiq qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+220. Korxonalar, ishlab chiqarish maydonchalari, o'tish yo'llarining yoritilishi uchun, odatda, yoritishning gazorazryadli (yuqori va past bosimli) manbalarini qo'llanilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Cho'g'lanma lampalarni qo'llashga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+221. Tashqarini yoritish tarmog'ining hisob-kitobi uchun talab koeffitsiyentini 1 (bir)ga teng etib qabul qilish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+222. “B” va “V” toifalariga kiritilgan obyektlarda o'rnatilgan uskunalarni statik elektr qurilmalaridan himoya qilish uchun quyidagi tadbirlarni nazarda tutish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+to'siqlar bilan uzatma tasmalar o'rtasidagi zazorlar 150 mm, 5 m/s dan ortiq liniyali tezlikli yassi tasmalarda — 200 mm bo'lishi kerak, bunda uzatma tasmalarning metall to'siqlari yerga ulanishi lozim;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+turli xil metalllar juftini yerga ulash qurilmasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ishchi mashinalari, apparatlar, uskunalar kojuxlarini yerga ulash qurilmasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+matoli filtrdan o'tkazilgan yupqa simdan ishlangan nodir mis to'riga havo kirish tomonidan prokladka qo'yilishini nazarda tutish kerak;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+to'rni yerga ulash lozim;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+har bir yerga ulangan mashinadan yerga ulagich bilan tutashgan himoyali yerga ulashning yig'ma shinasiga alohida sim borishi kerak;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aspiratsion tarmoqlarning havo o'tkazgichlarini yerga ulangan simlarni havo o'tkazgichlarning flanslariga ulash va bu flanslarni o'zaro bir-biriga ularga payvandlangan sim bilan ulash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11-bob. Avtomatlashtirish. Umumiy talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+223. Ishlab chiqarish jarayonlarini avtomatlashtirish GOST 21.408-93 talablari asosida bajarilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+224. Avtomatlashtirish asboblari, shchitlari va vositalari ular o'rnatiladigan hamda ishlatiladigan muhitga muvofiq tarzda (oddiy, chang-tomchilardan himoyalangan, portlashdan himoyalangan, antikorroziyali) qo'llanilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+225. Nazorat va qayd qilish asboblari haroratni
+±
+0,5 °S va nisbiy namlikni
+±
+3 % aniqlikda o'lchashi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+226. Harorat (namlik)ni tartibga solish asboblari kamida
+±
+1 °S (
+±
+5%) lik aniqligini ta'minlashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+227. Nazorat va qayd qilish asboblari ko'p nuqtali va 50 — 100 m gacha masofaviylikka ega bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+228. Asboblar datchiklari vibro va zarbaga chidamli, mahsulot uyumiga o'rnatish uchun antikorrozion himoyali bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+229. Asboblar profilaktikali ko'zdan kechirish, ta'mirlash va almashtirish uchun qulay qilib joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+230. Boshqaruv shchitlari nam texnologik jarayonlar, dushxona, sanuzel, havo issiq suv bilan isitiladigan ventilyatsiya kameralari ostida o'rnatilmasligi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+231. Donni saqlash va qayta ishlash binolari va inshootlarida, shuningdek ma'muriy xonalarda isitish, ventilyatsiya va tutunni chiqarish tizimlarini avtomatlashtirish QMQ 2.04.05-97 talablarini hisobga olib bajarilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+232. Ochiq izolyatsiyalanmagan, kuchlanish ostidagi tok o'tkazish qismlariga ega qurilmalar bo'lgan xonalar uchun suvli va ko'pikli o't o'chirishda suv yoki ko'pik berilishigacha elektr energiyasining avtomatik o'chirilishini nazarda tutish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Texnologik jarayonlarni avtomatlashtirish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+233. Texnologik jarayonlarning avtomatlashtirilishi darajasini eng yangi fan-texnika yutuqlari, ishlab chiqarishni eng yangi uskunalar bilan jihozlashni hisobga olib hisoblash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+234. Boshqaruvning avtomatlashtirilgan tizimi quyidagilarni ta'minlashi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mashina va mexanizmlar elektr dvigatellarining yagona boshqaruv shchitidan masofaviy (markazlashtirilgan tarzdagi) ulanishi va to'xtatilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quritish xonalari va faol shamollatiladigan bunkerlarning zadvijkalari, perekidnoy klapanlari, chiqaruvchi qurilmalarining masofaviy boshqarilishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+elektr dvigatellari, zadvijkalar, klapanlar, mexanizatsiyalashtirilgan tushiruvchi telejkalar holati;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bunkerlarning (shamollatiladigan, jamg'arma va uzoq muddatli saqlash) to'ldirilishi darajasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quritish xonasining o'txona blokida mash'alaning mavjudligi holatini masofaviy nazorat qilish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+235. Har qanday mashinaning elektr dvigatellarini guruhli pultdan yoki har bir mashinaning turgan joyidan boshqarish mumkinligini nazarda tutish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+236. Mashina va mexanizmlar elektr dvigatellarining avariyali o'chirilishi, shuningdek bunkerlarning to'lib ketishi, don haroratining oshib ketishi, quritish xonasining o'txona blokida mash'alaning o'chib qolishi, quritish xonasiga don berilishining to'xtab qolishi yorug'likli va tovushli (markazlashtirilgan) signalizatsiya bilan bildirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, avariya holatidagi tovushli signal ohangi bo'yicha ogohlantiruvchi tovushli signaldan farqlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+237. Korxonalarning blokli qilib joylashtirilishida boshqaruv shchitlari butunlay birxillashtirilishi kerak (o'lchami, mnemosxemalar bajarilishi usuli, sxemali yechimlar bo'yicha).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+238. Avtomatlashtirish darajasi quyidagi formula bo'yicha aniqlanadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+, (1)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bunda:
+A
+a
+— boshqarilishi avtomatlashtirilgan uskunalar birliklari soni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A
+— uskunalar birliklarining umumiy soni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomatik va yarim avtomatik liniyalar, komplekslar, agregatlar ularda o'rnatilgan texnologik uskunalar birliklarining umumiy soni bilan hisobga olinadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12-bob. Aloqa va signalizatsiya
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+239. Donni saqlash va qayta ishlash binolari hamda xonalarida telefon aloqasi qurilmasi, radiolashtirish, yong'indan xabarlantirish, yong'in va qo'riqlash avtomatik signalizatsiyasi nazarda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+240. Avtomatik yong'in signalizatsiyasi 1-jadvalga muvofiq xonalarda nazarda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+241. Avtomatik yong'in signalizatsiyasining stansion va liniyali inshootlari SHNQ 2.04.09-07 ga muvofiq loyihalashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Avtomatik yong'in signalizatsiyasi va avtomatik yong'in o'chirish qurilmasi bilan ta'minlanishi kerak bo'lgan xonalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| | | 6-jadval
+T/r | Xonalar nomlari | Maydoni, m 2
+Avtomatik yong'in signalizatsiyasi | Avtomatik o't o'chirish qurilmasi
+1. | Don urug'lariga ishlov berish, don tozalash, urug' tozalash va quritish sexlari xonalari | maydoni 1500 m 2 gacha | 1500 m 2 dan ortiq
+2. | Don uyumini tashuvchi transport galereyalari xonasi | cheklanmaydi | 
+3. | Mexanizatsiyalashtirilgan va mexanizatsiyalashtirilmagan don omborlari | 500m 2 gacha | 500m 2 dan ortiq
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13-bob. Yong'inga qarshi choralar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+242. Bino va inshootlar chaqmoqdan himoya qiluvchi moslamalar bilan ta'minlanishini nazarda tutilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+243. “B” va “S” toifalari bo'yicha tasniflangan obyektlarda o'rnatilgan jihozlarni statik elektr energiyasidan himoya qilish choralarini ko'rish zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+244. Don chiqindilari va changlarni ochiq tasmali konveyerlarda tashish taqiqlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+245. “B” va “S” toifalarida tasniflangan barcha xonalarda bosim filtrlarini o'rnatishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+246. Bunkerlar va siloslar ichidagi noriyalarni o'tishda noriya quvurlar devor qalinligi kamida 2 mm bo'lgan yoki maxsus shaxtalarga joylashtirilgan kesimi doira shakldagi metalli bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+247. Binolarning yong'inga qarshi devorlarida konveyerlar va havo o'tkazgichlarini o'tish uchun texnologik teshiklar yong'inga qarshi klapanlar bilan himoyalangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+248. Ventilyatorlar va kuch orqali yuboriladigan (nagnetatelnie) bosimli pnevmatik quvurlari atmosfera portlovchi chiqindilar (vzrivorazryadniki), xavfsizlik (himoyalovchi) membrana klapanlari bilan ulangan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+249. Chang mahsulotlari tashiladigan havo o'tkazgichlari, o'zi oqib ketadigan, pnevmatik va aerofiltratsion qurilmalarning material o'tkazgichlari yonuvchan bo'lmagan ashyo (material)dan loyihalangan bo'lishi va yerga tutashgan bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+250. Silos va bunkerlarda o'z-o'zidan yonish holatida favqulodda vaziyatlarni bartaraf etishda silosning ochiq (erkin) hajmlarida gaz-havo aralashmasini — favqulodda va u bilan tutashgan (qo'shni) siloslarning ust va ost qobiqlarning bo'shliqlarida ularni inert gazlar bilan to'ldirish hamda kislorod miqdorini 8 % ga teng optimal qiymatga kamaytirish yo'li bilan flegmatizatsiya qilish operatsiyasiga loyiha hujjatlari ishlab chiqilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14-bob. Atrof-muhit muhofazasi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+251. Quriladigan bino-inshootlari va uning obyektlarining o'z hamda tutash hududlarida “yashil bog'” va “yashil belbog'”lar barpo etish, ko'kalamzorlashtirish tadbirlarini amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+252. Obyektlar yaqinidagi yo'l bo'ylarida daraxt ko'chatlarini kamida 5 qatordan ekilishi ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+253. Binolar va inshootlarining qattiq maishiy chiqindilar bilan ifloslanishining oldini olish maqsadida qattiq maishiy chiqindilarni to'plash va vaqtincha saqlash uchun mo'ljallangan maxsus chiqindi qutilari o'rnatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.09-21 “Donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlari”
+shaharsozlik normalari va qoidalariga
+1-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Belgilar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Geometrik tavsifnomalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+h, h
+1
+, h
+2
+, h
+3
+, h
+mt
+— siloslar devorlari, siloslar devorlari zonalari uchastkalari balandligi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+z
+— uyum tepasidan yuqoridagi masofa
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+d
+— dumaloq silosning ichki diametri
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+l
+— to'g'ri burchakli siloslarning qarama-qarshi devorlari o'rtasidagi yorug'likdagi masofa
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+l
+0
+— ustunlar o'qlari o'rtasidagi masofa
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+t
+— devor qalinligi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+A, U
+— silosning ko'ndalang kesimi maydoni, perimetri
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+— silosning ko'ndalang kesimining
+formulasi bo'yicha aniqlanadigan gidravlik radiusi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sochiluvchan materiallar bosimi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+h
+n
+; P
+v
+n
+— sochiladigan materialning teng taqsimlanadigan normativ bosimi, tegishlicha: silos devorlariga nisbatan gorizontal, silos tubiga nisbatan vertikal
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+h
+t
+n
+— sochiladigan materialning dumaloq siloslar devorlariga halqali gorizontal normativ bosimi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+h2
+n —
+sochiladigan materialning dumaloq siloslar devorlariga lokal gorizontal normativ bosimi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+h3
+n
+— sochiladigan materialning kvadrat, to'g'ri burchakli siloslar va yulduzchalar devorlariga halqali tasmasimon normativ gorizontal bosimi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+ha
+n
+— sochiladigan materialning haroratlar ta'siri ostida gorizontal normativ bosimi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+a
+n
+; P
+t
+n
+— sochiladigan materialning siloslarning qiyali tublariga, silos tubi yuzasiga normal va urinma normativ bosimi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+P
+hz
+n
+— sochiladigan materialning bunker devorlariga gorizontal normativ bosimi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sochiluvchan va boshqa materiallar tavsifnomalari, bosimlarni aniqlash uchun koeffitsiyentlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+,
+j
+, f
+— sochiluvchan materialning siloslar devorlariga ishqalanishi salmog'i, ichki ishqalanish burchagi, ishqalanish koeffitsiyenti
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+l
+— sochiluvchan materialning yonlama bosimi koeffitsiyenti,
+l
+=tg
+2
+(45
+0
+-
+) formulasi bo'yicha aniqlanadi; don uchun
+l
+=0,44 etib qabul qilishga yo'l qo'yiladi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+n
+— ko'ndalang deformatsiyaning boshlang'ich koeffitsiyenti (Puasson koeffitsiyenti), donli mahsulotlar uchun 0,4 ga teng etib qabul qilinadi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+E
+m
+— sochiluvchan materialning qisilishidagi deformatsiyasi moduli
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a
+1,
+a
+2,
+a
+3,
+a
+4
+— sochiluvchan materiallar bosimining joyida oshishi koeffitsiyentlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+ext
+— tushirish quvuriga bosimning oshishi koeffitsiyenti
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+s
+, P
+b
+— armatura va beton uchun sikl asimmetriyasi koeffitsiyentlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+R
+b
+, R
+s
+— beton va armaturaning hisob-kitobli qarshiliklari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tashqi kuchlar va ta'sirlardan kuchayishlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+N
+— qisish va cho'zishning bo'ylama kuchi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+M
+— qayiruvchi moment
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kuchlarni aniqlash uchun koeffitsiyentlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+f
+— bosim bo'yicha ishonchlilik koeffitsiyenti, quyidagilarga teng bo'ladi: 1,3 — sochiluvchan materiallarning lokal bosimlari uchun va 1,1 — mustahkamligi va tirqishlarning paydo bo'lishi bo'yicha hisob-kitob qilishda haroratlar ta'sirlari uchun; 1,0 — deformatsiyalar va tirqishlarning ochilishi va yopilishi bo'yicha hisob-kitob qilishda
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+g
+c
+— ish shartlari koeffitsiyenti
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a
+1,
+a
+2
+— sochiluvchan materiallarning lokal bosimlari ta'sirini hisobga oluvchi koeffitsiyentlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+b
+1
+— hisob-kitobdagi rasmning qayiruvchi momentlar kattaligiga ta'sirini hisobga oluvchi koeffitsiyent
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.09-21 “Donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlari”
+shaharsozlik normalari va qoidalariga
+2-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sochiluvchan materiallarning asosiy tavsifnomalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sochiluvchan materiallar | g ning salmog'i, kgf/m 3 | Tabiiy qiyalik burchagi (ichki ishqalanish burchagi) j , gradus | Ishqalanish koeffitsiyenti f
+betonda | metallda
+Don (bug'doy, javdar, arpa, suli, makkajo'xori doni va b.), loviya urug'lari, yorma, kombikorm zavodlarining donli xomashyosi, donador kombikorm va kepak | 800 | 25 | 0,4 | 0,4
+Hamma turdagi kombikormlar (donadorlaridan tashqari), kungaboqar va o'tlar urug'lari | 550 | 40 | 0,4 | 0,4
+Makkajo'xori so'tasi | 450 | 30 | 0,4 | 0,4
+Un (bug'doy, javdar va b.) va unli mahsulotlar, silos balandligi m bo'lganida: | | | | 
+15 gacha | 650 | 25 | 0,6 | 0,5
+15 dan yuqori | 700 | 40 | 0,3 | 0,3
+Kepak (donadorlaridan tashqari), silos balandligi m bo'lganida: | | | | 
+15 gacha | 400 | 35 | 0,7 | 0,6
+15 dan yuqori | 450 | 40 | 0,3 | 0,3
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.09-21 “Donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlari”
+shaharsozlik normalari va qoidalariga
+3-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+a
+4
+bosimni oshirish va
+g
+c
+silos tubi, balkalari va voronkalari plitalari konstruksiyalarining ishlash shartlari koeffitsiyentlari mohiyatlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Konstruksiyalar turi | a 4 | g s
+Zabutkali va zabutkasiz tubning, tub balkasining temir-beton plitasi, shuningdek silosdagi temir-beton voronka: | | 
+donning va donador mahsulotlarning hamma turlari uchun | 1 | 1
+un va kepak uchun | 1,5 | 1,2
+Temir-beton va po'lat siloslardagi tubning po'lat voronkasi va po'lat balkalari | | 
+donning va donador mahsulotlarning hamma turlari uchun | 1 | 0,8
+un va kepak uchun | 1,5 | 1,0
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.09-21 “Donni saqlash va ishlov berishni amalga oshiruvchi korxonalarning bino va inshootlari”
+shaharsozlik normalari va qoidalariga
+4-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Donni pol quvurlari yordamida shamollatish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Zamin quvurlari yordamida donni shamollatish tizimidan foydalanish fermer xo'jaliklarida donni to'g'ri sharoitda saqlashga imkon beradi. Bunga, sovitish, qisman quritish va profilaktik havo almashinuvi orqali erishiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Faol shamollatish tizimi yordamida statsionar to'kmadagi donlar quritiladi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Ikki kamerali moslama bu poldan yuqoriga ko'tarilgan panjara asosi hisoblanib, havo issiqlik shamollatgich agregat yordamida havo isitiladi va panjarasimon bo'shliqqa uzatiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bosim ostida isitiladigan havo don qatlamidan pastdan yuqoriga o'tadi. Havo issiqlik generatorlar yoki elektrokaloriferlar yordamida isitiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Don materiallari moslamaga 70 dan 100 cm gacha to'kiladi. Quritish qatlamlar bo'ylab amalga oshiriladi. Quritish zonasi taxminan 30 cm qalinlikda hosil bo'lib, u asta sekin havo aralashmasi oqimi yo'nalishi bo'yicha harakat qiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Quritilgan material zonasi quritish zonasi ostida hosil bo'ladi. Agregat ishlayotganda, bu maydon ortib boradi. Shunga ko'ra, nam don materialining segmenti butunlay yo'qolguncha kamayib boradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Statsionar don to'kmasida quritish jarayoni avval pastki kichik qatlamda sodir bo'ladi. Ushbu qavatda u darhol muvozanat namligi uchun quritiladi, ortiqcha namlik esa bir bosqichda olib tashlanadi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Havo juda quruq bo'lsa, donda o'ta qurishi yuzaga keladi. Donning o'ta qurishini oldini olish maqsadida donning quritish jarayonini kuzatib borish talab etiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Don saqlash omborlarida don mahsuloti tekis yoki konussimon yuzali yoyilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tekislangan to'kmalarda shamollatish quvurlarini bo'ylama va ko'ndalang tarzda joylashtirish kerak. Ko'ndalang yo'nalishda quvurlarni o'rnatishida kalta quvurlar kerak bo'ladi. Unda yuklanishlarda kam miqdordagi donlar quvurlarni yopib qolmaslik imkoniyatini berib, shamollatgichlar yuklanishining birinchi bosqichlarida yanada samarali ishlashiga olib keladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Katta saqlash joyiga ega bo'lgan omborxona mavjud bo'lganda, xonaning ikkala uchida shamollatish pol quvurlari o'rnatiladi. Shu bilan birga, ular fan kanallari bo'lgan adapterlar yordamida ulanadi. Bu kichik ko'ndalang kanallaridan foydalanish hamda kichik hajmdagi don mahsulotini ventilyatsiya qilish imkonini beradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Don yuklagich ishlatilgan vaqtda shamollatish kanallarini pol sathidan pastga joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Don massividagi gorizontal joylashgan shamollatish quvurlari statsionar tarzda mahkamlanishi kerak. Pol quvurlarini tanlash va o'rnatishda quyidagi asosiy ko'rsatkichlar inobatga olinishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+bitta shamollatgichdan foydalanganda quvur uzunligi 30 m dan oshmasligi kerak;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quvurlar orasida masofa uchun don qalinligidan oshmaydigan masofa qoldirish kerak;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+quvurlar orasida masofa uchun don qatlamining qalinligidan oshmaydigan masofani qoldirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Turli xil ekinlar donalarini shamollatish qulayligi uchun diametri 1,5 mm bo'lgan perforatsiyalar qo'llaniladi. Bunday teshiklar mayda urug'larni hamda asosiy don ekinlari materialini ham qayta ishlashga imkon beradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Konus shaklidagi don to'kmalari bo'lgan omborlarda shamollatish kanallari to'kma bo'ylab tomyopma uchiga parallel ravishda joylashtiriladi. Kanallarni tom uchiga perpendikulyar joylashtirganda havoning asosiy miqdori xonaning devorlari yaqinida sarflanadi va tom ostida shamollatish yetarli darajada bo'lmaydi. Kanallar soni va ular orasidagi masofa omborning kengligi va don materiali qatlamining qalinligiga bog'liq bo'ladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. Don qabul qiluvchi korxonalarda xom va nam donni olgandan so'ng, uni qisqa vaqt ichida quritib, saqlash uchun barqaror holatga keltirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Quritilishi kutilayotgan materialni buzilishdan himoya qilish uchun vaqtincha saqlash xonalarni faol shamollatish uchun moslamalar bilan jihozlangan bo'lishi, jumladan pol quvurlaridan foydalangan holda amalga oshiriladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Faol donni shamollatishning iqtisodiy samaradorligi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Shamollatishdan foydalanishning iqtisodiy foydasi qo'shimcha mehnat va uskunalar yetishmasligi hisobidan erishiladi, shuning uchun bu jarayonning xarajatlari past bo'ladi. Unda qo'shimcha xonalardan foydalanishning hojati qolmaydi va bunday manipulyatsiyalarning afzalliklari aniq bo'lib, minimal yo'qotish va zarar bilan don massasi sifatini maksimal darajada saqlash imkoniyati mavjud bo'ladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Donni polli omborlarda saqlashda shamollatish, ayniqsa, qo'shimcha xonalardan foydalanish imkoniyati bo'lmagan taqdirda samarali bo'ladi.
+Hujjatga taklif yuborish
+Taklif turini tanlang
+Hujjatga taklif
+Texnik xatolik
+Qonunchilikka taklif berish
+qoidalari
+bilan tanishdim

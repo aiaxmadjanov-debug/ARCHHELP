@@ -1,0 +1,10 @@
+.env
+.git
+__pycache__
+*.session*
+malumot
+users.json
+model_index
+shnq_catalog
+_eski
+*.bat

@@ -1,0 +1,4 @@
+# Faqat 3D indeksni yangilash uchun (kompyuterda ishlatiladi, serverga kerak emas)
+telethon>=1.40
+ImageHash>=4.3
+beautifulsoup4

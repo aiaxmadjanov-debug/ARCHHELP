@@ -1,0 +1,1779 @@
+============================================================
+ARCHHELP — SHNQ DOCUMENT
+============================================================
+CODE: SHNQ 2.07.07-24
+CATEGORY: public
+LEX.UZ: https://lex.uz/uz/docs/-7476234
+TITLE: SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va qoidalarini tasdiqlash toʻgʻrisida
+============================================================
+
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+ILOVA
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va qoidalari
+1-bob. Shaharsozlik normalari va qoidalari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+2-bob. Atamalar va ta'riflar
+3-bob. Umumiy qoidalar
+4-bob. Yer osti makonlarining turlari va uni tashkil etish
+5-bob. Yer osti makonlari va inshootlariga qo'yiladigan talablar
+1-§. Asosiy talablar
+2-§. Ko'p funksiyali yer osti makonlarining inshootlari
+3-§. Transport va muhandislik-texnik maqsadlar uchun yer osti inshootlari
+4-§. Avtoturargohlar va garajlar
+5-§. Metropoliten inshootlari
+6-bob. Shaharsozlik va loyiha-smeta hujjatlariga qo'yiladigan talablar
+1-§. Shaharsozlik hujjatlari
+2-§. Yer osti inshootlarini qurish uchun loyiha-smeta hujjatlari
+3-§. Yer osti makonlari va inshootlarini loyihalash uchun muhandislik-texnik izlanishlar
+7-bob. Yer osti makonlarini o'zlashtirish
+8-bob. Yer osti inshootlarini qurish va ulardan foydalanish jarayonida geotexnik monitoring
+1-ILOVA
+Yer osti makoni sathlarining funksional maqsadlari
+2-ILOVA
+Yer osti makonida joylashtirishga yo'l qo'yilgan foydalanish turlari
+3-ILOVA
+Aholi punktlarining asosiy funksional zonalarida joylashtiriladigan yer osti inshootlari
+4-ILOVA
+Inshootlarning yer osti makonida joylashtirish bo'yicha xavfsizlik va texnik zonalar belgilanishi
+5-ILOVA
+Funksional zonalari hududlarida ko'p funksiyali yer osti makoni qismlarini joylashtirish shartlari
+6-ILOVA
+Funksional zonalari hududlarida yer osti makonining funksional tarkibi
+7-ILOVA
+Yer osti inshootlarini qurishda qo'llaniladigan texnologiyalari
+O'zbekiston Respublikasi Qurilish va uy-joy kommunal xo'jaligi vazirining buyrug'i, 11.03.2025 yildagi 01/2-26-son
+Kuchga kirish sanasi
+15.04.2025
+Qo'shimcha axborot
+Asosiy rekvizitlar
+Kodifikatsiya
+Qayta ko'rib chiqilgan hujjatlar
+Hujjatni qayta ko'rib chiqishga asos bo'lgan hujjatlar
+Korrespondentlar
+Respondentlar
+Ulashish
+Telegram
+Facebook
+Twitter
+Instagram
+Hammasi
+Keyingi tahrirga havola
+Oldingi tahrirga havola
+QTUK bo'yicha indekslash
+QMQ bo'yicha indekslash
+O'zgartirishlar manbasi
+Rasmiy nashr manbasi
+11.08.2026
+15.04.2025
+Ko'rinish
+Рус
+Ўзб
+O'zb
+O'zb|Рус
+|
+[
+OKOZ:
+1.
+09.00.00.00 Tadbirkorlik va xo'jalik faoliyati / 09.15.00.00 Transport / 09.15.01.00 Umumiy qoidalar]
+[
+TSZ:
+1.
+Iqtisodiyot / Sanoat]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'ZBEKISTON RESPUBLIKASI QURILISH VA UY-JOY KOMMUNAL XO'JALIGI VAZIRINING
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+BUYRUG'I
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va qoidalarini tasdiqlash to'g'risida
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+[O'zbekiston Respublikasi Adliya vazirligi tomonidan 2025-yil 15-aprelda hisobga olindi, hisob raqami 343]
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasining Shaharsozlik
+kodeksi
+, O'zbekiston Respublikasi Prezidentining 2020-yil 27-noyabrdagi PF-6119-son “O'zbekiston Respublikasi qurilish tarmog'ini modernizatsiya qilish, jadal va innovatsion rivojlantirishning 2021 — 2025-yillarga mo'ljallangan strategiyasini tasdiqlash to'g'risida”gi
+Farmoniga
+muvofiq buyuraman:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va qoidalari
+ilovaga
+muvofiq tasdiqlansin.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Mazkur buyruq O'zbekiston Respublikasi Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vazirligi, Favqulodda vaziyatlar vazirligi, Energetika vazirligi, Transport vazirligi hamda Sog'liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi bilan kelishilgan.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Mazkur buyruq rasmiy e'lon qilingan kundan e'tiboran kuchga kiradi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Vazir Sh. XIDOYATOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Toshkent sh.,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 11-mart,
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+01/2-26-son
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Kelishildi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Energetika vaziri J. MIRZAMAHMUDOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 27-fevral
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ekologiya, atrof-muhitni muhofaza qilish va iqlim o'zgarishi vaziri A. ABDUXAKIMOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 25-fevral
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Favqulodda vaziyatlar vaziri A. KULDASHEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 31-yanvar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Transport vaziri I. MAXKAMOV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 30-yanvar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo'mitasi raisi B. YUSUPALIYEV
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2025-yil 24-yanvar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2025-yil 11-martdagi 01/2-26-son
+buyrug'iga
+ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va qoidalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Mazkur shaharsozlik normalari va qoidalari (bundan buyon matnda SHNQ deb yuritiladi) aholi punktlarining yer osti makonlarida inshootlarni, binolarning yer osti qismlarini joylashtirish, loyihalash, rekonstruksiya qilish hamda ulardan foydalanishga oid talablarni belgilaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-bob. Shaharsozlik normalari va qoidalari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Mazkur SHNQda quyidagi shaharsozlik normalari va qoidalari hamda texnik jihatdan tartibga solish sohasidagi normativ hujjatlarga havolalar keltirilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 1.02.07-19 “Qurilish uchun muhandislik-texnik izlanishlar. Asosiy qoidalar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 1.02.08-19 “Qurilish uchun muhandislik-geodezik qidiruvlar. Qoidalar to'plami”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 1.02.09-21 “Qurilish uchun muhandislik-geologiya izlanishlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 1.03.02-23 “Hududlarni rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish to'g'risidagi shaharsozlik hujjatlarining tarkibi va mazmuni”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 1.03.03-23 “Qurilish obyektlarini loyihalashtirish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 1.04.01-23 “Bino va inshootlarning texnik holatini o'rganish va monitoring qilish tartibi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.02-04 “Bino va inshootlarning yong'in xavfsizligi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.03-19 “Seysmik hududlarda qurilish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.01.19-22 “Portlab-yonish va yong'in xavfi bo'lgan xonalar, bino va inshootlar hamda tashqi qurilmalar toifalarini aniqlash”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.02.01-24 “Bino va inshootlarning zaminlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.03.11-24 “Qurilish konstruksiyalarini korroziyadan himoya qilish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.02-19 “Suv ta'minoti. Tashqi tarmoqlar va inshootlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.03-24 “Oqova suvlarni chiqarib yuborish. Tashqi tarmoqlar va inshootlar. Loyihalash talablari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.07-22 “Issiqlik tarmoqlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.08-22 “Gaz ta'minoti. Loyihalash talablari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.04.09-21 “Bino va inshootlarning yong'in avtomatikasi”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.02-23 “Avtomobil yo'llari. Loyihalash talablari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.03-22 “Ko'priklar va quvurlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.04-21 “Metropolitenlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.05-24 “Temir yo'l va avtomobil yo'llari tunnellari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.06-22 “Magistral quvurlar”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.05.12-22 “Shaharlar va boshqa aholi punktlari hududiga yotqizilgan neft quvurlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.01-23 “Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.02-24 “Qurilish obyektlarini nogironligi bo'lgan shaxslar hamda keksalar ehtiyojini inobatga olgan holda loyihalashtirish”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.06-24 “Shahar ko'cha-yo'llari. Loyihalash talablari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.08.02-23 “Jamoat binolari va inshootlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.02-23 “Korxonalarning ishlab chiqarish hamda ma'muriy-maishiy bino va inshootlari. Loyihalash talablari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.03-23 “Omborxonalar. Loyihalash me'yorlari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.09.19-22 “Neft va neft mahsulotlari omborxonalari”;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 24451-80 “Avtomobil yo'li tunnellari. Qurilmalar va uskunalarning yaqinlashish o'lchamlari”
+(rasmiy manba: Tonneli avtodorojnie. Gabariti priblijeniya stroyeniy i oborudovaniya
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 33152-2014 “Umumiy foydalanishdagi avtomobil yo'llari. Tonellar tasnifi”
+(rasmiy manba: Dorogi avtomobilnie obshego polzovaniya. Klassifikatsiya tonneley
+);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 30416-2020 “Gruntlar. Laboratoriya sinovlari. Umumiy qoidalar”
+(rasmiy manba: Grunti. Laboratornie ispitaniya. Obshiye polojeniya)
+;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 30672-2019 “Gruntlar. Dala sinovlari. Umumiy qoidalar”
+(rasmiy manba: Grunti. Polevie ispitaniya. Obshiye polojeniya
+);
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 31937-2024 “Binolar va inshootlar. Texnik holatni tekshirish va monitoring qilish qoidalari”
+(rasmiy manba: Zdaniya i soorujeniya. Pravila obsledovaniya i monitoringa texnicheskogo sostoyaniya)
+;
+(1-bandning o'ttiz beshinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 31-iyuldagi 01/2-31-sonli
+buyrug'i
+(hisob raqami 412, 11.08.2026-y.) tahririda)
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+GOST 24846-2019 “Gruntlar. Bino va inshootlar asoslari deformatsiyalarini o'lchash usullari”
+(rasmiy manba: Grunti. Metodi izmereniya deformatsiy osnovaniy zdaniy i soorujeniy)
+;
+(1-bandning o'ttiz oltinchi xatboshisi O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 31-iyuldagi 01/2-31-sonli
+buyrug'i
+(hisob raqami 412, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+O'z DSt 3644:2023 “Umumiy foydalanishdagi avtomobil yo'llari. Piyodalar o'tish joylari. Tasnif. Umumiy talablar”.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-bob. Atamalar va ta'riflar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Ushbu SHNQda quyidagi atama va ta'riflardan foydalanilgan:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti makonlari
+— odamlarning bo'lishi, ishlab chiqarish, ilmiy va boshqa faoliyatni amalga oshirish, shuningdek amaliy jarayonlarning kechishi uchun muhit sifatida foydalaniladigan yer qa'rining bir qismi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+zonalashtirish
+— hududni rivojlantirishni shaharsozlik jihatidan rejalashtirish chog'ida shaharsozlikning foydalanish turlarini hamda bu turlardan foydalanishga doir cheklovlarni belgilagan holda, hududning funksional maqsadga ko'ra bo'linishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+shaharsozlik hujjatlari —
+hududlarni va aholi punktlarini rivojlantirishni shaharsozlik jihatidan rejalashtirish to'g'risidagi hamda ularni qurish haqidagi tasdiqlangan hujjatlar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-bob. Umumiy qoidalar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Yer osti makonlarini o'zlashtirish bo'yicha loyihaviy yechimlar aholi punktlarining bosh rejalariga muvofiq qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Yer osti makonlarini shakllantirishning maqsadga muvofiqligi quyidagilarga muvofiq asoslantirilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yangi qurilishlar uchun yer usti maydonlarini bo'shatish, ko'kalamzorlashtirilgan va rekreatsiya zonalarni yaratish imkoniyati;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+metropolitenda, avtomobil va temir yo'llarida yo'lovchilar oqimining kattaligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aholi zich joylashgan yirik jamoat obyektlarning mavjudligi (ofislar, savdo va ko'ngilochar joylar, sport va konsert markazlari, bog'lar).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5. Yer osti makonlarida joylashgan inshootlarni loyihalash bosqichida texnik yechimlar hamda qurilish ishlarini bajarish texnologiyalarini qabul qilishda quyidagilar hisobga olinishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+texnogen omillar, shuningdek obyekt joylashuvi xususiyatlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aholi punktining yer usti qismidagi binolar, muhandislik infratuzilmasi va suv obyektlari, aholi punktining ko'cha-yo'llari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aholi punktining yer osti qismidagi metro inshootlari, transport tunnellari, yer osti inshootlari va muhandislik tarmoqlari, yer osti sun'iy suv oqimlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hududining tabiiy sharoiti, relyefi, suv havzalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti inshootlari va mavjud tabiiy-texnogen muhitning bir-biriga ko'rsatadigan ta'siri.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Aholi punktining qurilish zichligi yuqori bo'lgan hududlarda yer osti inshootlari joylashuvi bo'yicha qabul qilingan loyihaviy va texnik yechimlar bu inshootlarning atrofidagi binolar va moddiy madaniy meros obyektlarining saqlanishini ta'minlashi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti inshootlarini qurish davrida yondosh hududlarni suv bosishi va yer osti suvlarining ifloslanishi oldi olinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. Yer osti inshootlarini loyihalashda ularning hajmiy-rejaviy (joylashuvi, chuqurligi, hajmi) va konstruktiv yechimlarini (yuk ko'taruvchi konstruksiyalar va poydevorlarning turlari, yer osti suvlaridan himoyalash usullari) texnik-iqtisodiy taqqoslash asosida qabul qilinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Aholi punktlarining bosh rejalari va batafsil rejalashtirish loyihalari tarkibida quyidagilarni inobatga olgan holda yer osti makonini o'zlashtirish qismlari ishlab chiqilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aholi punktining iqtisodiy, geografik, ijtimoiy, ishlab chiqarish, tarixiy-me'moriy va tabiiy resurslari salohiyatini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aholi punktining ma'muriy maqomi, aholisi soni, iqtisodiy bazasi, joylashgan joyi, sayyohlarning tashrif buyurishi, shuningdek tabiiy-iqlimiy, ekologik
+,
+ijtimoiy-demografik, madaniy-maishiy va boshqa mahalliy xususiyatlarini;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+aholi punkti hududlarining rivojlanishi istiqbollarini kompleks baholashni;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+moddiy madaniy meros obyektlarini va yashil hududlarni saqlash hamda ularni zamonaviy foydalanish maqsadlari uchun moslashtirishni.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+9. Yer osti makonlarini zonalarga ajratishda moddiy madaniy meros obyektlarining hududlari, shuningdek yer osti inshootlarini joylashtirish uchun mazkur SHNQning
+4-ilovasida
+keltirilgan talablar hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+10. Aholi punktining yer osti makonlarini rejalashtirish tuzilmasi SHNQ
+2.07.01-23
+va
+SHNQ 2.07.02-24
+ga muvofiq bo'lishi hamda quyidagilar ta'minlanishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+turli maqsadlarga mo'ljallangan yer osti inshootlarining o'zaro bog'lanishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti makonidan samarali foydalanish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+atrof-muhitni, moddiy madaniy meros obyektlarini saqlash;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+fuqarolar muhofazasi inshootlarini joylashtirish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+11. Yer osti inshootlarining funksional maqsadlaridan kelib chiqib,
+SHNQ 2.07.02-24
+talablarini inobatga olgan holda loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+12. Aholi punktlari yer osti makonlaridagi inshootlar mazkur SHNQning
+1
+,
+2
+va
+3-ilovalaridagi
+talablarni hisobga olib joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+13. Yer osti makonlarida joylashtiriladigan inshootlarning funksional yong'in xavflilik sinflari SHNQ 2.01.02-04,
+SHNQ 2.01.19-22
+,
+SHNQ 2.04.09-21
+va
+SHNQ 2.05.05-24
+ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-bob. Yer osti makonlarining turlari va uni tashkil etish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+14. Yer osti makonlari chuqurligi bo'yicha quyidagilarga bo'linadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+sayoz chuqurlashtirilgan — 5 m gacha;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'rtacha chuqurlashtirilgan — 5 dan 15 m gacha;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ko'p chuqurlashtirilgan — 15 dan 30 m gacha;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'ta chuqurlashtirilgan — 30 m dan ortiq.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+15.
+Yer osti makonlarida joylashtiriladigan inshootlarning funksional maqsadlari ularning yer ostida joylashish chuqurligi bo'yicha mazkur SHNQning
+1
+va
+2-ilovalariga
+muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+16.
+Yer osti inshootlari SHNQ 2.02.01-24 ga muvofiq gruntlarning geotexnik toifalaridan kelib chiqib loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+17. Yer osti makonida joylashtiriladigan inshootlar quyidagi asosiy guruhlarga bo'linadi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mahalliy (lokal) — yer osti makonida alohida turuvchi obyektlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+chiziqli — ma'lum uzunlikka ega bo'lgan inshootlar va ularning majmualari (suv, elektr va gaz ta'minoti, oqova suvlarini olib chiqish tarmoqlari, aloqa va boshqa kommunikatsiya tarmoqlari, transport tunnellari);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yassi — bir tekislikda joylashgan yer osti inshootlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+hajmli — mahalliy inshootlarni umumiy yer osti makoniga birlashtiruvchi va yer osti makonining alohida qismlarini egallaydigan majmualar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti majmualari — umumiy infratuzilmaga ega bo'lgan, funksional jihatdan o'zaro bog'langan yer osti inshootlarining fazoviy birlashmalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+18. Odamlarning bo'lishi muddatidan kelib chiqib, yer osti inshootlari quyidagi toifalar bo'yicha loyihalanishi, bunda odamlarning:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ishtirokisiz foydalanish uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qisqa muddat (1 h) davomida bo'lishi uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+o'rtacha muddat (1 — 3 h) davomida bo'lishi uchun;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+uzoq muddat (3 h dan ortiq) davomida bo'lishi uchun mo'ljallangan obyektlar.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+19. O'zaro funksional bog'langan yoki bog'lanmagan yer osti inshootlari texnik-iqtisodiy hisoblar asosida ko'p funksiyali yer osti majmualariga birlashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+20. Ko'p funksiyali yer osti majmualari
+SHNQ 2.08.02-23
+ga muvofiq joylashtirilishi va loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+21. Yer osti makonlarini loyihalashda aholi punkti hududining tarixiy-madaniy xususiyatlari va mavjud moddiy madaniy meros obyektlari hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+22. Yer osti makonlarida joylashtiriladigan inshootlar hajmlari va foydalanish maqsadlari
+SHNQ 2.07.01-23
+ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti makonlaridan foydalanish maqsadlari quyidagilardan kelib chiqib belgilanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+loyihalanayotgan yer osti makonining aholi punktida joylashuvi, hudud zonalarining funksional maqsadlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer ustidagi mavjud qurilmalarning xususiyati (zichligi, eskirish darajasi, me'moriy-badiiy va madaniy-tarixiy qiymati);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+arxeologik va boshqa cheklovlarning mavjudligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+transport, muhandislik va ijtimoiy infratuzilmasi bilan ta'minlanish darajasi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tabiiy-iqlimiy, muhandislik-geologiya va gidrogeologiya sharoitlari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+23. Turar joy zonalaridagi yer osti makonlari mavjud binolar ostida hamda qurilishdan holi hududlarda, turar joy va jamoat binolarining yer osti qismlari va alohida turuvchi inshootlarini joylashtirish uchun foydalanilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hisob-kitoblarda turar joy mavze (daha)larining yer osti inshootlari maydoni 0,6 m
+2
+/kishi hisobidan qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+24. Aholi punktining qurilgan qismlarida hamda alohida turuvchi binolar ostidagi mavjud yer osti inshootlarini ularning chuqurligi va o'lchamlarini oshirish yo'li bilan qayta moslashtirish, bunda yer ostida joylashgan muhandislik tarmoqlari va jihozlarni almashtirish hamda ta'mirlash imkoniyatlari bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+25. Turar joy zonalarini qurish yoki rekonstruksiya qilishda turar joy obyektlari guruhlari ostida quyidagi inshootlarni joylashtirgan holda yagona yer osti makonini shakllantirish lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti avtoturargohlari va garajlar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomobillar va jamoat transportiga o'tish yo'llari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+kirish yo'llari, yuklarni tushirish joylari va omborxonalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+savdo, maishiy xizmat ko'rsatish va umumiy ovqatlanish obyektlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+muhandislik-texnik inshootlar, shu jumladan transformator podstansiyalari, muhandislik tarmoqlari, markazlashgan chiqindilarni yig'ish inshootlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ma'muriy muassasalarning arxivlari va inventarlarni saqlash joylari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tibbiyot tashkilotlarining tibbiy mahsulotlari tushirish va saqlash joylari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+fuqarolik muhofazasi himoya inshootlari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+26. Ishlab chiqarish zonalarining yer osti makonlarida ishlab chiqarishda texnologik jarayonlar avtomatlashtirilgan, atrof-muhitdan ajralgan va xizmat ko'rsatuvchi xodimlarning mavjudligini talab qilmaydigan yoki ularning qisqa muddat davomida bo'lishini talab qiladigan obyektlar joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+27. Ishlab chiqarish zonalarida yer osti makonlari quyidagilar orqali o'zlashtirilishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+avtomatlashtirilgan ishlab chiqarish obyektlarini, yordamchi xona va omborlarni yer osti makoniga ko'chirish orqali;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+alohida obyektlarni bir-biriga qo'shish asosida hajmli yer osti inshootlarini yaratish orqali;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+xomashyo va tayyor mahsulotni yetkazib berish obyektlarini tashkil etish orqali.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+28. Ishlab chiqarish va kommunal-omborxona zonalarida yer osti makonidan foydalanish sanoat xavfsizligi talablariga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti omborlari va saqlash joylarining hajmlari
+SHNQ 2.09.02-23
+,
+SHNQ 2.09.03-23
+va
+SHNQ 2.09.19-22
+ga muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+29. Yo'lovchilarni tashish transportining yirik bekatlari ostidagi yer osti makonlarida yer osti majmualari ko'rinishida vokzallar, bir transportdan boshqasiga o'tish tugunlari va avtoturargohlar joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30. Rekreatsiya zonalarining yer osti makonlarida transport infratuzilmasining tunnellari, yengil avtomobillar uchun avtoturargohlar, alohida turuvchi inshootlar ko'rinishidagi kichik xizmat ko'rsatuvchi jamoat obyektlari joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-bob. Yer osti makonlari va inshootlariga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Asosiy talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+31. Yer osti makonini loyihalashda undan foydalanish maqsadlari va hajmlari aholi punkti bosh rejasi, mavjud moddiy madaniy meros obyektlari, transport infratuzilmasi, hududning tabiiy-iqlimiy va muhandislik-geologiya sharoitlari murakkabligidan hisobga olinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+32. Ko'p funksiyali yer osti makonlarni shakllantirishda aholi punkti muhitini ixcham tashkil etish uchun quyidagilar amalga oshirilishi zarur:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti makonini aholi zich joylashgan markazlar (jamoat markazlari, ko'p funksiyali majmualar, transport tugunlari, metro stansiyalari, yirik savdo va ko'ngilochar markazlari) yaqinida joylashtirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti makonlari tizimi bilan birlashtirilgan ko'p funksiyali va ixtisoslashgan zonalar, madaniy hordiq chiqarish va turizm yo'nalishidagi majmualar tarmog'ini shakllantirish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti qurilish obyektlarini ko'p darajali (qavatli) funksional zonalashtirish.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§. Ko'p funksiyali yer osti makonlarining inshootlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+33. Ko'p funksiyali yer osti makonining tarkibiga savdo va xizmat ko'rsatish obyektlari, madaniyat va dam olish maskanlari, sport inshootlari, piyodalar va transport tizimlari, vokzallar, shahar atrofi transporti va metropoliten stansiyalari, avtotransport tunnellari, garajlar, avtoturargohlar, muhandislik infratuzilma obyektlari, fuqaro muhofazasi talablarini hisobga olib loyihalangan boshqa inshootlar kiritilishiga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+34. Temir yo'l vokzallarining perronlarini metro stansiyalari, savdo markazlari, jamoat transporti bekatlari va avtoturargohlar bilan bog'laydigan yer osti piyodalar zonasini barpo etish orqali, tarkibida bir transport turidan boshqasiga o'tish tugunlari bo'lgan ko'p funksiyali yer osti makonlarini loyihalash lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda, piyodalar uchun tunnellar, temir yo'l vokzallarining yer osti yo'laklari va metro stansiyalarining yer osti vestibyullari o'zaro birlashtirilishi zarur.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+35. Metro stansiyalari negizida tashkil etiladigan ko'p funksiyali majmualar tarkibiga transport tugunlarining bir qismi sifatida yer osti makonida chakana savdo va umumiy ovqatlanish obyektlari, avtoturargohlar va ularning metro stansiyalari bilan piyodalar aloqalari kiritilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+36. Yer usti va yer osti ko'p funksiyali majmualarning yer osti qismida qisqa muddatli tashriflar va (yoki) xodimlarning doimiy ishtirokisiz foydalanishi mumkin bo'lgan omborlar, yuk tushirish joylari, avtoturargohlar va ularga kirish yo'laklari, garderoblar, texnik xonalarni joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+37. Ko'p funksiyali yer osti makonining taqsimoti quyidagicha bo'lishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+70 foiz — binolarning xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+30 foiz — avtoturargoh.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+38.
+Ko'p funksiyali yer osti makonlari, inshootlari va majmualari SHNQ 2.07.01-23, SHNQ 2.08.02-23 va SHNQ 2.08.21-24 ga muvofiq loyihalashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§. Transport va muhandislik-texnik maqsadlar uchun yer osti inshootlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+39. Transport infratuzilmasining yer osti inshootlari avtomobil va relsli transport vositalarining harakat xavfsizligini ta'minlashga qaratilgan bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+40. Transport infratuzilmasining yer osti inshootlari aholi punktlarining markaziy qismida, qurilishi zich bo'lgan hududlarda, muhofaza zonalarda, transportning jadal harakatlanish yo'nalishlarida va suv oqimlari bilan kesishish joylarida, murakkab topografik sharoitlarda joylashtirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+41. Avtotransport tunnellarining texnik yechimlarini aniqlashda quyidagilar inobatga olinishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tunnel qurilishining maqsadga muvofiqligi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+suv to'siqlarini kesib o'tish zarurati yoki relyefning sezilarli o'zgarishi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+tunnellarda qarama-qarshi harakatni to'liq ajratilishini ta'minlash.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+42. Avtomobil va temir yo'l tunnellari uchun loyihaviy yechimlar
+SHNQ 2.05.05-24
+hamda GOST 24451-80 talablariga muvofiq qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43. Yer osti piyodalar o'tish joylari
+SHNQ 2.05.05-24
+,
+SHNQ 2.07.01-23
+, SHNQ 2.07.06-24,
+O'z DSt 3644:2023
+hamda GOST 24451-80 muvofiq loyihalanishi lozim.
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43
+1
+. Yer osti piyodalar o'tish yo'laklarida savdo va xizmat ko'rsatish obyektlarini loyihalashda tunnelning ko'ndalang kesimida quyidagilar nazarda tutilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+piyodalarning harakatlanishi uchun kengligi kamida 3 m bo'lgan uzluksiz va to'siqlardan holi yo'lak;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+har bir savdo va xizmat ko'rsatish obyekti oldida xaridorlarning kutishi hamda navbatda turishi uchun kengligi kamida 1 m bo'lgan zona;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+savdo va xizmat ko'rsatish obyektida xodimning ish joyi hamda zarur jihozlarni joylashtirish uchun kengligi kamida 2 m bo'lgan zona.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Savdo va xizmat ko'rsatish obyektlari yo'lakning bir tomonida joylashtirilganda yer osti piyodalar o'tish tunnelining ichki kengligi piyodalar oqimining hisobiy jadalligidan kelib chiqib aniqlanishi, biroq kamida 6 m, yo'lakning har ikki tomonida joylashtirilganda esa kamida 9 m bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43
+2
+. Yer osti piyodalar o'tish joylarida savdo va xizmat ko'rsatish obyektlarini joylashtirishda piyodalar harakat yo'lagining SHNQ 2.07.06-24 da belgilangan normativ o'tkazuvchanlik qobiliyati ta'minlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43
+3
+. Yer osti piyodalar o'tish yo'laklarida quyidagilarni joylashtirishga yo'l qo'yilmaydi:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yengil alangalanuvchi va yonuvchi suyuqliklarni saqlash hamda sotish obyektlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+siqilgan va suyultirilgan yonuvchi gazlar bilan to'ldirilgan ballonlarni saqlash xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+pirotexnika buyumlarini saqlash va sotish obyektlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+portlash-yonish va yong'in xavfi bo'yicha A va B toifalarga mansub ishlab chiqarish hamda omborxona xonalari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+akkumulyator batareyalarini zaryadlash xonalari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43
+4
+. Yer osti piyodalar o'tish yo'laklarida joylashtiriladigan savdo va xizmat ko'rsatish xonalarining konstruksiyalari, osma shiftlari hamda izolyatsiya qatlamlari yonmaydigan materiallardan tayyorlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43
+5
+. Yer osti piyodalar o'tish joylarida joylashtiriladigan savdo va (yoki) xizmat ko'rsatish xonalari boshqa funksional vazifadagi xonalardan 2-turdagi yong'inga qarshi pardevorlar bilan ajratilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43
+6
+. Yer osti piyodalar o'tish joylarida joylashtiriladigan savdo va xizmat ko'rsatish obyektlari SHNQ 2.01.02-04 hamda SHNQ 2.04.09-21 talablariga muvofiq yong'in avtomatikasi tizimlari bilan jihozlanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Bunda avtomatik yong'in signalizatsiyasi tizimi yoki avtomatik yong'in o'chirish qurilmasi ishga tushganligi haqidagi signal eng yaqin yong'in-qutqaruv qismi dispetcherlik xizmatiga avtomatik ravishda uzatilishi ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43
+7
+. Savdo joylari, kiosklar va boshqalarni yer osti piyodalar o'tish joylarining zinapoya marshlari, zinapoya maydonchalari, panduslari, evakuatsiya yo'llari, shuningdek kirish va chiqish zonalarida joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43
+8
+. Evakuatsiya chiqish joylari va evakuatsiya yo'nalishlari SHNQ 2.01.05-24 ga muvofiq yoritiladigan evakuatsiya xavfsizlik belgilari bilan ko'rsatilishi lozim. Mazkur belgilarning elektr ta'minoti uzilganda ham ushbu SHNQda belgilangan vaqt davomida ishlashi ta'minlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+43
+9
+. Yer osti piyodalar o'tish joylarida joylashtiriladigan umumiy ovqatlanish obyektlarida oziq-ovqat mahsulotlarini pishirish, qovurish, isitish va qayta isitish uchun faqat elektr energiyasida ishlaydigan hamda qizib ketishdan avtomatik himoya qurilmasi bilan jihozlangan texnologik uskunalardan foydalanish lozim.
+(43
+1
+—
+43
+9
+-bandlar O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 31-iyuldagi 01/2-31-sonli
+buyrug'iga
+(hisob raqami 412, 11.08.2026-y.) asosan kiritilgan)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+44. Transport va ko'cha-yo'l tarmog'ining yer osti inshootlari
+SHNQ 2.05.02-23
+,
+SHNQ 2.05.03-22
+,
+SHNQ 2.05.04-21
+,
+SHNQ 2.05.05-24
+, GOST 24451-80, GOST 33152-2014,
+O'z DSt 3644:2023
+talablariga muvofiq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+45. Yer osti makonida muhandislik ta'minoti tarmoqlari va inshootlarni SHNQ 2.04.02-19, SHNQ 2.04.03-24, SHNQ 2.04.07-22,
+SHNQ 2.04.08-22
+,
+SHNQ 2.05.06-22
+,
+SHNQ 2.05.12-22
+va
+SHNQ 2.07.01-23
+talablariga muvofiq loyihalanishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4-§. Avtoturargohlar va garajlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+46. Yengil avtotransport vositalarini saqlash joylarini yer osti makonida, ularning egalari yashash joylaridan piyoda yetib olish uchun qulay bo'lgan masofada 500 m doirasida joylashtirish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+47. Turar joy zonalari uchun ko'p qavatli binolarning yarim yerto'la va yer osti (yerto'la) qavatlarida qo'shib qurilgan, shuningdek hovlilar, maydonchalar, bog' va bulvarlar ostidagi chuqurlashtirilgan garaj va avtoturargohlar loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Aholi punktining markaziy qismida yer osti avtoturargohlar rekonstruksiya qilinadigan binolar, yo'l tarmoqlari, bog'lar, daryo, kanal va boshqa suv havzalarining akvatoriyalari ostida joylashtirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+48. Yer osti garajlarini turar joy va jamoat binolariga yer ostidan o'tish yo'laklari orqali bevosita bog'langan holda loyihalash kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+49. Yer osti garajlari va avtoturargohlar
+SHNQ 2.07.01-23
+va
+SHNQ 2.05.07-24
+ga muvofiq loyihalanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5-§. Metropoliten inshootlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+50. Metropolitenni uzoq muddatga rivojlantirish sxemasi yer usti va yer osti transport tizimining o'zak o'qi sifatida loyihalanishi hamda aholi punktlarning bosh rejalarida va rejalashtirish loyihalarida bo'lishi, bunda ularning tarkibiga jamoat va yo'lovchi tashish transporti yo'nalishlari, yer osti makonlari va kommunikatsiya tizimlari, yangi metropoliten trassalari yo'nalishlari, stansiyalari va vestibyullari joylashuvi kiritilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+51. Metro stansiyalarini bir transport turidan boshqasiga o'tish tugunlari, yirik ko'p funksiyali majmualar, ko'ngilochar va sport inshootlari hamda aholi zich joylashgan markazlar tarkibida joylashtirish kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+52. Metropoliten inshootlari transport va piyodalar oqimlari katta bo'lgan joylarda joylashtirilishi, avtoturargohlar va garajlar, shuningdek temir yo'l va avtovokzallar hamda tashqi (magistral va shahar atrofi) yo'lovchi tashish transportining boshqa tuzilmalari bilan o'zaro bog'lanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+53. Metropolitenning yer osti makonida, shuningdek tunnellar, stansiyalar va vestibyullar bilan bir majmuada joylashtiriladigan asosiy hamda yordamchi inshootlar ushbu SHNQning
+2-ilovasiga
+muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+54. Topografik, shaharsozlik va muhandislik-geologiya sharoitlari hamda hajmiy-rejaviy yechimlariga ko'ra, yer osti yer osti inshootlarini metropoliten liniyalari yo'nalishi bo'ylab, tunnellar ustida va yonida, vestibyullar bilan bir majmuada, ko'p qavatli ko'p funksiyali yer osti majmualari tarkibida joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+55. Metropoliten inshootlarining konstruktiv va hajmiy-rejaviy yechimlari
+SHNQ 2.05.04-21
+ga muvofiq bo'lishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6-bob. Shaharsozlik va loyiha-smeta hujjatlariga qo'yiladigan talablar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1-§. Shaharsozlik hujjatlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+56. Aholi punktlarning bosh rejalari tarkibida yer osti makonida inshootlarni joylashtirish, shakllantirish va o'zaro bog'lash bo'yicha loyiha yechimlar ko'rsatilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+57. Yirik va eng yirik shaharlarning bosh rejalari tarkibiga “Yer osti makonini kompleks rivojlantirish” bo'limlari kiritilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu bo'limga yer osti makonini tashkil etish va undan foydalanish bo'yicha umumiy tarhlar, yer osti makonini o'zlashtirish bo'yicha loyiha yechimlari va chizmalar kiritilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+58. Aholi punktlarining asosiy funksional zonalarida yer osti makonidan foydalanish maqsadlari mazkur SHNQning
+3-ilovasiga
+muvofiq qabul qilinishi, bunda inshootlarni joylashtirishda
+4-ilovada
+keltirilgan xavfsizlik va texnik zonalari hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+59. Aholi punktlarining funksional zonalari hududlarida yer osti makonlarining funksional tarkibi mazkur SHNQning
+3-ilovasiga
+muvofiq qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Funksional zonalari hududlarida ko'p funksiyali yer osti makonlari hududlarni joylashtirish shartlari mazkur SHNQning
+5
+va
+6-ilovalariga
+muvofiq bo'lishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+60. Aholi punktlari uchun shaharsozlik hujjatlari
+SHNQ 1.03.02-23
+,
+SHNQ 2.07.01-23
+hamda
+SHNQ 2.07.06-24
+ga muvofiq ishlab chiqilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2-§. Yer osti inshootlarini qurish uchun loyiha-smeta hujjatlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+61. Yer osti inshootlarining loyiha-smeta hujjatlari texnik-iqtisodiy baholash natijalari asosida amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+62.
+Yer osti inshootlarining me'moriy-rejaviy yechimlari qurilish (rekonstruksiya qilish) maydonida hamda unga tutash hududlarda muhandislik-geologiya va gidrogeologiya sharoitlarini hisobga olgan holda qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Me'moriy-rejaviy yechimlar ushbu inshootlarni qurishda qo'llanish mumkin bo'lgan qurilish texnologiyalari va texnologik uskunalarni hisobga olgan holda qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+63. Yer osti makonida joylashadigan turli maqsaddagi inshootlarni loyihalashda quyidagi shartlar hisobga olinishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+inshootning foydalanish maqsadi, hajmiy-rejaviy yechimlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+inshoot konstruksiyalariga tushadigan yuklamalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qurilish maydonchasining muhandislik-geologiya va gidrogeologiya sharoitlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qurilish texnologiyalari va texnologik uskunalar;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+mavjud yer usti qurilishlari sharoitlari va unga yer osti qurilishining ta'siri;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti inshootining mavjud yer osti inshootlariga o'zaro ta'siri;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer osti inshootining atrof-muhitga ta'siri.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+64. Yer osti makonida joylashtiriladigan inshoot uchun loyiha hujjatlarining tarkibi obyektning hajmli-fazoviy yechimiga ko'ra SHNQ 1.03.03-23 ga muvofiq belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3-§. Yer osti makonlari va inshootlarini loyihalash uchun muhandislik-texnik izlanishlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+65.
+Yer osti makonlarini rejalashtirish bo'yicha shaharsozlik hujjatlarini ishlab chiqish uchun muhandislik-texnik izlanishlarini bajarish dasturlarini tuzishda inshootlarning yer usti va yer osti qismlarini hududlari, ularni qurish usullarni (ochiq yoki yopiq usulda) hamda qurish bosqichlari hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+66. Ochiq usulda quriladigan yer osti inshootlarini yoki ularning qismlarini loyihalash uchun muhandislik-texnik izlanishlari SHNQ 1.03.02-23 ga muvofiq amalga oshirilishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+67. Yer osti makonlarini rejalashtirish bo'yicha shaharsozlik hujjatlarini ishlab chiqish uchun muhandislik-texnik izlanishlari SHNQ 1.02.07-19, SHNQ 1.02.08-19, SHNQ 1.02.09-21, SHNQ 2.01.03-19, SHNQ 2.02.01-24, SHNQ 2.04.02-19, SHNQ 2.04.03-24, SHNQ 2.04.07-22, SHNQ 2.04.08-22, GOST 30416-2020 hamda GOST 30672-2019 talablariga muvofiq amalga oshirilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7-bob. Yer osti makonlarini o'zlashtirish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+68. Yer osti makonlarini o'zlashtirish bo'yicha texnik yechimlar ularni qurilish texnologiyalaridan foydalangan holda amalga oshirish imkoniyatini hisobga olgan holda qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+69. Yer osti inshootlarini qurish texnologiyalarini qabul qilishda ushbu SHNQning
+7-ilovasi
+hamda quyidagi talablar inobatga olinishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+inshootning o'lchamlari, chuqurlikda joylashuvi, hajmiy-rejaviy va konstruktiv yechimlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+geotexnik muhit hamda muhandislik-geologiya va gidrogeologiya sharoitlari;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+topografik va shaharsozlik sharoitlari, yer osti inshootining joylashuvi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+atrof-muhitni muhofaza qilish talablariga rioya qilish;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+qo'llanilishi mumkin bo'lgan texnologiyalarni texnik-iqtisodiy taqqoslash.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+70. Yer osti inshootlarini loyihalashda bunday inshootlarni qurilish texnologiyalari hamda quyidagi texnologik usullardan biri tanlab olinishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochiq usul (doimiy yoki vaqtincha bo'sh hududda, shuningdek qurilishi zich bo'lgan hududlarda 30 m gacha chuqurlikda joylashtiriladigan yer osti inshootlarini qurish uchun);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yopiq usul (yer yuzini ochmasdan turib, 2 m dan (muhandislik tarmoqlari uchun) 80 m gacha va undan ortiq (metropolitenlar, tunnellar) chuqurlikda joylashtiriladigan yer osti inshootlarini qurish uchun foydalaniladi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yarim yopiq usul (qurilishi zich bo'lgan hududlarda hamda yer osti inshooti ustida bo'sh hudud bo'lmagan sharoitda, shuningdek mavjud transport tizimlarida harakatni to'xtatmagan holda ularning tagidan transport tunnellari qurilishi tashkil etilganda, 30 m gacha chuqurlikda joylashtiriladigan yer osti inshootlarini qurish uchun foydalaniladi);
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+maxsus usul (qurilish va qazish ishlari murakkab gidrogeologiya va muhandislik-geologiya sharoitlarida olib borilganda, mavjud binolar ostida, transport infratuzilmasi obyektlarini yoki suv havzalarini (daryo, kanal) kesib o'tishda tuproq massivini doimiy yoki vaqtincha barqarorlash usullarini qo'llagan holda yer osti makonini o'zlashtirish uchun foydalaniladi).
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+71. Yer osti inshootlarini yer osti suvlaridan himoya qilinishi bo'yicha texnik yechimlar SHNQ 2.02.01-24 va SHNQ 2.03.11-24 ga muvofiq qabul qilinishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti makoni bir yoki bir nechta suv qatlami bilan qoplangan bo'lsa, hududning gidrogeologiya rejimi saqlanishini ta'minlaydigan drenaj tizimi loyihalanishi va yer osti inshootlarining gidroizolyatsiyasi choralari ko'zda tutilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+72. Yer osti inshootlari qurilishida uskunalar, mexanizmlardan, shuningdek umumqurilish va yer osti sharoitlari uchun mo'ljallangan materiallardan foydalanish lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+73. Qurilishlari mavjud bo'lgan hududlarda yer osti inshootlarini loyihalashda qurilishning grunt massasida hosil bo'ladigan kuchlanish-deformatsiyasi holatiga hamda mavjud bino va inshootlarning deformatsiyasiga, geotexnik muhit va uning tarkibiy qismlariga ta'siri SHNQ 2.02.01-24 ga muvofiq aniqlanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Ushbu ta'sirlar yo'l qo'yib bo'lmaydigan darajada prognoz qilinsa, SHNQ 2.02.01-24 ga muvofiq himoya choralari ko'rilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8-bob. Yer osti inshootlarini qurish va ulardan foydalanish jarayonida geotexnik monitoring
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+74. Yer osti inshoot (obyekt)larini qurish, ulardan foydalanish, rekonstruksiya qilish jarayonida geotexnik monitoring va davriy tekshirishlar SHNQ 1.04.01-23, GOST 31937-2024 va GOST 24846-2019 ga muvofiq amalga oshirilishi kerak.
+(74-band O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 31-iyuldagi 01/2-31-sonli
+buyrug'i
+(hisob raqami 412, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+75. Qurish va rekonstruksiya qilish jarayonida yer osti inshootlarining holatlari, ular atrofidagi binolar va tabiiy muhit holatining geotexnik monitoringi natijalariga ko'ra loyiha yechimlariga tuzatishlar kiritib borilishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va
+qoidalariga
+1-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti makoni sathlarining funksional maqsadlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+T/r | Yer osti makonidan foydalanish turi | Yer osti makonining chuqurligiga ko'ra darajalar
+chuqurlashtirilganligi
+sayoz | o'rtacha | ko'p | o'ta
+A. Muhandislik uskunalari tarmoqlari va inshootlari
+1. | Muhandislik tarmoqlari va odam o'tishi mumkin bo'lgan kollektorlar (ushbu SHNQning 2-ilovasi 1-jadvali 7, 11, 12, 15 — 19, 21 — 29, 41 — 47 va 49-pozitsiyalari) | • | • | • | •
+2. | Sun'iy suv oqimlari (ushbu SHNQning 2-ilovasi 1-jadvali 22 — 25-pozitsiyalari) | • | • | | 
+B. Transport infratuzilmasi inshootlari
+3. | Yer osti o'tish joylari (ushbu SHNQning 2-ilovasi 1-jadvali 13 — 20 pozitsiyalari) | • | | | 
+4. | Avtoturargohlar va garajlar (ushbu SHNQning 2-ilovasi 1-jadvali 12, 13 — 20-pozitsiyalari) | • | • | | 
+5. | Avtomobil transporti tunnellari va inshootlari (ushbu SHNQning 2-ilovasi 1-jadvali 13 — 15 va 20-pozitsiyalari) | • | • | • | 
+6. | Temir yo'l transporti tunnellari va inshootlari ushbu SHNQning 2-ilovasi 1-jadvali 17 va 18-pozitsiyalari) | • | • | | 
+7. | Metropoliten tunnellari va inshootlari (ushbu SHNQning 2-ilovasi 1-jadvali 17-pozitsiyalari) | • | • | • | •
+8. | Bir transportdan boshqasiga o'tish tugunlari (ushbu SHNQning 2-ilovasi 1-jadvali 13 va 17-pozitsiyalari) | • | • | | 
+V. Ko'p funksiyali obyektlar
+9. | Jamoat binolarining xonalari (ushbu SHNQning 2-ilovasi 1-jadvali 1 — 11-pozitsiyalari) | • | • | | 
+G. Omborxonalar
+10. | Omborlar va saqlash joylari, rezervuar, avtomobillarga yoqilg'i quyish va gaz to'ldirish shoxobchalari, avtomobillarni yuvish joylari (hamda ushbu SHNQning 2-ilovasi 1-jadvali 37 — 40-pozitsiyalari) | • | • | • | •
+D. Sanoat va energetika obyektlari
+11. | Sanoat va energetika sohalari inshootlari (ushbu SHNQning 2-ilovasi 1-jadvali 30 — 36, 71 — 47-pozitsiyalari) | • | • | • | •
+E. Boshqa inshootlar
+12. | Maxsus inshootlar (ushbu SHNQning 2-ilovasi 1-jadvali 48 — 49 pozitsiyalari) | • | • | • | •
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va
+qoidalariga
+2-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti makonida joylashtirishga yo'l qo'yilgan foydalanish turlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti makonida joylashtirishga yo'l qo'yilgan obyektlardan foydalanish turlari bo'yicha guruhlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 1-jadval
+T/r | Joylashtiriladigan obyektlar turlari
+ | A. Jamoat binolarining xonalari
+1. | Ma'muriy-boshqaruv muassasalari, jamoat tashkilotlari va birlashmalari
+2. | Bank-moliya muassasalari va tashkilotlarining omborlari va saqlash joylari
+3. | Muassasalar, korxonalar, ommaviy axborot vositalari va matbuot tashkilotlari faoliyatini ta'minlovchi xonalar va texnik qurilmalar
+4. | Tomosha, ko'ngilochar va dam olish maskanlari
+5. | Oziq-ovqat va nooziq-ovqat mahsulotlarining chakana savdosi uchun xonalar
+6. | Tibbiy laboratoriyalar, sud-tibbiy ekspertiza muassasalari va tashkilotlari
+7. | Stadionlar va yopiq sport inshootlari (zallar, arenalar, basseynlar va shu kabilar)ning muhandislik tizimlarini joylashtirish uchun xonalar va zonalar
+8. | Ochiq yassi inshootlarning muhandislik tizimlarini joylashtirish uchun xonalar va zonalar
+9. | Jismoniy tarbiya va sog'lomlashtirish majmualarining muhandislik tizimlarini joylashtirish uchun xonalar va zonalar
+10. | Madaniy-ma'rifiy maqsadlardagi binolar va diniy tashkilotlarning muhandislik tizimlarini joylashtirish uchun xonalar va zonalar
+11. | Ixtisoslashgan bog'larning (hayvonot bog'lari, botanika bog'lari va shu kabilar) omborxonalari va yordamchi obyektlarini joylashtirish uchun xonalar va zonalar
+ | B. Turar joy obyektlari xonalari
+12. | Bir xonali (yakka tartibdagi) uylarning muhandislik jihozlarini joylashtirish uchun va yordamchi xonalar, shuningdek shaxsiy yordamchi xo'jalik xonalari, blokirovka qilingan turar joylari, ko'p kvartirali turar joy obyektlarining jamoat maqsadlari uchun noturar xonalari, muhandislik jihozlarini joylashtirish zonalari
+ | V. Transport bino va inshootlarining xonalari
+13. | Yo'lovchi terminallari, temir yo'l va avtobus vokzallari, prichallar, stansiyalar, bekatlar, yuqori tezlikdagi ko'chadan tashqari transport, bir transportdan boshqasiga o'tish tugunlari, yer usti jamoat transportini boshqarish dispetcherlik punktlari, harakat xavfsizligini nazorat qilish punktlarining xonalari (texnik va yordamchi xonalar) hamda muhandislik tizimlarini joylashtirish zonalari
+14. | Avtoturargohlar, boks ko'rinishidagi avtotransport vositalarini saqlash joylari
+15. | Yer osti garajlarining muhandislik tizimlarini joylashtirish uchun xonalar va zonalar
+16. | Aeroportlar, aerodromlarning muhandislik tizimlarini joylashtirish uchun texnik va yordamchi xonalar, shuningdek havo transporti ekspluatatsiyasi bilan bog'liq xonalar (texnik va yordamchi xonalar) hamda muhandislik tizimlarini joylashtirish zonalari
+17. | Temir yo'l va ko'chadan tashqari transportlarning chiziqli obyektlari, oxirgi stansiyalar, tortish podstansiyalari, shuningdek temir yo'llar va ko'chadan tashqari transport tizimlari ekspluatatsiyasi bilan bog'liq xonalar (texnik va yordamchi xonalar) hamda muhandislik tizimlarini joylashtirish zonalari
+18. | Temir yo'l transportining texnik infratuzilmasi, yuk va saralash stansiyalari xonalari (shu jumladan, texnik xonalar) hamda muhandislik tizimlarini joylashtirish zonalari
+19. | Daryo portlari, daryo stansiyalari, prichallar, pristanlar, gidrotexnika inshootlari va suv transporti ekspluatatsiyasi bilan bog'liq xonalar (texnik va yordamchi xonalar) hamda muhandislik tizimlarini joylashtirish zonalari
+20. | Avtomobil parklari va transport vositalarining depolari
+ | G. Kommunal-maishiy xizmat binolarining xonalari
+21. | Jamoat va xususiy transport vositalarini ta'mirlash va texnik xizmat ko'rsatish korxonalari
+22. | Suv ta'minoti stansiyalari, ishlab chiqarishning suv ta'minoti hamda umumshahar suv olish inshootlari uchun xonalar va texnik qurilmalar
+23. | Suv ta'minoti boshqaruv uzellari, nasos stansiyalari, suv olish uzellari uchun xonalar va texnik qurilmalar
+24. | Oqova suvlarni tozalash inshootlari, nasos stansiyalari va rezervuarlari uchun xonalar hamda texnik qurilmalar
+25. | Yer usti suvlarini tozalash inshootlari hamda biologik tozalash inshootlari uchun xonalar va texnik zonalar
+26. | Dafn marosimlari uchun binolar va inshootlarning xonalari va texnik zonasi
+27. | Avtomatlashtirilgan telefon stansiyalari va kommutatsiyalash binolarining xonalari va texnik qurilmalari
+28. | Avtomobil yo'llarini ta'mirlash xizmatlarining xonalari
+29. | Jamoat hojatxonalarining xonalari va texnik qurilmalari
+ | D. Sanoat (ishlab chiqarish) korxonalarining xonalari
+30. | Qishloq xo'jaligi mahsulotlarini qayta ishlash va qadoqlash korxonalarining xonalari
+31. | Ishlab chiqarish va maishiy chiqindilarni qayta ishlash korxonalarining xonalari
+32. | Maishiy texnika va jihozlarni ta'mirlash korxonalarining xonalari
+33. | Kiyim-kechak, poyabzal va boshqa buyumlarni ishlab chiqarish va ta'mirlash korxonalari uchun xonalar
+34. | I xavflilik toifasidagi ishlab chiqarish korxonalari
+35. | II va III xavflilik toifasidagi ishlab chiqarish korxonalari
+36. | IV va V xavflilik toifasidagi ishlab chiqarish korxonalari
+ | E. Omborlarning xonalari
+37. | Omborxonalar
+38. | Ulgurji savdo korxonalarining xonalari
+39. | Chiqindilarni tashish, zichlash va saralash stansiyalari
+40. | Avtomobillarga yoqilg'i quyish shoxobchalari, gaz to'ldirish stansiyalari, avtomobillarni yuvish korxonalari
+ | J. Energetika obyektlarining xonalari
+41. | Issiqlik elektr stansiyalari, gidro-elektr stansiyalari, 200 Gcal/h va undan yuqori quvvatga ega tuman issiqlik stansiyalari, issiqlik energiya stansiyalari, (ochiq) elektr podstansiyalarining xonalari, bino qismlari va texnik yo'lak (koridor)lari
+42. | 200 Gcal/h gacha bo'lgan tuman transformator stansiyalarining (yopiq) elektr podstansiya, issiqlik nasos stansiyalari binolarining xonalari va texnik yo'lak (koridor)lari
+43. | Havo va kabel elektr uzatish liniyalarining o'tish joylarida muhandislik tizimlarini joylashtirish uchun xonalar va zonalar
+44. | Yuqori bosimli ( R = 5,5 MRa) gaz quvurlarida nazorat-taqsimlash punktlari, yuqori bosimli ( R = 1,2 MRa) gaz quvurlarida gaz taqsimlash stansiyalari va gaz taqsimlash punktlari, gaz oqimini hisoblash uzellarining xonalari va texnik yo'lak (koridor)lari
+45. | Kichik issiqlik energiyasi stansiyalarining xonalari, bino qismlari va texnik yo'lak (koridor)lari
+46. | Issiqlik punkt (kamera)lari — pavilyonlar, bosimi 1,2 MRa dan kam bo'lgan gaz quvurlarida gaz taqsimlash punktlari, alohida artezian quduqlari, kichik oqova suvlarni chiqarib yuborish nasos stansiyalarining muhandislik tizimlarini joylashtirish uchun xonalar va zonalar
+47. | Tortish podstansiyalarining muhandislik tizimlarini joylashtirish uchun xonalar va zonalar
+ | Z. Maxsus bino va inshootlarning xonalari
+48. | Maxsus maqsadlar uchun, shu jumladan fuqaro muhofazasi obyektlarining muhandislik tizimlarini joylashtirish uchun xonalar va zonalar
+49. | Yong'in-qutqaruv depolari (xizmatlari, stansiyalari)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Tegishli asoslar bilan yer osti makonida joylashtirishga yo'l qo'yilgan obyektlarning turlari bo'yicha guruhlar
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 2-jadval
+T/r | Joylashtiriladigan obyektlar turlari
+ | 1. Jamoat binolarining xonalari
+1. | Ilmiy va tadqiqot markazlarining maxsus xonalari
+2. | Ijodiy, loyiha, media tashkilotlari, innovatsiya markazlari xonalari
+3. | Moliya-kredit hamda sug'urta muassasalari va tashkilotlari xonalari
+4. | Kichik va o'rta biznes uchun texnoparklar, biznes-inkubatorlarning xonalari
+5. | Umumiy ovqatlanish obyektlarining xonalari
+6. | Maishiy xizmat ko'rsatish muassasalari va tashkilotlari xonalari
+7. | Turistlarga xizmat ko'rsatish tashkilotlari (vaqtinchalik yashash uchun mo'ljallangan mehmonxonalar bundan mustasno) xonalari
+8. | Yotoqxonalarning maxsus va texnik xonalari
+9. | Sanatoriy-kurort muassasalarining maxsus va texnik xonalari
+10. | Veterinariya laboratoriyalari, markazlari, mahalliy veterinariya shifoxonalari, hayvon saqlanmaydigan veterinariya klinikalarining xonalari
+11. | Dorixonalar, tibbiy buyumlar, optika va asbob-uskunalar do'konlari
+ | 2. Ishlab chiqarish korxonalarining xonalari
+12. | O'quv-ishlab chiqarish tashkilotlarining xonalari
+13. | O'simlikchilik, ko'chatchilik, issiqxona, oranjereya va bog'-park xo'jaliklarining xonalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti makonida joylashtirishga yo'l qo'yilmaydigan obyektlarning turlari bo'yicha guruhlar
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| 3-jadval
+T/r | Joylashtiriladigan obyektlar turlari
+ | 1. Jamoat binolarining xonalari
+1. | Pensiya ta'minoti muassasalari va tashkilotlari
+2. | Ofis xonalari, bir nechta funksiyalarga ega biznes markazlari
+3. | Kasbiy, oliy ta'lim, oliy ta'limdan keyingi ta'lim, kadrlarni qayta tayyorlash va ularning malakasini oshirish tashkilotlari
+4. | Ma'rifat tashkilotlari
+5. | Vaqtinchalik yashash xonalari (mehmonxona, yotoqxona, xostel, motel va boshqalar)
+6. | Tibbiyot tashkilotlari (laboratoriya xonalari bundan mustasno)
+7. | Ijtimoiy ta'minot va xizmat ko'rsatish muassasalari va tashkilotlari
+8. | Ijtimoiy qo'llab-quvvatlash markazlari, nogironligi bo'lgan va hayot faoliyati cheklangan shaxslar hamda keksalar uchun reabilitatsiya muassasalari
+9. | Uysiz qolgan fuqarolar uchun ijtimoiy yordam ko'rsatish muassasalari
+10. | Voyaga yetmagan bolalar uchun ijtimoiy reabilitatsiya markazlari
+11. | Maktabgacha ta'lim tashkilotlari (maxsus va xo'jalik xonalari bundan mustasno)
+12. | Umumiy o'rta ta'lim tashkilotlari (o'quv ustaxonalar, o'quv laboratoriyalar, maxsus va xo'jalik xonalari bundan mustasno)
+13. | Pansionatlar, bolalar uylari (maxsus va xo'jalik xonalari bundan mustasno)
+ | 2. Turar joy binolarining xonalari
+14. | Barcha turdagi turar joy binolarining yashash xonalari
+(2-ilovaning 3-jadvali O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 31-iyuldagi 01/2-31-sonli
+buyrug'i
+(hisob raqami 412, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va
+qoidalariga
+3-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Aholi punktlarining asosiy funksional zonalarida joylashtiriladigan yer osti inshootlari
+Oldingi
+tahrirga qarang.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Obyektlar nomi | Funksional zonalar
+turar joy | ijtimoiy-amaliy | ishlab chiqarish | rekreatsiya
+A. Jamoat binolarining xonalari
+1. Tomosha, ko'ngilochar, dam olish, jismoniy tarbiya va sport majmualari
+Konferensiya zallari | + * | + | + | 
+Ko'rgazma va konsert zallari | + * | + | | + *
+Ixtisoslashgan parklar (hayvonot bog'lari, botanika bog'lari) | + | + | | +
+Kinoteatrlar, teatrlar, sirklar | + * | + | | + *
+Diniy tashkilotlar | + | + | | + *
+Sport zallari, suzish basseynlari | + | + | + | +
+Konkida uchish uchun sun'iy muzlamalar | + | + | | +
+Arxivlar va depozitariylar | + | + | + | 
+Banklar, moliya va sug'urta tashkilotlari | + | + | | 
+2. Savdo va umumiy ovqatlanish obyektlari
+Savdo markazlari | + | + | + | 
+Oziq-ovqat va nooziq-ovqat mahsulotlari chakana savdosi obyektlari | + | + | + | +
+Umumiy ovqatlanish obyektlari (shu jumladan kafe va restoranlar) | + | + | + | +
+3. Kommunal-maishiy xizmatlari obyektlari
+Ta'mirlash ustaxonasi, kimyoviy tozalash, kir yuvish | + | + | | 
+Hammomlar | + | + | | 
+Pochta, telegraf | + | + | | 
+Poligrafiya, nashriyot va axborot tashkilotlari | + | + | | 
+Tibbiy laboratoriyalar, sanitariya-epidemiologiya osoyishtalik va jamoat salomatligi tashkilotlari, sud-tibbiy ekspertiza muassasalari | + | + | | 
+Jamoat va xususiy avtomashinalarga servis xizmatlari | + | + | + | 
+Jamoat hojatxonalari | | + | | +
+B. Transport infratuzilmasi inshootlari
+Avtotransport va piyodalar uchun tunnellar | + | + | + | +
+Relsli transportning yer osti qismlari — metropoliten | + | + | + | +
+Avtoturargohlar va garajlar | + | + | + | +
+Avtobus va temir yo'l stansiyalari vokzallarining xonalari | | + | | 
+Temir yo'l transportining chiziqli obyektlarining xonalari | + | + | + | +
+V. Ombor xo'jaligining xonalari
+Oziq-ovqat va sanoat mollari omborlari | + | + | + | 
+Sabzavot saqlash joylari, muzlatgichlar | | | + | 
+Suyuqlik va gazlar uchun rezervuarlar | | | + | 
+Yoqilg'i-moylash materiallari omborlari | | | + | 
+Avtomobillarga yoqilg'i quyish va gaz to'ldirish shoxobchalari, avtomobillarni yuvish | + | + | + | 
+Chiqindilarni yuklash-tushirish, zichlash va saralash stansiyalari | | | + | 
+G. Sanoat (ishlab chiqarish) va energetika obyektlari
+Quvvati 200 Gcal/h dan yuqori bo'lgan elektr podstansiyalari, shuningdek issiqlik elektr markazlari, gidro-elektr stansiyalari, tuman transformator stansiyalari, issiqlik energiya stansiyalari | | | + | 
+Yuqori bosimli (R = 5,5 MRa) gaz quvurlarda nazorat-tarqatish punktlari, yuqori bosimli (R = 1,2 MRa) gaz quvurlarda gaz taqsimlash stansiyalari, gaz taqsimlash punktlari va gaz sarfini hisoblash uzellari | | | + | 
+Rezervuarlar va nasos stansiyalari, alohida artezian quduqlari uchun texnik qurilmalar, kichik oqova suvlarni chiqarib yuborish inshootlari | + | + | + | 
+Issiqlik punktlari | + | + | + | +
+Markaziy va tuman isitish punktlari | + | + | + | 
+Qozonxonalar | + | + | + | 
+Avtomatlashtirilgan telefon stansiyalari | + | + | + | 
+D. Muhandislik ta'minoti tarmoqlari va inshootlari
+Quvurlar | + | + | + | +
+Umumiy muhandislik tarmoqlari kollektorlari | + | + | + | +
+Sun'iy yer osti suv oqimlari | + | + | + | +
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: Ushbu jadvalda qo'llanilgan belgilar:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+“+” — yer osti inshootini joylashtirishga yo'l qo'yiladi;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
++* — yer osti inshootini tegishli asoslar bilan joylashtirishga yo'l qo'yiladi.
+(3-ilova O'zbekiston Respublikasi qurilish va uy-joy kommunal xo'jaligi vazirining 2026-yil 31-iyuldagi 01/2-31-sonli
+buyrug'i
+(hisob raqami 412, 11.08.2026-y.) tahririda)
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va
+qoidalariga
+4-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Inshootlarning yer osti makonida joylashtirish bo'yicha xavfsizlik va texnik zonalar belgilanishi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+1. Yer osti inshootlari va muhandislik tarmoqlarini loyihalash hamda mavjud binolar bilan bir-biriga nisbatan joylashuvi bo'yicha loyihaviy yechimlarni tanlashda SHNQ 2.04.02-19, SHNQ 2.04.03-24,
+SHNQ 2.04.07-22
+,
+SHNQ 2.04.08-22
+,
+SHNQ 2.05.03-22
+,
+SHNQ 2.05.04-21
+,
+SHNQ 2.05.05-24
+,
+SHNQ 2.07.01-23
+da belgilangan cheklovlar hisobga olinishi lozim.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+2. Quriladigan yer osti inshootlari uchun xavfsizlik va texnik zonalari belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+3. Xavfsizlik zonalari kengligi yer osti inshootining funksional maqsadi va chuqurligiga qarab loyiha hujjatlarida, ushbu zonaning kengligi esa yer osti inshootini tashqi konturining yer yuzasidagi proyeksiyasidan (metrda) belgilanishi kerak.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+4. Xavfsizlik zonasi yer osti inshootining joylashish chuqurligiga qarab quyidagicha belgilanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochiq chuqurlarda quriladigan inshootlar uchun — eng chuqur bo'lgan poydevor yoki qoziqli poydevor tubidan 10 m pastda;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yopiq usulda quriladigan inshootlar uchun — inshootning tashqi konturidan 5 m yuqorida yoki pastda.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+5.
+Texnik zona chegaralari yer osti inshootlari hamda ularning hajmiy-rejaviy elementlarining yer yuzasiga gorizontal proyeksiyasidan quyidagicha belgilanishi kerak:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+inshootning yer osti qismlari uchun — tashqi konturdan 40 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yer usti vestibyullari, kirish-chiqish joylari uchun — tashqi konturdan kamida 5 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ventilyatsiya kiosklari uchun — tashqi konturdan kamida 25 m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+6. Ventilyatsiya kanallarining yer usti havo olish joylari quyidagi masofalarda joylashtirilishi lozim:
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+yoqilg'i quyish shoxobchalari chegaralaridan — 100 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+turar joy va jamoat binolarining tashqi devorlaridan, metro vestibyullaridan, yer osti piyodalar o'tish joylarining chiqish joylaridan, o'rmon (bog') chegarasidan, ishlab chiqarish hamda omborxona binolari va inshootlarining chegaralaridan — 15 m;
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+ochiq avtoturargohlarning chegaralaridan — 10 m.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+7. 20 m dan ortiq chuqurlikda joylashgan yer osti inshootlari yoki konstruksiyaning yuqori nuqtasi va muhandislik tarmoqlari kanal (lotok)lari orasida qalinligi 6 m dan kam bo'lmagan barqaror gruntlar bo'lganda, muhandislik tarmoqlarining yer osti inshootlari yoki ushbu tarmoqlar inshootlariga nisbatan joylashuvi bo'yicha xavfsizlik va texnik zonalar belgilanmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+8. Yonuvchan hamda yengil yonuvchan suyuqlik va gazlarni tashuvchi quvur o'tkazgichlarni yer osti inshootlari va yerusti obyektlari ostida joylashtirishga yo'l qo'yilmaydi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va
+qoidalariga
+5-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Funksional zonalari hududlarida ko'p funksiyali yer osti makoni qismlarini joylashtirish shartlari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Funksional zonalar | Ko'p funksiyali yer osti makoni qismlari turlari
+jamoat qismlari | turar joy qismlari | ishlab chiqarish qismlari
+Ishlab chiqarish zonasi | yo'l qo'yiladi | turar joy funksiyasi bo'lmaganda yo'l qo'yiladi | yo'l qo'yiladi
+Ko'p funksiyali markazlar Ko'p funksiyali zonalar Magistral avtoyo'li bo'yi hududlari | tarkibiga faol tashrif buyuriladigan jamoat obyektlarini majburiy ravishda kiritish sharti bilan yo'l qo'yiladi
+Ixtisoslashgan jamoat zonalari | joylashtirish imkoniyati hudud uchun shaharsozlik hujjatlarini ishlab chiqishda belgilanadi
+Magistrallararo hududlari | joylashtirishga yo'l qo'yiladi
+Mahalliy (lokal) jamoat markazlari | tarkibiga faol tashrif buyuriladigan jamoat obyektlarini majburiy ravishda kiritish sharti bilan yo'l qo'yiladi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh: Ushbu funksional zonalari uchun
+SHNQ 2.07.01-23
+da belgilangan normativ parametrlar buzilmasa, yer osti makoni uchastkalarini joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va
+qoidalariga
+6-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Funksional zonalari hududlarida yer osti makonining funksional tarkibi
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Funksional zonalar | Ko'p funksiyali yer osti makoni qismlari turlari, %
+jamoat qismlari | turar joy qismlari | ishlab chiqarish qismlari
+Ishlab chiqarish zonasi | 0 — 40 * | 0 — 30 * | 0 — 20 *
+Ko'p funksiyali markazi | 50 — 100 ** | 10 — 50 | 10 — 40
+Ko'p funksiyali zona | 10 — 60 ** | 10 — 40 ** | 10 — 30 **
+Magistral avtoyo'li bo'yi hududi | 10 — 50 ** | 10 — 40 | 10 — 30
+Ixtisoslashgan jamoat zonasi | Joylashtirish imkoniyati hudud uchun shaharsozlik hujjatlarini ishlab chiqishda belgilanadi
+Magistrallararo hududlar | 10 — 60 | 10 — 40 | 10 — 30
+Mahalliy (lokal) jamoat markazi | 10 — 40 ** | 10 — 30 ** | 10 — 30 **
+Turar joy guruhlari | 10 — 30 | 10 — 20 | 0
+Turar joy mavzesi (dahasi) | 10 — 25 | 10 — 20 | 0
+Turar joy tumani | 10 — 20 | 10 — 20 | 0
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+* Turar joy funksiyasi bo'lmaganda yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+** Faol tashrif buyuriladigan jamoat obyektlari — chakana savdo, maishiy xizmat ko'rsatish, madaniy-ko'ngilochar obyektlari.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Izoh. Ushbu funksional zonalar uchun
+SHNQ 2.07.01-23
+da belgilangan normativ parametrlar buzilmasa, yer osti makoni qismlarini joylashtirishga yo'l qo'yiladi.
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+SHNQ 2.07.07-24 “Yer osti makonlari” shaharsozlik normalari va
+qoidalariga
+7-ILOVA
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Yer osti inshootlarini qurishda qo'llaniladigan texnologiyalari
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+Hujjatga taklif yuborish
+Audioni tinglash
+Hujjat elementidan havola olish
+| Yer osti inshootlarini qurish texnologiyalari murakkabligi
+ | I-sinf. Mas'uliyati pasaytirilgan yoki normal darajadagi inshootlar
+1. | Metall qoziq va shpuntlarni qoziq qoqish mashinasi yordamida yerga kirgizish
+2. | Razryadli-impulsli texnologiyalar yordamida qoziqlardan kotlovanlarni to'sish
+ | II-sinf. Oddiy mas'uliyat darajasidagi inshootlar
+3. | Metall qoziq va shpuntlarni bosim ostida yerga kirgizish
+4. | Gruntdagi devor:
+5. | greyfer yordamida kovlangan transheya usulida
+6. | suyuqlikni purkash texnologiyasi yordamida bajarilgan tuproq-sementli qoziqlar yordamida
+7. | suyuqlikni purkash texnologiyasi yordamida, kimyoviy qo'shimchalar bilan bajarilgan tuproq-sementli qoziqlar yordamida
+8. | burg'ilab aralashtirish usulida bajarilgan qoziqlar yordamida
+9. | Kotlovan to'siqlarining konstruksiyalarini doimiy tuproq ankerlari bilan mahkamlash
+10. | Moslashuvchan ravoq yordamida kirib borish usulida
+11. | Faol qo'shimchalarni qo'llagan holda tunnel kovlash mexanizatsiya kompleks (shchit)lari yordamida:
+12. | aeratsiya usulida
+13. | birlashtirilgan (kombinatsiyalangan) usulda
+ | III-sinf. Aholi punktining tarixiy qismida mas'uliyatli, shu jumladan o'ta xavfli, texnik jihatdan murakkab va noyob obyektlar
+14. | Metall qoziq va shpuntlarni yuqori chastotali tebranishli (vibratsiyali) bolg'a (mashina) yordamida yerga kirgizish
+15. | Gruntdagi devor:
+16. | qazish-frezalash mashinasi yordamida kovlangan transheya usulida
+17. | burg'ilab kirgizilgan temir-beton qoziqlar yordamida
+18. | listli armatura bilan bajariladigan yig'ma-monolit transheya usulida
+19. | oldindan zo'riqtirilgan armaturali yig'ma-monolit transheya usulida
+20. | suyuqlikni purkash texnologiyasi yordamida bajarilgan filtratsiyaga qarshi parda usulida
+Hujjatga taklif yuborish
+Taklif turini tanlang
+Hujjatga taklif
+Texnik xatolik
+Qonunchilikka taklif berish
+qoidalari
+bilan tanishdim
