@@ -81,7 +81,7 @@ def _matn(q, tj, javob=None):
         son = q["v"][0].split(" ")[0]
         ich = f"<b>{e(son)}</b>" if javob else "<b>[ ? ]</b>"
         s = f"{e(a)}{ich}{e(z)}"
-        return f"<i>{s}</i>" if javob else f"✏️ Bo‘sh joyga qaysi qiymat to‘g‘ri keladi?\n\n{s}"
+        return f"<i>{s}</i>" if javob else f"📖 {q['kod']} «{e(shnq.nomi(q['kod']))}»\n✏️ Bo‘sh joyga qaysi qiymat to‘g‘ri keladi?\n\n{s}"
     s = f"<b>{e(q[til.TIL.get()])}</b>"
     if q["x"] == "v":
         s += f"\n\n🏗 Loyihada bu o‘lcham <b>{e(_v(q['o']))}</b> qabul qilingan. ShNQ talabiga mosmi?"

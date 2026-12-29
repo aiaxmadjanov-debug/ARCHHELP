@@ -89,6 +89,11 @@ def qidir(savol, n=6):
     return [x for b, x in J[:n] if b >= max(4, J[0][0] * .55)]
 
 
+def nomi(kod, uz=80):
+    n = (_c.execute("SELECT nom FROM hujjat WHERE kod=? AND ozgartirish=0", (kod,)).fetchone() or [""])[0]
+    return n if len(n) <= uz else n[:uz].rsplit(" ", 1)[0] + "…"
+
+
 def band(kod, nomer):
     """Bitta bandning asl matni va hujjat havolasi."""
     h = _c.execute("SELECT id,url FROM hujjat WHERE kod=? AND ozgartirish=0", (kod,)).fetchone()
