@@ -1,0 +1,97 @@
+🏗 Revit¦🏗 Revit¦🏗 Revit
+📐 AutoCAD¦📐 AutoCAD¦📐 AutoCAD
+🧮 Hisoblagich¦🧮 Калькулятор¦🧮 Calculator
+📚 SHNQ / QMQ¦📚 ШНК / КМК¦📚 SHNQ / QMQ codes
+🤖 AI yordamchi¦🤖 AI-помощник¦🤖 AI assistant
+🔎 3D MODEL TOPISH¦🔎 ПОИСК 3D-МОДЕЛИ¦🔎 FIND A 3D MODEL
+🎥 Videodarsliklar¦🎥 Видеоуроки¦🎥 Video lessons
+📞 Admin bilan bog‘lanish¦📞 Связаться с админом¦📞 Contact admin
+📝 Arxitektura testi¦📝 Тест по архитектуре¦📝 Architecture quiz
+🌐 Til / Язык / Language¦🌐 Til / Язык / Language¦🌐 Til / Язык / Language
+❌ Revit xatolari¦❌ Ошибки Revit¦❌ Revit errors
+⚙️ Revit o‘rnatish¦⚙️ Установка Revit¦⚙️ Revit installation
+💡 Revit maslahatlari¦💡 Советы по Revit¦💡 Revit tips
+🔧 Revit Tools¦🔧 Инструменты Revit¦🔧 Revit tools
+🧩 Revit Families¦🧩 Семейства Revit¦🧩 Revit families
+📏 Revit o‘lchamlar¦📏 Размеры по ШНК¦📏 SHNQ dimensions
+🛠️ AutoCAD buyruqlari¦🛠️ Команды AutoCAD¦🛠️ AutoCAD commands
+❌ AutoCAD xatolari¦❌ Ошибки AutoCAD¦❌ AutoCAD errors
+💡 AutoCAD maslahatlari¦💡 Советы по AutoCAD¦💡 AutoCAD tips
+📐 AutoCAD sozlamalari¦📐 Настройки AutoCAD¦📐 AutoCAD settings
+🏠 Bosh menyu¦🏠 Главное меню¦🏠 Main menu
+⬅️ Orqaga¦⬅️ Назад¦⬅️ Back
+⬅️ Ortga¦⬅️ Вернуться¦⬅️ Return
+◀️ Oldingi¦◀️ Предыдущая¦◀️ Previous
+Keyingi ▶️¦Следующая ▶️¦Next ▶️
+🔄 Qayta hisoblash¦🔄 Посчитать заново¦🔄 Calculate again
+📋 Hujjatlar ro‘yxati¦📋 Список документов¦📋 Document list
+🧹 Yangi suhbat¦🧹 Новый диалог¦🧹 New chat
+🔩 Armatura¦🔩 Арматура¦🔩 Rebar
+🧱 G‘isht¦🧱 Кирпич¦🧱 Brick
+🟫 Gazoblok¦🟫 Газоблок¦🟫 Aerated block
+🟨 Penoblok¦🟨 Пеноблок¦🟨 Foam block
+🧱 Keramoblok¦🧱 Керамоблок¦🧱 Ceramic block
+🟪 Shlakoblok¦🟪 Шлакоблок¦🟪 Cinder block
+🧱 Beton¦🧱 Бетон¦🧱 Concrete
+📐 Maydon¦📐 Площадь¦📐 Area
+📦 Hajm¦📦 Объём¦📦 Volume
+🎨 Bo‘yoq¦🎨 Краска¦🎨 Paint
+🪜 Zina¦🪜 Лестница¦🪜 Stairs
+📏 Masshtab¦📏 Масштаб¦📏 Scale
+🏠 Plita¦🏠 Плита¦🏠 Slab
+🏗 Poydevor¦🏗 Фундамент¦🏗 Foundation
+📐 To‘sin¦📐 Балка¦📐 Beam
+🏛 Ustun¦🏛 Колонна¦🏛 Column
+🧱 Devor¦🧱 Стена¦🧱 Wall
+🕸 Setka¦🕸 Сетка¦🕸 Mesh
+❌ Yo‘q¦❌ Нет¦❌ None
+0.5 g‘isht¦0.5 кирпича¦0.5 brick
+1 g‘isht¦1 кирпич¦1 brick
+1.5 g‘isht¦1.5 кирпича¦1.5 bricks
+2 g‘isht¦2 кирпича¦2 bricks
+🏠 Plita / pol¦🏠 Плита / пол¦🏠 Slab / floor
+🧱 Lenta poydevor¦🧱 Ленточный фундамент¦🧱 Strip foundation
+🏛 Ustun kesimi¦🏛 Сечение колонны¦🏛 Column section
+📐 To‘sin kesimi¦📐 Сечение балки¦📐 Beam section
+⬛ To‘rtburchak¦⬛ Прямоугольник¦⬛ Rectangle
+🔺 Uchburchak¦🔺 Треугольник¦🔺 Triangle
+⚪ Doira¦⚪ Круг¦⚪ Circle
+⏢ Trapetsiya¦⏢ Трапеция¦⏢ Trapezoid
+📦 To‘g‘ri burchakli¦📦 Прямоугольный¦📦 Rectangular
+🛢 Silindr¦🛢 Цилиндр¦🛢 Cylinder
+🏠 Haqiqiydan chizmaga¦🏠 Из реального в чертёж¦🏠 Real size to drawing
+📄 Chizmadan haqiqiyga¦📄 Из чертежа в реальный¦📄 Drawing to real size
+1 qavat¦1 слой¦1 layer
+2 qavat¦2 слоя¦2 layers
+▶️ YouTube’da ko‘rish¦▶️ Смотреть на YouTube¦▶️ Watch on YouTube
+🔗 Rasmiy matn (Lex.uz)¦🔗 Официальный текст (Lex.uz)¦🔗 Official text (Lex.uz)
+🔗 Lex.uz’dan qidirish¦🔗 Искать на Lex.uz¦🔗 Search on Lex.uz
+➕ Yana¦➕ Ещё¦➕ More
+🤖 Qisqa javob¦🤖 Краткий ответ¦🤖 Short answer
+📢 Kanalga a’zo bo‘lish¦📢 Подписаться на канал¦📢 Join the channel
+✅ Tekshirish¦✅ Проверить¦✅ Check
+📩 Admin bilan bog‘lanish¦📩 Написать админу¦📩 Message admin
+⭐ AutoCAD o‘rnatish¦⭐ Установка AutoCAD¦⭐ Install AutoCAD
+⭐ Revit o‘rnatish¦⭐ Установка Revit¦⭐ Install Revit
+📐 AutoCAD noldan¦📐 AutoCAD с нуля¦📐 AutoCAD from zero
+🏗 Revit noldan¦🏗 Revit с нуля¦🏗 Revit from zero
+📐 AutoCAD qavat rejasi¦📐 План этажа в AutoCAD¦📐 AutoCAD floor plan
+🏗 Revit uy loyihasi¦🏗 Проект дома в Revit¦🏗 Revit house project
+🧩 Revit Family yaratish¦🧩 Создание семейства Revit¦🧩 Create a Revit family
+🖨 PDF va Layout¦🖨 PDF и Layout¦🖨 PDF and Layout
+🎨 3ds Max interyer¦🎨 Интерьер в 3ds Max¦🎨 3ds Max interior
+🌳 D5 Render¦🌳 D5 Render¦🌳 D5 Render
+🔀 Aralash¦🔀 Все темы¦🔀 Mixed
+🏠 Turar joy¦🏠 Жильё¦🏠 Housing
+🪜 Zina va yo‘laklar¦🪜 Лестницы и коридоры¦🪜 Stairs and corridors
+🏫 Maktab va bog‘cha¦🏫 Школа и детсад¦🏫 Schools and kindergartens
+♿ Inklyuziv dizayn¦♿ Инклюзивный дизайн¦♿ Inclusive design
+🗺 Shaharsozlik¦🗺 Градостроительство¦🗺 Urban planning
+🅿️ Parking va tom¦🅿️ Парковки и кровля¦🅿️ Parking and roofs
+🏭 Tibbiyot, sanoat, ombor¦🏭 Медицина, промышленность, склады¦🏭 Medical, industrial, storage
+🏆 Natijalarim¦🏆 Мои результаты¦🏆 My results
+➡️ Keyingi savol¦➡️ Следующий вопрос¦➡️ Next question
+🏁 Natijani ko‘rish¦🏁 Показать результат¦🏁 Show result
+🔁 Yana test¦🔁 Ещё тест¦🔁 Another quiz
+❗ Xatolarim¦❗ Мои ошибки¦❗ My mistakes
+⏹ Tugatish¦⏹ Завершить¦⏹ Finish

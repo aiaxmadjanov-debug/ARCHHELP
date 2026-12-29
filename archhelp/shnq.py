@@ -9,7 +9,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import CallbackQuery, InlineKeyboardButton as IB, InlineKeyboardMarkup, Message
 
-from . import ai, baza, menyu
+from . import ai, baza, menyu, til
 from .matn import bolak, sodda
 from .sozlama import SHNQ_DB
 
@@ -136,12 +136,13 @@ async def _royxat(m: Message):
 
 @r.message(Shnq.savol, F.text, ~F.text.in_(menyu.CHIQISH), ~F.text.startswith("/"))
 async def _savol(m: Message, state: FSMContext):
-    R = qidir(m.text)
+    q = til.savol(m.text)
+    R = qidir(q)
     baza.amal("SHNQ")
     if not R:
         return await m.answer("❌ Bu savol bo‘yicha bazadan mos band topilmadi. Boshqacharoq yozib ko‘ring.\n\nBazada yo‘q hujjatlarni lex.uz saytidan qidiring.")
-    await state.update_data(q=m.text, ids=[x[0] for x in R])
-    t = [f"📚 <b>Topilgan bandlar</b>\n"] + [yozuv(x, m.text, i) for i, x in enumerate(R[:3], 1)]
+    await state.update_data(q=q, asl=m.text, ids=[x[0] for x in R])
+    t = [f"📚 <b>Topilgan bandlar</b>\n"] + [yozuv(x, q, i) for i, x in enumerate(R[:3], 1)]
     tug = []
     if len(R) > 3: tug.append(IB(text="➕ Yana", callback_data="shnq_yana"))
     if ai.BOR: tug.append(IB(text="🤖 Qisqa javob", callback_data="shnq_ai"))
@@ -174,6 +175,6 @@ async def _ai(c: CallbackQuery, state: FSMContext):
         return await c.answer("Savolni qayta yozing.", show_alert=True)
     await c.answer("🤖 O‘ylayapman...")
     ctx = "\n\n".join(f"[{x[5]} | {x[3] or x[2] or x[1]}]\n{x[4][:3500]}" for x in R)
-    t, ok = await ai.javob(c.from_user.id, [{"role": "user", "content": f"SAVOL: {q}\n\nME'YORIY PARCHALAR:\n{ctx}"}], ai.SHNQ_QOIDA)
+    t, ok = await ai.javob(c.from_user.id, [{"role": "user", "content": f"SAVOL: {(await state.get_data()).get('asl', q)}\n\nME'YORIY PARCHALAR:\n{ctx}"}], ai.SHNQ_QOIDA)
     for x in bolak(("🤖 <b>Qisqa javob</b>\n\n" if ok else "") + e(t) + ("\n\n⚠️ Javobni yuqoridagi band matni bilan solishtiring." if ok else "")):
         await c.message.answer(x)

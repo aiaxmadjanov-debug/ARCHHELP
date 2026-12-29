@@ -1,0 +1,211 @@
+Autodesk Access ishlamayapti¦Autodesk Access не работает¦Autodesk Access is not working
+Autodesk Access ochilmayapti¦Autodesk Access не открывается¦Autodesk Access does not open
+Revit Content Library o‘rnatilmagan¦Не установлена Revit Content Library¦Revit Content Library is not installed
+Revit Template yo‘q¦Нет шаблона Revit¦Revit template is missing
+Revit o‘rnatishda disk joyi yetmayapti¦Не хватает места на диске при установке¦Not enough disk space to install Revit
+Revit installation 0% da turib qoldi¦Установка Revit застряла на 0%¦Revit installation is stuck at 0%
+Revit installation foizda to‘xtab qoldi¦Установка Revit остановилась на проценте¦Revit installation stops partway
+Revit o‘rnatilgandan keyin ochilmayapti¦Revit не открывается после установки¦Revit does not open after installation
+Revit login qilmayapti¦Не получается войти в Revit¦Cannot sign in to Revit
+License mavjud emas¦Нет лицензии¦No licence available
+Revit update o‘rnatilmayapti¦Не ставится обновление Revit¦Revit update does not install
+Revit eski versiyasini o‘chirishda xato¦Ошибка при удалении старой версии Revit¦Error removing an old Revit version
+Revit reinstall qilishdan oldin¦Перед переустановкой Revit¦Before reinstalling Revit
+Revit o‘rnatishda internet uzilib qoladi¦Интернет обрывается при установке Revit¦Internet drops during installation
+Windows permission sabab Revit o‘rnatilmayapti¦Revit не ставится из-за прав Windows¦Windows permissions block the installation
+Revit grafik driver muammosi¦Проблема с видеодрайвером Revit¦Graphics driver problem in Revit
+Revit o‘rnatildi, lekin Family yuklashda library topilmayapti¦Revit установлен, но не находит библиотеку семейств¦Revit is installed but the family library is not found
+Revit versiyalari bir-biriga mos emas¦Несовместимые версии Revit¦Incompatible Revit versions
+Revit o‘rnatilgandan keyin template path noto‘g‘ri¦Неверный путь к шаблонам после установки¦Wrong template path after installation
+Revit installation log kerak¦Нужен лог установки Revit¦Revit installation log is needed
+Revit o‘rnatilgandan keyin restart kerak¦После установки Revit нужен перезапуск¦Restart is needed after installing Revit
+Revitni tezlashtirish¦Ускорение Revit¦Speeding up Revit
+CAD bilan to‘g‘ri ishlash¦Правильная работа с CAD¦Working with CAD files properly
+Familylarni optimallashtirish¦Оптимизация семейств¦Optimising families
+View Template ishlatish¦Использование View Template¦Using View Templates
+Project Browserni tartiblash¦Порядок в Project Browser¦Organising the Project Browser
+View va Sheet nomlash¦Именование видов и листов¦Naming views and sheets
+Workset bilan ishlash¦Работа с Workset¦Working with worksets
+Modelni muntazam tozalash¦Регулярная очистка модели¦Cleaning the model regularly
+Warninglarni nazorat qilish¦Контроль предупреждений¦Controlling warnings
+Room bilan ishlash¦Работа с помещениями (Room)¦Working with rooms
+Levelni to‘g‘ri tashkil qilish¦Правильная организация уровней¦Organising levels
+Grid bilan ishlash¦Работа с осями (Grid)¦Working with grids
+Coordinatesni to‘g‘ri sozlash¦Правильная настройка координат¦Setting up coordinates
+Link va Import farqi¦Разница между Link и Import¦Link versus Import
+Backup qilish¦Резервное копирование¦Making backups
+Render uchun model tayyorlash¦Подготовка модели к рендеру¦Preparing a model for rendering
+Materiallarni tartiblash¦Порядок в материалах¦Organising materials
+Dimensionlarni tartibli ishlatish¦Аккуратная работа с размерами¦Using dimensions neatly
+Modelni juda katta qilib yubormaslik¦Как не раздувать модель¦Keeping the model small
+Revitni yopishdan oldin¦Перед закрытием Revit¦Before closing Revit
+Family nima?¦Что такое семейство?¦What is a family?
+Type nima?¦Что такое тип?¦What is a type?
+AutoCADni tezlashtirish¦Ускорение AutoCAD¦Speeding up AutoCAD
+Layerlarni to‘g‘ri tashkil qilish¦Правильная организация слоёв¦Organising layers
+Layer 0 dan to‘g‘ri foydalanish¦Правильное использование слоя 0¦Using layer 0 properly
+Model Space va Layoutni to‘g‘ri ishlatish¦Модель и Layout: как правильно¦Using Model Space and Layout
+Object Snapni to‘g‘ri ishlatish¦Правильное использование Object Snap¦Using Object Snap properly
+Unitsni to‘g‘ri sozlash¦Правильная настройка единиц¦Setting up units
+PURGE bilan tozalash¦Очистка командой PURGE¦Cleaning with PURGE
+AUDIT bilan DWGni tekshirish¦Проверка DWG командой AUDIT¦Checking a DWG with AUDIT
+OVERKILL bilan takroriy chiziqlarni tozalash¦Удаление дублей командой OVERKILL¦Removing duplicates with OVERKILL
+PDFga sifatli chiqarish¦Качественный вывод в PDF¦Good quality PDF output
+Viewportni qulflash¦Блокировка видового экрана¦Locking a viewport
+Template DWT yaratish¦Создание шаблона DWT¦Creating a DWT template
+Chizmani 1:1 chizish¦Черчение в масштабе 1:1¦Drawing at 1:1
+REGEN va REGENALL¦REGEN и REGENALL¦REGEN and REGENALL
+AutoSave va Recovery¦Автосохранение и восстановление¦AutoSave and Recovery
+Yashash xonasi balandligi¦Высота жилой комнаты¦Living room height
+Yordamchi xona balandligi¦Высота подсобных помещений¦Utility room height
+Yotoqxona eni¦Ширина спальни¦Bedroom width
+Umumiy xona eni¦Ширина общей комнаты¦Common room width
+Umumiy xona maydoni¦Площадь общей комнаты¦Common room area
+Yotoqxona maydoni¦Площадь спальни¦Bedroom area
+Oshxona maydoni¦Площадь кухни¦Kitchen area
+Texnik yerto'la balandligi¦Высота техподполья¦Technical basement height
+Turar joy zina marshi — seksiyali¦Лестничный марш — секционный дом¦Stair flight — sectional building
+Turar joy zina marshi — yo'lakli¦Лестничный марш — коридорный дом¦Stair flight — corridor building
+Kvartira ichidagi zina eni¦Ширина лестницы внутри квартиры¦Stair width inside a flat
+Marshdagi pog'onalar soni¦Число ступеней в марше¦Steps per flight
+Zina, balkon to'sig'i balandligi¦Высота ограждения лестницы, балкона¦Stair and balcony railing height
+Maktab zina marshi¦Лестничный марш школы¦School stair flight
+OTM zina marshi¦Лестничный марш вуза¦University stair flight
+Nogiron ishlovchi zina marsh eni¦Марш для работников с инвалидностью¦Stair flight for disabled workers
+Silos tashqi po'lat zinasi eni¦Наружная стальная лестница силоса, ширина¦Silo external steel stair, width
+Silos tashqi po'lat zinasi qiyaligi¦Наружная стальная лестница силоса, уклон¦Silo external steel stair, slope
+Silos tashqi po'lat zinasi — gradus¦Наружная стальная лестница силоса, градусы¦Silo external steel stair, degrees
+Kvartira dahlizi eni¦Ширина прихожей¦Hallway width in a flat
+Kvartira ichki yo'lagi eni¦Ширина внутреннего коридора квартиры¦Internal corridor width in a flat
+Umumiy yo'lak — 40 m gacha¦Общий коридор — до 40 м¦Common corridor — up to 40 m
+Umumiy yo'lak — 40 m dan uzun¦Общий коридор — длиннее 40 м¦Common corridor — over 40 m
+Jamoat binosi yo'lagi¦Коридор общественного здания¦Public building corridor
+Maktab koridori¦Коридор школы¦School corridor
+Maktab rekreatsiya koridori¦Рекреационный коридор школы¦School recreation corridor
+Maktab koridori — xonalar ikki tomonda¦Коридор школы — классы с двух сторон¦School corridor — rooms on both sides
+Maxsus kvartira yo'lagi¦Коридор дома со спецквартирами¦Corridor for adapted flats
+Maxsus kvartira yo'lagi — mm¦Коридор дома со спецквартирами — мм¦Corridor for adapted flats — mm
+Kirish tamburi¦Входной тамбур¦Entrance vestibule
+Hojatxona eshigi (nogironlar uchun)¦Дверь туалета (для инвалидов)¦Toilet door (accessible)
+O'quv binosi xona eshigi¦Дверь помещения учебного здания¦Room door in a school building
+O'quv xonasi eshigi — 35 kishigacha¦Дверь класса — до 35 человек¦Classroom door — up to 35 people
+Eshik oldidagi aravacha joyi — itariladigan¦Место для коляски у двери (от себя)¦Wheelchair space at a push door
+Maxsus kvartira eshigi¦Дверь в доме со спецквартирами¦Door for adapted flats
+Maxsus kvartira eshigi — mm¦Дверь в доме со спецквартирами — мм¦Door for adapted flats — mm
+Ishlab chiqarish evakuatsiya eshigi¦Эвакуационная дверь производства¦Industrial escape door
+Nogiron ishlovchi eshigi¦Дверь для работников с инвалидностью¦Door for disabled workers
+Aravacha pandusi eni¦Ширина пандуса для коляски¦Wheelchair ramp width
+Aravacha pandusi qiyaligi¦Уклон пандуса для коляски¦Wheelchair ramp slope
+Pandus marshi ko'tarilishi¦Подъём одного марша пандуса¦Rise of one ramp flight
+Pandus maydonchasi uzunligi¦Длина площадки пандуса¦Ramp landing length
+Pandus — maxsus kvartira eni¦Пандус дома со спецквартирами, ширина¦Ramp for adapted flats, width
+Pandus — maxsus kvartira qiyaligi¦Пандус дома со спецквартирами, уклон¦Ramp for adapted flats, slope
+Pandus — 1:20 gradus¦Пандус — 1:20 в градусах¦Ramp — 1:20 in degrees
+Ombor ichki pandusi¦Внутренний пандус склада¦Warehouse internal ramp
+Ombor tashqi pandusi¦Наружный пандус склада¦Warehouse external ramp
+Ombor ichki pandusi — gradus¦Внутренний пандус склада — градусы¦Warehouse internal ramp — degrees
+Ombor tashqi pandusi — gradus¦Наружный пандус склада — градусы¦Warehouse external ramp — degrees
+Evakuatsiya eshigi — ishlab chiqarish¦Эвакуационный выход — производство¦Escape door — industrial
+Evakuatsiya eshigi — nogiron xodim¦Эвакуационный выход — работник с инвалидностью¦Escape door — disabled worker
+Sport zali — bitta chiqish¦Спортзал — один выход¦Sports hall — single exit
+Ta'lim binosi xona balandligi¦Высота помещений учебного здания¦Room height in a school building
+Maktab majlislar zali balandligi¦Высота актового зала школы¦School assembly hall height
+Maktab bufet zali¦Зал буфета школы¦School canteen hall
+Maktab bufet yordamchi xonasi¦Подсобная буфета школы¦School canteen utility room
+Maktab tibbiyot xonasi — 600 gacha¦Медкабинет школы — до 600 учеников¦School medical room — up to 600 pupils
+Maktab muolaja xonasi¦Процедурный кабинет школы¦School treatment room
+Maktab terapevt xonasi¦Кабинет терапевта школы¦School doctor's room
+Maktab stomatolog xonasi¦Кабинет стоматолога школы¦School dentist's room
+Maktab rekreatsiya maydoni¦Площадь рекреации школы¦School recreation area
+Ta'lim binosi sokol qavati¦Цокольный этаж учебного здания¦School semi-basement floor
+Ta'lim binosi konstruksiya osti¦Под выступающими конструкциями школы¦Under projecting structures in a school
+MTT alohida musiqa zali¦Отдельный музыкальный зал детсада¦Kindergarten separate music hall
+MTT musiqa zali¦Музыкальный зал детсада¦Kindergarten music hall
+MTT gimnastika zali¦Гимнастический зал детсада¦Kindergarten gym
+MTT universal zal¦Универсальный зал детсада¦Kindergarten multipurpose hall
+MTT gimnastika zali eni¦Гимнастический зал детсада, ширина¦Kindergarten gym, width
+MTT gimnastika zali bo'yi¦Гимнастический зал детсада, длина¦Kindergarten gym, length
+MTT gimnastika zali maydoni¦Гимнастический зал детсада, площадь¦Kindergarten gym, area
+Yotoqxona — o'quvchi {} kishi¦Общежитие — учащиеся, {} чел.¦Dormitory — pupils, {} people
+Yotoqxona — talaba {} kishi¦Общежитие — студенты, {} чел.¦Dormitory — students, {} people
+Yotoqxona — ishchi {} kishi¦Общежитие — рабочие, {} чел.¦Dormitory — workers, {} people
+Yotoqxona — kichik oila {} kishi¦Общежитие — малые семьи, {} чел.¦Dormitory — small families, {} people
+Parking balandligi¦Высота паркинга¦Parking height
+Parking rampasi — to'g'ri¦Рампа паркинга — прямая¦Parking ramp — straight
+Parking rampasi eni¦Ширина рампы паркинга¦Parking ramp width
+Parking to'sig'i balandligi¦Высота ограждения паркинга¦Parking barrier height
+G'ildirak cheklagichi¦Колесоотбойник¦Wheel stop
+Tom to'sig'i balandligi¦Высота ограждения кровли¦Roof railing height
+Foydalaniladigan tom to'sig'i¦Ограждение эксплуатируемой кровли¦Railing of an accessible roof
+Tekis tom nishabligi¦Уклон плоской кровли¦Flat roof slope
+Tom suv quvurlari oralig'i¦Шаг водосточных труб¦Downpipe spacing
+Uchastka chegarasidan uygacha¦От границы участка до дома¦Plot boundary to house
+Chiqindi maydonchasidan uygacha¦От мусорной площадки до дома¦Waste area to house
+Bino ostidan mashina o'tish joyi¦Проезд под зданием¦Vehicle passage under a building
+Turar joy guruhiga yo'l eni¦Ширина проезда к группе домов¦Road width to a housing group
+Boshi berk ko'cha uzunligi¦Длина тупика¦Cul-de-sac length
+Boshi berk ko'cha aylanish maydonchasi¦Разворотная площадка тупика¦Cul-de-sac turning area
+Avtoyuklagich rampasi eni¦Ширина рампы для погрузчика¦Forklift ramp width
+Rampa ko'ndalang nishabi¦Поперечный уклон рампы¦Ramp cross slope
+Rampa ko'ndalang nishabi — gradus¦Поперечный уклон рампы — градусы¦Ramp cross slope — degrees
+Rampa sath balandligi¦Высота рампы¦Loading ramp height
+Ombor ustunlar oralig'i¦Шаг колонн склада¦Warehouse column spacing
+Ombor tabiiy ventilyatsiyasi¦Естественная вентиляция склада¦Warehouse natural ventilation
+Avtoturargohlar — asosiy normativ¦Автостоянки — основной норматив¦Parking — main code
+Inklyuziv loyihalash — asosiy hujjat¦Инклюзивное проектирование — основной документ¦Inclusive design — main code
+Genplan — asosiy normativ¦Генплан — основной норматив¦Site planning — main code
+Shahar ko'cha-yo'llari¦Городские улицы и дороги¦City streets and roads
+Tom va tom qoplamalari¦Крыши и кровли¦Roofs and roofing
+Ichki suv ta'minoti¦Внутренний водопровод¦Internal water supply
+Isitish va ventilyatsiya¦Отопление и вентиляция¦Heating and ventilation
+Tabiiy va sun'iy yoritish¦Естественное и искусственное освещение¦Natural and artificial lighting
+Turar joy obyektlari¦Жилые объекты¦Residential buildings
+Jamoat binolari¦Общественные здания¦Public buildings
+Asosiy hujjatlar¦Основные документы¦Main documents
+Eshik¦Дверь¦Door
+Evakuatsiya¦Эвакуация¦Evacuation
+Genplan¦Генплан¦Site plan
+Konstruktiv reja¦Конструктивный план¦Structural plan
+MTT¦Детсад¦Kindergarten
+Pandus¦Пандус¦Ramp
+Parking¦Паркинг¦Parking
+Rampa¦Рампа¦Loading ramp
+Ta'lim¦Образование¦Education
+Tom¦Кровля¦Roof
+Turar joy¦Жильё¦Housing
+Ventilyatsiya¦Вентиляция¦Ventilation
+Yo'l¦Дорога¦Road
+Yo'lak¦Коридор¦Corridor
+Yotoqxona¦Общежитие¦Dormitory
+Zina¦Лестница¦Stairs
+minimal¦минимум¦minimum
+maksimal¦максимум¦maximum
+kamida¦не менее¦at least
+hisobiy¦расчётное¦design value
+hisoblangan¦вычислено¦calculated
+talab¦требование¦required
+tasnif¦классификация¦classification
+amaldagi¦действующий¦in force
+kishi¦чел.¦people
+ta¦шт.¦pcs
+nisbat¦отношение¦ratio
+marta/soat¦раз/час¦times/hour
+m²/bola¦м²/ребёнок¦m²/child
+m²/kishi¦м²/чел.¦m²/person
+m²/o'quvchi¦м²/ученик¦m²/pupil
+Balandlik¦Высота¦Height
+Hisoblangan nishab¦Вычисленный уклон¦Calculated slope
+Hisoblangan qiyalik¦Вычисленный уклон¦Calculated slope
+Ko'ndalang nishab¦Поперечный уклон¦Cross slope
+Maksimal odam soni¦Максимальное число людей¦Maximum number of people
+Maksimal pastlik¦Максимальное заглубление¦Maximum depth below ground
+Maksimal qiyalik¦Максимальный уклон¦Maximum slope
+Maydon¦Площадь¦Area
+Minimal balandlik¦Минимальная высота¦Minimum height
+Minimal bo'yi¦Минимальная длина¦Minimum length
+Minimal eni¦Минимальная ширина¦Minimum width
+Minimal havo almashinuvi¦Минимальный воздухообмен¦Minimum air exchange
+Minimal kenglik¦Минимальная ширина¦Minimum width
+Minimal marsh eni¦Минимальная ширина марша¦Minimum flight width
+Minimal maydon¦Минимальная площадь¦Minimum area
+Minimal ustunlar oralig'i¦Минимальный шаг колонн¦Minimum column spacing

@@ -11,7 +11,7 @@ BOSH = "🏠 Bosh menyu"
 # bo'lim ochadigan tugmalar: qaysi bo'limda turilgan bo'lsa ham ishlashi kerak
 ASOSIY = {"🏗 Revit", "📐 AutoCAD", "🔧 AutoCAD", "🧮 Hisoblagich", "📐 Hisoblagich", "📚 SHNQ / QMQ", "🤖 AI yordamchi", "🔎 3D MODEL TOPISH", "🔩 Armatura",
           "❌ Revit xatolari", "⚙️ Revit o‘rnatish", "💡 Revit maslahatlari", "🔧 Revit Tools", "🧩 Revit Families", "📏 Revit o‘lchamlar",
-          "🛠️ AutoCAD buyruqlari", "❌ AutoCAD xatolari", "💡 AutoCAD maslahatlari", "📐 AutoCAD sozlamalari", "📋 Hujjatlar ro‘yxati"}
+          "🛠️ AutoCAD buyruqlari", "❌ AutoCAD xatolari", "💡 AutoCAD maslahatlari", "📐 AutoCAD sozlamalari", "📋 Hujjatlar ro‘yxati", "📝 Arxitektura testi", "🌐 Til / Язык / Language"}
 
 CHIQISH = ASOSIY | {ORQAGA, "⬅️ Ortga", "◀️ Oldingi", "Keyingi ▶️", "🔄 Qayta hisoblash"}      # erkin matn deb qabul qilinmaydi
 
@@ -21,8 +21,8 @@ def kb(qatorlar, yozish=None):
                                resize_keyboard=True, input_field_placeholder=yozish)
 
 
-bosh = kb([["🏗 Revit", "📐 AutoCAD"], ["🧮 Hisoblagich", "📚 SHNQ / QMQ"], ["🤖 AI yordamchi", "🔎 3D MODEL TOPISH"],
-           ["🎥 Videodarsliklar", "📞 Admin bilan bog‘lanish"]])
+bosh = kb([["🏗 Revit", "📐 AutoCAD"], ["🧮 Hisoblagich", "📚 SHNQ / QMQ"], ["📝 Arxitektura testi", "🔎 3D MODEL TOPISH"], ["🤖 AI yordamchi", "🎥 Videodarsliklar"],
+           ["📞 Admin bilan bog‘lanish", "🌐 Til / Язык / Language"]])
 revit = kb([["❌ Revit xatolari", "⚙️ Revit o‘rnatish"], ["💡 Revit maslahatlari", "🔧 Revit Tools"],
             ["🧩 Revit Families", "📏 Revit o‘lchamlar"], [BOSH]])
 autocad = kb([["🛠️ AutoCAD buyruqlari"], ["❌ AutoCAD xatolari", "💡 AutoCAD maslahatlari"], ["📐 AutoCAD sozlamalari"], [BOSH]])

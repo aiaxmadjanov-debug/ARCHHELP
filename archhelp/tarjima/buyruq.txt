@@ -1,0 +1,246 @@
+To'g'ri chiziq chizadi.¦Чертит отрезок.¦Draws a straight line.
+Birlashtirilgan poliliniya chizadi.¦Чертит полилинию.¦Draws a polyline.
+Cheksiz yordamchi chiziq chizadi.¦Чертит бесконечную вспомогательную прямую.¦Draws an infinite construction line.
+Bir tomonga cheksiz chiziq chizadi.¦Чертит луч.¦Draws a ray.
+Parallel ko'p chiziqli element chizadi.¦Чертит мультилинию.¦Draws a multiline.
+Silliq egri chiziq yaratadi.¦Создаёт сплайн.¦Creates a smooth spline.
+Aylana chizadi.¦Чертит окружность.¦Draws a circle.
+Yoy chizadi.¦Чертит дугу.¦Draws an arc.
+Ellips chizadi.¦Чертит эллипс.¦Draws an ellipse.
+To'g'ri to'rtburchak chizadi.¦Чертит прямоугольник.¦Draws a rectangle.
+Muntazam ko'pburchak yaratadi.¦Создаёт правильный многоугольник.¦Creates a regular polygon.
+Halqa shakli yaratadi.¦Создаёт кольцо.¦Creates a ring.
+Nuqta qo'yadi.¦Ставит точку.¦Places a point.
+Obyektni teng qismlarga bo'ladi.¦Делит объект на равные части.¦Divides an object into equal parts.
+Masofa bo'yicha nuqtalar joylaydi.¦Расставляет точки с заданным шагом.¦Places points at a set distance.
+Yopiq konturdan obyekt yaratadi.¦Создаёт объект по замкнутому контуру.¦Creates an object from a closed boundary.
+Yopiq 2D obyektni region qiladi.¦Превращает замкнутый 2D-объект в область.¦Turns a closed 2D object into a region.
+Orqa obyektlarni yashiruvchi niqob yaratadi.¦Создаёт маску, скрывающую объекты под ней.¦Creates a mask that hides objects behind it.
+3D poliliniya yaratadi.¦Создаёт 3D-полилинию.¦Creates a 3D polyline.
+Spiral/heliks yaratadi.¦Создаёт спираль.¦Creates a helix.
+Obyektni o'chiradi.¦Удаляет объект.¦Deletes an object.
+Oxirgi o'chirilgan obyektni qaytaradi.¦Возвращает последний удалённый объект.¦Restores the last deleted object.
+Oxirgi amalni bekor qiladi.¦Отменяет последнее действие.¦Undoes the last action.
+UNDO qilingan amalni qaytaradi.¦Возвращает отменённое действие.¦Redoes an undone action.
+Obyekt nusxasini yaratadi.¦Копирует объект.¦Copies an object.
+Obyektni ko'chiradi.¦Перемещает объект.¦Moves an object.
+Obyektni aylantiradi.¦Поворачивает объект.¦Rotates an object.
+Oynadagi kabi aks nusxa yaratadi.¦Создаёт зеркальную копию.¦Creates a mirrored copy.
+Obyekt o'lchamini masshtablaydi.¦Масштабирует объект.¦Scales an object.
+Obyekt qismini cho'zadi.¦Растягивает часть объекта.¦Stretches part of an object.
+Chiziq yoki yoy uzunligini o'zgartiradi.¦Меняет длину отрезка или дуги.¦Changes the length of a line or arc.
+Obyektni chegaraga qarab kesadi.¦Обрезает объект по границе.¦Trims an object to an edge.
+Obyektni chegaragacha uzaytiradi.¦Удлиняет объект до границы.¦Extends an object to an edge.
+Ikki obyektni radius bilan birlashtiradi.¦Сопрягает два объекта радиусом.¦Joins two objects with a radius.
+Ikki obyekt orasida qiya qirra yaratadi.¦Создаёт фаску между двумя объектами.¦Creates a chamfer between two objects.
+Obyektni ikki nuqtada uzadi.¦Разрывает объект между двумя точками.¦Breaks an object between two points.
+Obyektni bitta nuqtada bo'ladi.¦Разделяет объект в одной точке.¦Splits an object at one point.
+Mos obyektlarni birlashtiradi.¦Объединяет подходящие объекты.¦Joins compatible objects.
+Polyline ni tahrirlaydi.¦Редактирует полилинию.¦Edits a polyline.
+Spline ni tahrirlaydi.¦Редактирует сплайн.¦Edits a spline.
+Composite obyektni qismlarga ajratadi.¦Разбивает составной объект на части.¦Explodes a compound object.
+Parallel nusxa yaratadi.¦Создаёт параллельную копию.¦Creates a parallel copy.
+Takroriy obyektlar massivini yaratadi.¦Создаёт массив объектов.¦Creates an array of objects.
+To'rtburchak massiv yaratadi.¦Создаёт прямоугольный массив.¦Creates a rectangular array.
+Aylana bo'ylab massiv yaratadi.¦Создаёт круговой массив.¦Creates a polar array.
+Yo'l bo'ylab takrorlaydi.¦Создаёт массив вдоль траектории.¦Creates an array along a path.
+Obyektni boshqa geometriyaga moslaydi.¦Выравнивает объект по другой геометрии.¦Aligns an object to other geometry.
+Bir obyekt xususiyatlarini boshqasiga ko'chiradi.¦Копирует свойства одного объекта на другой.¦Copies properties from one object to another.
+Obyektning asosiy xususiyatlarini o'zgartiradi.¦Меняет основные свойства объекта.¦Changes basic object properties.
+Obyekt xususiyatlarini ByLayer qiladi.¦Ставит свойства объекта ByLayer.¦Sets object properties to ByLayer.
+Properties oynasini ochadi.¦Открывает окно свойств.¦Opens the Properties palette.
+Shart bo'yicha obyektlarni tanlaydi.¦Выбирает объекты по условию.¦Selects objects by a condition.
+O'xshash obyektlarni tanlaydi.¦Выбирает похожие объекты.¦Selects similar objects.
+Ikki nuqta orasidagi masofani o'lchaydi.¦Измеряет расстояние между двумя точками.¦Measures the distance between two points.
+Yopiq maydonni hisoblaydi.¦Считает площадь замкнутого контура.¦Calculates an enclosed area.
+Nuqtaning koordinatasini ko'rsatadi.¦Показывает координаты точки.¦Shows the coordinates of a point.
+Obyekt haqida texnik ma'lumot beradi.¦Выводит данные об объекте.¦Lists data about an object.
+Masofa, radius, burchak va maydonni o'lchaydi.¦Измеряет расстояние, радиус, угол и площадь.¦Measures distance, radius, angle and area.
+Ichki kalkulyatorni ochadi.¦Открывает встроенный калькулятор.¦Opens the built-in calculator.
+Yopiq maydonni shtrixlaydi.¦Штрихует замкнутую область.¦Hatches a closed area.
+Hatchni tahrirlaydi.¦Редактирует штриховку.¦Edits a hatch.
+Gradient to'ldirish yaratadi.¦Создаёт градиентную заливку.¦Creates a gradient fill.
+Hatchni barcha obyektlarning orqasiga yuboradi.¦Отправляет штриховку на задний план.¦Sends hatches behind all objects.
+Layerlarni yaratish va boshqarish.¦Создание слоёв и управление ими.¦Creates and manages layers.
+Tanlangan layerlarni ajratib ko'rsatadi.¦Изолирует выбранные слои.¦Isolates the selected layers.
+LAYISO ta'sirini qaytaradi.¦Отменяет действие LAYISO.¦Reverses LAYISO.
+Tanlangan layerni o'chiradi.¦Выключает выбранный слой.¦Turns the selected layer off.
+Barcha layerlarni yoqadi.¦Включает все слои.¦Turns all layers on.
+Tanlangan layerni muzlatadi.¦Замораживает выбранный слой.¦Freezes the selected layer.
+Muzlatilgan layerlarni eritadi.¦Размораживает слои.¦Thaws frozen layers.
+Layerni qulflaydi.¦Блокирует слой.¦Locks a layer.
+Layer qulfini ochadi.¦Разблокирует слой.¦Unlocks a layer.
+Layerni va undagi obyektlarni o'chiradi.¦Удаляет слой вместе с объектами.¦Deletes a layer and its objects.
+Bir layerni boshqa layerga birlashtiradi.¦Объединяет один слой с другим.¦Merges one layer into another.
+Obyekt layerini boshqa layerga o'tkazadi.¦Переносит объект на другой слой.¦Moves an object to another layer.
+Obyekt layerini current layer qiladi.¦Делает слой объекта текущим.¦Makes the object's layer current.
+Layerlarni navbat bilan ko'rib chiqadi.¦Просматривает слои по очереди.¦Steps through layers one by one.
+Oldingi layer holatini qaytaradi.¦Возвращает прежнее состояние слоёв.¦Restores the previous layer state.
+Bir qatorli matn yaratadi.¦Создаёт однострочный текст.¦Creates single-line text.
+Ko'p qatorli matn yaratadi.¦Создаёт многострочный текст.¦Creates multiline text.
+Mavjud matnni tahrirlaydi.¦Редактирует существующий текст.¦Edits existing text.
+Text Style boshqaradi.¦Управляет текстовыми стилями.¦Manages text styles.
+Jadval yaratadi.¦Создаёт таблицу.¦Creates a table.
+Table Style sozlaydi.¦Настраивает стиль таблиц.¦Sets up table styles.
+Dinamik ma'lumotni matnga bog'laydi.¦Вставляет в текст динамические данные.¦Links dynamic data into text.
+Matn imlosini tekshiradi.¦Проверяет орфографию.¦Checks spelling.
+Universal o'lcham yaratadi.¦Ставит универсальный размер.¦Creates any type of dimension.
+Gorizontal yoki vertikal o'lcham beradi.¦Ставит горизонтальный или вертикальный размер.¦Adds a horizontal or vertical dimension.
+Qiya obyekt bo'yicha o'lcham beradi.¦Ставит параллельный размер.¦Adds an aligned dimension.
+Burchakni o'lchaydi.¦Проставляет угол.¦Dimensions an angle.
+Yoy uzunligini o'lchaydi.¦Проставляет длину дуги.¦Dimensions an arc length.
+Radiusni ko'rsatadi.¦Проставляет радиус.¦Dimensions a radius.
+Diametrni ko'rsatadi.¦Проставляет диаметр.¦Dimensions a diameter.
+Koordinata o'lchamini beradi.¦Ставит координатный размер.¦Adds an ordinate dimension.
+Bir bazadan ketma-ket o'lchamlar beradi.¦Ставит размеры от общей базы.¦Adds dimensions from one baseline.
+Oldingi dimensiondan davom ettiradi.¦Продолжает размерную цепочку.¦Continues from the previous dimension.
+Aylana/yoy markazini belgilaydi.¦Отмечает центр окружности или дуги.¦Marks the centre of a circle or arc.
+Aylana markaz belgisini yaratadi.¦Создаёт маркер центра.¦Creates a centre mark.
+Ikki obyekt orasida centerline yaratadi.¦Создаёт осевую линию между объектами.¦Creates a centreline between two objects.
+Geometrik tolerans belgisini yaratadi.¦Создаёт знак допуска.¦Creates a geometric tolerance.
+Izohga ko'rsatkich chizig'i yaratadi.¦Создаёт выноску.¦Creates a leader line.
+Legacy leader yaratadi.¦Создаёт выноску старого типа.¦Creates a legacy leader.
+Ko'p funksiyali leader yaratadi.¦Создаёт мультивыноску.¦Creates a multileader.
+MLeaderni tahrirlaydi.¦Редактирует мультивыноску.¦Edits a multileader.
+Block yaratadi.¦Создаёт блок.¦Creates a block.
+Block Editorni ochadi.¦Открывает редактор блоков.¦Opens the Block Editor.
+Block Editor o'zgarishlarini saqlaydi.¦Сохраняет изменения в редакторе блоков.¦Saves Block Editor changes.
+Block Editorni yopadi.¦Закрывает редактор блоков.¦Closes the Block Editor.
+Block yoki faylni joylashtiradi.¦Вставляет блок или файл.¦Inserts a block or file.
+Obyekt yoki blockni alohida DWG qilib yozadi.¦Сохраняет объекты или блок в отдельный DWG.¦Writes objects or a block to a separate DWG.
+Blockni atribut qiymatlarini saqlagan holda ajratadi.¦Разбивает блок, сохраняя значения атрибутов.¦Explodes a block and keeps attribute values.
+Block/Xref reference ni joyida tahrirlaydi.¦Редактирует блок или Xref на месте.¦Edits a block or Xref in place.
+External Reference oynasini boshqaradi.¦Управляет внешними ссылками.¦Manages external references.
+DWGni Xref sifatida biriktiradi.¦Подключает DWG как Xref.¦Attaches a DWG as an Xref.
+Xref yoki blockni clipping boundary bilan kesadi.¦Подрезает Xref или блок по контуру.¦Clips an Xref or block to a boundary.
+Xref faylini alohida ochadi.¦Открывает файл Xref отдельно.¦Opens the Xref file separately.
+Xrefdagi named objectlarni current DWGga bog'laydi.¦Внедряет именованные объекты Xref в текущий DWG.¦Binds named Xref objects to the current DWG.
+Xref o'zgarishlarini solishtiradi.¦Сравнивает изменения Xref.¦Compares Xref changes.
+Ishlatilmayotgan resurslarni tozalaydi.¦Удаляет неиспользуемые элементы.¦Removes unused items.
+Command line orqali purge qiladi.¦Выполняет очистку через командную строку.¦Runs purge from the command line.
+Takroriy va ustma-ust geometriyani tozalaydi.¦Удаляет дубли и наложенную геометрию.¦Removes duplicate and overlapping geometry.
+DWG xatolarini tekshiradi va tuzatadi.¦Проверяет и исправляет ошибки DWG.¦Checks and fixes DWG errors.
+Shikastlangan DWGni tiklashga urinadi.¦Пытается восстановить повреждённый DWG.¦Tries to recover a damaged DWG.
+DWG va Xref fayllarini tiklashga urinadi.¦Пытается восстановить DWG и его Xref.¦Tries to recover a DWG and its Xrefs.
+Proxy/custom obyektlarni oddiy AutoCAD obyektlariga eksport qiladi.¦Экспортирует proxy-объекты в обычные объекты AutoCAD.¦Exports proxy objects to plain AutoCAD objects.
+Ko'rinishni masshtablaydi.¦Масштабирует вид.¦Zooms the view.
+Ko'rinishni siljitadi.¦Сдвигает вид.¦Pans the view.
+Joriy viewni qayta hisoblaydi.¦Регенерирует текущий вид.¦Regenerates the current view.
+Barcha viewportlarni qayta hisoblaydi.¦Регенерирует все видовые экраны.¦Regenerates all viewports.
+Joriy viewni qayta chizadi.¦Перерисовывает текущий вид.¦Redraws the current view.
+3D ko'rinish yo'nalishini belgilaydi.¦Задаёт направление 3D-вида.¦Sets the 3D viewing direction.
+UCSga nisbatan plan ko'rinishini o'rnatadi.¦Показывает план относительно UCS.¦Shows the plan view of a UCS.
+Koordinata tizimini boshqaradi.¦Управляет системой координат.¦Manages the coordinate system.
+UCS ikonkasini boshqaradi.¦Управляет значком UCS.¦Controls the UCS icon.
+Modelni erkin aylantirib ko'rish.¦Свободное вращение модели.¦Orbits the model freely.
+Named viewlarni saqlaydi va chaqiradi.¦Сохраняет и вызывает именованные виды.¦Saves and restores named views.
+3D modeldan 2D base view yaratadi.¦Создаёт 2D-вид из 3D-модели.¦Creates a 2D base view from a 3D model.
+3D modelning 2D proyeksiyasini yaratadi.¦Создаёт 2D-проекцию 3D-модели.¦Creates a flat 2D projection of a 3D model.
+Yashirin 3D obyektlarni ko'rsatmaydi.¦Скрывает невидимые линии 3D.¦Hides hidden 3D lines.
+3D visual style ni o'zgartiradi.¦Меняет визуальный стиль 3D.¦Changes the 3D visual style.
+Visual style boshqaradi.¦Управляет визуальными стилями.¦Manages visual styles.
+Chizma birliklarini sozlaydi.¦Настраивает единицы чертежа.¦Sets drawing units.
+Drawing limits ni belgilaydi.¦Задаёт границы чертежа.¦Sets drawing limits.
+AutoCAD umumiy sozlamalarini ochadi.¦Открывает общие настройки AutoCAD.¦Opens AutoCAD options.
+Drafting Settings oynasini ochadi.¦Открывает режимы черчения.¦Opens Drafting Settings.
+Object Snap sozlamalarini boshqaradi.¦Управляет объектной привязкой.¦Manages Object Snap settings.
+Gorizontal/vertikal chizishni cheklaydi.¦Ограничивает черчение горизонталью и вертикалью.¦Restricts drawing to horizontal and vertical.
+Belgilangan burchaklarda tracking qiladi.¦Отслеживает заданные углы.¦Tracks set angles.
+Cursorni grid intervaliga bog'laydi.¦Привязывает курсор к шагу сетки.¦Snaps the cursor to a grid interval.
+Gridni ko'rsatadi/yashiradi.¦Показывает или скрывает сетку.¦Shows or hides the grid.
+Dynamic Inputni yoqadi/o'chiradi.¦Включает или выключает динамический ввод.¦Turns Dynamic Input on or off.
+Dynamic UCSni boshqaradi.¦Управляет динамической UCS.¦Controls the dynamic UCS.
+UCS o'zgarganda viewni unga moslaydi.¦Меняет вид вслед за UCS.¦Makes the view follow the UCS.
+Commanddan oldin obyekt tanlashni boshqaradi.¦Управляет выбором объектов до команды.¦Controls selecting before a command.
+Selectionga obyekt qo'shishni boshqaradi.¦Управляет добавлением в выбор.¦Controls adding to the selection.
+Group va associative hatch selectionini boshqaradi.¦Управляет выбором групп и штриховок.¦Controls group and hatch selection.
+Dialog oynalarini yoqadi/o'chiradi.¦Включает или выключает диалоговые окна.¦Turns dialog boxes on or off.
+Selection pickbox o'lchamini boshqaradi.¦Задаёт размер прицела выбора.¦Sets the pickbox size.
+Ustma-ust obyektlardan tanlashni boshqaradi.¦Управляет выбором наложенных объектов.¦Controls choosing overlapping objects.
+Cursor ustidagi selection previewni boshqaradi.¦Управляет подсветкой под курсором.¦Controls selection preview under the cursor.
+Chizmani printer/PDFga chiqaradi.¦Выводит чертёж на печать или в PDF.¦Plots the drawing to a printer or PDF.
+Plotdan oldin natijani ko'rsatadi.¦Показывает результат перед печатью.¦Previews the plot.
+Layout plot sozlamalarini saqlaydi.¦Сохраняет параметры печати листа.¦Saves layout plot settings.
+Bir nechta sheetni birgalikda chiqaradi.¦Печатает несколько листов сразу.¦Publishes several sheets at once.
+DWGni PDFga eksport qiladi.¦Экспортирует DWG в PDF.¦Exports a DWG to PDF.
+Chizmani boshqa formatga eksport qiladi.¦Экспортирует чертёж в другой формат.¦Exports the drawing to another format.
+3D box solid yaratadi.¦Создаёт 3D-параллелепипед.¦Creates a 3D box.
+3D silindr yaratadi.¦Создаёт 3D-цилиндр.¦Creates a 3D cylinder.
+3D konus yaratadi.¦Создаёт 3D-конус.¦Creates a 3D cone.
+3D sfera yaratadi.¦Создаёт 3D-сферу.¦Creates a 3D sphere.
+Halqasimon 3D solid yaratadi.¦Создаёт тор.¦Creates a torus.
+3D pona yaratadi.¦Создаёт 3D-клин.¦Creates a 3D wedge.
+3D piramida yaratadi.¦Создаёт 3D-пирамиду.¦Creates a 3D pyramid.
+2D profilni o'q atrofida aylantirib 3D solid/surface yaratadi.¦Создаёт 3D-тело вращением профиля вокруг оси.¦Revolves a 2D profile into a solid or surface.
+2D profilni balandlik bo'yicha 3Dga chiqaradi.¦Выдавливает 2D-профиль в 3D.¦Extrudes a 2D profile into 3D.
+Profilni path bo'ylab olib boradi.¦Протягивает профиль вдоль траектории.¦Sweeps a profile along a path.
+Bir nechta kesim orasida 3D forma yaratadi.¦Создаёт 3D-форму между сечениями.¦Creates a 3D shape between sections.
+Yopiq maydonni push/pull qiladi.¦Выдавливает или вдавливает замкнутую область.¦Pushes or pulls a closed area.
+3D solidlarni birlashtiradi.¦Объединяет 3D-тела.¦Unites 3D solids.
+Bir solidni boshqasidan ayiradi.¦Вычитает одно тело из другого.¦Subtracts one solid from another.
+Solidlarning kesishgan qismini qoldiradi.¦Оставляет пересечение тел.¦Keeps the intersection of solids.
+Solidni tekislik bilan kesadi.¦Разрезает тело плоскостью.¦Slices a solid with a plane.
+Surfacega qalinlik beradi.¦Придаёт поверхности толщину.¦Thickens a surface.
+3D solidlarni tahrirlaydi.¦Редактирует 3D-тела.¦Edits 3D solids.
+3D solid qirrasiga radius beradi.¦Скругляет ребро тела.¦Fillets the edge of a solid.
+3D solid qirrasini qirqadi.¦Снимает фаску с ребра тела.¦Chamfers the edge of a solid.
+Mos surface/mesh/closed geometryni solidga aylantirishga urinadi.¦Пытается превратить поверхность или сеть в тело.¦Tries to convert a surface, mesh or closed shape to a solid.
+Obyektni surfacega aylantiradi.¦Превращает объект в поверхность.¦Converts an object to a surface.
+Obyektni meshga aylantiradi.¦Превращает объект в сеть.¦Converts an object to a mesh.
+Polyline turini boshqa polyline turiga o'tkazadi.¦Меняет тип полилинии.¦Changes the polyline type.
+Devor yaratish va tahrirlash.¦Создание и редактирование стен.¦Create and edit walls.
+Eshiklarni joylashtirish.¦Размещение дверей.¦Place doors.
+Derazalarni devorga joylashtirish.¦Размещение окон в стене.¦Place windows in a wall.
+Family elementlarini loyihaga joylashtirish.¦Размещение семейств в проекте.¦Place family elements in the project.
+Xona yaratish va maydonini hisoblash.¦Создание помещений и расчёт площади.¦Create rooms and calculate their area.
+Room chegarasini chiziq orqali belgilash.¦Граница помещения линией.¦Define a room boundary with a line.
+Qavatlar orqali vertikal teshik yaratish.¦Вертикальный проём через этажи.¦Create a vertical opening through floors.
+Pol plitasini yaratish.¦Создание перекрытия.¦Create a floor slab.
+Shift yaratish.¦Создание потолка.¦Create a ceiling.
+Tom konstruksiyasini yaratish.¦Создание крыши.¦Create a roof.
+Zina yaratish.¦Создание лестницы.¦Create stairs.
+Zina, balkon yoki yo‘lak uchun panjara yaratish.¦Ограждение для лестницы, балкона или прохода.¦Create a railing for stairs, a balcony or a walkway.
+Vitrina yoki curtain wall tizimini yaratish.¦Создание витража.¦Create a curtain wall.
+Curtain Wall yuzasini panellarga ajratish.¦Разбивка витража на панели.¦Divide a curtain wall into panels.
+Curtain Wall panellari orasidagi profilni yaratish.¦Импосты между панелями витража.¦Create mullions between curtain panels.
+Bir nechta elementni takroriy tartibda joylashtirish.¦Размещение элементов массивом.¦Place several elements in an array.
+Elementlarni bir chiziqqa tekislash.¦Выравнивание элементов.¦Align elements.
+Elementni boshqa joyga ko‘chirish.¦Перемещение элемента.¦Move an element.
+Elementdan nusxa olish.¦Копирование элемента.¦Copy an element.
+Elementni aylantirish.¦Поворот элемента.¦Rotate an element.
+Elementni akslantirib nusxalash.¦Зеркальная копия элемента.¦Mirror an element.
+Chiziq yoki elementlarni kesish va uzaytirish.¦Обрезка и удлинение линий и элементов.¦Trim and extend lines or elements.
+Elementni ma’lum joyidan bo‘lish.¦Разделение элемента в точке.¦Split an element at a point.
+Elementni ma’lum masofaga parallel ko‘chirish yoki nusxalash.¦Параллельное смещение или копия.¦Offset or copy an element in parallel.
+Elementlar orasidagi masofani tekshirish.¦Проверка расстояния между элементами.¦Check the distance between elements.
+Chizmaga o‘lcham qo‘yish.¦Простановка размеров.¦Add dimensions.
+Elementlar bo‘ylab parallel o‘lcham qo‘yish.¦Параллельный размер вдоль элементов.¦Add an aligned dimension.
+Gorizontal yoki vertikal yo‘nalishda o‘lcham qo‘yish.¦Горизонтальный или вертикальный размер.¦Add a horizontal or vertical dimension.
+Element yoki nuqtaning balandlik belgisini ko‘rsatish.¦Высотная отметка элемента или точки.¦Show the elevation of an element or point.
+Yuza yoki elementning nishabligini ko‘rsatish.¦Уклон поверхности или элемента.¦Show the slope of a surface or element.
+Chizmaga matn yozish.¦Текст на чертеже.¦Add text to a drawing.
+Elementga avtomatik tag qo‘yish.¦Автоматическая марка элемента.¦Tag an element automatically.
+Bino kesimini yaratish.¦Создание разреза здания.¦Create a building section.
+Bino fasadini yaratish.¦Создание фасада здания.¦Create a building elevation.
+Rejaning ma’lum qismini kattalashtirib alohida view yaratish.¦Увеличенный фрагмент плана на отдельном виде.¦Create an enlarged view of part of a plan.
+Modelga bog‘lanmagan 2D chizma yaratish.¦2D-чертёж, не связанный с моделью.¦Create a 2D drawing not linked to the model.
+Plan view'da qaysi balandlik oralig‘i ko‘rinishini boshqarish.¦Секущий диапазон плана.¦Control the height range shown in a plan view.
+View ichida category va elementlarning ko‘rinishini boshqarish.¦Видимость категорий и элементов на виде.¦Control the visibility of categories and elements.
+Yashirilgan elementlarni vaqtincha ko‘rsatish.¦Временный показ скрытых элементов.¦Temporarily show hidden elements.
+Elementlarni vaqtincha yashirish yoki faqat tanlanganlarini ko‘rsatish.¦Временное скрытие или изоляция элементов.¦Temporarily hide or isolate elements.
+3D ko‘rinishda modelning kerakli qismini kesib ko‘rsatish.¦Показ нужной части модели в 3D-виде.¦Show a cut part of the model in 3D.
+Perspektiv 3D view yaratish.¦Создание перспективного 3D-вида.¦Create a perspective 3D view.
+Materiallarni yaratish va tahrirlash.¦Создание и редактирование материалов.¦Create and edit materials.
+Categorylarning chiziq, rang va grafik ko‘rinishini boshqarish.¦Линии, цвет и графика категорий.¦Control line, colour and graphics of categories.
+Loyihadagi o‘lchov birliklarini sozlash.¦Настройка единиц проекта.¦Set project units.
+Ishlatilmayotgan Family, Type va boshqa resurslarni tozalash.¦Удаление неиспользуемых семейств, типов и ресурсов.¦Remove unused families, types and other items.
+Bir Revit loyihasidan boshqa loyihaga standartlarni ko‘chirish.¦Перенос стандартов между проектами Revit.¦Copy standards from one Revit project to another.
+Revit, CAD va boshqa link qilingan fayllarni boshqarish.¦Управление связанными файлами Revit и CAD.¦Manage linked Revit, CAD and other files.
+Model elementlarini jamoaviy ishlash uchun Worksetlarga ajratish.¦Рабочие наборы для совместной работы.¦Divide the model into worksets for teamwork.
+Local modeldagi o‘zgarishlarni Central Model bilan sinxronlash.¦Синхронизация локальной модели с центральной.¦Synchronise the local model with the central model.
+Central Modeldagi eng so‘nggi o‘zgarishlarni local modelga olish.¦Загрузка последних изменений из центральной модели.¦Load the latest changes from the central model.
+Chizmalarni printer yoki PDFga chiqarish.¦Печать чертежей или вывод в PDF.¦Print drawings or output to PDF.
+Revit view yoki sheetni CAD formatiga eksport qilish.¦Экспорт вида или листа в CAD.¦Export a view or sheet to CAD.
+Sheet va viewlarni PDF formatida chiqarish.¦Экспорт листов и видов в PDF.¦Export sheets and views to PDF.
+Model ma’lumotlaridan jadval yaratish.¦Создание спецификаций по модели.¦Create schedules from model data.
+Materiallar miqdorini jadval ko‘rinishida chiqarish.¦Ведомость материалов в виде таблицы.¦Create a material quantity table.

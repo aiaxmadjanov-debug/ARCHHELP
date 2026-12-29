@@ -15,6 +15,51 @@ CREATE TABLE IF NOT EXISTS amal(kun TEXT, bolim TEXT, soni INTEGER, PRIMARY KEY(
 """)
 
 
+if "til" not in [x[1] for x in _c.execute("PRAGMA table_info(users)")]:
+    _c.execute("ALTER TABLE users ADD COLUMN til TEXT")
+_c.execute("CREATE TABLE IF NOT EXISTS test(id INTEGER, vaqt TEXT, mavzu TEXT, ball INTEGER, jami INTEGER)")
+_c.execute("CREATE TABLE IF NOT EXISTS tarjima(til TEXT, uz TEXT, matn TEXT, PRIMARY KEY(til,uz))")
+_c.commit()
+_til = {}
+
+
+def til(uid):
+    if uid not in _til:
+        x = _c.execute("SELECT til FROM users WHERE id=?", (uid,)).fetchone()
+        _til[uid] = x[0] if x else None
+    return _til[uid]
+
+
+def til_yoz(u, t):
+    saqla(u)
+    _c.execute("UPDATE users SET til=? WHERE id=?", (t, u.id))
+    _c.commit()
+    _til[u.id] = t
+
+
+def tarjima_ol(t, L):
+    return {u: m for u in L for (m,) in _c.execute("SELECT matn FROM tarjima WHERE til=? AND uz=?", (t, u))}
+
+
+def tarjima_yoz(t, d):
+    _c.executemany("INSERT OR REPLACE INTO tarjima VALUES(?,?,?)", [(t, u, m) for u, m in d.items()])
+    _c.commit()
+
+
+def test_yoz(uid, mavzu, ball, jami):
+    _c.execute("INSERT INTO test VALUES(?,?,?,?,?)", (uid, _hozir(), mavzu, ball, jami))
+    _c.commit()
+
+
+def test_hisob(uid):
+    n, b, j, m = _c.execute("SELECT COUNT(*),SUM(ball),SUM(jami),MAX(100.0*ball/jami) FROM test WHERE id=?", (uid,)).fetchone()
+    if not n:
+        return None
+    H = [x[0] for x in _c.execute("SELECT id FROM test GROUP BY id ORDER BY SUM(ball) DESC, id")]
+    return dict(soni=n, urta=round(100 * b / j), eng=round(m), orin=H.index(uid) + 1, jami=len(H),
+                mavzu=_c.execute("SELECT mavzu,SUM(ball),SUM(jami) FROM test WHERE id=? GROUP BY 1 ORDER BY 3 DESC", (uid,)).fetchall())
+
+
 def kun():
     return datetime.now(TZ).strftime("%Y-%m-%d")
 
@@ -76,7 +121,7 @@ def hisobot():
 
 
 def belgi():
-    return _c.execute("SELECT COUNT(*),SUM(faol) FROM users").fetchone()
+    return _c.execute("SELECT COUNT(*),SUM(faol),SUM(unicode(COALESCE(til,'-'))),(SELECT COUNT(*) FROM test) FROM users").fetchone()
 
 
 def nusxa():
@@ -91,10 +136,17 @@ def nusxa():
 
 def qosh_fayldan(yol):
     k = sqlite3.connect(yol)
-    R = k.execute("SELECT id,username,ism,kelgan,oxirgi,faol FROM users").fetchall()
+    ust = [x[1] for x in k.execute("PRAGMA table_info(users)")]
+    R = k.execute(f"SELECT id,username,ism,kelgan,oxirgi,faol,{'til' if 'til' in ust else 'NULL'} FROM users").fetchall()
+    T = k.execute("SELECT * FROM test").fetchall() if k.execute("SELECT 1 FROM sqlite_master WHERE name='test'").fetchone() else []
     A = k.execute("SELECT kun,bolim,soni FROM amal").fetchall()
-    k.close()
-    _c.executemany("INSERT OR REPLACE INTO users VALUES(?,?,?,?,?,?)", R)
+    _c.executemany("INSERT OR REPLACE INTO users(id,username,ism,kelgan,oxirgi,faol,til) VALUES(?,?,?,?,?,?,?)", R)
+    if not _c.execute("SELECT COUNT(*) FROM test").fetchone()[0]:
+        _c.executemany("INSERT INTO test VALUES(?,?,?,?,?)", T)
+    if k.execute("SELECT 1 FROM sqlite_master WHERE name='tarjima'").fetchone():
+        _c.executemany("INSERT OR IGNORE INTO tarjima VALUES(?,?,?)", k.execute("SELECT * FROM tarjima").fetchall())
+    _til.clear()
     _c.executemany("INSERT OR IGNORE INTO amal VALUES(?,?,?)", A)
     _c.commit()
+    k.close()
     return len(R)

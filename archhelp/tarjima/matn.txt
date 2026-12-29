@@ -1,0 +1,313 @@
+🏗 <b>ARCHHELP ga xush kelibsiz!</b>¦🏗 <b>Добро пожаловать в ARCHHELP!</b>¦🏗 <b>Welcome to ARCHHELP!</b>
+Arxitektura, Revit va AutoCAD bo‘yicha yordamchingiz.¦Ваш помощник по архитектуре, Revit и AutoCAD.¦Your assistant for architecture, Revit and AutoCAD.
+• Revit va AutoCAD xatolari, buyruqlari¦• Ошибки и команды Revit и AutoCAD¦• Revit and AutoCAD errors and commands
+• Qurilish hisoblagichlari¦• Строительные калькуляторы¦• Construction calculators
+• ShNQ / QMQ bandlarini qidirish¦• Поиск по пунктам ШНК / КМК¦• Search in SHNQ / QMQ building codes
+• ShNQ bo‘yicha arxitektura testi¦• Тест для архитекторов по ШНК¦• Architecture quiz based on SHNQ
+• Rasm yoki nom bo‘yicha 3D model topish¦• Поиск 3D-моделей по фото или названию¦• 3D model search by picture or name
+💡 Tugma bosmasdan ham yozavering, o‘zim topib beraman. Masalan: <i>Revit sekin ishlayapti</i>¦💡 Можно просто написать вопрос, я найду ответ. Например: <i>Revit crashes</i>¦💡 You can just type a question and I will find it. For example: <i>Revit crashes</i>
+🏠 Bosh menyu¦🏠 Главное меню¦🏠 Main menu
+🔒 <b>ARCHHELP</b>¦🔒 <b>ARCHHELP</b>¦🔒 <b>ARCHHELP</b>
+Botdan foydalanish uchun kanalimizga a’zo bo‘ling.¦Чтобы пользоваться ботом, подпишитесь на наш канал.¦To use the bot, please join our channel.
+📢 Kanal: {}¦📢 Канал: {}¦📢 Channel: {}
+1️⃣ Kanalga a’zo bo‘ling¦1️⃣ Подпишитесь на канал¦1️⃣ Join the channel
+2️⃣ «✅ Tekshirish» tugmasini bosing.¦2️⃣ Нажмите «✅ Проверить».¦2️⃣ Press “✅ Check”.
+🔒 Avval kanalga a’zo bo‘ling!¦🔒 Сначала подпишитесь на канал!¦🔒 Please join the channel first!
+❌ Siz hali kanalga a’zo bo‘lmagansiz!¦❌ Вы ещё не подписались на канал!¦❌ You have not joined the channel yet!
+✅ Obuna tasdiqlandi!¦✅ Подписка подтверждена!¦✅ Subscription confirmed!
+🎥 <b>Videodarsliklar</b>¦🎥 <b>Видеоуроки</b>¦🎥 <b>Video lessons</b>
+⭐ belgili darslar kanalimizda, qolganlari YouTube qidiruvida ochiladi:¦Уроки со ⭐ — в нашем канале, остальные откроются в поиске YouTube:¦Lessons marked ⭐ are in our channel, the others open as a YouTube search:
+👨‍💻 <b>ARCHHELP admini</b>¦👨‍💻 <b>Админ ARCHHELP</b>¦👨‍💻 <b>ARCHHELP admin</b>
+Savol, taklif, xatolik yoki hamkorlik bo‘yicha yozing:¦Пишите по вопросам, предложениям, ошибкам и сотрудничеству:¦Write about questions, ideas, bugs or partnership:
+Bunday buyruq yo‘q. Bo‘limni tanlang:¦Такой команды нет. Выберите раздел:¦There is no such command. Choose a section:
+🤔 Topa olmadim. Bo‘limni tanlang yoki boshqacha yozib ko‘ring.¦🤔 Не нашёл. Выберите раздел или напишите иначе.¦🤔 Nothing found. Choose a section or rephrase.
+🔎 Shularni topdim, tanlang:¦🔎 Вот что нашлось, выберите:¦🔎 Here is what I found, choose:
+📚 ShNQ’da ham bor:¦📚 Есть и в ШНК:¦📚 Also found in SHNQ:
+To‘liq qidirish: «📚 SHNQ / QMQ» bo‘limi.¦Полный поиск: раздел «📚 ШНК / КМК».¦Full search: “📚 SHNQ / QMQ codes” section.
+Matn yoki 3D model rasmini yuboring.¦Отправьте текст или фото 3D-модели.¦Send text or a picture of a 3D model.
+⚠️ Xatolik yuz berdi. /start ni bosib, qayta urinib ko‘ring.¦⚠️ Произошла ошибка. Нажмите /start и попробуйте снова.¦⚠️ Something went wrong. Press /start and try again.
+🏗 <b>Revit bo‘limi</b>¦🏗 <b>Раздел Revit</b>¦🏗 <b>Revit section</b>
+📐 <b>AutoCAD bo‘limi</b>¦📐 <b>Раздел AutoCAD</b>¦📐 <b>AutoCAD section</b>
+Kerakli bo‘limni tanlang:¦Выберите нужный раздел:¦Choose a section:
+Jami {} ta parametr, ShNQ bandlari bilan.¦Всего {} параметров с пунктами ШНК.¦{} parameters with SHNQ clauses.
+Kategoriyani tanlang:¦Выберите категорию:¦Choose a category:
+Jami: {} ta, sahifa {}/{}¦Всего: {}, страница {}/{}¦Total: {}, page {}/{}
+Jami: {} ta¦Всего: {}¦Total: {}
+👇 Tanlang yoki kerakli so‘zni yozing, o‘zim topib beraman.¦👇 Выберите или напишите слово, я найду.¦👇 Choose an item or type a word to search.
+🔎 Bu bo‘limda topilmadi. Boshqacha yozib ko‘ring yoki ro‘yxatdan tanlang.¦🔎 В этом разделе не найдено. Напишите иначе или выберите из списка.¦🔎 Not found in this section. Rephrase or choose from the list.
+🔎 Topildi: {} ta. Tanlang:¦🔎 Найдено: {}. Выберите:¦🔎 Found: {}. Choose:
+So‘z yozib qidiring¦Введите слово для поиска¦Type a word to search
+Savolingizni yozing¦Напишите вопрос¦Type your question
+Rasm yuboring yoki nomini yozing¦Отправьте фото или название¦Send a picture or a name
+<b>📂 Kategoriya:</b>¦<b>📂 Категория:</b>¦<b>📂 Category:</b>
+<b>⚡ Qisqa buyruq:</b>¦<b>⚡ Сокращение:</b>¦<b>⚡ Shortcut:</b>
+<b>⌨️ Buyruq:</b>¦<b>⌨️ Команда:</b>¦<b>⌨️ Command:</b>
+<b>📖 Vazifasi:</b>¦<b>📖 Назначение:</b>¦<b>📖 Purpose:</b>
+<b>📚 Tushuntirish:</b>¦<b>📚 Пояснение:</b>¦<b>📚 Explanation:</b>
+<b>🔴 Sabab:</b>¦<b>🔴 Причина:</b>¦<b>🔴 Cause:</b>
+<b>🛠 Yechim:</b>¦<b>🛠 Решение:</b>¦<b>🛠 Solution:</b>
+<b>⌨️ Ishlatish:</b>¦<b>⌨️ Использование:</b>¦<b>⌨️ How to use:</b>
+<b>✅ Tavsiya:</b>¦<b>✅ Рекомендация:</b>¦<b>✅ Recommendation:</b>
+<b>🪜 Qadamlar:</b>¦<b>🪜 Шаги:</b>¦<b>🪜 Steps:</b>
+<b>📌 Misol:</b>¦<b>📌 Пример:</b>¦<b>📌 Example:</b>
+<b>🏗 Arxitekturada:</b>¦<b>🏗 В архитектуре:</b>¦<b>🏗 In architecture:</b>
+<b>🎯 Foydasi:</b>¦<b>🎯 Польза:</b>¦<b>🎯 Benefit:</b>
+<b>💡 Maslahat:</b>¦<b>💡 Совет:</b>¦<b>💡 Tip:</b>
+<b>📐 Parametr:</b>¦<b>📐 Параметр:</b>¦<b>📐 Parameter:</b>
+<b>🏢 Qo‘llanishi:</b>¦<b>🏢 Применение:</b>¦<b>🏢 Applies to:</b>
+<b>📚 Hujjat:</b>¦<b>📚 Документ:</b>¦<b>📚 Document:</b>
+<b>🔖 Band:</b>¦<b>🔖 Пункт:</b>¦<b>🔖 Clause:</b>
+<b>📋 Izoh:</b>¦<b>📋 Примечание:</b>¦<b>📋 Note:</b>
+📜 <b>Band matni:</b>¦📜 <b>Текст пункта (оригинал на узбекском):</b>¦📜 <b>Clause text (original in Uzbek):</b>
+📏 <b>Qiymat:</b> {} {} ({})¦📏 <b>Значение:</b> {} {} ({})¦📏 <b>Value:</b> {} {} ({})
+📚 <b>SHNQ / QMQ qidiruvi</b>¦📚 <b>Поиск по ШНК / КМК</b>¦📚 <b>SHNQ / QMQ search</b>
+Bazada {} ta me’yoriy hujjat va ularning o‘zgartirishlari bor. Savolingizni yozing, tegishli bandlarni topib beraman.¦В базе {} нормативных документа с изменениями. Напишите вопрос, и я найду нужные пункты. Тексты норм на узбекском языке.¦The database has {} code documents with amendments. Type your question and I will find the clauses. The clause texts are in Uzbek.
+Masalan:¦Например:¦For example:
+• Kvartirada yo‘lak eni qancha?¦• Ширина коридора в квартире¦• Corridor width in an apartment
+• Maktabda sinf xonasi balandligi¦• Высота помещений в школе¦• Room height in a school
+• Pandus qiyaligi¦• Уклон пандуса¦• Ramp slope
+• 2.05.07 avtoturargoh o‘rni o‘lchami¦• 2.05.07 парковка рампа¦• 2.05.07 parking ramp
+📋 <b>Bazadagi hujjatlar</b> ({} ta)¦📋 <b>Документы в базе</b> ({})¦📋 <b>Documents in the database</b> ({})
+📚 <b>Topilgan bandlar</b>¦📚 <b>Найденные пункты</b>¦📚 <b>Clauses found</b>
+⚠️ Loyihada qo‘llashdan oldin Lex.uz’dagi amaldagi tahrirni tekshiring.¦⚠️ Перед применением в проекте проверьте действующую редакцию на Lex.uz.¦⚠️ Check the current edition on Lex.uz before using it in a project.
+<a href="{}">🔗 Lex.uz’da ochish</a>¦<a href="{}">🔗 Открыть на Lex.uz</a>¦<a href="{}">🔗 Open on Lex.uz</a>
+🔖 <b>{}-band</b>¦🔖 <b>Пункт {}</b>¦🔖 <b>Clause {}</b>
+❌ Bu savol bo‘yicha bazadan mos band topilmadi. Boshqacharoq yozib ko‘ring.¦❌ По этому вопросу пункт не найден. Попробуйте написать иначе.¦❌ No matching clause found. Try rephrasing.
+Bazada yo‘q hujjatlarni lex.uz saytidan qidiring.¦Документы, которых нет в базе, ищите на lex.uz.¦Look for documents missing here on lex.uz.
+Savolni qayta yozing.¦Напишите вопрос ещё раз.¦Please type the question again.
+🤖 O‘ylayapman...¦🤖 Думаю...¦🤖 Thinking...
+🤖 <b>Qisqa javob</b>¦🤖 <b>Краткий ответ</b>¦🤖 <b>Short answer</b>
+⚠️ Javobni yuqoridagi band matni bilan solishtiring.¦⚠️ Сверьте ответ с текстом пункта выше.¦⚠️ Compare the answer with the clause text above.
+🤖 <b>AI yordamchi</b>¦🤖 <b>AI-помощник</b>¦🤖 <b>AI assistant</b>
+Arxitektura, qurilish, Revit yoki AutoCAD bo‘yicha savolingizni yozing.¦Напишите вопрос по архитектуре, строительству, Revit или AutoCAD.¦Ask a question about architecture, construction, Revit or AutoCAD.
+Kuniga {} ta savol.¦{} вопросов в день.¦{} questions per day.
+🤖 <b>AI yordamchi</b> vaqtincha ishlamayapti.¦🤖 <b>AI-помощник</b> временно не работает.¦🤖 <b>AI assistant</b> is temporarily unavailable.
+Savolingizni shu yerga yozavering: Revit, AutoCAD va ShNQ bazasidan o‘zim topib beraman.¦Просто напишите вопрос: я поищу в базе Revit, AutoCAD и ШНК.¦Just type your question: I will search the Revit, AutoCAD and SHNQ database.
+🔧 <i>Admin uchun: serverdagi Environment bo‘limiga OPENAI_API_KEY qo‘shing.</i>¦🔧 <i>Для админа: добавьте OPENAI_API_KEY в раздел Environment на сервере.</i>¦🔧 <i>For the admin: add OPENAI_API_KEY in the server Environment section.</i>
+🤖 AI hozircha ulanmagan.¦🤖 AI пока не подключён.¦🤖 AI is not connected yet.
+⏳ Bugungi AI limitingiz tugadi ({} ta savol). Ertaga yana yozing. Botning qolgan bo‘limlari cheklovsiz ishlaydi.¦⏳ Лимит AI на сегодня исчерпан ({} вопросов). Напишите завтра. Остальные разделы работают без ограничений.¦⏳ You reached today's AI limit ({} questions). Come back tomorrow. The other sections have no limits.
+❌ AI hozir javob bera olmadi. Birozdan keyin urinib ko‘ring.¦❌ AI сейчас не смог ответить. Попробуйте чуть позже.¦❌ The AI could not answer right now. Try again later.
+🧹 Suhbat tozalandi. Yangi savolingizni yozing.¦🧹 Диалог очищен. Напишите новый вопрос.¦🧹 Chat cleared. Type a new question.
+🔎 <b>3D model topish</b>¦🔎 <b>Поиск 3D-модели</b>¦🔎 <b>Find a 3D model</b>
+Ikki usul bor:¦Есть два способа:¦There are two ways:
+📷 <b>Rasm yuboring.</b> Model rasmi bazada bo‘lsa, o‘sha postni topaman.¦📷 <b>Отправьте фото.</b> Если картинка модели есть в базе, найду этот пост.¦📷 <b>Send a picture.</b> If the model's picture is in the database, I will find the post.
+⌨️ <b>Nomini yozing.</b> Masalan: <i>divan</i>, <i>lyustra</i>, <i>daraxt</i>, <i>office chair</i>¦⌨️ <b>Напишите название.</b> Например: <i>диван</i>, <i>люстра</i>, <i>office chair</i>¦⌨️ <b>Type a name.</b> For example: <i>sofa</i>, <i>chandelier</i>, <i>office chair</i>
+Bazada 132 000 dan ortiq post bor.¦В базе более 132 000 постов.¦The database has over 132,000 posts.
+❌ Bu nom bilan topilmadi. Boshqacharoq yozing yoki inglizcha nomini kiriting (sofa, lamp, tree) yoki rasmini yuboring.¦❌ По этому названию ничего нет. Напишите иначе, по-английски (sofa, lamp, tree) или отправьте фото.¦❌ Nothing found for this name. Rephrase it (sofa, lamp, tree) or send a picture.
+🔎 <b>«{}» bo‘yicha topildi:</b>¦🔎 <b>Найдено по запросу «{}»:</b>¦🔎 <b>Results for “{}”:</b>
+📷 Menga rasm yuboring (JPG yoki PNG).¦📷 Отправьте изображение (JPG или PNG).¦📷 Please send a picture (JPG or PNG).
+❌ Fayl juda katta. 20 MB dan kichik rasm yuboring.¦❌ Файл слишком большой. Отправьте фото меньше 20 МБ.¦❌ The file is too large. Send a picture under 20 MB.
+❌ Rasmni o‘qib bo‘lmadi. Boshqa rasm yuborib ko‘ring.¦❌ Не удалось прочитать изображение. Попробуйте другое.¦❌ Could not read the picture. Try another one.
+❌ <b>Bu model bazada topilmadi.</b>¦❌ <b>Этой модели нет в базе.</b>¦❌ <b>This model is not in the database.</b>
+• Rasmni faqat model qoladigan qilib kesib yuboring¦• Обрежьте фото так, чтобы осталась только модель¦• Crop the picture so only the model is left
+• Yoki nomini yozing: <i>divan</i>, <i>lyustra</i>, <i>office chair</i>¦• Или напишите название: <i>диван</i>, <i>люстра</i>, <i>office chair</i>¦• Or type a name: <i>sofa</i>, <i>chandelier</i>, <i>office chair</i>
+✅ <b>Model topildi</b>¦✅ <b>Модель найдена</b>¦✅ <b>Model found</b>
+🔎 <b>Aynan o‘zi topilmadi.</b> Ko‘rinishi eng yaqin postlar:¦🔎 <b>Точного совпадения нет.</b> Самые похожие посты:¦🔎 <b>No exact match.</b> The closest posts:
+📊 O‘xshashlik: {}%  |  📢 {}¦📊 Сходство: {}%  |  📢 {}¦📊 Similarity: {}%  |  📢 {}
+{}. Postni ochish ({}%)¦{}. Открыть пост ({}%)¦{}. Open the post ({}%)
+🧮 <b>Hisoblagich</b>¦🧮 <b>Калькулятор</b>¦🧮 <b>Calculator</b>
+Kerakli hisobni tanlang:¦Выберите расчёт:¦Choose a calculation:
+🔩 <b>Armatura hisobi</b>¦🔩 <b>Расчёт арматуры</b>¦🔩 <b>Rebar calculation</b>
+Konstruksiyani tanlang:¦Выберите конструкцию:¦Choose a structure:
+Yana hisoblash uchun «🔄 Qayta hisoblash» ni bosing.¦Чтобы посчитать ещё раз, нажмите «🔄 Посчитать заново».¦To calculate again, press “🔄 Calculate again”.
+Masalan: {}¦Например: {}¦For example: {}
+📏 Devor uzunligini kiriting.¦📏 Введите длину стены.¦📏 Enter the wall length.
+📐 Devor balandligini kiriting.¦📐 Введите высоту стены.¦📐 Enter the wall height.
+🚪 Nechta eshik bor?¦🚪 Сколько дверей?¦🚪 How many doors?
+🚪 Eshik enini kiriting.¦🚪 Введите ширину двери.¦🚪 Enter the door width.
+🚪 Eshik balandligini kiriting.¦🚪 Введите высоту двери.¦🚪 Enter the door height.
+🪟 Nechta deraza bor?¦🪟 Сколько окон?¦🪟 How many windows?
+🪟 Deraza enini kiriting.¦🪟 Введите ширину окна.¦🪟 Enter the window width.
+🪟 Deraza balandligini kiriting.¦🪟 Введите высоту окна.¦🪟 Enter the window height.
+📦 G‘isht o‘lchamini tanlang:¦📦 Выберите размер кирпича:¦📦 Choose the brick size:
+📦 Blok o‘lchamini tanlang (uzunlik×balandlik×qalinlik):¦📦 Выберите размер блока (длина×высота×толщина):¦📦 Choose the block size (length×height×thickness):
+Boshqa o‘lcham bo‘lsa, o‘zingiz yozing: 250×120×65¦Если размер другой, введите сами: 250×120×65¦For another size, type it: 250×120×65
+🧱 Devor qalinligi:¦🧱 Толщина стены:¦🧱 Wall thickness:
+🏗 Nima quyasiz?¦🏗 Что заливаем?¦🏗 What are you casting?
+📏 Uzunligi:¦📏 Длина:¦📏 Length:
+📐 Eni:¦📐 Ширина:¦📐 Width:
+📐 Qalinligi:¦📐 Толщина:¦📐 Thickness:
+📏 Umumiy uzunligi:¦📏 Общая длина:¦📏 Total length:
+📐 Balandligi:¦📐 Высота:¦📐 Height:
+📏 Balandligi:¦📏 Высота:¦📏 Height:
+📐 Kesim eni:¦📐 Ширина сечения:¦📐 Section width:
+📐 Kesim bo‘yi:¦📐 Глубина сечения:¦📐 Section depth:
+📐 Kesim balandligi:¦📐 Высота сечения:¦📐 Section height:
+🔢 Nechta?¦🔢 Сколько штук?¦🔢 How many?
+Shaklni tanlang:¦Выберите форму:¦Choose a shape:
+Diametri:¦Диаметр:¦Diameter:
+Uzunligi:¦Длина:¦Length:
+Eni:¦Ширина:¦Width:
+Balandligi:¦Высота:¦Height:
+1-tomoni:¦1-я сторона:¦Side 1:
+2-tomoni:¦2-я сторона:¦Side 2:
+3-tomoni:¦3-я сторона:¦Side 3:
+Pastki asosi:¦Нижнее основание:¦Lower base:
+Yuqori asosi:¦Верхнее основание:¦Upper base:
+🎨 Necha qatlam bo‘yaladi?¦🎨 Сколько слоёв краски?¦🎨 How many coats?
+🪣 1 m² ga bir qatlam sarfi (litr). Qadog‘ida yozilgan:¦🪣 Расход на 1 м² в один слой (литр). Указан на упаковке:¦🪣 Consumption per 1 m² per coat (litres). See the package:
+📏 Qavat balandligini kiriting (poldan polgacha).¦📏 Введите высоту этажа (от пола до пола).¦📏 Enter the storey height (floor to floor).
+📐 Bitta zinapoya balandligi (mm):¦📐 Высота одной ступени (мм):¦📐 Height of one step (mm):
+Nimani topamiz?¦Что находим?¦What do we find?
+Masshtabni tanlang:¦Выберите масштаб:¦Choose the scale:
+Haqiqiy o‘lcham:¦Реальный размер:¦Real size:
+Chizmadagi o‘lcham (mm):¦Размер на чертеже (мм):¦Size on the drawing (mm):
+🛡 Himoya qatlami necha mm?¦🛡 Защитный слой, мм?¦🛡 Concrete cover, mm?
+🕸 To‘r necha qavat?¦🕸 Сколько слоёв сетки?¦🕸 How many mesh layers?
+🕸 To‘r necha qator?¦🕸 Сколько рядов сетки?¦🕸 How many mesh rows?
+📏 Plita uzunligi:¦📏 Длина плиты:¦📏 Slab length:
+📐 Plita eni:¦📐 Ширина плиты:¦📐 Slab width:
+📏 Poydevor (lenta) uzunligi:¦📏 Длина фундамента (ленты):¦📏 Foundation (strip) length:
+📏 To‘sin uzunligi:¦📏 Длина балки:¦📏 Beam length:
+📏 Ustun balandligi:¦📏 Высота колонны:¦📏 Column height:
+📏 Devor uzunligi:¦📏 Длина стены:¦📏 Wall length:
+📐 Devor balandligi:¦📐 Высота стены:¦📐 Wall height:
+📏 Setka uzunligi:¦📏 Длина сетки:¦📏 Mesh length:
+📐 Setka eni:¦📐 Ширина сетки:¦📐 Mesh width:
+🔩 Asosiy armatura diametri:¦🔩 Диаметр основной арматуры:¦🔩 Main rebar diameter:
+📏 Asosiy armatura qadami:¦📏 Шаг основной арматуры:¦📏 Main rebar spacing:
+🔩 Ko‘ndalang armatura diametri:¦🔩 Диаметр поперечной арматуры:¦🔩 Transverse rebar diameter:
+📏 Ko‘ndalang armatura qadami:¦📏 Шаг поперечной арматуры:¦📏 Transverse rebar spacing:
+🔩 Bo‘ylama armatura diametri:¦🔩 Диаметр продольной арматуры:¦🔩 Longitudinal rebar diameter:
+🔢 Kesimda nechta bo‘ylama sterjen?¦🔢 Сколько продольных стержней в сечении?¦🔢 How many longitudinal bars in the section?
+🔗 Xomut diametri:¦🔗 Диаметр хомута:¦🔗 Stirrup diameter:
+📏 Xomut qadami:¦📏 Шаг хомутов:¦📏 Stirrup spacing:
+🔢 Bunday elementdan nechta?¦🔢 Сколько таких элементов?¦🔢 How many such elements?
+🔩 Gorizontal armatura diametri:¦🔩 Диаметр горизонтальной арматуры:¦🔩 Horizontal rebar diameter:
+📏 Gorizontal qadam:¦📏 Горизонтальный шаг:¦📏 Horizontal spacing:
+🔩 Vertikal armatura diametri:¦🔩 Диаметр вертикальной арматуры:¦🔩 Vertical rebar diameter:
+📏 Vertikal qadam:¦📏 Вертикальный шаг:¦📏 Vertical spacing:
+🔩 Diametri:¦🔩 Диаметр:¦🔩 Diameter:
+📏 Katak qadami:¦📏 Шаг ячейки:¦📏 Mesh spacing:
+❌ Son kiriting. Masalan: {}¦❌ Введите число. Например: {}¦❌ Enter a number. For example: {}
+❌ Butun son kiriting. Masalan: {}¦❌ Введите целое число. Например: {}¦❌ Enter a whole number. For example: {}
+<b>4,5</b> yoki <b>450 sm</b>¦<b>4,5</b> или <b>450 см</b>¦<b>4.5</b> or <b>450 cm</b>
+❌ Qiymat 0 dan katta bo‘lishi kerak.¦❌ Значение должно быть больше 0.¦❌ The value must be greater than 0.
+❌ {} metr juda katta. Millimetr bo‘lsa, birligini yozing: {}¦❌ {} метров — слишком много. Если это миллиметры, укажите единицу: {}¦❌ {} metres is too large. If you mean millimetres, add the unit: {}
+❌ Uchta o‘lchamni mm da yozing. Masalan: {}¦❌ Введите три размера в мм. Например: {}¦❌ Enter three sizes in mm. For example: {}
+❌ O‘lchamlar mm da bo‘lishi kerak (20–2000). Masalan: {}¦❌ Размеры должны быть в мм (20–2000). Например: {}¦❌ Sizes must be in mm (20–2000). For example: {}
+❌ Tugmalardan birini tanlang 👇¦❌ Выберите одну из кнопок 👇¦❌ Choose one of the buttons 👇
+❌ Bunday diametr yo‘q. Tugmalardan tanlang 👇¦❌ Такого диаметра нет. Выберите кнопкой 👇¦❌ There is no such diameter. Use the buttons 👇
+❌ Qadam 50–600 mm oralig‘ida bo‘ladi. Masalan: {}¦❌ Шаг должен быть 50–600 мм. Например: {}¦❌ Spacing must be 50–600 mm. For example: {}
+❌ Himoya qatlami 10–100 mm oralig‘ida bo‘ladi. Masalan: {}¦❌ Защитный слой должен быть 10–100 мм. Например: {}¦❌ Cover must be 10–100 mm. For example: {}
+❌ Eshik va derazalar maydoni devordan katta chiqdi. O‘lchamlarni tekshiring.¦❌ Площадь дверей и окон больше площади стены. Проверьте размеры.¦❌ Doors and windows are larger than the wall. Check the sizes.
+❌ Bunday tomonli uchburchak bo‘lmaydi: ikki tomon yig‘indisi uchinchisidan katta bo‘lishi kerak.¦❌ Такого треугольника не бывает: сумма двух сторон должна быть больше третьей.¦❌ Such a triangle is impossible: two sides together must exceed the third.
+❌ Himoya qatlami konstruksiya o‘lchamiga nisbatan juda katta.¦❌ Защитный слой слишком велик для такого размера.¦❌ The cover is too large for this size.
+<b>{} HISOBI</b>¦<b>РАСЧЁТ: {}</b>¦<b>CALCULATION: {}</b>
+📏 Devor: {} × {} m = {} m²¦📏 Стена: {} × {} м = {} м²¦📏 Wall: {} × {} m = {} m²
+🚪 Eshiklar: {} ta, {} m²¦🚪 Двери: {} шт., {} м²¦🚪 Doors: {} pcs, {} m²
+🪟 Derazalar: {} ta, {} m²¦🪟 Окна: {} шт., {} м²¦🪟 Windows: {} pcs, {} m²
+📐 <b>Sof maydon: {} m²</b>¦📐 <b>Чистая площадь: {} м²</b>¦📐 <b>Net area: {} m²</b>
+🧱 G‘isht: {} mm¦🧱 Кирпич: {} мм¦🧱 Brick: {} mm
+📏 Qalinlik: {} ({} mm)¦📏 Толщина: {} ({} мм)¦📏 Thickness: {} ({} mm)
+🔢 1 m² ga: {} dona (choki 10 mm)¦🔢 На 1 м²: {} шт. (шов 10 мм)¦🔢 Per 1 m²: {} pcs (10 mm joint)
+🔢 1 m² ga: {} dona (yelim choki 2 mm)¦🔢 На 1 м²: {} шт. (клеевой шов 2 мм)¦🔢 Per 1 m²: {} pcs (2 mm glue joint)
+🔢 1 m² ga: {} dona (choki 3 mm)¦🔢 На 1 м²: {} шт. (шов 3 мм)¦🔢 Per 1 m²: {} pcs (3 mm joint)
+🔢 1 m² ga: {} dona (gorizontal choki 12 mm)¦🔢 На 1 м²: {} шт. (горизонтальный шов 12 мм)¦🔢 Per 1 m²: {} pcs (12 mm horizontal joint)
+🔢 1 m² ga: {} dona (choki 10–12 mm)¦🔢 На 1 м²: {} шт. (шов 10–12 мм)¦🔢 Per 1 m²: {} pcs (10–12 mm joint)
+Asosiy: {} dona¦Основное: {} шт.¦Base: {} pcs
+➕ 5% zaxira: {} dona¦➕ Запас 5%: {} шт.¦➕ 5% reserve: {} pcs
+✅ <b>JAMI: {} dona g‘isht</b>¦✅ <b>ИТОГО: {} шт. кирпича</b>¦✅ <b>TOTAL: {} bricks</b>
+✅ <b>JAMI: {} dona gazoblok</b>¦✅ <b>ИТОГО: {} газоблоков</b>¦✅ <b>TOTAL: {} aerated blocks</b>
+✅ <b>JAMI: {} dona penoblok</b>¦✅ <b>ИТОГО: {} пеноблоков</b>¦✅ <b>TOTAL: {} foam blocks</b>
+✅ <b>JAMI: {} dona keramoblok</b>¦✅ <b>ИТОГО: {} керамоблоков</b>¦✅ <b>TOTAL: {} ceramic blocks</b>
+✅ <b>JAMI: {} dona shlakoblok</b>¦✅ <b>ИТОГО: {} шлакоблоков</b>¦✅ <b>TOTAL: {} cinder blocks</b>
+🪣 Qorishma: ≈ {} m³¦🪣 Раствор: ≈ {} м³¦🪣 Mortar: ≈ {} m³
+🧱 Blok: {} mm (devor qalinligi {} mm)¦🧱 Блок: {} мм (толщина стены {} мм)¦🧱 Block: {} mm (wall thickness {} mm)
+📦 Hajmi: {} m³¦📦 Объём: {} м³¦📦 Volume: {} m³
+{}: tomonlari {} m¦{}: стороны {} м¦{}: sides {} m
+{}: diametri {} m¦{}: диаметр {} м¦{}: diameter {} m
+{}: asoslari {} va {} m, balandligi {} m¦{}: основания {} и {} м, высота {} м¦{}: bases {} and {} m, height {} m
+{}: Ø{} m, balandligi {} m¦{}: Ø{} м, высота {} м¦{}: Ø{} m, height {} m
+{}: {} × {} × {} m¦{}: {} × {} × {} м¦{}: {} × {} × {} m
+{}: {} × {} m¦{}: {} × {} м¦{}: {} × {} m
+✅ <b>Maydon: {} m²</b>¦✅ <b>Площадь: {} м²</b>¦✅ <b>Area: {} m²</b>
+📏 Perimetr: {} m¦📏 Периметр: {} м¦📏 Perimeter: {} m
+🌱 {} sotix¦🌱 {} соток¦🌱 {} ares (sotix)
+✅ <b>Hajm: {} m³</b>¦✅ <b>Объём: {} м³</b>¦✅ <b>Volume: {} m³</b>
+💧 {} litr¦💧 {} литров¦💧 {} litres
+📏 Uzunligi: {} m¦📏 Длина: {} м¦📏 Length: {} m
+📏 Umumiy uzunligi: {} m¦📏 Общая длина: {} м¦📏 Total length: {} m
+📏 Eni: {} m¦📏 Ширина: {} м¦📏 Width: {} m
+📏 Qalinligi: {} m¦📏 Толщина: {} м¦📏 Thickness: {} m
+📏 Balandligi: {} m¦📏 Высота: {} м¦📏 Height: {} m
+📏 Kesim eni: {} m¦📏 Ширина сечения: {} м¦📏 Section width: {} m
+📏 Kesim bo‘yi: {} m¦📏 Глубина сечения: {} м¦📏 Section depth: {} m
+🔢 Soni: {} ta¦🔢 Количество: {} шт.¦🔢 Quantity: {}
+Sof hajm: {} m³¦Чистый объём: {} м³¦Net volume: {} m³
+➕ 5% zaxira: {} m³¦➕ Запас 5%: {} м³¦➕ 5% reserve: {} m³
+✅ <b>KERAKLI BETON: {} m³</b>¦✅ <b>НУЖНО БЕТОНА: {} м³</b>¦✅ <b>CONCRETE NEEDED: {} m³</b>
+⚖️ Og‘irligi: ≈ {} t (2400 kg/m³)¦⚖️ Масса: ≈ {} т (2400 кг/м³)¦⚖️ Weight: ≈ {} t (2400 kg/m³)
+🎨 Qatlam: {}¦🎨 Слоёв: {}¦🎨 Coats: {}
+🪣 Sarf: {} l/m² (bir qatlamga)¦🪣 Расход: {} л/м² (на один слой)¦🪣 Consumption: {} l/m² (per coat)
+✅ <b>Bo‘yoq: {} litr</b> (5% zaxira bilan)¦✅ <b>Краска: {} л</b> (с запасом 5%)¦✅ <b>Paint: {} litres</b> (with 5% reserve)
+ℹ️ Aniq sarf bo‘yoq qadog‘ida yozilgan bo‘ladi.¦ℹ️ Точный расход указан на упаковке краски.¦ℹ️ The exact consumption is on the paint package.
+📏 Qavat balandligi: {} m¦📏 Высота этажа: {} м¦📏 Storey height: {} m
+✅ <b>Ko‘tarilishlar soni: {} ta</b>¦✅ <b>Число подъёмов: {}</b>¦✅ <b>Number of risers: {}</b>
+📐 Zinapoya balandligi: {}¦📐 Высота ступени: {}¦📐 Riser height: {}
+📐 Zinapoya eni: {}¦📐 Ширина проступи: {}¦📐 Tread depth: {}
+📏 Bir marshli bo‘lsa, uzunligi: {} m¦📏 При одном марше длина: {} м¦📏 Single flight length: {} m
+📏 Ikki marshli bo‘lsa, har marsh: ≈ {} m + maydoncha¦📏 При двух маршах каждый: ≈ {} м + площадка¦📏 Two flights, each: ≈ {} m + landing
+↗️ Qiyaligi: {}°¦↗️ Уклон: {}°¦↗️ Slope: {}°
+🧮 2h + b = {} mm (qulay oraliq 600–640)¦🧮 2h + b = {} мм (удобный диапазон 600–640)¦🧮 2h + b = {} mm (comfortable range 600–640)
+👍 Zina qulay.¦👍 Лестница удобная.¦👍 The stairs are comfortable.
+⚠️ Zina tik yoki noqulay chiqdi, balandlikni kichikroq tanlab ko‘ring.¦⚠️ Лестница крутая или неудобная, попробуйте меньшую высоту ступени.¦⚠️ The stairs are steep or uncomfortable, try a lower riser.
+ℹ️ Evakuatsiya zinalari uchun talabni «📚 SHNQ / QMQ» bo‘limidan tekshiring.¦ℹ️ Требования к эвакуационным лестницам проверьте в разделе «📚 ШНК / КМК».¦ℹ️ Check the rules for escape stairs in the “📚 SHNQ / QMQ codes” section.
+Haqiqiy o‘lcham: {} m, masshtab {}¦Реальный размер: {} м, масштаб {}¦Real size: {} m, scale {}
+✅ <b>Chizmada: {} mm</b>¦✅ <b>На чертеже: {} мм</b>¦✅ <b>On the drawing: {} mm</b>
+Chizmada: {} mm, masshtab {}¦На чертеже: {} мм, масштаб {}¦On the drawing: {} mm, scale {}
+✅ <b>Haqiqiy o‘lcham: {} m</b>¦✅ <b>Реальный размер: {} м</b>¦✅ <b>Real size: {} m</b>
+📐 Plita: {} × {} m, himoya {} mm, {} qavat to‘r¦📐 Плита: {} × {} м, защитный слой {} мм, слоёв сетки: {}¦📐 Slab: {} × {} m, cover {} mm, mesh layers: {}
+🧱 Devor: {} × {} m, himoya {} mm, {} qator to‘r¦🧱 Стена: {} × {} м, защитный слой {} мм, рядов сетки: {}¦🧱 Wall: {} × {} m, cover {} mm, mesh rows: {}
+🕸 Setka: {} × {} m¦🕸 Сетка: {} × {} м¦🕸 Mesh: {} × {} m
+📐 O‘lcham: {} × {} × {} m, {} dona, himoya {} mm¦📐 Размер: {} × {} × {} м, {} шт., защитный слой {} мм¦📐 Size: {} × {} × {} m, {} pcs, cover {} mm
+🔹 <b>Asosiy, Ø{}</b>¦🔹 <b>Основная, Ø{}</b>¦🔹 <b>Main, Ø{}</b>
+🔹 <b>Ko‘ndalang, Ø{}</b>¦🔹 <b>Поперечная, Ø{}</b>¦🔹 <b>Transverse, Ø{}</b>
+🔹 <b>Gorizontal, Ø{}</b>¦🔹 <b>Горизонтальная, Ø{}</b>¦🔹 <b>Horizontal, Ø{}</b>
+🔹 <b>Vertikal, Ø{}</b>¦🔹 <b>Вертикальная, Ø{}</b>¦🔹 <b>Vertical, Ø{}</b>
+🔹 <b>1-yo‘nalish, Ø{}</b>¦🔹 <b>1-е направление, Ø{}</b>¦🔹 <b>Direction 1, Ø{}</b>
+🔹 <b>2-yo‘nalish, Ø{}</b>¦🔹 <b>2-е направление, Ø{}</b>¦🔹 <b>Direction 2, Ø{}</b>
+🔹 <b>Bo‘ylama, Ø{}</b>¦🔹 <b>Продольная, Ø{}</b>¦🔹 <b>Longitudinal, Ø{}</b>
+🔹 <b>Xomut, Ø{}</b>¦🔹 <b>Хомут, Ø{}</b>¦🔹 <b>Stirrup, Ø{}</b>
+{} dona × {} m (ilgaklari bilan) × {}, qadam {} mm¦{} шт. × {} м (с крюками) × {}, шаг {} мм¦{} pcs × {} m (with hooks) × {}, spacing {} mm
+{} dona × {} m (ilgaklari bilan), qadam {} mm¦{} шт. × {} м (с крюками), шаг {} мм¦{} pcs × {} m (with hooks), spacing {} mm
+{} dona × {} m, qadam {} mm¦{} шт. × {} м, шаг {} мм¦{} pcs × {} m, spacing {} mm
+{} dona × {} m × {}¦{} шт. × {} м × {}¦{} pcs × {} m × {}
+{} dona × {} m¦{} шт. × {} м¦{} pcs × {} m
+Jami: {} m, {} kg¦Итого: {} м, {} кг¦Total: {} m, {} kg
+Sof: {} m, {} kg¦Чистый: {} м, {} кг¦Net: {} m, {} kg
+✅ <b>5% zaxira bilan: {} m, {} kg</b>¦✅ <b>С запасом 5%: {} м, {} кг</b>¦✅ <b>With 5% reserve: {} m, {} kg</b>
+⚠️ Bu material miqdori hisobi. Ustma-ust ulash (naxlyost) kirmagan. Diametr, qadam va sonini konstruktor yuk hisobiga ko‘ra belgilaydi.¦⚠️ Это расчёт количества материала, без нахлёстов. Диаметр, шаг и число стержней назначает конструктор по расчёту нагрузок.¦⚠️ This is a material quantity only, laps are not included. A structural engineer sets the diameter, spacing and number of bars from the load calculation.
+🌐 <b>Tilni tanlang / Выберите язык / Choose a language</b>¦🌐 <b>Tilni tanlang / Выберите язык / Choose a language</b>¦🌐 <b>Tilni tanlang / Выберите язык / Choose a language</b>
+✅ Til: O‘zbekcha¦✅ Язык: Русский¦✅ Language: English
+📝 <b>Arxitektura testi</b>¦📝 <b>Тест по архитектуре</b>¦📝 <b>Architecture quiz</b>
+Savollar faqat amaldagi ShNQ bandlaridan tuzilgan: jami {} ta savol.¦Вопросы составлены только по пунктам действующих ШНК: всего {}.¦All questions come from clauses of the current SHNQ codes: {} in total.
+Har testda 10 ta savol. Javobdan keyin to‘g‘ri qiymat, band raqami va asl matni chiqadi.¦В каждом тесте 10 вопросов. После ответа покажу верное значение, номер пункта и его текст.¦Each quiz has 10 questions. After each answer you will see the right value, the clause number and its text.
+Mavzuni tanlang:¦Выберите тему:¦Choose a topic:
+📝 <b>{}</b>  •  savol {}/{}¦📝 <b>{}</b>  •  вопрос {}/{}¦📝 <b>{}</b>  •  question {}/{}
+✅ <b>To‘g‘ri!</b> {}¦✅ <b>Верно!</b> {}¦✅ <b>Correct!</b> {}
+❌ <b>Noto‘g‘ri.</b> Siz tanladingiz: {}¦❌ <b>Неверно.</b> Ваш ответ: {}¦❌ <b>Wrong.</b> You chose: {}
+✅ To‘g‘ri javob: <b>{}</b>¦✅ Верный ответ: <b>{}</b>¦✅ Correct answer: <b>{}</b>
+🔖 <b>{}, {}-band</b>¦🔖 <b>{}, пункт {}</b>¦🔖 <b>{}, clause {}</b>
+📊 Hisob: {} / {}¦📊 Счёт: {} / {}¦📊 Score: {} / {}
+🏁 <b>Test tugadi!</b>¦🏁 <b>Тест завершён!</b>¦🏁 <b>Quiz finished!</b>
+Mavzu: {}¦Тема: {}¦Topic: {}
+Natija: <b>{} / {}</b> ({}%)¦Результат: <b>{} / {}</b> ({}%)¦Result: <b>{} / {}</b> ({}%)
+🥇 A’lo! ShNQ ni juda yaxshi bilasiz.¦🥇 Отлично! Вы прекрасно знаете ШНК.¦🥇 Excellent! You know SHNQ very well.
+🥈 Yaxshi! Ozgina takrorlash qoldi.¦🥈 Хорошо! Осталось немного повторить.¦🥈 Good! Just a little revision left.
+🥉 O‘rtacha. Xatolaringizni ko‘rib chiqing.¦🥉 Средне. Разберите свои ошибки.¦🥉 Fair. Review your mistakes.
+📖 Bu mavzuni qayta o‘qib chiqing, keyin yana urinib ko‘ring.¦📖 Перечитайте эту тему и попробуйте снова.¦📖 Read this topic again and retry.
+❗ <b>Xatolaringiz</b>¦❗ <b>Ваши ошибки</b>¦❗ <b>Your mistakes</b>
+👍 Xato yo‘q!¦👍 Ошибок нет!¦👍 No mistakes!
+🏆 <b>Natijalarim</b>¦🏆 <b>Мои результаты</b>¦🏆 <b>My results</b>
+Hali test ishlamagansiz. Mavzuni tanlab boshlang.¦Вы ещё не проходили тест. Выберите тему и начните.¦You have not taken a quiz yet. Choose a topic and start.
+📝 Ishlangan testlar: {}¦📝 Пройдено тестов: {}¦📝 Quizzes taken: {}
+🎯 O‘rtacha natija: {}%¦🎯 Средний результат: {}%¦🎯 Average result: {}%
+🥇 Eng yaxshi natija: {}%¦🥇 Лучший результат: {}%¦🥇 Best result: {}%
+👥 Botdagi o‘rningiz: {} / {}¦👥 Ваше место в боте: {} / {}¦👥 Your rank in the bot: {} / {}
+{}: {} / {} ({}%)¦{}: {} / {} ({}%)¦{}: {} / {} ({}%)
+Bu test eskirgan. Yangisini boshlang.¦Этот тест устарел. Начните новый.¦This quiz has expired. Start a new one.
+Bu savolga javob berilgan.¦На этот вопрос уже отвечено.¦This question is already answered.
+ℹ️ Bu bo‘limning batafsil matni hozircha o‘zbekcha.¦ℹ️ Подробный текст этого раздела пока на узбекском.¦ℹ️ The detailed text of this section is in Uzbek for now.
+{}-band, {}-jadval¦Пункт {}, таблица {}¦Clause {}, table {}
+{}-band¦Пункт {}¦Clause {}

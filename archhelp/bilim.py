@@ -20,7 +20,7 @@ from knowledge.revit_installation import REVIT_INSTALLATION
 from knowledge.revit_tips import REVIT_TIPS
 from knowledge.revit_tools import REVIT_TOOLS
 
-from . import baza, menyu, shnq
+from . import ai, baza, menyu, shnq, til
 from .matn import bolak, sodda
 
 e = partial(escape, quote=False)
@@ -46,26 +46,45 @@ BOLIM = {
     "💡 AutoCAD maslahatlari": ("🔸", AUTOCAD_TIPS, menyu.autocad, None),
     "📐 AutoCAD sozlamalari": ("🔘", AUTOCAD_SETTINGS, menyu.autocad, None),
 }
+QISQA = {"🛠️ AutoCAD buyruqlari", "🔧 Revit Tools", "📏 Revit o‘lchamlar"}
 SARLAVHA = dict(kategoriya="📂 Kategoriya", shortcut="⚡ Qisqa buyruq", buyruq="⌨️ Buyruq", vazifasi="📖 Vazifasi", tushuntirish="📚 Tushuntirish",
                 sabab="🔴 Sabab", yechim="🛠 Yechim", ishlatish="⌨️ Ishlatish", tavsiya="✅ Tavsiya", qadamlar="🪜 Qadamlar", misol="📌 Misol",
                 arxitektura="🏗 Arxitekturada", foyda="🎯 Foydasi", maslahat="💡 Maslahat", parametr="📐 Parametr", qollanish="🏢 Qo‘llanishi",
                 hujjat="📚 Hujjat", band="🔖 Band", izoh="📋 Izoh")
 
 
-def batafsil(bolim, nom):
+def yoqlar(bolim, nom):
+    """Lug'atda tarjimasi yo'q qatorlar."""
+    v = BOLIM[bolim][1][nom]
+    if til.TIL.get() == "uz" or bolim in QISQA:
+        return []
+    return [str(y).strip() for k in SARLAVHA if k in v and k not in ("shortcut", "buyruq", "ishlatish") for y in (v[k] if isinstance(v[k], (list, tuple)) else str(v[k]).split("\n")) if str(y).strip() and not til.bormi(str(y))]
+
+
+def batafsil(bolim, nom, tj=None):
+    tj = tj or {}
     belgi, d, _, yt = BOLIM[bolim]
     v = d[nom]
     t = [f"{belgi} <b>{e(nom)}</b>"]
     if v.get("qiymat") is not None:
         q = v["qiymat"]
         t.append(f"📏 <b>Qiymat:</b> {e(str(q).replace('.', ',') if isinstance(q, float) else str(q))} {e(v.get('birlik') or '')} ({e(v.get('chegara') or '-')})")
+    chet, uzb = til.TIL.get() != "uz", False
     for k, s in SARLAVHA.items():
         x = v.get(k)
         if not x:
             continue
+        if chet and k not in ("shortcut", "buyruq", "ishlatish", "hujjat", "band", "kategoriya"):
+            x = [tj.get(str(y).strip(), y) for y in x] if isinstance(x, (list, tuple)) else "\n".join(tj.get(y.strip(), y) for y in str(x).split("\n"))
+            if not all(til.bormi(str(y)) or str(y).strip() in tj.values() for y in (x if isinstance(x, (list, tuple)) else str(x).split("\n"))):
+                if bolim in QISQA:                          # asosiy ma'lumot tarjima qilingan, qo'shimcha o'zbekcha izoh chiqmaydi
+                    continue
+                uzb = True
         if isinstance(x, (list, tuple)):
             x = "\n".join((f"{i}. {y}" if k in ("yechim", "qadamlar") else f"• {y}") for i, y in enumerate(x, 1))
         t.append(f"<b>{s}:</b>\n{e(str(x))}")
+    if uzb:
+        t.append("ℹ️ Bu bo‘limning batafsil matni hozircha o‘zbekcha.")
     tug = []
     if yt:
         q = nom if nom.lower().startswith(("revit", "autocad", "autodesk")) else yt.split()[0] + " " + nom
@@ -124,6 +143,9 @@ def tugma(bolim, nom):
 TESKARI = {tugma(b, k): (b, k) for b, x in BOLIM.items() for k in x[1]}
 
 
+til.teskari_qosh(list(TESKARI) + [f"📂 {x}" for x in dict.fromkeys(v["kategoriya"] for v in REVIT_DIMENSIONS.values())])
+
+
 async def royxat(m, state, bolim, p=0, kat=None):
     if bolim == "📏 Revit o‘lchamlar" and not kat:
         K = kategoriyalar()
@@ -146,7 +168,10 @@ async def royxat(m, state, bolim, p=0, kat=None):
 
 
 async def korsat(m, bolim, nom):
-    t, k = batafsil(bolim, nom)
+    L = yoqlar(bolim, nom)
+    if L and ai.BOR:
+        await m.bot.send_chat_action(m.chat.id, "typing")
+    t, k = batafsil(bolim, nom, await ai.tarjima(L, til.TIL.get()) if L else None)
     B = bolak(t)
     for i, x in enumerate(B):
         await m.answer(x, reply_markup=k if i == len(B) - 1 else None, disable_web_page_preview=True)
@@ -190,7 +215,7 @@ async def _ichida(m: Message, state: FSMContext):
         return await royxat(m, state, b, p + (1 if m.text == KEYIN else -1), kat)
     if m.text.startswith("📂 ") and m.text[2:] in kategoriyalar():
         return await royxat(m, state, b, 0, m.text[2:])
-    R = qidir(m.text, [b])
+    R = qidir(m.text, [b]) or qidir(til.savol(m.text), [b])
     if not R:
         return await m.answer("🔎 Bu bo‘limda topilmadi. Boshqacha yozib ko‘ring yoki ro‘yxatdan tanlang.")
     if len(R) == 1:

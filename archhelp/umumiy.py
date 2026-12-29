@@ -8,7 +8,7 @@ from aiogram.filters import Command, CommandStart
 from aiogram.fsm.context import FSMContext
 from aiogram.types import CallbackQuery, Message
 
-from . import baza, bilim, menyu, shnq
+from . import baza, bilim, menyu, shnq, til
 from .sozlama import ADMIN_ID, KANAL
 
 r, oxirgi = Router(), Router()
@@ -45,6 +45,10 @@ class Obuna(BaseMiddleware):
             return
         if isinstance(ev, Message) and ev.chat.type != "private":
             return
+        if isinstance(ev, CallbackQuery) and (ev.data == "obuna" or ev.data.startswith("til:")):
+            return await handler(ev, data)
+        if isinstance(ev, Message) and (ev.text or "").startswith("/start") and not baza.til(u.id):      # birinchi kirishda avval til
+            return await ev.answer(til.TANLA, reply_markup=til.tugma)
         if isinstance(ev, CallbackQuery) and ev.data == "obuna":
             return await handler(ev, data)
         if not await obunami(data["bot"], u.id):
@@ -54,7 +58,13 @@ class Obuna(BaseMiddleware):
 
 
 SALOM = ("🏗 <b>ARCHHELP ga xush kelibsiz!</b>\n\nArxitektura, Revit va AutoCAD bo‘yicha yordamchingiz.\n\n• Revit va AutoCAD xatolari, buyruqlari\n• Qurilish hisoblagichlari\n• ShNQ / QMQ bandlarini qidirish\n"
-         "• Rasm bo‘yicha 3D model topish\n\n💡 Tugma bosmasdan ham yozavering, o‘zim topib beraman. Masalan: <i>Revit sekin ishlayapti</i>")
+         "• ShNQ bo‘yicha arxitektura testi\n• Rasm yoki nom bo‘yicha 3D model topish\n\n💡 Tugma bosmasdan ham yozavering, o‘zim topib beraman. Masalan: <i>Revit sekin ishlayapti</i>")
+
+
+async def salom(m, uid):
+    if not await obunami(m.bot, uid):
+        return await m.answer(SORA, reply_markup=menyu.obuna)
+    await m.answer(SALOM, reply_markup=menyu.bosh)
 
 
 @r.message(CommandStart())
@@ -104,15 +114,16 @@ async def _qidiruv(m: Message, state: FSMContext):
     if m.text in (menyu.ORQAGA, "⬅️ Ortga", bilim.OLDIN, bilim.KEYIN, "🔄 Qayta hisoblash"):
         await state.clear()
         return await m.answer("🏠 Bosh menyu", reply_markup=menyu.bosh)
-    R = bilim.qidir(m.text, n=7)
-    S = shnq.qidir(m.text, 2) if len(m.text) > 5 else []
+    q = til.savol(m.text)
+    R = bilim.qidir(m.text, n=7) or (bilim.qidir(q, n=7) if q != m.text else [])
+    S = shnq.qidir(q, 2) if len(m.text) > 5 else []
     if not R and not S:
         return await m.answer("🤔 Topa olmadim. Bo‘limni tanlang yoki boshqacha yozib ko‘ring.", reply_markup=menyu.bosh)
     if R:
         await m.answer("🔎 Shularni topdim, tanlang:", reply_markup=menyu.kb([[bilim.tugma(*x)] for x in R] + [[menyu.BOSH]]))
     if S:
         x = S[0]
-        await m.answer(f"📚 ShNQ’da ham bor:\n\n{shnq.yozuv(x, m.text, 1)}\n\nTo‘liq qidirish: «📚 SHNQ / QMQ» bo‘limi.", disable_web_page_preview=True, reply_markup=None if R else menyu.bosh)
+        await m.answer(f"📚 ShNQ’da ham bor:\n\n{shnq.yozuv(x, q, 1)}\n\nTo‘liq qidirish: «📚 SHNQ / QMQ» bo‘limi.", disable_web_page_preview=True, reply_markup=None if R else menyu.bosh)
 
 
 @oxirgi.message()

@@ -1,4 +1,5 @@
 """AI yordamchi (OpenAI). Kalit bo'lmasa yoki xato bersa, bot baribir ishlayveradi."""
+import json
 import logging
 from functools import partial
 from html import escape
@@ -31,7 +32,7 @@ Yo'nalishlaring: arxitektura, qurilish, Revit, AutoCAD, 3ds Max, BIM, materialla
 - Bilmasang, ochiq ayt. ShNQ/QMQ band raqami yoki me'yoriy qiymatni xotiradan aytma: "SHNQ / QMQ" bo'limidan qidirishni maslahat ber.
 - Yuk ko'taruvchi konstruksiyalarda malakali konstruktor tekshiruvi kerakligini ayt.
 - Markdown belgilarini (**, #) ishlatma, oddiy matn yoz."""
-SHNQ_QOIDA = """Sen ShNQ/QMQ bo'yicha yordamchisan. FAQAT berilgan parchalar asosida o'zbekcha javob ber.
+SHNQ_QOIDA = """Sen ShNQ/QMQ bo'yicha yordamchisan. FAQAT berilgan parchalar asosida savol qaysi tilda bo'lsa (o'zbekcha, ruscha yoki inglizcha), o'sha tilda javob ber.
 Raqam, band yoki qoidani o'ylab topma. Savoldagi bino turi va obyektga mos kelmaydigan parchani ishlatma.
 Parchalarda aniq javob bo'lmasa, "Berilgan bandlarda bu savolga aniq javob yo'q" deb yoz.
 Format: avval 1-2 gapda javob, keyin yangi qatorda "Asos: hujjat kodi, band". Markdown ishlatma."""
@@ -61,6 +62,29 @@ async def javob(uid, tarix, qoida=QOIDA):
                      f"«{OPENAI_MODEL}» modeli topilmadi, .env da OPENAI_MODEL ni o‘zgartiring" if "model" in s else str(x)[:200])
             return f"❌ AI ishlamadi. Sabab (faqat admin ko‘radi): {sabab}", False
         return "❌ AI hozir javob bera olmadi. Birozdan keyin urinib ko‘ring.", False
+
+
+async def tarjima(L, t):
+    """Bilim bazasidagi o'zbekcha qatorlarni tarjima qiladi va bazada eslab qoladi: har bir qator faqat bir marta tarjima qilinadi."""
+    global _cl
+    d = baza.tarjima_ol(t, L)
+    yoq = [x for x in dict.fromkeys(L) if x not in d]
+    if yoq and BOR:
+        try:
+            if _cl is None:
+                from openai import AsyncOpenAI
+                _cl = AsyncOpenAI(api_key=OPENAI_API_KEY, timeout=60, max_retries=1)
+            x = await _cl.responses.create(model=OPENAI_MODEL, input=json.dumps(yoq, ensure_ascii=False), instructions=f"Translate each string of this JSON array from Uzbek to {'Russian' if t == 'ru' else 'English'}. "
+                                           "The topic is Revit, AutoCAD and construction. Keep command, menu and tool names as they are. Return only a JSON array of the same length, same order.")
+            s = x.output_text
+            y = json.loads(s[s.index("["):s.rindex("]") + 1])
+            if len(y) == len(yoq) and all(isinstance(z, str) and z.strip() for z in y):
+                y = dict(zip(yoq, y))
+                baza.tarjima_yoz(t, y)
+                d.update(y)
+        except Exception as x:
+            logging.error("Tarjima xatosi: %s: %s", type(x).__name__, str(x)[:200])
+    return d
 
 
 @r.message(F.text == "🤖 AI yordamchi")
