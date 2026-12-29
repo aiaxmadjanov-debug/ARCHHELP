@@ -130,11 +130,11 @@ async def _bosh(m: Message, state: FSMContext):
 @r.message(F.text == "📋 Hujjatlar ro‘yxati")
 async def _royxat(m: Message):
     R = _c.execute("SELECT kod,nom,url FROM hujjat WHERE ozgartirish=0 ORDER BY kod").fetchall()
-    for x in bolak(f"📋 <b>Bazadagi hujjatlar</b> ({len(R)} ta)\n\n" + "\n".join(f"• <a href=\"{u}\">{e(k)}</a> {e(n[:80])}" for k, n, u in R)):
+    for x in bolak(f"📋 <b>Bazadagi hujjatlar</b> ({len(R)} ta)\n\n" + "\n".join(f"• <a href=\"{u}\">{e(k)}</a> {e(n if len(n) < 95 else n[:92].rsplit(' ', 1)[0] + '…')}" for k, n, u in R)):
         await m.answer(x, disable_web_page_preview=True)
 
 
-@r.message(Shnq.savol, F.text, ~F.text.in_(menyu.ASOSIY), ~F.text.startswith("/"))
+@r.message(Shnq.savol, F.text, ~F.text.in_(menyu.CHIQISH), ~F.text.startswith("/"))
 async def _savol(m: Message, state: FSMContext):
     R = qidir(m.text)
     baza.amal("SHNQ")

@@ -25,3 +25,6 @@ YANGI ShNQ QO'SHISH: shnq_catalog ga hujjat qo'shilgach, python shnq_bazasini_qu
 YANGI 3D MODELLAR: pip install -r requirements-vosita.txt, keyin python telegram_model_search.py (Telegram akkaunt kerak, faqat kompyuterda)
 
 .env va *.session fayllarini hech kimga bermang.
+
+SERVER: https://archhelp.onrender.com (Render). Kodni yangilash: serverga_yuklash.bat, 2-3 daqiqada o'zi yangilanadi.
+Server ishlab turganda start_bot.bat ni ochmang.

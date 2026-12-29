@@ -13,6 +13,8 @@ ASOSIY = {"🏗 Revit", "📐 AutoCAD", "🔧 AutoCAD", "🧮 Hisoblagich", "�
           "❌ Revit xatolari", "⚙️ Revit o‘rnatish", "💡 Revit maslahatlari", "🔧 Revit Tools", "🧩 Revit Families", "📏 Revit o‘lchamlar",
           "🛠️ AutoCAD buyruqlari", "❌ AutoCAD xatolari", "💡 AutoCAD maslahatlari", "📐 AutoCAD sozlamalari", "📋 Hujjatlar ro‘yxati"}
 
+CHIQISH = ASOSIY | {ORQAGA, "⬅️ Ortga", "◀️ Oldingi", "Keyingi ▶️", "🔄 Qayta hisoblash"}      # erkin matn deb qabul qilinmaydi
+
 
 def kb(qatorlar, yozish=None):
     return ReplyKeyboardMarkup(keyboard=[[KeyboardButton(text=t) for t in q] for q in qatorlar],

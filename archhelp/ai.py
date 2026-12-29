@@ -67,7 +67,8 @@ async def javob(uid, tarix, qoida=QOIDA):
 async def _bosh(m: Message, state: FSMContext):
     await state.clear()
     if not BOR:
-        return await m.answer("🤖 AI yordamchi hozircha ulanmagan.")
+        izoh = "\n\n🔧 <i>Admin uchun: serverdagi Environment bo‘limiga OPENAI_API_KEY qo‘shing.</i>" if m.from_user.id == ADMIN_ID else ""
+        return await m.answer("🤖 <b>AI yordamchi</b> vaqtincha ishlamayapti.\n\nSavolingizni shu yerga yozavering: Revit, AutoCAD va ShNQ bazasidan o‘zim topib beraman." + izoh, reply_markup=menyu.bosh)
     await state.set_state(AI.suhbat)
     await m.answer(f"🤖 <b>AI yordamchi</b>\n\nArxitektura, qurilish, Revit yoki AutoCAD bo‘yicha savolingizni yozing.\nKuniga {AI_KUNLIK} ta savol.", reply_markup=menyu.kb([[YANGI, menyu.BOSH]], "Savolingizni yozing"))
 
@@ -78,7 +79,7 @@ async def _yangi(m: Message, state: FSMContext):
     await m.answer("🧹 Suhbat tozalandi. Yangi savolingizni yozing.")
 
 
-@r.message(AI.suhbat, F.text, ~F.text.in_(menyu.ASOSIY), ~F.text.startswith("/"))
+@r.message(AI.suhbat, F.text, ~F.text.in_(menyu.CHIQISH), ~F.text.startswith("/"))
 async def _savol(m: Message, state: FSMContext):
     await m.bot.send_chat_action(m.chat.id, ChatAction.TYPING)
     h = (await state.get_data()).get("h", [])[-8:] + [{"role": "user", "content": m.text[:4000]}]
