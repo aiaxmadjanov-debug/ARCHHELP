@@ -111,3 +111,4 @@ Keyingi ▶️¦Следующая ▶️¦Next ▶️
 🔄 Natijani yangilash¦🔄 Обновить результат¦🔄 Refresh results
 📄 PDF (chop etish uchun)¦📄 PDF (для печати)¦📄 PDF (for printing)
 ✏️ Ismni o‘zgartirish¦✏️ Изменить имя¦✏️ Change the name
+👑 Admin panel¦👑 Админ-панель¦👑 Admin dashboard

@@ -17,6 +17,9 @@ CREATE TABLE IF NOT EXISTS amal(kun TEXT, bolim TEXT, soni INTEGER, PRIMARY KEY(
 
 if "til" not in [x[1] for x in _c.execute("PRAGMA table_info(users)")]:
     _c.execute("ALTER TABLE users ADD COLUMN til TEXT")
+if "ban" not in [x[1] for x in _c.execute("PRAGMA table_info(users)")]:
+    _c.execute("ALTER TABLE users ADD COLUMN ban INTEGER DEFAULT 0")
+_c.execute("CREATE TABLE IF NOT EXISTS harakat(id INTEGER, vaqt TEXT, tur TEXT, PRIMARY KEY(id,vaqt,tur))")      # ketdi / qaytdi
 _c.execute("CREATE TABLE IF NOT EXISTS test(id INTEGER, vaqt TEXT, mavzu TEXT, ball INTEGER, jami INTEGER)")
 _c.execute("CREATE TABLE IF NOT EXISTS tarjima(til TEXT, uz TEXT, matn TEXT, PRIMARY KEY(til,uz))")
 _c.execute("CREATE TABLE IF NOT EXISTS korilgan(id INTEGER, savol TEXT, PRIMARY KEY(id,savol))")
@@ -41,10 +44,11 @@ def til(uid):
 
 
 def til_yoz(u, t):
-    saqla(u)
+    y = saqla(u)
     _c.execute("UPDATE users SET til=? WHERE id=?", (t, u.id))
     _c.commit()
     _til[u.id] = t
+    return y
 
 
 def tarjima_ol(t, L):
@@ -113,7 +117,7 @@ def soz_yoz(uid, eslat=None, ism=None):
 
 
 def eslatilsin(sana):
-    return [x[0] for x in _q("SELECT s.id FROM sozlama s JOIN users u ON u.id=s.id WHERE s.eslat=1 AND u.faol=1 AND s.id NOT IN (SELECT id FROM kun WHERE sana=?)", sana)]
+    return [x[0] for x in _q("SELECT s.id FROM sozlama s JOIN users u ON u.id=s.id WHERE s.eslat=1 AND u.faol=1 AND u.ban=0 AND s.id NOT IN (SELECT id FROM kun WHERE sana=?)", sana)]
 
 
 def kun_yoz(uid, sana, togri):
@@ -210,6 +214,10 @@ def _hozir():
     return datetime.now(TZ).strftime("%Y-%m-%d %H:%M")
 
 
+def _aniq():
+    return datetime.now(TZ).strftime("%Y-%m-%d %H:%M:%S")
+
+
 def eski_json():
     """Eski users.json dagi odamlarni bir marta ko'chiradi."""
     for p in (BOT_DIR / "users.json", BOT_DIR.parent / "users.json"):
@@ -224,10 +232,16 @@ def eski_json():
 
 
 def saqla(u):
+    """Odamni yozib qo'yadi. Birinchi marta kelgan bo'lsa "keldi", ketib qaytgan bo'lsa "qaytdi" qaytaradi."""
+    x = _c.execute("SELECT faol FROM users WHERE id=?", (u.id,)).fetchone()
+    tur = "keldi" if not x else None if x[0] else "qaytdi"
+    if tur == "qaytdi":
+        _c.execute("INSERT OR IGNORE INTO harakat VALUES(?,?,?)", (u.id, _aniq(), tur))
     _c.execute("""INSERT INTO users(id,username,ism,kelgan,oxirgi) VALUES(?,?,?,?,?)
         ON CONFLICT(id) DO UPDATE SET username=excluded.username, ism=excluded.ism, oxirgi=excluded.oxirgi, faol=1""",
-               (u.id, u.username, u.first_name or "", _hozir(), _hozir()))
+               (u.id, u.username, u.full_name or "", _hozir(), _hozir()))
     _c.commit()
+    return tur
 
 
 def amal(bolim):
@@ -245,25 +259,72 @@ def ai_qosh(uid):
     _c.commit()
 
 
-def idlar():
-    return [r[0] for r in _c.execute("SELECT id FROM users WHERE faol=1")]
+def idlar(t=None):
+    return [r[0] for r in _c.execute("SELECT id FROM users WHERE faol=1 AND ban=0 AND (? IS NULL OR COALESCE(til,'uz')=?)", (t, t))]
 
 
 def ochir(uid):
-    _c.execute("UPDATE users SET faol=0 WHERE id=?", (uid,))
+    """Odam botni to'xtatgan. Hozirgina ketgan bo'lsa True."""
+    x = _c.execute("UPDATE users SET faol=0 WHERE id=? AND faol=1", (uid,)).rowcount
+    if x:
+        _c.execute("INSERT OR IGNORE INTO harakat VALUES(?,?,'ketdi')", (uid, _aniq()))
     _c.commit()
+    return bool(x)
 
 
-def hisobot():
-    q = lambda s, *a: _c.execute(s, a).fetchone()[0]
-    hafta = (datetime.now(TZ) - timedelta(days=7)).strftime("%Y-%m-%d")
-    return dict(jami=q("SELECT COUNT(*) FROM users"), bugun=q("SELECT COUNT(*) FROM users WHERE oxirgi>=?", kun()),
-                hafta=q("SELECT COUNT(*) FROM users WHERE oxirgi>=?", hafta), yangi=q("SELECT COUNT(*) FROM users WHERE kelgan>=?", kun()),
-                bolim=_c.execute("SELECT bolim,SUM(soni) s FROM amal WHERE kun>=? GROUP BY 1 ORDER BY 2 DESC LIMIT 8", (hafta,)).fetchall())
+# ---------------- admin panel
+def odam(uid):
+    x = _q("SELECT id,username,ism,kelgan,oxirgi,faol,til,ban FROM users WHERE id=?", uid)
+    return dict(zip(("id", "username", "ism", "kelgan", "oxirgi", "faol", "til", "ban"), x[0])) if x else None
+
+
+def odamlar(ketgan=False):
+    """Yangi kelganlar oldinda; ketgan=True bo'lsa oxirgi ketganlar."""
+    if ketgan:
+        return _q("SELECT u.id,u.ism,u.username,u.faol,COALESCE(MAX(h.vaqt),'') v FROM users u LEFT JOIN harakat h ON h.id=u.id AND h.tur='ketdi' WHERE u.faol=0 GROUP BY u.id ORDER BY v DESC,u.id")
+    return _q("SELECT id,ism,username,faol,kelgan FROM users ORDER BY kelgan DESC,id")
+
+
+_ban = {x[0] for x in _c.execute("SELECT id FROM users WHERE ban=1")}
+
+
+def banmi(uid):
+    return uid in _ban
+
+
+def ban_yoz(uid, b):
+    _y("UPDATE users SET ban=? WHERE id=?", int(b), uid)
+    (_ban.add if b else _ban.discard)(uid)
+
+
+def sonlar(dan, gacha="9999"):
+    q = lambda s, *a: _c.execute(s, a).fetchone()[0] or 0
+    return dict(keldi=q("SELECT COUNT(*) FROM users WHERE kelgan>=? AND kelgan<?", dan, gacha), ketdi=q("SELECT COUNT(*) FROM harakat WHERE tur='ketdi' AND vaqt>=? AND vaqt<?", dan, gacha),
+                qaytdi=q("SELECT COUNT(*) FROM harakat WHERE tur='qaytdi' AND vaqt>=? AND vaqt<?", dan, gacha), kirdi=q("SELECT COUNT(*) FROM users WHERE oxirgi>=? AND oxirgi<?", dan, gacha),
+                test=q("SELECT COUNT(*) FROM test WHERE vaqt>=? AND vaqt<?", dan, gacha), kunjavob=q("SELECT COUNT(*) FROM kun WHERE sana>=? AND sana<?", dan, gacha))
+
+
+def umumiy_son():
+    q = lambda s: _c.execute(s).fetchone()[0] or 0
+    return dict(jami=q("SELECT COUNT(*) FROM users"), faol=q("SELECT COUNT(*) FROM users WHERE faol=1"), ban=q("SELECT COUNT(*) FROM users WHERE ban=1"),
+                til=dict(_q("SELECT COALESCE(til,'-'),COUNT(*) FROM users WHERE faol=1 GROUP BY 1")), sert=q("SELECT COUNT(*) FROM sert"), duel=q("SELECT COUNT(*) FROM duel"),
+                duel_n=q("SELECT COUNT(*) FROM duel_n WHERE ball IS NOT NULL"), test=q("SELECT COUNT(*) FROM test"), testchi=q("SELECT COUNT(DISTINCT id) FROM test"), eslat=q("SELECT COUNT(*) FROM sozlama WHERE eslat=1"))
+
+
+def bolimlar(dan, n=8):
+    return _q("SELECT bolim,SUM(soni) FROM amal WHERE kun>=? GROUP BY 1 ORDER BY 2 DESC LIMIT ?", dan, n)
+
+
+def test_mavzular():
+    return _q("SELECT mavzu,COUNT(*),100.0*SUM(ball)/SUM(jami) FROM test GROUP BY 1 ORDER BY 2 DESC")
+
+
+def jadval():
+    return _q("SELECT u.id,u.ism,u.username,u.til,u.kelgan,u.oxirgi,u.faol,u.ban,(SELECT COUNT(*) FROM test t WHERE t.id=u.id),(SELECT COUNT(*) FROM sert s WHERE s.id=u.id) FROM users u ORDER BY u.kelgan,u.id")
 
 
 def belgi():
-    return _c.execute("SELECT COUNT(*),SUM(faol),SUM(unicode(COALESCE(til,'-'))),(SELECT COUNT(*) FROM test),(SELECT COUNT(*) FROM kun),(SELECT COUNT(*)+COUNT(ball) FROM duel_n),(SELECT GROUP_CONCAT(kod||ism) FROM sert),(SELECT SUM(eslat) FROM sozlama) FROM users").fetchone()
+    return _c.execute("SELECT COUNT(*),SUM(faol),SUM(unicode(COALESCE(til,'-'))),(SELECT COUNT(*) FROM test),(SELECT COUNT(*) FROM kun),(SELECT COUNT(*)+COUNT(ball) FROM duel_n),(SELECT GROUP_CONCAT(kod||ism) FROM sert),(SELECT SUM(eslat) FROM sozlama),SUM(ban),(SELECT COUNT(*) FROM harakat),(SELECT GROUP_CONCAT(kalit||qiymat) FROM holat) FROM users").fetchone()
 
 
 def nusxa():
@@ -280,17 +341,18 @@ def qosh_fayldan(yol, birlashtir=False):
     """Zaxirani qo'shadi. birlashtir=True bo'lsa, hozirgi ma'lumot ustun turadi."""
     k = sqlite3.connect(yol)
     ust = [x[1] for x in k.execute("PRAGMA table_info(users)")]
-    R = k.execute(f"SELECT id,username,ism,kelgan,oxirgi,faol,{'til' if 'til' in ust else 'NULL'} FROM users").fetchall()
+    R = k.execute(f"SELECT id,username,ism,kelgan,oxirgi,faol,{'til' if 'til' in ust else 'NULL'},{'ban' if 'ban' in ust else '0'} FROM users").fetchall()
     T = k.execute("SELECT * FROM test").fetchall() if k.execute("SELECT 1 FROM sqlite_master WHERE name='test'").fetchone() else []
     A = k.execute("SELECT kun,bolim,soni FROM amal").fetchall()
-    _c.executemany(f"INSERT OR {'IGNORE' if birlashtir else 'REPLACE'} INTO users(id,username,ism,kelgan,oxirgi,faol,til) VALUES(?,?,?,?,?,?,?)", R)
+    _c.executemany(f"INSERT OR {'IGNORE' if birlashtir else 'REPLACE'} INTO users(id,username,ism,kelgan,oxirgi,faol,til,ban) VALUES(?,?,?,?,?,?,?,?)", R)
     _c.executemany("UPDATE users SET til=? WHERE id=? AND til IS NULL", [(x[6], x[0]) for x in R if x[6]])
     bor = set(_c.execute("SELECT * FROM test").fetchall())
     _c.executemany("INSERT INTO test VALUES(?,?,?,?,?)", [x for x in T if x not in bor])
-    for j, n in (("tarjima", 3), ("korilgan", 2), ("sozlama", 3), ("kun", 3), ("duel", 5), ("duel_n", 7), ("sert", 8), ("holat", 2)):
+    for j, n in (("tarjima", 3), ("korilgan", 2), ("sozlama", 3), ("kun", 3), ("duel", 5), ("duel_n", 7), ("sert", 8), ("holat", 2), ("harakat", 3)):
         if k.execute("SELECT 1 FROM sqlite_master WHERE name=?", (j,)).fetchone():
             _c.executemany(f"INSERT OR IGNORE INTO {j} VALUES({','.join('?' * n)})", k.execute(f"SELECT * FROM {j}").fetchall())
     _til.clear()
+    _ban.update(x[0] for x in _c.execute("SELECT id FROM users WHERE ban=1"))
     _c.executemany("INSERT OR IGNORE INTO amal VALUES(?,?,?)", A)
     _c.commit()
     k.close()

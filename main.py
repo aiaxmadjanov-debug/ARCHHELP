@@ -7,7 +7,7 @@ from logging.handlers import RotatingFileHandler
 from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
 from aiogram.exceptions import TelegramUnauthorizedError
-from aiogram.types import BotCommand, ErrorEvent
+from aiogram.types import BotCommand, BotCommandScopeChat, ErrorEvent
 
 from archhelp import admin, ai, baza, bilim, hisob, modellar, oyin, server, shnq, sinov, til, umumiy
 from archhelp.sozlama import ADMIN_ID, BOT_TOKEN, DATA_DIR, PORT
@@ -72,9 +72,15 @@ async def main():
     if PORT and not await server.navbat(bot):
         await asyncio.Event().wait()                         # port ochiq turadi, lekin bot xabarlarini olmaydi
     await bot.delete_webhook()
-    await bot.set_my_commands([BotCommand(command="start", description="Botni ishga tushirish"), BotCommand(command="til", description="Til / Язык / Language"), BotCommand(command="yordam", description="Yordam")])
+    B = [BotCommand(command="start", description="Botni ishga tushirish"), BotCommand(command="til", description="Til / Язык / Language"), BotCommand(command="yordam", description="Yordam")]
+    await bot.set_my_commands(B)
+    try:
+        await bot.set_my_commands(B + [BotCommand(command="admin", description="👑 Admin panel")], scope=BotCommandScopeChat(chat_id=ADMIN_ID))
+    except Exception as x:
+        logging.warning("Admin buyrug'i qo'shilmadi: %s", x)
     logging.info("ARCHHELP ishga tushdi: @%s", u.username)
-    fon = []
+    fon = [asyncio.create_task(admin.xabarchi(bot))]
+    dp.shutdown.register(admin.tushir)
     if PORT:                                                 # faqat serverda
         await server.tikla(bot)
         fon.append(asyncio.create_task(server.zaxirachi(bot)))

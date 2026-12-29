@@ -351,3 +351,5 @@ Ism Familiya¦Имя Фамилия¦First and last name
 QR kod orqali uning haqiqiyligini tekshirsa bo‘ladi.¦Подлинность можно проверить по QR-коду.¦Its authenticity can be checked with the QR code.
 ✅ <b>Sertifikat haqiqiy</b>¦✅ <b>Сертификат подлинный</b>¦✅ <b>The certificate is genuine</b>
 ❌ Bunday raqamli sertifikat topilmadi.¦❌ Сертификат с таким номером не найден.¦❌ No certificate with this number was found.
+⛔ Siz botdan foydalana olmaysiz.¦⛔ Вы не можете пользоваться ботом.¦⛔ You cannot use this bot.
+📩 <b>ARCHHELP adminidan xabar:</b>¦📩 <b>Сообщение от администратора ARCHHELP:</b>¦📩 <b>Message from the ARCHHELP admin:</b>

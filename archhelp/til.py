@@ -10,7 +10,8 @@ from aiogram import BaseMiddleware, F, Router
 from aiogram.filters import Command
 from aiogram.types import CallbackQuery, InlineKeyboardButton as IB, InlineKeyboardMarkup, Message, ReplyKeyboardMarkup
 
-from . import baza
+from . import baza, menyu
+from .sozlama import ADMIN_ID
 
 TIL = ContextVar("til", default="uz")
 _N = {"ru": 0, "en": 1}
@@ -109,6 +110,8 @@ def _kb(k, t):
 async def chiqish(make_request, bot, method):
     """Botdan chiqayotgan har bir xabar shu yerdan o'tadi."""
     t = TIL.get()
+    if getattr(method, "chat_id", None) == ADMIN_ID and getattr(method, "reply_markup", None) == menyu.bosh:      # adminga qo'shimcha tugma
+        method = method.model_copy(update={"reply_markup": menyu.bosh_admin})
     if t != "uz":
         u = {}
         if isinstance(getattr(method, "text", None), str):
@@ -172,11 +175,11 @@ async def _til(m: Message):
 
 @r.callback_query(F.data.startswith("til:"))
 async def _tanladi(c: CallbackQuery, state):
-    from . import umumiy
+    from . import admin, umumiy
     t = c.data[4:]
     if t not in ("uz", "ru", "en"):
         return await c.answer()
-    baza.til_yoz(c.from_user, t)
+    admin.xabarla(baza.til_yoz(c.from_user, t), c.from_user)
     TIL.set(t)
     await state.clear()
     await c.answer(matn("✅ Til: O‘zbekcha"))

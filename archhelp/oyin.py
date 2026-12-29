@@ -139,7 +139,7 @@ async def _har_kim(bot, U, ish):
 
 async def soat(bot):
     """Kun savoli (har kuni) va haftalik reyting (dushanba) vaqtini kuzatadi."""
-    from . import server
+    from . import admin, server
     await asyncio.sleep(150)                                 # ishga tushishda zaxira to'liq tiklanib olsin
     while True:
         try:
@@ -149,6 +149,10 @@ async def soat(bot):
                 await _har_kim(bot, baza.eslatilsin(s), lambda m: kun_yubor(m, s))
                 if server.MANZIL:
                     await server.saqla(bot)
+            if h.hour >= admin.HISOBOT_SOAT and baza.holat("hisobot") != s:
+                baza.holat("hisobot", s)
+                if admin.yoqiq("kunlik"):
+                    await bot.send_message(ADMIN_ID, admin.kunlik(s))
             if h.weekday() == 0 and SOAT <= h.hour < 21 and baza.holat("hafta") != s:
                 baza.holat("hafta", s)
                 t = hafta_post(baza.hafta_boshi(1))
@@ -165,8 +169,14 @@ MEDAL = ["🥇", "🥈", "🥉"]
 _kk = lambda s, k=0: (datetime.strptime(s, "%Y-%m-%d") + timedelta(days=k)).strftime("%d.%m")
 
 
+def ochiq(s):
+    """Reyting hammaga ko'rinadi: familiyaning faqat bosh harfi chiqadi."""
+    a = qisqa(s).split(" ")
+    return a[0] + (f" {a[1][0]}." if len(a) > 1 and a[1][0].isalpha() else "")
+
+
 def jadval(R, n=10):
-    return "\n".join(f"{MEDAL[i] if i < 3 else f'{i + 1}.'} {e(qisqa(x[1]))} — <b>{x[2]}</b>" for i, x in enumerate(R[:n]))
+    return "\n".join(f"{MEDAL[i] if i < 3 else f'{i + 1}.'} {e(ochiq(x[1]))} — <b>{x[2]}</b>" for i, x in enumerate(R[:n]))
 
 
 def hafta_post(b):

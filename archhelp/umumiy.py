@@ -9,7 +9,7 @@ from aiogram.filters import Command, CommandStart
 from aiogram.fsm.context import FSMContext
 from aiogram.types import CallbackQuery, Message
 
-from . import baza, bilim, menyu, shnq, til
+from . import admin, baza, bilim, menyu, shnq, til
 
 KUTGAN = {}                                                  # havola bilan kelgan odam: til va obunadan keyin davom etadi
 from .sozlama import ADMIN_ID, KANAL
@@ -48,17 +48,20 @@ class Obuna(BaseMiddleware):
             return
         if isinstance(ev, Message) and ev.chat.type != "private":
             return
+        if baza.banmi(u.id):
+            return await (ev.answer("⛔ Siz botdan foydalana olmaysiz.") if isinstance(ev, Message) else ev.answer("⛔ Siz botdan foydalana olmaysiz.", show_alert=True))
         if isinstance(ev, CallbackQuery) and (ev.data == "obuna" or ev.data.startswith("til:")):
             return await handler(ev, data)
         if isinstance(ev, Message) and (ev.text or "").startswith("/start ") and re.fullmatch(r"/start [ds]_[A-Z0-9]{4,12}", ev.text):
             KUTGAN[u.id] = ev.text[7:]
         if isinstance(ev, Message) and (ev.text or "").startswith("/start") and not baza.til(u.id):      # birinchi kirishda avval til
+            admin.xabarla(baza.saqla(u), u, KUTGAN.get(u.id))
             return await ev.answer(til.TANLA, reply_markup=til.tugma)
         if isinstance(ev, CallbackQuery) and ev.data == "obuna":
             return await handler(ev, data)
         if not await obunami(data["bot"], u.id):
             return await (ev.answer(SORA, reply_markup=menyu.obuna) if isinstance(ev, Message) else ev.answer("🔒 Avval kanalga a’zo bo‘ling!", show_alert=True))
-        baza.saqla(u)
+        admin.xabarla(baza.saqla(u), u, KUTGAN.get(u.id))
         return await handler(ev, data)
 
 
@@ -103,7 +106,7 @@ async def _bosh(m: Message, state: FSMContext):
 async def _tek(c: CallbackQuery):
     if not await obunami(c.bot, c.from_user.id):
         return await c.answer("❌ Siz hali kanalga a’zo bo‘lmagansiz!", show_alert=True)
-    baza.saqla(c.from_user)
+    admin.xabarla(baza.saqla(c.from_user), c.from_user)
     await c.answer("✅ Obuna tasdiqlandi!")
     await c.message.answer(SALOM, reply_markup=menyu.bosh)
     await havola(c.message, c.from_user)
