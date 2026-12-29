@@ -1,17 +1,15 @@
 """Menyu, profil, reyting, do'kon, kunlik sovg'a, guruhga qo'shilish va admin."""
 import asyncio
-import logging
 import random
 from datetime import datetime
 
 from aiogram import BaseMiddleware, F, Router
-from aiogram.exceptions import TelegramForbiddenError
 from aiogram.filters import Command, CommandObject, CommandStart
 from aiogram.types import CallbackQuery, ChatMemberUpdated, KeyboardButton, Message, ReplyKeyboardMarkup
 
 from archhelp.sozlama import ADMIN_ID
 
-from . import juft, ombor
+from . import juft, odob, ombor, panel
 from .changalzor import BIZOH, BUYUM, TOSH, Changalzor
 from .chizma import FIGURA
 from .asos import DARAJA, FAOL, IB, KB, OYIN, T, XONA, YUTUQ, bugungi, daraja, e, havola, ism, orin, rasm_yubor, yubor, yutuq
@@ -25,6 +23,7 @@ MENYU = _kb([OYIN["chz"]], [OYIN["tqq"]], ["👥 Guruhga qo‘shish", "🏆 Reyt
 QOIDA = {
     "chz": "Zar tashlab, xavfli yo‘ldan o‘tasiz. Ibodatxonaga birinchi yetgan yutadi!\n\n🟢 oldinga, 🔴 orqaga, 🕳 boshiga\n🪜 arqon yuqoriga, 🐍 ilon pastga\n🐯 xavf: hamma birga qochadi, ❤️ 3 ta\n❓ jumboq, ✊ duel, 🌀 sehr\n🎁 qutida buyum, 💎 xazinada tosh\n\nYo‘l 50 dan 500 katakkacha. Yakka, do‘stlar bilan yoki jamoa bo‘lib o‘ynaladi.",
     "tqq": "Tosh qaychini, qaychi qog‘ozni, qog‘oz toshni yengadi. 3 ta raund yutgan g‘olib bo‘ladi.\n\n🤖 Bot odatingizni kuzatadi, bir xil bosavermang 😏\n👥 Guruhda turnir bo‘ladi: oxirida bitta chempion qoladi."}
+MENYU_ADMIN = MENYU.model_copy(update={"keyboard": [[KeyboardButton(text="👑 Admin panel")]] + MENYU.keyboard})
 DOKON = [("🍀", 40), ("⚡", 60), ("🌟", 80), ("🐺", 120), ("🦁", 120), ("🦅", 150), ("🐉", 250), ("🚀", 300), ("💎", 500), ("🦄", 700)]
 
 
@@ -38,14 +37,36 @@ class Yoz(BaseMiddleware):
         if m is None:
             return
         sh = m.chat.type == "private"
+        if isinstance(ev, Message) and not (sh and u.id == ADMIN_ID) and await odob.tekshir(ev):      # admin panelda taqiqlangan so'z qo'sha olsin
+            return
         if sh or isinstance(ev, CallbackQuery) or m.chat.id in FAOL or (ev.text or "").startswith("/"):
             tur = ombor.saqla(u, sh)
             if tur:
-                navbat(tur, u.id, u.full_name, u.username)
+                panel.navbat(tur, u.id, u.full_name, u.username)
             if not sh:
                 if ombor.guruh(m.chat.id, m.chat.title):
-                    navbat("guruh", m.chat.id, m.chat.title)
+                    panel.navbat("guruh", m.chat.id, m.chat.title)
+        o = ombor.odam(u.id)
+        if o and o["ban"]:
+            return await _yoq(ev, sh, "⛔ Siz bu botda o‘ynay olmaysiz.")
+        q = odob.jazoda(u.id, m.chat.id)
+        if q:
+            return await _yoq(ev, sh, f"🔇 So‘kinganingiz uchun yana {q} daqiqa o‘ynay olmaysiz.")
         return await handler(ev, data)
+
+
+async def _yoq(ev, sh, t):
+    if isinstance(ev, CallbackQuery):
+        await ev.answer(t, show_alert=True)
+    elif sh:
+        await ev.answer(t)
+
+
+@r.edited_message(F.text | F.caption)
+async def _tahrir(m: Message):
+    """Xabarni keyin so'kinishga o'zgartirib qo'yish ham o'tmaydi."""
+    if m.from_user and not m.from_user.is_bot and m.from_user.id != m.chat.id:
+        await odob.tekshir(m)
 
 
 # ================================================================ BOSH MENYU
@@ -222,6 +243,16 @@ async def _sstop(m: Message):
     o.v.cancel()
 
 
+@r.message(Command("sokinish"), GURUHDA)
+async def _sokinish(m: Message):
+    """Guruh admini nazoratni yoqadi yoki o'chiradi."""
+    if (await m.bot.get_chat_member(m.chat.id, m.from_user.id)).status not in ("creator", "administrator"):
+        return await m.answer("Buni faqat guruh admini o‘zgartira oladi.")
+    y = odob.yoqiqmi(m.chat.id)
+    ombor.holat(f"odob{m.chat.id}", "0" if y else "1")
+    await m.answer("🔕 So‘kinish nazorati o‘chirildi. Qayta yoqish: /sokinish" if y else "🛡 So‘kinish nazorati yoqildi: so‘kingan xabar o‘chiriladi, 3-ogohlantirishda 1 soatga cheklanadi.")
+
+
 @r.callback_query(F.data.startswith("o:"))
 async def _tugma(c: CallbackQuery):
     _, k, x = c.data.split(":", 2)
@@ -362,97 +393,31 @@ async def _toshlar(m: Message):
 @r.message(Command("yordam", "help"))
 async def _yordam(m: Message):
     await m.answer("❓ <b>Qanday o‘ynaladi?</b>\n\n" + "\n\n".join(f"<b>{OYIN[k]}</b>\n{v}" for k, v in QOIDA.items()) + "\n\n<b>🎒 Buyumlar</b>\n" + "\n".join(f"{BUYUM[k][0]} {BUYUM[k][1]}: {BIZOH[k]}" for k in BUYUM)
-                   + "\n\n<b>🎖 Sardor</b>\nJamoa a’zolari o‘z sardorini ovoz bilan saylaydi. U yo‘l uzunligini tanlaydi, buyumlarni ishlatadi, uxlab qolgan a’zo o‘rniga zar tashlaydi.\n\n<b>🎲 Zar</b>\nZarni Telegram serveri tashlaydi, bot unga ta’sir qilolmaydi.\n\n<b>Guruhda</b>: /oyin menyu, /reyting reyting, /stop to‘xtatish.\n\n🪙 Tangalar faqat o‘yin uchun, ular pulga almashtirilmaydi.")
+                   + "\n\n<b>🎖 Sardor</b>\nJamoa a’zolari o‘z sardorini ovoz bilan saylaydi. U yo‘l uzunligini tanlaydi, buyumlarni ishlatadi, uxlab qolgan a’zo o‘rniga zar tashlaydi.\n\n<b>🎲 Zar</b>\nZarni Telegram serveri tashlaydi, bot unga ta’sir qilolmaydi.\n\n<b>Guruhda</b>: /oyin menyu, /reyting reyting, /stop to‘xtatish, /sokinish so‘kinish nazorati.\n\n🛡 So‘kinish taqiqlanadi: xabar o‘chiriladi, 3-ogohlantirishda 1 soatga cheklanasiz.\n\n🪙 Tangalar faqat o‘yin uchun, ular pulga almashtirilmaydi.")
 
 
 # ================================================================ GURUHGA QO'SHILISH, KELDI/KETDI
-_NAV = []
-
-
-def navbat(tur, i, nom, un=None):
-    if i != ADMIN_ID:
-        _NAV.append((tur, i, nom, un))
-
-
-_B = {"keldi": "🟢 Yangi o‘yinchi", "qaytdi": "🔵 Qaytib keldi", "ketdi": "🔴 Botdan chiqib ketdi", "guruh": "🟣 Yangi guruh", "guruhdan": "⚫ Guruhdan chiqarildi"}
-
-
-async def tushir(bot):
-    while _NAV:
-        L = _NAV[:20]
-        del _NAV[:20]
-        n, g = ombor.q("SELECT (SELECT COUNT(*) FROM odam WHERE faol=1 AND shaxsiy=1),(SELECT COUNT(*) FROM guruh WHERE faol=1)")[0]
-        kim = lambda x: (e(x[2] or "") if x[0].startswith("guruh") else f'<a href="tg://user?id={x[1]}">{e(x[2] or "Ismsiz")}</a>') + (f" (@{x[3]})" if x[3] else "")
-        await yubor(bot, ADMIN_ID, "\n".join(f"{_B[x[0]]}: {kim(x)}" for x in L) + f"\n\n👥 O‘yinchilar: {n}   💬 Guruhlar: {g}")
-
-
 @r.my_chat_member()
 async def _azo(ev: ChatMemberUpdated):
     s = ev.new_chat_member.status
     if ev.chat.type == "private":
         if s == "kicked":
             if ombor.ketdi(ev.from_user.id):
-                navbat("ketdi", ev.from_user.id, ev.from_user.full_name, ev.from_user.username)
+                panel.navbat("ketdi", ev.from_user.id, ev.from_user.full_name, ev.from_user.username)
         elif s == "member" and ombor.odam(ev.from_user.id):
             t = ombor.saqla(ev.from_user, True)
             if t:
-                navbat(t, ev.from_user.id, ev.from_user.full_name, ev.from_user.username)
+                panel.navbat(t, ev.from_user.id, ev.from_user.full_name, ev.from_user.username)
         return
     if ev.chat.type not in ("group", "supergroup"):
         return
     if s in ("left", "kicked"):
         ombor.guruh(ev.chat.id, ev.chat.title, 0)
-        return navbat("guruhdan", ev.chat.id, ev.chat.title)
+        return panel.navbat("guruhdan", ev.chat.id, ev.chat.title)
     if ombor.guruh(ev.chat.id, ev.chat.title):
-        navbat("guruh", ev.chat.id, ev.chat.title)
+        panel.navbat("guruh", ev.chat.id, ev.chat.title)
     if ev.old_chat_member.status in ("left", "kicked"):
-        await yubor(ev.bot, ev.chat.id, "🎮 <b>Salom! Zerikish tugadi.</b>\n\n🌴 Changalzorda jamoa bo‘lib sarguzasht, ✊ Tosh-Qaychi-Qog‘oz turniri... Har hafta guruh chempioni aniqlanadi 👑\n\nNima o‘ynaymiz?", guruh_menyusi())
-
-
-# ================================================================ ADMIN
-@r.message(Command("admin"), SHAXSIY, F.from_user.id == ADMIN_ID)
-async def _admin(m: Message):
-    x = lambda s, *a: ombor.q(s, *a)[0][0] or 0
-    s = ombor.bugun()
-    S = ombor.q("SELECT oyin,SUM(oynadi) n FROM stat GROUP BY 1 ORDER BY 2 DESC")
-    G = ombor.q("SELECT nom FROM guruh WHERE faol=1 ORDER BY kelgan DESC LIMIT 10")
-    await m.answer(f"👑 <b>Game Time: hisobot</b>\n\n👥 O‘yinchilar: <b>{x('SELECT COUNT(*) FROM odam WHERE faol=1 AND shaxsiy=1')}</b> ta\n🟢 Bugun qo‘shildi: {x('SELECT COUNT(*) FROM odam WHERE shaxsiy=1 AND kelgan>=?', s)} ta\n🔴 Chiqib ketgan: {x('SELECT COUNT(*) FROM odam WHERE faol=0')} ta\n"
-                   f"🔥 Bugun o‘ynadi: {x('SELECT COUNT(DISTINCT id) FROM vazifa WHERE sana=?', s)} ta\n💬 Guruhlar: {x('SELECT COUNT(*) FROM guruh WHERE faol=1')} ta\n🎮 Hozir ketayotgan o‘yinlar: {len(XONA)} ta"
-                   + ("\n\n<b>O‘yinlar</b> (ishtirok soni)\n" + "\n".join(f"{OYIN.get(a, a)}: {b}" for a, b in S) if S else "") + ("\n\n<b>Oxirgi guruhlar</b>\n" + "\n".join("• " + e(g[0] or "") for g in G) if G else "") + "\n\n📣 Hammaga xabar: xabarni yozing, keyin unga javob qilib /xabar deb yozing.")
-
-
-@r.message(Command("xabar"), SHAXSIY, F.from_user.id == ADMIN_ID)
-async def _xabar(m: Message):
-    if not m.reply_to_message:
-        return await m.answer("Avval xabarni yozing, keyin unga javob qilib /xabar deb yozing.")
-    n = ombor.q("SELECT COUNT(*) FROM odam WHERE faol=1 AND shaxsiy=1 AND id<>?", ADMIN_ID)[0][0]
-    await m.reply_to_message.reply(f"👆 Shu xabar {n} ta o‘yinchiga yuborilsinmi?", reply_markup=KB([T("✅ Yuborish", f"xb:{m.reply_to_message.message_id}"), T("❌ Bekor", "xb:0")]))
-
-
-_YUB = set()
-
-
-@r.callback_query(F.data.startswith("xb:"), F.from_user.id == ADMIN_ID)
-async def _xb(c: CallbackQuery):
-    i = int(c.data[3:])
-    await c.answer()
-    if not i or i in _YUB:
-        return await c.message.edit_text("❌ Bekor qilindi." if not i else "Bu xabar yuborilgan.")
-    _YUB.add(i)
-    await c.message.edit_text("⏳ Yuborilmoqda...")
-    ok = yoq = 0
-    for (u,) in ombor.q("SELECT id FROM odam WHERE faol=1 AND shaxsiy=1 AND id<>?", ADMIN_ID):
-        try:
-            await c.bot.copy_message(u, c.message.chat.id, i)
-            ok += 1
-        except TelegramForbiddenError:
-            ombor.ketdi(u)
-            yoq += 1
-        except Exception as x:
-            logging.warning("O'yin xabari %s: %s", u, x)
-            yoq += 1
-        await asyncio.sleep(.05)
-    await c.message.answer(f"✅ Yuborildi: {ok} ta\n🔴 Yetib bormadi: {yoq} ta")
+        await yubor(ev.bot, ev.chat.id, "🎮 <b>Salom! Zerikish tugadi.</b>\n\n🌴 Changalzorda jamoa bo‘lib sarguzasht, ✊ Tosh-Qaychi-Qog‘oz turniri... Har hafta guruh chempioni aniqlanadi 👑\n\n🛡 So‘kinishni ham kuzataman: xabarni o‘chirib, ogohlantiraman. Buning uchun meni <b>admin</b> qiling va xabarlarni o‘chirish hamda foydalanuvchini cheklash huquqini bering.\n\nNima o‘ynaymiz?", guruh_menyusi())
 
 
 # ================================================================ HAFTA CHEMPIONI

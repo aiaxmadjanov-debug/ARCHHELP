@@ -45,7 +45,10 @@ def fon(ish):
 
 
 async def kutish(make_request, bot, method):
-    """Telegram "sekinroq" desa, kutib qayta yuboradi."""
+    """Telegram "sekinroq" desa, kutib qayta yuboradi. Adminning menyusiga panel tugmasini qo'shadi."""
+    from . import umumiy
+    if getattr(method, "chat_id", None) == umumiy.ADMIN_ID and getattr(method, "reply_markup", None) == umumiy.MENYU:
+        method = method.model_copy(update={"reply_markup": umumiy.MENYU_ADMIN})
     for _ in range(3):
         try:
             return await make_request(bot, method)

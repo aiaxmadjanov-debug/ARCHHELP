@@ -10,7 +10,7 @@ from pathlib import Path
 
 from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
-from aiogram.types import BotCommand, BotCommandScopeAllGroupChats, BotCommandScopeAllPrivateChats, BufferedInputFile, ErrorEvent, FSInputFile, InputProfilePhotoStatic
+from aiogram.types import BotCommand, BotCommandScopeAllGroupChats, BotCommandScopeAllPrivateChats, BotCommandScopeChat, BufferedInputFile, ErrorEvent, FSInputFile, InputProfilePhotoStatic
 
 from archhelp.sozlama import ADMIN_ID, BOT_TOKEN, PORT
 
@@ -20,11 +20,11 @@ _h = {"bot": None, "dp": None, "soni": -1, "fon": []}
 
 
 def yigish():
-    from . import umumiy
+    from . import panel, umumiy
     dp = Dispatcher()
     dp.message.outer_middleware(umumiy.Yoz())
     dp.callback_query.outer_middleware(umumiy.Yoz())
-    dp.include_router(umumiy.r)
+    dp.include_routers(panel.r, umumiy.r)
 
     @dp.errors()
     async def xato(ev: ErrorEvent):
@@ -79,18 +79,22 @@ async def _bezak(bot, u):
 
 
 async def _soat(bot):
-    from . import ombor, umumiy
+    from . import ombor, panel, umumiy
     n = 0
     while True:
         await asyncio.sleep(4)
         n += 1
         try:
-            await umumiy.tushir(bot)
+            await panel.tushir(bot)
             if n % 15 == 0:
                 h = datetime.now(ombor.TZ)
                 if h.weekday() == 0 and 10 <= h.hour < 21 and ombor.holat("chempion") != ombor.dushanba():
                     ombor.holat("chempion", ombor.dushanba())
                     await umumiy.chempionlar(bot)
+                if h.hour >= panel.HISOBOT_SOAT and ombor.holat("hisobot") != ombor.bugun():
+                    ombor.holat("hisobot", ombor.bugun())
+                    if panel.yoqiq("kunlik"):
+                        await bot.send_message(ADMIN_ID, panel.kunlik())
             if PORT and (n == 30 or n % 450 == 0):           # ishga tushgach 2 daqiqada, keyin har yarim soatda
                 await saqla(bot)
         except Exception as x:
@@ -133,6 +137,10 @@ async def ishga(asosiy):
     except Exception as x:
         logging.warning("Buyruqlar ro'yxati: %s", x)
     await _bezak(bot, u)
+    try:
+        await bot.set_my_commands(K([("start", "🎮 Boshlash"), ("admin", "👑 Admin panel")] + G + [("yordam", "❓ Yordam")]), scope=BotCommandScopeChat(chat_id=ADMIN_ID))
+    except Exception as x:
+        logging.warning("Admin buyrug'i: %s", x)
     dp = yigish()
     _h.update(bot=bot, dp=dp)
     _h["fon"].append(asyncio.create_task(_soat(bot)))

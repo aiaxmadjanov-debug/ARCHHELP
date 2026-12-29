@@ -41,4 +41,6 @@ GAME TIME (o'yinlar boti)
   oyinlar/taxta.json     10 hududning kataklari (zona/ rasmlari bilan bir xil bo'lishi kerak)
   oyinlar/savol.txt      savollar: savol|to'g'ri javob|xato|xato|xato  (yangi qator qo'shsa bo'ladi)
   oyinlar/juft.py        Tosh-Qaychi-Qog'oz (bot yoki do'st bilan), turnir.py - guruh turniri
-  oyinlar/umumiy.py      menyu, profil, reyting, do'kon, /admin, /xabar
+  oyinlar/umumiy.py      menyu, profil, reyting, do'kon
+  oyinlar/panel.py       admin panel (/admin), keldi/ketdi xabarnomasi, kunlik hisobot 21:00 da
+  oyinlar/odob.py        so'kinish nazorati (guruhda yoqish/o'chirish: /sokinish)

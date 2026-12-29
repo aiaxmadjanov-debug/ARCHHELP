@@ -8,7 +8,11 @@ TZ = timezone(timedelta(hours=5))
 _c = sqlite3.connect(DATA_DIR / "oyin.db", check_same_thread=False)
 SXEMA = """
 CREATE TABLE IF NOT EXISTS odam(id INTEGER PRIMARY KEY, ism TEXT, username TEXT, kelgan TEXT, oxirgi TEXT, faol INTEGER DEFAULT 1, shaxsiy INTEGER DEFAULT 0,
-  tanga INTEGER DEFAULT 0, xp INTEGER DEFAULT 0, nishon TEXT DEFAULT '', bor TEXT DEFAULT '', sovga TEXT DEFAULT '', ketma INTEGER DEFAULT 0, seriya INTEGER DEFAULT 0, rekord INTEGER DEFAULT 0, yutuq TEXT DEFAULT '', figura TEXT DEFAULT '', sardor INTEGER DEFAULT 0);
+  tanga INTEGER DEFAULT 0, xp INTEGER DEFAULT 0, nishon TEXT DEFAULT '', bor TEXT DEFAULT '', sovga TEXT DEFAULT '', ketma INTEGER DEFAULT 0, seriya INTEGER DEFAULT 0, rekord INTEGER DEFAULT 0, yutuq TEXT DEFAULT '', figura TEXT DEFAULT '', sardor INTEGER DEFAULT 0, ban INTEGER DEFAULT 0);
+CREATE TABLE IF NOT EXISTS sok(id INTEGER, chat INTEGER, soni INTEGER, oxirgi REAL, gacha REAL, jami INTEGER, PRIMARY KEY(id,chat));
+CREATE TABLE IF NOT EXISTS taqiq(soz TEXT PRIMARY KEY);
+CREATE TABLE IF NOT EXISTS harakat(id INTEGER, vaqt TEXT, tur TEXT, PRIMARY KEY(id,vaqt,tur));
+CREATE TABLE IF NOT EXISTS kunlik(sana TEXT, tur TEXT, soni INTEGER, PRIMARY KEY(sana,tur));
 CREATE TABLE IF NOT EXISTS tosh(id INTEGER, tur INTEGER, soni INTEGER, PRIMARY KEY(id,tur));
 CREATE TABLE IF NOT EXISTS stat(id INTEGER, oyin TEXT, oynadi INTEGER, yutdi INTEGER, PRIMARY KEY(id,oyin));
 CREATE TABLE IF NOT EXISTS hafta(id INTEGER, chat INTEGER, hafta TEXT, ball INTEGER, PRIMARY KEY(id,chat,hafta));
@@ -49,18 +53,32 @@ def saqla(u, shaxsiy=False):
       u.id, u.full_name, u.username, hozir(), hozir(), int(shaxsiy))
     if not shaxsiy:
         return None
-    if x and not x[0][0]:
+    tur = "keldi" if not x or not x[0][1] else "qaytdi" if not x[0][0] else None
+    if tur == "qaytdi":
         y("UPDATE odam SET faol=1 WHERE id=?", u.id)
-        return "qaytdi"
-    return "keldi" if not x or not x[0][1] else None
+    if tur:
+        harakat(u.id, tur)
+    return tur
 
 
 def ketdi(uid):
-    return bool(y("UPDATE odam SET faol=0 WHERE id=? AND faol=1 AND shaxsiy=1", uid))
+    x = bool(y("UPDATE odam SET faol=0 WHERE id=? AND faol=1 AND shaxsiy=1", uid))
+    if x:
+        harakat(uid, "ketdi")
+    return x
+
+
+def harakat(i, tur):
+    """keldi / qaytdi / ketdi / guruh / guruhdan"""
+    y("INSERT OR IGNORE INTO harakat VALUES(?,?,?)", i, datetime.now(TZ).strftime("%Y-%m-%d %H:%M:%S"), tur)
+
+
+def hodisa(tur):
+    y("INSERT INTO kunlik VALUES(?,?,1) ON CONFLICT(sana,tur) DO UPDATE SET soni=soni+1", bugun(), tur)
 
 
 def odam(uid):
-    k = ("id", "ism", "username", "kelgan", "tanga", "xp", "nishon", "bor", "sovga", "ketma", "seriya", "rekord", "yutuq", "figura", "sardor")
+    k = ("id", "ism", "username", "kelgan", "tanga", "xp", "nishon", "bor", "sovga", "ketma", "seriya", "rekord", "yutuq", "figura", "sardor", "faol", "oxirgi", "ban", "shaxsiy")
     x = q(f"SELECT {','.join(k)} FROM odam WHERE id=?", uid)
     return dict(zip(k, x[0])) if x else None
 
@@ -77,6 +95,7 @@ def chek(kalit, chegara, n=1):
 
 
 def stat(uid, oyin, yutdi):
+    hodisa(oyin)
     y("INSERT INTO stat VALUES(?,?,1,?) ON CONFLICT(id,oyin) DO UPDATE SET oynadi=oynadi+1,yutdi=yutdi+excluded.yutdi", uid, oyin, int(yutdi))
 
 
@@ -98,6 +117,8 @@ def reyting(chat=0, hafta=None, n=10):
 
 def guruh(chat, nom, faol=1):
     yangi = not q("SELECT 1 FROM guruh WHERE id=? AND faol=1", chat)
+    if yangi == bool(faol):
+        harakat(chat, "guruh" if faol else "guruhdan")
     y("INSERT INTO guruh(id,nom,kelgan,faol) VALUES(?,?,?,?) ON CONFLICT(id) DO UPDATE SET nom=excluded.nom,faol=excluded.faol", chat, nom, hozir(), faol)
     return yangi
 
@@ -126,6 +147,9 @@ def tikla(yol):
         U = [x[1] for x in k.execute(f"PRAGMA table_info({j})") if x[1] in bor]
         if U:
             _c.executemany(f"INSERT OR REPLACE INTO {j}({','.join(U)}) VALUES({','.join('?' * len(U))})", k.execute(f"SELECT {','.join(U)} FROM {j}").fetchall())
+    if not _c.execute("SELECT 1 FROM harakat LIMIT 1").fetchone():      # eski zaxirada bu jadval yo'q edi
+        _c.execute("INSERT OR IGNORE INTO harakat SELECT id,kelgan||':00','keldi' FROM odam WHERE shaxsiy=1")
+        _c.execute("INSERT OR IGNORE INTO harakat SELECT id,kelgan||':00','guruh' FROM guruh WHERE faol=1")
     _c.commit()
     k.close()
     return q("SELECT COUNT(*) FROM odam")[0][0]
