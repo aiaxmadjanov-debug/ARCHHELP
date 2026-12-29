@@ -1,5 +1,6 @@
 """/start, majburiy obuna, bosh menyu va umumiy qidiruv."""
 import logging
+import re
 import time
 from html import escape as e
 
@@ -9,6 +10,8 @@ from aiogram.fsm.context import FSMContext
 from aiogram.types import CallbackQuery, Message
 
 from . import baza, bilim, menyu, shnq, til
+
+KUTGAN = {}                                                  # havola bilan kelgan odam: til va obunadan keyin davom etadi
 from .sozlama import ADMIN_ID, KANAL
 
 r, oxirgi = Router(), Router()
@@ -47,6 +50,8 @@ class Obuna(BaseMiddleware):
             return
         if isinstance(ev, CallbackQuery) and (ev.data == "obuna" or ev.data.startswith("til:")):
             return await handler(ev, data)
+        if isinstance(ev, Message) and (ev.text or "").startswith("/start ") and re.fullmatch(r"/start [ds]_[A-Z0-9]{4,12}", ev.text):
+            KUTGAN[u.id] = ev.text[7:]
         if isinstance(ev, Message) and (ev.text or "").startswith("/start") and not baza.til(u.id):      # birinchi kirishda avval til
             return await ev.answer(til.TANLA, reply_markup=til.tugma)
         if isinstance(ev, CallbackQuery) and ev.data == "obuna":
@@ -61,16 +66,26 @@ SALOM = ("🏗 <b>ARCHHELP ga xush kelibsiz!</b>\n\nArxitektura, Revit va AutoCA
          "• ShNQ bo‘yicha arxitektura testi\n• Rasm yoki nom bo‘yicha 3D model topish\n\n💡 Tugma bosmasdan ham yozavering, o‘zim topib beraman. Masalan: <i>Revit sekin ishlayapti</i>")
 
 
-async def salom(m, uid):
-    if not await obunami(m.bot, uid):
+async def salom(m, u):
+    if not await obunami(m.bot, u.id):
         return await m.answer(SORA, reply_markup=menyu.obuna)
     await m.answer(SALOM, reply_markup=menyu.bosh)
+    await havola(m, u)
+
+
+async def havola(m, u):
+    p = KUTGAN.pop(u.id, None)
+    if p:
+        from . import oyin
+        await oyin.havoladan(m, u, p)
 
 
 @r.message(CommandStart())
 async def _start(m: Message, state: FSMContext):
     await state.clear()
-    await m.answer(SALOM, reply_markup=menyu.bosh)
+    if m.from_user.id not in KUTGAN:
+        await m.answer(SALOM, reply_markup=menyu.bosh)
+    await havola(m, m.from_user)
 
 
 @r.message(Command("yordam", "help"))
@@ -91,6 +106,7 @@ async def _tek(c: CallbackQuery):
     baza.saqla(c.from_user)
     await c.answer("✅ Obuna tasdiqlandi!")
     await c.message.answer(SALOM, reply_markup=menyu.bosh)
+    await havola(c.message, c.from_user)
 
 
 @r.message(F.text.in_({"🎥 Videodarsliklar", "📚 Videodarsliklar"}))

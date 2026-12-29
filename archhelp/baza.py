@@ -21,6 +21,14 @@ _c.execute("CREATE TABLE IF NOT EXISTS test(id INTEGER, vaqt TEXT, mavzu TEXT, b
 _c.execute("CREATE TABLE IF NOT EXISTS tarjima(til TEXT, uz TEXT, matn TEXT, PRIMARY KEY(til,uz))")
 _c.execute("CREATE TABLE IF NOT EXISTS korilgan(id INTEGER, savol TEXT, PRIMARY KEY(id,savol))")
 _c.execute("CREATE TABLE IF NOT EXISTS rasm(nom TEXT PRIMARY KEY, fid TEXT)")
+_c.executescript("""
+CREATE TABLE IF NOT EXISTS sozlama(id INTEGER PRIMARY KEY, eslat INTEGER DEFAULT 0, ism TEXT);
+CREATE TABLE IF NOT EXISTS kun(id INTEGER, sana TEXT, togri INTEGER, PRIMARY KEY(id,sana));
+CREATE TABLE IF NOT EXISTS duel(kod TEXT PRIMARY KEY, egasi INTEGER, ism TEXT, savol TEXT, vaqt TEXT);
+CREATE TABLE IF NOT EXISTS duel_n(kod TEXT, id INTEGER, ism TEXT, boshi REAL, ball INTEGER, jami INTEGER, sekund INTEGER, PRIMARY KEY(kod,id));
+CREATE TABLE IF NOT EXISTS sert(kod TEXT PRIMARY KEY, id INTEGER, ism TEXT, mavzu TEXT, ball INTEGER, jami INTEGER, sana TEXT, til TEXT);
+CREATE TABLE IF NOT EXISTS holat(kalit TEXT PRIMARY KEY, qiymat TEXT);
+""")
 _c.commit()
 _til = {}
 
@@ -71,6 +79,113 @@ def rasm_ol(nom):
 def rasm_yoz(nom, fid):
     _c.execute("INSERT OR REPLACE INTO rasm VALUES(?,?)", (nom, fid))
     _c.commit()
+
+
+# ---------------- o'yinlar: kun savoli, bellashuv, reyting, sertifikat
+def _q(s, *a):
+    return _c.execute(s, a).fetchall()
+
+
+def _y(s, *a):
+    _c.execute(s, a)
+    _c.commit()
+
+
+def holat(k, v=None):
+    if v is None:
+        x = _q("SELECT qiymat FROM holat WHERE kalit=?", k)
+        return x[0][0] if x else None
+    _y("INSERT OR REPLACE INTO holat VALUES(?,?)", k, v)
+
+
+def soz(uid):
+    x = _q("SELECT eslat,ism FROM sozlama WHERE id=?", uid)
+    return x[0] if x else (0, None)
+
+
+def soz_yoz(uid, eslat=None, ism=None):
+    _c.execute("INSERT OR IGNORE INTO sozlama(id) VALUES(?)", (uid,))
+    if eslat is not None:
+        _c.execute("UPDATE sozlama SET eslat=? WHERE id=?", (eslat, uid))
+    if ism is not None:
+        _c.execute("UPDATE sozlama SET ism=? WHERE id=?", (ism, uid))
+    _c.commit()
+
+
+def eslatilsin(sana):
+    return [x[0] for x in _q("SELECT s.id FROM sozlama s JOIN users u ON u.id=s.id WHERE s.eslat=1 AND u.faol=1 AND s.id NOT IN (SELECT id FROM kun WHERE sana=?)", sana)]
+
+
+def kun_yoz(uid, sana, togri):
+    _y("INSERT OR IGNORE INTO kun VALUES(?,?,?)", uid, sana, int(togri))
+
+
+def kun_javob(uid, sana):
+    x = _q("SELECT togri FROM kun WHERE id=? AND sana=?", uid, sana)
+    return x[0][0] if x else None
+
+
+def kun_hammasi(sana):
+    n, t = _q("SELECT COUNT(*),COALESCE(SUM(togri),0) FROM kun WHERE sana=?", sana)[0]
+    return n, round(100 * t / n) if n else 0
+
+
+def ketma_ket(uid, bugun):
+    S = {x[0] for x in _q("SELECT sana FROM kun WHERE id=?", uid)}
+    d = datetime.strptime(bugun, "%Y-%m-%d")
+    if bugun not in S:
+        d -= timedelta(days=1)
+    n = 0
+    while d.strftime("%Y-%m-%d") in S:
+        n += 1
+        d -= timedelta(days=1)
+    return n
+
+
+def hafta_boshi(oldin=0):
+    d = datetime.now(TZ)
+    return (d - timedelta(days=d.weekday() + 7 * oldin)).strftime("%Y-%m-%d")
+
+
+def reyting(dan, gacha="9999"):
+    """[(id, ism, ball)]: testlar, bellashuvlar va kun savolidagi to'g'ri javoblar."""
+    return _q("""SELECT x.id, COALESCE(u.ism,''), SUM(b) s FROM (SELECT id,ball b FROM test WHERE vaqt>=? AND vaqt<? UNION ALL SELECT id,togri FROM kun WHERE sana>=? AND sana<?) x
+        LEFT JOIN users u ON u.id=x.id GROUP BY x.id HAVING s>0 ORDER BY s DESC, x.id""", dan, gacha, dan, gacha)
+
+
+def duel_yarat(kod, uid, ism, savol):
+    _y("INSERT INTO duel VALUES(?,?,?,?,?)", kod, uid, ism, savol, _hozir())
+
+
+def duel(kod):
+    x = _q("SELECT kod,egasi,ism,savol FROM duel WHERE kod=?", kod)
+    return x[0] if x else None
+
+
+def duel_boshla(kod, uid, ism, hozir):
+    _y("INSERT OR IGNORE INTO duel_n(kod,id,ism,boshi) VALUES(?,?,?,?)", kod, uid, ism, hozir)
+
+
+def duel_tugat(kod, uid, ball, jami, hozir):
+    _y("UPDATE duel_n SET ball=?,jami=?,sekund=CAST(?-boshi AS INTEGER) WHERE kod=? AND id=? AND ball IS NULL", ball, jami, hozir, kod, uid)
+
+
+def duel_natija(kod):
+    return _q("SELECT id,ism,ball,jami,sekund FROM duel_n WHERE kod=? AND ball IS NOT NULL ORDER BY ball DESC, sekund", kod)
+
+
+def test_eng(uid, mavzu):
+    x = _q("SELECT ball,jami FROM test WHERE id=? AND mavzu=? ORDER BY 1.0*ball/jami DESC, vaqt DESC LIMIT 1", uid, mavzu)
+    return x[0] if x else None
+
+
+def sert_ol(kod=None, uid=None, mavzu=None):
+    s = "SELECT kod,id,ism,mavzu,ball,jami,sana,til FROM sert WHERE "
+    return _q(s + "kod=?", kod) if kod else _q(s + "id=? AND mavzu=?", uid, mavzu) if mavzu else _q(s + "id=? ORDER BY rowid", uid)
+
+
+def sert_yoz(*a):
+    _y("INSERT OR REPLACE INTO sert VALUES(?,?,?,?,?,?,?,?)", *a)
 
 
 def test_yoz(uid, mavzu, ball, jami):
@@ -148,7 +263,7 @@ def hisobot():
 
 
 def belgi():
-    return _c.execute("SELECT COUNT(*),SUM(faol),SUM(unicode(COALESCE(til,'-'))),(SELECT COUNT(*) FROM test) FROM users").fetchone()
+    return _c.execute("SELECT COUNT(*),SUM(faol),SUM(unicode(COALESCE(til,'-'))),(SELECT COUNT(*) FROM test),(SELECT COUNT(*) FROM kun),(SELECT COUNT(*)+COUNT(ball) FROM duel_n),(SELECT GROUP_CONCAT(kod||ism) FROM sert),(SELECT SUM(eslat) FROM sozlama) FROM users").fetchone()
 
 
 def nusxa():
@@ -161,16 +276,18 @@ def nusxa():
     return b
 
 
-def qosh_fayldan(yol):
+def qosh_fayldan(yol, birlashtir=False):
+    """Zaxirani qo'shadi. birlashtir=True bo'lsa, hozirgi ma'lumot ustun turadi."""
     k = sqlite3.connect(yol)
     ust = [x[1] for x in k.execute("PRAGMA table_info(users)")]
     R = k.execute(f"SELECT id,username,ism,kelgan,oxirgi,faol,{'til' if 'til' in ust else 'NULL'} FROM users").fetchall()
     T = k.execute("SELECT * FROM test").fetchall() if k.execute("SELECT 1 FROM sqlite_master WHERE name='test'").fetchone() else []
     A = k.execute("SELECT kun,bolim,soni FROM amal").fetchall()
-    _c.executemany("INSERT OR REPLACE INTO users(id,username,ism,kelgan,oxirgi,faol,til) VALUES(?,?,?,?,?,?,?)", R)
-    if not _c.execute("SELECT COUNT(*) FROM test").fetchone()[0]:
-        _c.executemany("INSERT INTO test VALUES(?,?,?,?,?)", T)
-    for j, n in (("tarjima", 3), ("korilgan", 2)):
+    _c.executemany(f"INSERT OR {'IGNORE' if birlashtir else 'REPLACE'} INTO users(id,username,ism,kelgan,oxirgi,faol,til) VALUES(?,?,?,?,?,?,?)", R)
+    _c.executemany("UPDATE users SET til=? WHERE id=? AND til IS NULL", [(x[6], x[0]) for x in R if x[6]])
+    bor = set(_c.execute("SELECT * FROM test").fetchall())
+    _c.executemany("INSERT INTO test VALUES(?,?,?,?,?)", [x for x in T if x not in bor])
+    for j, n in (("tarjima", 3), ("korilgan", 2), ("sozlama", 3), ("kun", 3), ("duel", 5), ("duel_n", 7), ("sert", 8), ("holat", 2)):
         if k.execute("SELECT 1 FROM sqlite_master WHERE name=?", (j,)).fetchone():
             _c.executemany(f"INSERT OR IGNORE INTO {j} VALUES({','.join('?' * n)})", k.execute(f"SELECT * FROM {j}").fetchall())
     _til.clear()

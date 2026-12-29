@@ -315,3 +315,39 @@ Bu savolga javob berilgan.¦На этот вопрос уже отвечено.�
 🏗 Loyihada bu o‘lcham <b>{}</b> qabul qilingan. ShNQ talabiga mosmi?¦🏗 В проекте принято <b>{}</b>. Соответствует ли это ШНК?¦🏗 The project uses <b>{}</b>. Does it comply with SHNQ?
 📐 ShNQ bo‘yicha: <b>{}</b>¦📐 По ШНК: <b>{}</b>¦📐 By SHNQ: <b>{}</b>
 👀 Ko‘rgan savollaringiz: {} / {}¦👀 Просмотрено вопросов: {} / {}¦👀 Questions seen: {} / {}
+☀️ <b>Kun savoli</b>  •  {}¦☀️ <b>Вопрос дня</b>  •  {}¦☀️ <b>Question of the day</b>  •  {}
+✅ Bugungi savolga javob bergansiz. Keyingisi ertaga.¦✅ На сегодняшний вопрос вы ответили. Следующий завтра.¦✅ You have answered today's question. The next one is tomorrow.
+🔥 Ketma-ket: {} kun¦🔥 Дней подряд: {}¦🔥 Streak: {} days
+👥 Bugun javob berganlar: {}, to‘g‘ri topgani {}%¦👥 Ответили сегодня: {}, верно {}%¦👥 Answered today: {}, correct {}%
+Bu savolning kuni o‘tgan. Bugungi savolni oching.¦Этот вопрос уже прошёл. Откройте сегодняшний.¦This question has expired. Open today's question.
+🔔 Kun savoli har kuni 9:00 da keladi.¦🔔 Вопрос дня будет приходить каждый день в 9:00.¦🔔 The question will arrive every day at 9:00.
+🔕 Eslatma o‘chirildi.¦🔕 Напоминание отключено.¦🔕 The reminder is off.
+🏅 <b>Haftalik reyting</b>  ({} – {})¦🏅 <b>Рейтинг недели</b>  ({} – {})¦🏅 <b>Weekly ranking</b>  ({} – {})
+Bu hafta hali hech kim test ishlamadi. Birinchi bo‘ling!¦На этой неделе тест ещё никто не проходил. Будьте первым!¦Nobody has taken a quiz this week yet. Be the first!
+👤 Sizning o‘rningiz: {} / {}, ball: {}¦👤 Ваше место: {} / {}, баллы: {}¦👤 Your place: {} / {}, points: {}
+👤 Siz bu hafta hali ball olmadingiz.¦👤 На этой неделе у вас пока нет баллов.¦👤 You have no points this week yet.
+Har bir to‘g‘ri javob 1 ball. Dushanba kuni hisob yangidan boshlanadi.¦Каждый верный ответ — 1 балл. В понедельник счёт начинается заново.¦Each correct answer is 1 point. The count restarts on Monday.
+Havolani do‘stingizga yoki guruhga yuboring. Hammangizga bir xil 10 ta savol tushadi.¦Отправьте ссылку другу или в группу. Всем достанутся одинаковые 10 вопросов.¦Send the link to a friend or a group. Everyone gets the same 10 questions.
+Kim ko‘p topsa, o‘sha yutadi. Ball teng bo‘lsa, tezroq ishlagan oldinda turadi.¦Побеждает тот, кто ответит лучше. При равенстве выше тот, кто быстрее.¦The best score wins. If scores are equal, the faster player ranks higher.
+⚔️ <b>{} sizni bellashuvga chaqirdi!</b>¦⚔️ <b>{} вызывает вас на дуэль!</b>¦⚔️ <b>{} challenges you to a duel!</b>
+10 ta savol, hammasi ShNQ dan. Vaqt birinchi savoldan hisoblanadi.¦10 вопросов, все по ШНК. Время идёт с первого вопроса.¦10 questions, all from SHNQ. The clock starts with the first question.
+Tayyor bo‘lsangiz, boshlang.¦Если готовы, начинайте.¦Start when you are ready.
+⚔️ <b>Bellashuv</b>¦⚔️ <b>Дуэль</b>¦⚔️ <b>Duel</b>
+⚔️ <b>Bellashuv natijasi</b>¦⚔️ <b>Результаты дуэли</b>¦⚔️ <b>Duel results</b>
+Hali hech kim ishlamadi.¦Пока никто не сыграл.¦Nobody has played yet.
+⏳ Raqib kutilmoqda. Havolani yuboring.¦⏳ Ждём соперника. Отправьте ссылку.¦⏳ Waiting for an opponent. Send the link.
+Siz bu bellashuvda qatnashgansiz.¦Вы уже участвовали в этой дуэли.¦You have already played this duel.
+Bu bellashuv topilmadi. Yangisini boshlang.¦Дуэль не найдена. Начните новую.¦Duel not found. Start a new one.
+⚔️ <b>{} bellashuvni tugatdi!</b>¦⚔️ <b>{}: дуэль пройдена!</b>¦⚔️ <b>{} finished the duel!</b>
+🎓 <b>Sertifikat</b>¦🎓 <b>Сертификат</b>¦🎓 <b>Certificate</b>
+🎓 <b>Sertifikatlarim</b>¦🎓 <b>Мои сертификаты</b>¦🎓 <b>My certificates</b>
+Kerakligini tanlang:¦Выберите нужный:¦Choose one:
+Hali sertifikatingiz yo‘q. Istalgan mavzudagi testdan kamida 90% to‘plang, ismingiz yozilgan sertifikat beriladi.¦У вас пока нет сертификата. Наберите не менее 90% в тесте по любой теме, и получите именной сертификат.¦You have no certificate yet. Score at least 90% in a quiz on any topic to get one with your name.
+Sertifikat uchun shu mavzuda kamida 90% to‘plang.¦Для сертификата наберите по этой теме не менее 90%.¦Score at least 90% on this topic to get a certificate.
+Ism va familiyangizni yozing. Sertifikatga aynan shunday yoziladi.¦Напишите имя и фамилию. Именно так они будут в сертификате.¦Type your first and last name exactly as it should appear on the certificate.
+❌ Faqat harflar bilan yozing, 3 tadan 45 tagacha belgi. Masalan: Alisher Karimov¦❌ Пишите только буквами, от 3 до 45 символов. Например: Алишер Каримов¦❌ Use letters only, 3 to 45 characters. For example: Alisher Karimov
+Ism Familiya¦Имя Фамилия¦First and last name
+🎓 <b>Sertifikatingiz tayyor!</b>¦🎓 <b>Ваш сертификат готов!</b>¦🎓 <b>Your certificate is ready!</b>
+QR kod orqali uning haqiqiyligini tekshirsa bo‘ladi.¦Подлинность можно проверить по QR-коду.¦Its authenticity can be checked with the QR code.
+✅ <b>Sertifikat haqiqiy</b>¦✅ <b>Сертификат подлинный</b>¦✅ <b>The certificate is genuine</b>
+❌ Bunday raqamli sertifikat topilmadi.¦❌ Сертификат с таким номером не найден.¦❌ No certificate with this number was found.

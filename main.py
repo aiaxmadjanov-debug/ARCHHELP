@@ -9,7 +9,7 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.exceptions import TelegramUnauthorizedError
 from aiogram.types import BotCommand, ErrorEvent
 
-from archhelp import admin, ai, baza, bilim, hisob, modellar, server, shnq, sinov, til, umumiy
+from archhelp import admin, ai, baza, bilim, hisob, modellar, oyin, server, shnq, sinov, til, umumiy
 from archhelp.sozlama import ADMIN_ID, BOT_TOKEN, DATA_DIR, PORT
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", handlers=[
@@ -21,7 +21,7 @@ def yigish():
     for x in (til.Til(), umumiy.Obuna()):
         dp.message.outer_middleware(x)
         dp.callback_query.outer_middleware(x)
-    dp.include_routers(til.r, umumiy.r, admin.r, sinov.r, bilim.r, shnq.r, ai.r, modellar.r, hisob.r, umumiy.oxirgi)
+    dp.include_routers(til.r, umumiy.r, admin.r, sinov.r, oyin.r, bilim.r, shnq.r, ai.r, modellar.r, hisob.r, umumiy.oxirgi)
 
     @dp.errors()
     async def xato(ev: ErrorEvent):
@@ -85,6 +85,8 @@ async def main():
         await bot.send_message(ADMIN_ID, "✅ ARCHHELP ishga tushdi" + (f" (server, 24/7: {server.NOMI})" if PORT else " (kompyuter)"), disable_notification=True)
     except Exception:
         pass
+    oyin.BOT[0] = u.username
+    fon.append(asyncio.create_task(oyin.soat(bot)))
     await dp.start_polling(bot)
 
 

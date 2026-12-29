@@ -13,6 +13,10 @@ FAYLLAR
   archhelp/ai.py             AI yordamchi
   archhelp/admin.py          /stats va /xabar (faqat admin)
   archhelp/menyu.py          tugmalar
+  archhelp/til.py            uch til (lug'atlar: archhelp/tarjima/*.txt)
+  archhelp/sinov.py          arxitektura testi (savollar: tarjima/savol.txt, savol_uz.txt; rasmlar: rasm/)
+  archhelp/oyin.py           kun savoli, bellashuv, haftalik reyting, sertifikat
+  archhelp/sertifikat.py     sertifikat rasmi (fon va shriftlar: sert/)
   knowledge/                 Revit va AutoCAD ma'lumotlari
   shnq/shnq_baza.db          ShNQ qidiruv bazasi
   malumot/                   foydalanuvchilar bazasi va bot.log

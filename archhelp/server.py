@@ -20,19 +20,24 @@ ASOSIY = os.getenv("ASOSIY_SERVER", "https://archhelp.onrender.com").rstrip("/")
 BELGI = b"ARCHHELP bot ishlayapti"                       # serverning brauzerdagi javobi
 NOMI = (MANZIL or os.getenv("RAILWAY_PUBLIC_DOMAIN") or os.uname().nodename if hasattr(os, "uname") else "").replace("https://", "")
 _oxirgi = [None]
+_pin = [None]
 
 
-async def tikla(bot):
+async def tikla(bot, birlashtir=False):
     try:
         p = (await bot.get_chat(ADMIN_ID)).pinned_message
         if not (p and p.document and p.document.file_name == NOM):
             return logging.info("Zaxira topilmadi, baza noldan boshlanadi")
+        if birlashtir and p.message_id == _pin[0]:
+            return
         b = (await bot.download(p.document)).read()
         fd, yol = tempfile.mkstemp(suffix=".db")
         os.write(fd, b); os.close(fd)
-        n = baza.qosh_fayldan(yol)
+        n = baza.qosh_fayldan(yol, birlashtir)
+        _pin[0] = p.message_id
         os.unlink(yol)
-        _oxirgi[0] = baza.belgi()
+        if not birlashtir:
+            _oxirgi[0] = baza.belgi()
         logging.info("Zaxiradan tiklandi: %s foydalanuvchi", n)
     except Exception as x:
         logging.warning("Zaxirani tiklab bo'lmadi: %s", x)
@@ -46,7 +51,7 @@ async def saqla(bot):
         eski = (await bot.get_chat(ADMIN_ID)).pinned_message
         m = await bot.send_document(ADMIN_ID, BufferedInputFile(b, NOM), caption="💾 Foydalanuvchilar bazasi zaxirasi. Bu xabarni o‘chirmang.", disable_notification=True)
         await bot.pin_chat_message(ADMIN_ID, m.message_id, disable_notification=True)
-        _oxirgi[0] = h
+        _oxirgi[0], _pin[0] = h, m.message_id
         if eski and eski.document and eski.document.file_name == NOM:
             await bot.delete_message(ADMIN_ID, eski.message_id)
     except Exception as x:
@@ -55,9 +60,10 @@ async def saqla(bot):
 
 async def zaxirachi(bot):
     await asyncio.sleep(120)
+    await tikla(bot, birlashtir=True)                        # yangilanish paytida eski nusxa o'chayotib yuborgan oxirgi zaxira
     while True:
         await saqla(bot)
-        await asyncio.sleep(3 * 3600)
+        await asyncio.sleep(3600)
 
 
 async def uygoq():

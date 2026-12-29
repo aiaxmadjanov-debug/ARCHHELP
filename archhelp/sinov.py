@@ -66,7 +66,7 @@ def havza(mavzu=""):
 
 def mkb():
     M = [x for x in _M[1:] if havza(x)]
-    return menyu.kb([_M[:1]] + [M[i:i + 2] for i in range(0, len(M), 2)] + [[NATIJA], [menyu.BOSH]])
+    return menyu.kb([_M[:1], ["☀️ Kun savoli", "⚔️ Bellashuv"]] + [M[i:i + 2] for i in range(0, len(M), 2)] + [["🏅 Haftalik reyting", NATIJA], ["🎓 Sertifikatlarim", menyu.BOSH]])
 
 
 def _v(s):
@@ -96,7 +96,14 @@ def _bosh(d, javob=None):
 async def savol_ber(m, d):
     q, t = _bosh(d)
     V = [IB(text=_v(q["v"][j]), callback_data=f"t:{d['s']}:{d['i']}:{j}") for j in d["o"][d["i"]]]
-    kb = InlineKeyboardMarkup(inline_keyboard=[V[:2], V[2:]] if V[2:] else [V])
+    await rasmli(m, q, t, InlineKeyboardMarkup(inline_keyboard=[V[:2], V[2:]] if V[2:] else [V]))
+
+
+def tartib(q):
+    return random.sample(range(4), 4) if len(q["v"]) > 2 else ([0, 1] if q["v"][0] == MOS[0] else [1, 0])
+
+
+async def rasmli(m, q, t, kb):
     fid = baza.rasm_ol(q["r"])
     for f in ([fid] if fid else []) + [FSInputFile(RASM / f"{q['r']}.png")]:
         try:
@@ -126,8 +133,11 @@ async def boshla(m, state, mavzu, uid):
         q = [i for i in q if SAVOL[i]["x"] != "k" or SAVOL[i]["id"] in tj]
         zax = [i for i in H if SAVOL[i]["x"] != "k" and i not in q] or [i for i, s in enumerate(SAVOL) if s["x"] != "k" and i not in q]
         q += random.sample(zax, min(n - len(q), len(zax)))
-    d = dict(m=mavzu, q=q, tj=tj, o=[random.sample(range(len(SAVOL[i]["v"])), len(SAVOL[i]["v"])) if len(SAVOL[i]["v"]) > 2 else ([0, 1] if SAVOL[i]["v"][0] == MOS[0] else [1, 0]) for i in q],
-             i=0, ok=0, x=[], javob=False, s=random.randrange(10 ** 6))
+    await ochish(m, state, mavzu, q, tj)
+
+
+async def ochish(m, state, mavzu, q, tj=None, duel=None):
+    d = dict(m=mavzu, q=q, tj=tj or {}, o=[tartib(SAVOL[i]) for i in q], i=0, ok=0, x=[], javob=False, s=random.randrange(10 ** 6), duel=duel)
     await state.set_state(Sinov.mavzu)
     await state.set_data(d)
     await savol_ber(m, d)
@@ -193,22 +203,31 @@ async def _javob(c: CallbackQuery, state: FSMContext):
     await state.update_data(javob=True, ok=d["ok"] + ok, x=d["x"] + ([] if ok else [d["q"][d["i"]]]))
     baza.savol_belgila(c.from_user.id, q["id"])
     await c.answer("✅" if ok else "❌")
+    t, url = izoh(t, q, j, f"\n\n📊 Hisob: {d['ok'] + ok} / {d['i'] + 1}")
+    oxir = d["i"] + 1 == len(d["q"])
+    kb = InlineKeyboardMarkup(inline_keyboard=[[IB(text="🏁 Natijani ko‘rish" if oxir else "➡️ Keyingi savol", callback_data=f"t:{d['s']}:{d['i']}:k")], [IB(text="🔗 Rasmiy matn (Lex.uz)", url=url)]])
+    await tahrir(c.message, t, kb)
+
+
+async def tahrir(m, t, kb):
+    if m.photo:
+        await m.edit_caption(caption=t, reply_markup=kb)
+    else:
+        await m.edit_text(t, disable_web_page_preview=True, reply_markup=kb)
+
+
+def izoh(t, q, j, ox):
+    """Javobdan keyingi matn: natija, band va uning asl matni."""
+    ok = j == 0
     band, url = shnq.band(q["kod"], q["band"] + "-band")
     t += "\n\n" + (f"✅ <b>To‘g‘ri!</b> {e(_v(q['v'][0]))}" if ok else f"❌ <b>Noto‘g‘ri.</b> Siz tanladingiz: {e(_v(q['v'][j]))}\n✅ To‘g‘ri javob: <b>{e(_v(q['v'][0]))}</b>")
     if q["x"] == "v":
         t += f"\n📐 ShNQ bo‘yicha: <b>{e(_v(q['tog']))}</b>"
     t += f"\n\n🔖 <b>{q['kod']}, {q['band']}-band</b>"
-    ox = f"\n\n📊 Hisob: {d['ok'] + ok} / {d['i'] + 1}"
     if q["x"] != "k" and band:                                    # rasm ostidagi matn 1024 belgidan oshmasligi kerak
         joy = 930 - len(re.sub("<[^>]+>", "", til.matn(t + ox)))
         t += f"\n<i>{e(band if len(band) <= joy else band[:joy].rsplit(' ', 1)[0] + ' …')}</i>"
-    t += ox
-    oxir = d["i"] + 1 == len(d["q"])
-    kb = InlineKeyboardMarkup(inline_keyboard=[[IB(text="🏁 Natijani ko‘rish" if oxir else "➡️ Keyingi savol", callback_data=f"t:{d['s']}:{d['i']}:k")], [IB(text="🔗 Rasmiy matn (Lex.uz)", url=url)]])
-    if c.message.photo:
-        await c.message.edit_caption(caption=t, reply_markup=kb)
-    else:
-        await c.message.edit_text(t, disable_web_page_preview=True, reply_markup=kb)
+    return t + ox, url
 
 
 async def _yakun(c, state, d):
@@ -218,15 +237,23 @@ async def _yakun(c, state, d):
     baho = "🥇 A’lo! ShNQ ni juda yaxshi bilasiz." if p >= 90 else "🥈 Yaxshi! Ozgina takrorlash qoldi." if p >= 70 else "🥉 O‘rtacha. Xatolaringizni ko‘rib chiqing." if p >= 50 else "📖 Bu mavzuni qayta o‘qib chiqing, keyin yana urinib ko‘ring."
     await state.update_data(i=-1)
     tug = [[IB(text=YANA, callback_data="tyana")]]
+    if d.get("duel"):
+        tug = []
+    elif p >= 90:
+        tug.insert(0, [IB(text="🎓 Sertifikat olish", callback_data=f"sert:{_M.index(d['m'])}")])
     if d["x"]:
         tug.insert(0, [IB(text="❗ Xatolarim", callback_data="txato")])
-    await c.message.answer(f"🏁 <b>Test tugadi!</b>\n\nMavzu: {e(d['m'])}\nNatija: <b>{a} / {b}</b> ({p}%)\n\n{baho}", reply_markup=InlineKeyboardMarkup(inline_keyboard=tug))
+    await c.message.answer(f"🏁 <b>Test tugadi!</b>\n\nMavzu: {e(d['m'])}\nNatija: <b>{a} / {b}</b> ({p}%)\n\n{baho}", reply_markup=InlineKeyboardMarkup(inline_keyboard=tug) if tug else mkb())
+    if d.get("duel"):
+        from . import oyin
+        await oyin.tugadi(c, d["duel"], a, b)
 
 
 @r.callback_query(F.data == "tyana")
 async def _yana(c: CallbackQuery, state: FSMContext):
     await c.answer()
-    await boshla(c.message, state, (await state.get_data()).get("m") or _M[0], c.from_user.id)
+    m = (await state.get_data()).get("m")
+    await boshla(c.message, state, m if m in MAVZU else _M[0], c.from_user.id)
 
 
 @r.callback_query(F.data == "txato")

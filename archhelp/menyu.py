@@ -11,7 +11,7 @@ BOSH = "🏠 Bosh menyu"
 # bo'lim ochadigan tugmalar: qaysi bo'limda turilgan bo'lsa ham ishlashi kerak
 ASOSIY = {"🏗 Revit", "📐 AutoCAD", "🔧 AutoCAD", "🧮 Hisoblagich", "📐 Hisoblagich", "📚 SHNQ / QMQ", "🤖 AI yordamchi", "🔎 3D MODEL TOPISH", "🔩 Armatura",
           "❌ Revit xatolari", "⚙️ Revit o‘rnatish", "💡 Revit maslahatlari", "🔧 Revit Tools", "🧩 Revit Families", "📏 Revit o‘lchamlar",
-          "🛠️ AutoCAD buyruqlari", "❌ AutoCAD xatolari", "💡 AutoCAD maslahatlari", "📐 AutoCAD sozlamalari", "📋 Hujjatlar ro‘yxati", "📝 Arxitektura testi", "🌐 Til / Язык / Language"}
+          "🛠️ AutoCAD buyruqlari", "❌ AutoCAD xatolari", "💡 AutoCAD maslahatlari", "📐 AutoCAD sozlamalari", "📋 Hujjatlar ro‘yxati", "📝 Arxitektura testi", "🌐 Til / Язык / Language", "☀️ Kun savoli", "⚔️ Bellashuv", "🏅 Haftalik reyting", "🎓 Sertifikatlarim", "🏆 Natijalarim"}
 
 CHIQISH = ASOSIY | {ORQAGA, "⬅️ Ortga", "◀️ Oldingi", "Keyingi ▶️", "🔄 Qayta hisoblash"}      # erkin matn deb qabul qilinmaydi
 

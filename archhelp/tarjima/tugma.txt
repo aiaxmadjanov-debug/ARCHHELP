@@ -98,3 +98,16 @@ Keyingi ▶️¦Следующая ▶️¦Next ▶️
 🏗 Konstruksiya va tizimlar¦🏗 Конструкции и системы¦🏗 Structures and systems
 ✅ Mos¦✅ Соответствует¦✅ Complies
 ❌ Mos emas¦❌ Не соответствует¦❌ Does not comply
+☀️ Kun savoli¦☀️ Вопрос дня¦☀️ Question of the day
+⚔️ Bellashuv¦⚔️ Дуэль¦⚔️ Duel
+🏅 Haftalik reyting¦🏅 Рейтинг недели¦🏅 Weekly ranking
+🎓 Sertifikatlarim¦🎓 Мои сертификаты¦🎓 My certificates
+🎓 Sertifikat olish¦🎓 Получить сертификат¦🎓 Get a certificate
+🔕 Eslatmani o‘chirish¦🔕 Отключить напоминание¦🔕 Turn off the reminder
+🔔 Har kuni 9:00 da yuborib tur¦🔔 Присылать каждый день в 9:00¦🔔 Send it daily at 9:00
+📤 Do‘stga yuborish¦📤 Отправить другу¦📤 Send to a friend
+▶️ Boshlash¦▶️ Начать¦▶️ Start
+📊 Natijalar¦📊 Результаты¦📊 Results
+🔄 Natijani yangilash¦🔄 Обновить результат¦🔄 Refresh results
+📄 PDF (chop etish uchun)¦📄 PDF (для печати)¦📄 PDF (for printing)
+✏️ Ismni o‘zgartirish¦✏️ Изменить имя¦✏️ Change the name

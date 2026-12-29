@@ -184,4 +184,4 @@ async def _tanladi(c: CallbackQuery, state):
         await c.message.delete()
     except Exception:
         pass
-    await umumiy.salom(c.message, c.from_user.id)
+    await umumiy.salom(c.message, c.from_user)
