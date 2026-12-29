@@ -18,7 +18,7 @@ MEN = {"username": "", "id": 0, "oqiydi": False}             # bot haqida, ishga
 FAOL, XONA = {}, {}                                          # chat -> o'yin; kod -> o'yin
 VAZIFALAR = set()                                            # ishlayotgan asyncio vazifalari
 SALYUT = "5046509860389126442"                               # 🎉 xabar effekti (faqat shaxsiy chatda)
-OYIN = {"chz": "🌴 Changalzor", "tqq": "✊ Tosh-Qaychi-Qog‘oz"}
+OYIN = {"chz": "🌴 Changalzor", "qala": "🏰 Qal’a jangi", "xona": "🔐 Qulflangan xona", "xazina": "🏺 Xazina ovi", "tqq": "✊ Tosh-Qaychi-Qog‘oz"}
 nomi = lambda k: OYIN[k].split(" ", 1)[1] if k in OYIN else "Hafta chempioni"
 
 
@@ -81,7 +81,8 @@ async def tahrir(bot, chat, mid, t, kb=None):
 # ================================================================ DARAJA, TANGA, YUTUQ
 DARAJA = [(0, "🌱 Yangi"), (60, "🎯 Havaskor"), (200, "⚔️ Jangchi"), (500, "🎖 Usta"), (1200, "🏆 Chempion"), (3000, "💎 Afsona")]
 YUTUQ = {"birinchi": ("🥇", "Birinchi g‘alaba"), "seriya3": ("🔥", "3 marta ketma-ket g‘alaba"), "seriya7": ("⚡", "7 marta ketma-ket g‘alaba"), "chz": ("🏛", "Ibodatxonaga birinchi yetgan"), "qaytish": ("🦅", "0 ga tushib, baribir yutgan"),
-         "uzoq": ("🚀", "200 va undan uzun yo‘lda yutgan"), "sardor": ("🎖", "Jamoa sardori bo‘lgan"), "tosh": ("💎", "Changalzor hukmdori: 7 xil tosh yiqqan"), "ellik": ("🏅", "50 ta g‘alaba"), "hafta": ("📅", "7 kun ketma-ket kirgan"), "chempion": ("👑", "Hafta chempioni")}
+         "uzoq": ("🚀", "200 va undan uzun yo‘lda yutgan"), "sardor": ("🎖", "Jamoa sardori bo‘lgan"), "tosh": ("💎", "Changalzor hukmdori: 7 xil tosh yiqqan"), "ellik": ("🏅", "50 ta g‘alaba"), "hafta": ("📅", "7 kun ketma-ket kirgan"), "qala": ("🏰", "Qal’a fathi"), "qala_butun": ("🛡", "Bitta ham devori qulamay yutgan"), "xona": ("🔓", "Qulflangan xonadan qochgan"), "xona8": ("🧠", "8 qulfli xonadan qochgan"), "xazina": ("🏴‍☠️", "Xazina ovida yutgan"),
+         "chempion": ("👑", "Hafta chempioni")}
 VAZIFA = {"oyna3": ("3 ta o‘yin o‘ynang", 3, 10), "yut2": ("2 marta yuting", 2, 15), "dost1": ("Do‘st bilan yoki guruhda o‘ynang", 1, 15), "xil2": ("2 xil o‘yin o‘ynang", 2, 10), "bot2": ("Botni 2 marta yuting", 2, 10)}
 
 

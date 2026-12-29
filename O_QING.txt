@@ -36,7 +36,9 @@ Server ishlab turganda start_bot.bat ni ochmang.
 
 GAME TIME (o'yinlar boti)
   oyinlar/               alohida bot, ARCHHELP bilan bitta serverda ishlaydi. Serverda OYIN_TOKEN bo'lsa yoqiladi, bo'lmasa o'chiq turadi.
+  oyinlar/lobby.py       hamma katta o'yinlar uchun asos: xona, jamoa, sardor saylovi, mukofot
   oyinlar/changalzor.py  Changalzor o'yini
+  oyinlar/qala.py        Qal'a jangi,  qulf.py - Qulflangan xona,  xazina.py - Xazina ovi,  chizma3.py - ularning rasmlari
   oyinlar/chizma.py      taxta va sardor kartasi rasmi
   oyinlar/taxta.json     10 hududning kataklari (zona/ rasmlari bilan bir xil bo'lishi kerak)
   oyinlar/savol.txt      savollar: savol|to'g'ri javob|xato|xato|xato  (yangi qator qo'shsa bo'ladi)

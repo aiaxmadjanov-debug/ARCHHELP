@@ -61,13 +61,13 @@ async def saqla(bot):
 
 
 NOM = "Game Time"
-TAVSIF = ("🌴 Changalzorga xush kelibsiz!\n\n🎲 Zar tashlang, yo‘lbars va ilonlardan qoching, 10 dunyoni kezib ibodatxonaga birinchi yeting.\n👥 Do‘stlar yoki guruhda jamoa bo‘lib, saylangan sardor bilan o‘ynang.\n✊ Tosh-Qaychi-Qog‘oz turnirlari ham bor.\n\nTanga yig‘ing va hafta chempioni bo‘ling 👑")
+TAVSIF = ("🎮 Zerikish tugadi! Do‘stlar bilan, guruhda yoki botga qarshi:\n\n🌴 Changalzor: 10 dunyo bo‘ylab sarguzasht\n🏰 Qal’a jangi: raqib saroyini qulating\n🔐 Qulflangan xona: birga qochib chiqing\n🏺 Xazina ovi: orolni qaziymiz\n✊ Tosh-Qaychi-Qog‘oz turnirlari\n\nTanga yig‘ing va hafta chempioni bo‘ling 👑")
 
 
 async def _bezak(bot, u):
     """Nomi, tavsifi va rasmi: faqat bir marta qo'yiladi, keyin @BotFather da o'zgartirilsa tegilmaydi."""
     from . import ombor
-    if ombor.holat("bezak"):
+    if ombor.holat("bezak") == "2":
         return
     for ish in (lambda: bot.set_my_name(name=NOM) if u.first_name != NOM else asyncio.sleep(0), lambda: bot.set_my_description(description=TAVSIF), lambda: bot.set_my_short_description(short_description="🎮 Do‘stlar va guruh uchun qiziqarli o‘yinlar"),
                 lambda: bot.set_my_profile_photo(photo=InputProfilePhotoStatic(photo=FSInputFile(Path(__file__).with_name("avatar.jpg"))))):
@@ -75,7 +75,7 @@ async def _bezak(bot, u):
             await ish()
         except Exception as x:
             logging.warning("Bot bezagi: %s", x)
-    ombor.holat("bezak", "1")
+    ombor.holat("bezak", "2")
 
 
 async def _soat(bot):
@@ -129,7 +129,7 @@ async def ishga(asosiy):
             logging.warning("O'yin bazasini tiklab bo'lmadi: %s", x)
     _h["soni"] = ombor.OZGARDI[0]
     await bot.delete_webhook()
-    G = [("oyin", "🎮 O‘yinlar"), ("changalzor", "🌴 Changalzor"), ("tqq", "✊ Tosh-Qaychi-Qog‘oz"), ("reyting", "🏆 Reyting"), ("profil", "👤 Profilim"), ("stop", "🛑 O‘yinni to‘xtatish")]
+    G = [("oyin", "🎮 O‘yinlar"), ("changalzor", "🌴 Changalzor"), ("qala", "🏰 Qal’a jangi"), ("xona", "🔐 Qulflangan xona"), ("xazina", "🏺 Xazina ovi"), ("tqq", "✊ Tosh-Qaychi-Qog‘oz"), ("reyting", "🏆 Reyting"), ("profil", "👤 Profilim"), ("stop", "🛑 O‘yinni to‘xtatish")]
     K = lambda L: [BotCommand(command=a, description=b) for a, b in L]
     try:
         await bot.set_my_commands(K(G), scope=BotCommandScopeAllGroupChats())

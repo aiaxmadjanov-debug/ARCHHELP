@@ -3,21 +3,16 @@ import asyncio
 import logging
 import random
 import re
-from collections import Counter
 from pathlib import Path
-from urllib.parse import quote
-
-from aiogram.types import BufferedInputFile
 
 from . import chizma, ombor
-from .asos import FAOL, IB, KB, MEN, OYIN, SALYUT, T, XONA, ber, fon, havola, ism, kod, orin, sandiq, tahrir, yubor, yutuq
+from .asos import KB, MEN, OYIN, SALYUT, T, ber, orin, sandiq, yubor, yutuq
 from .chizma import HUD, ZONA
 from .juft import IZOH, QNOM, QOL, kim_yutdi
+from .lobby import JNOM, Birlik, Xona
 
 SAVOL = [x.split("|") for x in Path(__file__).with_name("savol.txt").read_text(encoding="utf-8").splitlines() if x]
 UZUN = list(range(50, 501, 50))
-JNOM = ["🔴 Qizil", "🔵 Ko‘k", "🟢 Yashil"]
-RBELGI = ["🔴", "🔵", "🟢", "🟠", "🟣", "🩷"]
 BUYUM = {"qalqon": ("🛡", "Qalqon"), "raketa": ("🚀", "Raketa"), "banan": ("🍌", "Banan"), "almash": ("🔄", "Almashuv")}
 BIZOH = {"qalqon": "keyingi yomonlikdan o‘zi saqlaydi", "raketa": "darhol +8 katak", "banan": "eng oldindagi raqib −6 katak", "almash": "oldingizdagi eng yaqin raqib bilan joy almashish"}
 TOSH = [("❤️", "Yoqut", 30), ("💙", "Zangori yoqut", 25), ("💚", "Zumrad", 20), ("💛", "Topaz", 12), ("💜", "Ametist", 7), ("🖤", "Qora marvarid", 4), ("💎", "Olmos", 2)]
@@ -32,245 +27,27 @@ TINCH = ["Tinch joy. Nafas rostlab oling 😌", "Atrof jimjit... Shubhali jimjit
 daqiqa = lambda n, b: tuple(max(round(n * (.02 + .05 * b) * k), q) for k, q in ((.6, 3), (1.4, 6)))      # sinov o'yinlaridan olingan
 
 
-class Birlik:
-    """Taxtadagi bitta figura: yakka odam yoki jamoa."""
+class Figura(Birlik):
+    """Taxtadagi bitta figura."""
 
     def __init__(self, i, A, jamoa=False):
-        self.i, self.A, self.jamoa, self.sardor = i, A, jamoa, None
-        self.joy, self.jon, self.B, self.kut, self.k, self.karra, self.toshlar, self.yengdi, self.nol, self.uyqu, self.lahnat = 0, 3, [], 0, 0, 1, [], 0, False, 0, None
-
-    @property
-    def u(self):
-        return self.A[self.k % len(self.A)]
+        super().__init__(i, A, jamoa)
+        self.joy, self.jon, self.B, self.karra, self.toshlar, self.yengdi, self.nol, self.lahnat = 0, 3, [], 1, [], 0, False, None
 
 
-class Changalzor:
-    tur = "chz"
+class Changalzor(Xona):
+    tur, UZUN = "chz", UZUN
+    QOIDA = "🎲 Zar tashlang, to‘siqlardan o‘ting va ibodatxonaga birinchi yeting!\nQora chuqur 0 ga qaytaradi, arqon yuqoriga olib chiqadi, ilon pastga tushiradi."
+    SARDOR_ISHI = "Sardor yo‘l uzunligini tanlaydi va buyumlarni ishlatadi."
 
-    def __init__(self, bot, chatlar, egasi, nom="", mavzu=None, botlar=0, havolali=False):
-        self.bot, self.C, self.egasi, self.nom, self.mavzu, self.havolali = bot, list(chatlar), egasi, nom, mavzu, havolali
-        self.guruh = self.C[0] < 0
-        self.kod, self.ev, self.v, self.bosqich, self.n, self.rejim, self.xabar, self.bekor = kod(), asyncio.Event(), None, "xona", 50, 1, {}, False
-        self.P = [egasi] + [-i for i in range(1, botlar + 1)]
-        self.J = {}                                          # jamoaviy: odam -> jamoa raqami
-        self.Z, self.kutilyapti, self.pauza, self.tun = {}, None, 1.0, 0
+    def uzun_nomi(self, n):
+        return f"{n} katak"
 
-    # ------------------------------------------------------------ xabarlar
-    def ism(self, u):
-        return f"🤖 Bot-{-u}" if u < 0 else ism(u, self.C[0] if self.guruh else 0)
+    def vaqti(self, n):
+        return f"~{'–'.join(map(str, daqiqa(n, max(len(self.P) if self.rejim == 1 else self.rejim, 2))))} daqiqa"
 
-    def bnom(self, b):
-        return JNOM[b.i] if b.jamoa else f"{RBELGI[b.i]} {self.ism(b.A[0])}"
-
-    async def ayt(self, t, kb=None):
-        R = await asyncio.gather(*(yubor(self.bot, c, t, kb, self.mavzu) for c in self.C))
-        return {c: m.message_id for c, m in zip(self.C, R) if m}
-
-    async def tahr(self, X, t, kb=None):
-        await asyncio.gather(*(tahrir(self.bot, c, m, t, kb) for c, m in X.items()))
-
-    async def rasm(self, bayt, t, kb=None):
-        X, f = {}, BufferedInputFile(bayt, "changalzor.jpg")
-        for c in self.C:
-            try:
-                m = await self.bot.send_photo(c, f, caption=t, reply_markup=kb, message_thread_id=self.mavzu)
-                X[c] = m.message_id
-                f = m.photo[-1].file_id if getattr(m, "photo", None) else f
-            except Exception as x:
-                logging.warning("Taxta ketmadi: %s", x)
-                m = await yubor(self.bot, c, t, kb, self.mavzu)
-                if m:
-                    X[c] = m.message_id
-        return X
-
-    async def ochir(self, X):
-        for c, m in X.items():
-            try:
-                await self.bot.delete_message(c, m)
-            except Exception:
-                pass
-
-    async def kutish(self, s):
-        try:
-            await asyncio.wait_for(self.ev.wait(), s)
-            return True
-        except asyncio.TimeoutError:
-            return False
-        finally:
-            self.ev.clear()
-
-    # ------------------------------------------------------------ boshlash
-    def boshla(self):
-        for c in self.C:
-            x = FAOL.get(c)
-            if x and x.v:
-                x.v.cancel()
-            FAOL[c] = self
-        XONA[self.kod] = self
-        self.v = fon(self._yur())
-        return self
-
-    async def _yur(self):
-        try:
-            if await self.yig():
-                await self.oyna()
-        except asyncio.CancelledError:
-            raise
-        except Exception as x:
-            logging.exception("Changalzor: %s", x)
-            await self.ayt("⚠️ O‘yinda xatolik bo‘ldi, uni to‘xtatdim. Qayta boshlab ko‘ring.")
-        finally:
-            XONA.pop(self.kod, None)
-            for c in self.C:
-                if FAOL.get(c) is self:
-                    del FAOL[c]
-
-    def _xona(self):
-        t = "🌴 <b>CHANGALZOR</b>\n\n🎲 Zar tashlang, to‘siqlardan o‘ting va ibodatxonaga birinchi yeting!\nQora chuqur 0 ga qaytaradi, arqon yuqoriga olib chiqadi, ilon pastga tushiradi.\n\n"
-        if self.rejim == 1:
-            t += f"👤 <b>Yakka</b>  •  📏 {self.n} katak (~{'–'.join(map(str, daqiqa(self.n, max(len(self.P), 2))))} daqiqa)\n\n" + "\n".join(f"{RBELGI[i]} {self.ism(u)}" for i, u in enumerate(self.P))
-        else:
-            t += f"👥 <b>{self.rejim} jamoa</b>  •  📏 yo‘l uzunligini sardorlar tanlaydi\n\n" + "\n".join(f"<b>{JNOM[j]}</b> ({len(A)}): " + (", ".join(self.ism(u) for u in A) or "—") for j, A in enumerate(self.jamoalar()))
-        o = lambda x: f"o:{self.kod}:{x}"
-        q = [[T("✋ Qo‘shilaman", o("kir"))]] if self.rejim == 1 else [[T(JNOM[j], o(f"kir{j}")) for j in range(self.rejim)]]
-        if self.havolali:
-            h = havola(f"chz_{self.kod}")
-            t += f"\n\n🔗 Do‘stlaringizga yuboring:\n{h}"
-            q = ([] if self.rejim == 1 else q) + [[IB(text="📤 Do‘stlarga yuborish", url=f"https://t.me/share/url?url={quote(h)}&text={quote('🌴 Changalzorda yo‘qolib qolma! Kel, birga o‘ynaymiz')}")]]
-        q.append([T({1: "👤 Rejim: yakka", 2: "👥 Rejim: 2 jamoa", 3: "👥 Rejim: 3 jamoa"}[self.rejim], o("rejim"))] + ([T(f"📏 {self.n} katak", o("uzun"))] if self.rejim == 1 else []))
-        q.append(([T("🤖 Bot qo‘shish", o("bot"))] if self.rejim == 1 and len(self.P) < 6 else []) + [T("▶️ Boshlash", o("bosh"))])
-        return t, KB(*q, [T("❌ Bekor qilish", o("yop"))])
-
-    def jamoalar(self):
-        return [[u for u in self.P if self.J.get(u) == j] for j in range(self.rejim)]
-
-    def tayyormi(self):
-        if self.rejim == 1:
-            return None if len(self.P) > 1 else "Kamida 2 kishi kerak. Bot ham qo‘shsangiz bo‘ladi 🤖"
-        L = [len(x) for x in self.jamoalar()]
-        return "Har jamoada kamida 1 kishi bo‘lsin." if min(L) < 1 else "Bir jamoa kamida 2 kishidan iborat bo‘lsin yoki yakka rejimda o‘ynang." if max(L) < 2 else "Jamoalar teng emas: farq 1 kishidan oshmasin." if max(L) - min(L) > 1 else None
-
-    async def yig(self):
-        self.xabar = await self.ayt(*self._xona())
-        for _ in range(120):                                 # 10 daqiqa
-            bor = await self.kutish(5)
-            if self.bekor:
-                await self.tahr(self.xabar, "🌴 <b>CHANGALZOR</b>\n\n❌ O‘yin bekor qilindi.", KB([T("🎮 O‘yinlar", "g:menyu" if self.guruh else "m:menyu")]))
-                return False
-            if self.bosqich == "bosh":
-                await self.tahr(self.xabar, "🌴 <b>CHANGALZOR</b>\n\n🚀 O‘yin boshlandi!")
-                return True
-            if bor:
-                await self.tahr(self.xabar, *self._xona())
-        await self.tahr(self.xabar, "🌴 <b>CHANGALZOR</b>\n\n⌛ Hech kim boshlamadi, xona yopildi.", KB([T("🔁 Qayta ochish", "g:chz" if self.guruh else "m:chz")]))
-        return False
-
-    async def qoshil(self, u, chat):
-        """Havola orqali kelgan do'st."""
-        if self.bosqich != "xona":
-            return "Bu o‘yin boshlangan. Keyingisida qatnashing."
-        if u in self.P:
-            return "Siz allaqachon shu xonadasiz."
-        if len(self.P) >= 6:
-            return "Xonada joy qolmadi."
-        x = FAOL.get(chat)
-        if x and x is not self:
-            x.v and x.v.cancel()
-        self.P.append(u)
-        if self.rejim > 1:
-            self._joyla(u)
-        self.C.append(chat)
-        FAOL[chat] = self
-        m = await yubor(self.bot, chat, *self._xona())
-        if m:
-            self.xabar[chat] = m.message_id
-        self.ev.set()
-
-    def _joyla(self, u):
-        self.J[u] = min(range(self.rejim), key=lambda j: sum(v == j for v in self.J.values()))
-
-    async def xona_tugma(self, c, x):
+    async def bosdi(self, c, x):
         u = c.from_user.id
-        if x.startswith("kir"):
-            if self.rejim > 1:
-                j = int(x[3:] or 0)
-                if self.J.get(u) == j:
-                    return await c.answer("Siz shu jamoadasiz 👌")
-                if u not in self.P and len(self.P) >= 20:
-                    return await c.answer("Joy qolmadi.", show_alert=True)
-                self.J[u] = j
-                if u not in self.P:
-                    self.P.append(u)
-                await c.answer(f"{JNOM[j]} jamoadasiz!")
-            else:
-                if u in self.P:
-                    return await c.answer("Siz allaqachon o‘yindasiz 👌")
-                if len(self.P) >= 6:
-                    return await c.answer("Joy qolmadi. Ko‘p bo‘lsangiz, jamoaviy o‘ynang.", show_alert=True)
-                self.P.append(u)
-                await c.answer("Qo‘shildingiz! 🎉")
-            return self.ev.set()
-        if u != self.egasi:
-            return await c.answer("Buni o‘yinni ochgan odam tanlaydi.", show_alert=True)
-        if x == "rejim":
-            self.rejim = self.rejim % 3 + 1
-            if self.rejim > 1:
-                self.P = [p for p in self.P if p > 0]
-                self.J = {}
-                for p in self.P:
-                    self._joyla(p)
-            else:
-                self.P = self.P[:6]
-        elif x == "uzun":
-            self.n = UZUN[(UZUN.index(self.n) + 1) % len(UZUN)]
-        elif x == "bot" and self.rejim == 1 and len(self.P) < 6:
-            self.P.append(min([p for p in self.P if p < 0], default=0) - 1)
-        elif x == "bosh":
-            xato = self.tayyormi()
-            if xato:
-                return await c.answer(xato, show_alert=True)
-            self.bosqich = "bosh"
-        elif x == "yop":
-            self.bekor = True
-        await c.answer()
-        self.ev.set()
-
-    # ------------------------------------------------------------ umumiy savol-javob
-    async def sora(self, kimlar, t, tugmalar, s, qator=2, yakun=None, darhol=True):
-        """Bir necha odamdan bir vaqtda javob oladi: {odam: (raqam, tartib)}. Botlar yakun(bot) bilan javob beradi."""
-        self.kutilyapti, self.Z = set(kimlar), {}
-        self.nechta, self.darhol, self.savol_id = len(tugmalar), darhol, kod()[:3]
-        B = [T(x, f"o:{self.kod}:z{self.savol_id}{i}") for i, x in enumerate(tugmalar)]
-        X = await self.ayt(t, KB(*[B[i:i + qator] for i in range(0, len(B), qator)]))
-        odam = [u for u in kimlar if u > 0]
-        if odam:
-            await self.kutish(s)
-        else:
-            await asyncio.sleep(1.6 * self.pauza)
-        for u in kimlar:
-            if u < 0 and yakun and u not in self.Z:
-                r = yakun(u)
-                if r is not None:
-                    self.Z[u] = (r, len(self.Z))
-        self.kutilyapti = None
-        return X, self.Z
-
-    async def tugma(self, c, x):
-        u = c.from_user.id
-        if self.bosqich == "xona":
-            return await self.xona_tugma(c, x)
-        if x[0] == "z" and self.kutilyapti is not None:
-            if x[1:4] != self.savol_id:
-                return await c.answer("Bu savol yopilgan.")
-            if u not in self.kutilyapti:
-                return await c.answer("Hozir bu sizga emas 👀" if u in self.P else "Siz bu o‘yinda yo‘qsiz. Keyingisida qo‘shiling 😉")
-            if u in self.Z:
-                return await c.answer("Javobingiz qabul qilingan.")
-            self.Z[u] = (int(x[4:]), len(self.Z))
-            await c.answer("✅")
-            if all(p in self.Z for p in self.kutilyapti if p > 0) or self.darhol == "bir":
-                self.ev.set()
-            return
         if self.bosqich == "yur" and x[0] in "rb":
             b = self.navbat
             if u not in b.A:
@@ -300,32 +77,6 @@ class Changalzor:
                 except Exception:
                     pass
 
-    # ------------------------------------------------------------ sardor saylovi
-    async def saylov(self):
-        S = {}
-        for b in self.Q:
-            if len(b.A) == 1:
-                b.sardor = b.A[0]
-                continue
-            nom = [re.sub("<[^>]+>", "", self.ism(u)).replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&") for u in b.A]
-            X, Z = await self.sora(b.A, f"🗳 <b>{JNOM[b.i]} jamoa sardor saylaydi!</b>\n\nFaqat shu jamoa a’zolari ovoz beradi. ⏳ 25 soniya\n\nSardor yo‘l uzunligini tanlaydi va buyumlarni ishlatadi.", nom, 25)
-            O = Counter(v for v, _ in Z.values()).most_common()
-            eng = [i for i, k in O if k == O[0][1]] if O else list(range(len(b.A)))
-            b.sardor = b.A[random.choice(eng)]
-            await self.tahr(X, f"🗳 <b>{JNOM[b.i]} jamoa</b>\n\n" + "\n".join(f"{self.ism(b.A[i])}: {'🟡' * k}" for i, k in O) + ("" if O else "Hech kim ovoz bermadi") + ("\n🎲 Ovozlar teng, qur’a tashlandi" if len(eng) > 1 else "") + f"\n\n🎖 Sardor: <b>{self.ism(b.sardor)}</b>!")
-        for b in self.Q:
-            ombor.y("UPDATE odam SET sardor=sardor+1 WHERE id=?", b.sardor)
-            yutuq(b.sardor, "sardor", [])
-            o = ombor.odam(b.sardor) or {}
-            S[b.i] = ((o.get("ism") or "Sardor").split(" ")[0], JNOM[b.i].split(" ", 1)[1] + " jamoa", b.i, o.get("figura"))
-        await self.rasm(await asyncio.to_thread(chizma.sardor_kartasi, list(S.values())), "🎖 <b>Sardorlar saylandi!</b>\n\n" + "\n".join(f"{JNOM[b.i]}: <b>{self.ism(b.sardor)}</b>" for b in self.Q) + "\n\nJamoa figurasi endi sardorniki va toj kiygan 👑")
-        # yo'l uzunligi
-        k = max(len(self.Q), 2)
-        X, Z = await self.sora([b.sardor for b in self.Q], "📏 <b>Sardorlar, yo‘l uzunligini tanlang!</b>  ⏳ 25 soniya\n\nTaxminiy vaqti:\n" + "\n".join(f"• {n} katak: {'–'.join(map(str, daqiqa(n, k)))} daqiqa" for n in (50, 100, 200, 300, 500)), [str(n) for n in UZUN], 25, 5)
-        V = [UZUN[v] for v, _ in Z.values()]
-        self.n = random.choice(V) if V else 50
-        await self.tahr(X, "📏 " + ("  ".join(f"{self.ism(u)}: {UZUN[v]}" for u, (v, _) in Z.items()) + "\n" if Z else "") + ("🎲 Har xil tanlandi, qur’a hal qildi.\n" if len(set(V)) > 1 else "") + f"Yo‘l: <b>{self.n} katak</b>!")
-
     # ------------------------------------------------------------ o'yin
     def katak(self, j):
         """(tur, qiymat). Hudud rejasidan."""
@@ -354,7 +105,7 @@ class Changalzor:
 
     async def oyna(self):
         A = self.jamoalar() if self.rejim > 1 else [[u] for u in self.P]
-        self.Q = [Birlik(i, x, self.rejim > 1) for i, x in enumerate(A)]
+        self.Q = [Figura(i, x, self.rejim > 1) for i, x in enumerate(A)]
         self.bosqich = "saylov"
         if self.rejim > 1:
             await self.saylov()
