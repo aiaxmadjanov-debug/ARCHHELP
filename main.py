@@ -11,6 +11,7 @@ from aiogram.types import BotCommand, BotCommandScopeChat, ErrorEvent
 
 from archhelp import admin, ai, baza, bilim, hisob, modellar, oyin, server, shnq, sinov, til, umumiy
 from archhelp.sozlama import ADMIN_ID, BOT_TOKEN, DATA_DIR, PORT
+import oyinlar
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", handlers=[
     logging.StreamHandler(sys.stdout), RotatingFileHandler(DATA_DIR / "bot.log", maxBytes=1_000_000, backupCount=2, encoding="utf-8")])
@@ -93,6 +94,8 @@ async def main():
         pass
     oyin.BOT[0] = u.username
     fon.append(asyncio.create_task(oyin.soat(bot)))
+    fon.append(asyncio.create_task(oyinlar.ishga(bot)))      # ikkinchi bot: o'yinlar (OYIN_TOKEN bo'lsa)
+    dp.shutdown.register(oyinlar.toxta)
     await dp.start_polling(bot)
 
 

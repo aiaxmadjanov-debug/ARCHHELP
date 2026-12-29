@@ -22,6 +22,7 @@ FAYLLAR
   malumot/                   foydalanuvchilar bazasi va bot.log
 
 ADMIN BUYRUQLARI
+  /admin   admin panel
   /stats   statistika
   /xabar   xabarga javob qilib yozilsa, o'sha xabarni hammaga yuboradi (oldin tasdiq so'raydi)
 
@@ -32,3 +33,12 @@ YANGI 3D MODELLAR: pip install -r requirements-vosita.txt, keyin python telegram
 
 SERVER: https://archhelp.onrender.com (Render). Kodni yangilash: serverga_yuklash.bat, 2-3 daqiqada o'zi yangilanadi.
 Server ishlab turganda start_bot.bat ni ochmang.
+
+GAME TIME (o'yinlar boti)
+  oyinlar/               alohida bot, ARCHHELP bilan bitta serverda ishlaydi. Serverda OYIN_TOKEN bo'lsa yoqiladi, bo'lmasa o'chiq turadi.
+  oyinlar/changalzor.py  Changalzor o'yini
+  oyinlar/chizma.py      taxta va sardor kartasi rasmi
+  oyinlar/taxta.json     10 hududning kataklari (zona/ rasmlari bilan bir xil bo'lishi kerak)
+  oyinlar/savol.txt      savollar: savol|to'g'ri javob|xato|xato|xato  (yangi qator qo'shsa bo'ladi)
+  oyinlar/juft.py        Tosh-Qaychi-Qog'oz (bot yoki do'st bilan), turnir.py - guruh turniri
+  oyinlar/umumiy.py      menyu, profil, reyting, do'kon, /admin, /xabar

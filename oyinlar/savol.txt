@@ -1,0 +1,99 @@
+Yozda to‘n kiyar, qishda yalang‘och|Daraxt|Ayiq|Qo‘y|Quyon
+Qanoti bor, ucholmaydi, suvda yaxshi suzadi|Pingvin|O‘rdak|Burgut|Qaldirg‘och
+Oyog‘i yo‘q, lekin yuradi|Soat|Stol|Kursi|Krovat
+Nima qancha ko‘p olsang, shuncha kattalashadi?|Chuqur|Sumka|Qop|Pul
+Qaysi savolga hech qachon «ha» deb javob berib bo‘lmaydi?|Uxlayapsanmi?|Ochmisan?|Uydamisan?|Charchadingmi?
+Nima har doim keladi, lekin hech qachon yetib kelmaydi?|Ertaga|Avtobus|Bahor|Mehmon
+Tishi bor, tishlamaydi|Taroq|It|Bo‘ri|Akula
+Suvda tug‘iladi, suvdan qo‘rqadi|Tuz|Baliq|Muz|Qurbaqa
+Ko‘zi bor, ko‘rmaydi|Igna|Boyo‘g‘li|Mushuk|Lochin
+Qaysi oyda 28 kun bor?|Hamma oyda|Faqat fevralda|Yanvarda|Hech qaysida
+1 kilogramm paxta og‘irmi yoki 1 kilogramm temir?|Ikkalasi teng|Temir|Paxta|Nam bo‘lsa paxta
+Poygada ikkinchi o‘rindagini quvib o‘tdingiz. Endi nechanchisiz?|Ikkinchi|Birinchi|Uchinchi|Oxirgi
+3 ta olmadan 2 tasini oldingiz. Sizda nechta olma bor?|2|1|3|0
+Otaning 5 qizi bor, har qizning bitta akasi bor. Jami nechta farzand?|6|10|5|7
+Xonada 4 burchak, har burchakda mushuk, har mushuk qarshisida 3 mushuk. Nechta mushuk?|4|12|16|3
+Yarim yarmining ikkiga ko‘paytmasi nechaga teng?|Yarim|Bir|Chorak|Ikki
+12 : 0,5 nechaga teng?|24|6|12|60
+2 + 2 × 2 nechaga teng?|6|8|4|10
+100 dan 10 ni bir marta ayirsak-chi?|90|0|10|110
+Ketma-ketlik: 2, 4, 8, 16, ?|32|24|20|18
+Ketma-ketlik: 1, 1, 2, 3, 5, 8, ?|13|11|12|10
+Ketma-ketlik: 1, 4, 9, 16, ?|25|20|24|36
+Uchburchak ichki burchaklari yig‘indisi necha gradus?|180|90|360|270
+Soat 3:00 da strelkalar orasidagi burchak necha gradus?|90|60|45|120
+Bir sutkada necha daqiqa bor?|1440|1200|2400|3600
+O‘zbekiston nechta viloyatdan iborat?|12|14|10|13
+O‘zbekistonning poytaxti|Toshkent|Samarqand|Buxoro|Xiva
+Registon maydoni qaysi shaharda?|Samarqand|Buxoro|Xiva|Qo‘qon
+Ichan qal’a qayerda joylashgan?|Xiva|Buxoro|Termiz|Shahrisabz
+Minorai Kalon qaysi shaharda?|Buxoro|Samarqand|Toshkent|Andijon
+Oqsaroy qoldiqlari qaysi shaharda?|Shahrisabz|Xiva|Qarshi|Nukus
+Toshkent metrosi qaysi yili ochilgan?|1977|1991|1965|1985
+O‘zbekiston mustaqilligi kuni|1-sentabr|8-dekabr|21-mart|9-may
+Navro‘z qachon nishonlanadi?|21-mart|1-mart|8-mart|1-aprel
+«Xamsa» muallifi, o‘zbek adabiyotining asoschisi|Alisher Navoiy|Bobur|Abdulla Qodiriy|Cho‘lpon
+«O‘tkan kunlar» romani muallifi|Abdulla Qodiriy|Oybek|G‘afur G‘ulom|Said Ahmad
+«Boburnoma» muallifi|Bobur|Navoiy|Ulug‘bek|Beruniy
+Algebra faniga asos solgan alloma|Al-Xorazmiy|Ibn Sino|Al-Farg‘oniy|Beruniy
+«Tib qonunlari» muallifi|Ibn Sino|Al-Xorazmiy|Beruniy|Forobiy
+Samarqandda rasadxona qurdirgan hukmdor|Mirzo Ulug‘bek|Amir Temur|Bobur|Shayboniyxon
+Dunyodagi eng katta okean|Tinch okeani|Atlantika okeani|Hind okeani|Shimoliy Muz okeani
+Dunyodagi eng baland tog‘ cho‘qqisi|Everest|Elbrus|Kilimanjaro|Monblan
+Maydoni eng katta davlat|Rossiya|Kanada|Xitoy|AQSh
+Eng kichik davlat|Vatikan|Monako|San-Marino|Malta
+Yaponiya poytaxti|Tokio|Kioto|Osaka|Seul
+Turkiya poytaxti|Anqara|Istanbul|Izmir|Antaliya
+Avstraliya poytaxti|Kanberra|Sidney|Melburn|Pert
+Kanada poytaxti|Ottava|Toronto|Vankuver|Monreal
+Braziliya poytaxti|Brazilia|Rio-de-Janeyro|San-Paulu|Salvador
+Eyfel minorasi qaysi shaharda?|Parij|London|Rim|Berlin
+Kolizey qaysi shaharda?|Rim|Afina|Parij|Madrid
+Toj Mahal qaysi davlatda?|Hindiston|Pokiston|Eron|Misr
+Qiyshaygan minora qaysi shaharda?|Piza|Rim|Venetsiya|Milan
+Dunyodagi eng baland bino|Burj Xalifa|Shanxay minorasi|Empayr-Steyt|Eyfel minorasi
+Sidneydagi mashhur opera teatri nimaga o‘xshaydi?|Yelkanlarga|Piramidaga|Kitobga|Tuxumga
+Misr piramidalari ichida eng kattasi kimniki?|Xeops|Xefren|Mikerin|Tutanxamon
+Quyoshga eng yaqin sayyora|Merkuriy|Venera|Mars|Yer
+Eng katta sayyora|Yupiter|Saturn|Uran|Neptun
+«Qizil sayyora» deb qaysi biriga aytiladi?|Mars|Venera|Merkuriy|Yupiter
+Oyga birinchi qadam qo‘ygan odam|Nil Armstrong|Yuriy Gagarin|Bazz Oldrin|Maykl Kollinz
+Koinotga birinchi uchgan odam|Yuriy Gagarin|Nil Armstrong|German Titov|Aleksey Leonov
+Yer Quyosh atrofini taxminan necha kunda aylanadi?|365|30|24|100
+Suvning kimyoviy formulasi|H₂O|CO₂|O₂|NaCl
+Oddiy bosimda suv necha gradusda qaynaydi?|100|90|120|80
+Odam tanasidagi eng katta a’zo|Teri|Jigar|Yurak|O‘pka
+Katta odamda odatda nechta doimiy tish bo‘ladi?|32|28|36|30
+Inson yuragi nechta kameradan iborat?|4|2|3|6
+Qaysi hayvon eng tez yuguradi?|Gepard|Sher|Ot|Bo‘ri
+Eng katta hayvon|Ko‘k kit|Fil|Jirafa|Akula
+Eng baland hayvon|Jirafa|Fil|Tuya|Zebra
+Sakkizoyoqning nechta yuragi bor?|3|1|8|2
+O‘rgimchakning nechta oyog‘i bor?|8|6|10|12
+Uchadigan yagona sutemizuvchi|Ko‘rshapalak|Olmaxon|Pingvin|Tuyaqush
+Qaysi qush tuxumi eng katta?|Tuyaqush|Burgut|Pingvin|G‘oz
+Asal beradigan hasharot|Ari|Chumoli|Kapalak|Ninachi
+Shaxmat taxtasida nechta katak bor?|64|32|100|81
+Shaxmatda faqat diagonal yuradigan dona|Fil|Rux|Ot|Shoh
+Futbolda bir jamoadan maydonga necha o‘yinchi tushadi?|11|10|12|9
+Olimpiya bayrog‘ida nechta halqa bor?|5|4|6|7
+Basketbolda uzoqdan tashlangan to‘p necha ochko beradi?|3|2|1|4
+Kamalakda nechta rang bor deb hisoblanadi?|7|6|8|5
+Ko‘k va sariq aralashsa, qaysi rang chiqadi?|Yashil|Binafsha|To‘q sariq|Jigarrang
+Qizil va sariq aralashsa, qaysi rang chiqadi?|To‘q sariq|Yashil|Binafsha|Pushti
+«Mona Liza»ni kim chizgan?|Leonardo da Vinchi|Pikasso|Van Gog|Rafael
+Telefonni ixtiro qilgan deb kim tanilgan?|Aleksandr Bell|Tomas Edison|Nikola Tesla|Isaak Nyuton
+Olma tushishi bilan mashhur bo‘lgan olim|Isaak Nyuton|Eynshteyn|Arximed|Galiley
+«Evrika!» deb qichqirgan olim|Arximed|Pifagor|Nyuton|Aristotel
+Bir baytda nechta bit bor?|8|10|16|4
+Qaysi biri dasturlash tili?|Python|Photoshop|Chrome|Telegram
+Bino chizmasida «qirqim» nimani ko‘rsatadi?|Binoning ichki kesimini|Bino atrofini|Faqat tomni|Binoning narxini
+1:100 masshtabda chizmadagi 1 sm haqiqatda nechaga teng?|1 metr|10 metr|10 sm|100 metr
+Arxitekturada «fasad» nima?|Binoning tashqi ko‘rinishi|Poydevor|Tom osti xonasi|Zinapoya
+Temir-betondagi po‘lat sterjenlar nima deyiladi?|Armatura|Opalubka|Shpaklyovka|Setka
+Qaysi metall xona haroratida suyuq bo‘ladi?|Simob|Temir|Oltin|Mis
+Eng qattiq tabiiy mineral|Olmos|Temir|Marmar|Granit
+Tovush qayerda umuman tarqalmaydi?|Vakuumda|Suvda|Temirda|Havoda
+Chaqmoq va momaqaldiroqdan qaysi biri oldin seziladi?|Chaqmoq|Momaqaldiroq|Ikkalasi birga|Har xil bo‘ladi
+Go‘sht yemaydigan hayvon qaysi?|Jirafa|Yo‘lbars|Tulki|Bo‘ri
+Tuya o‘rkachida asosan nima saqlaydi?|Yog‘|Suv|Havo|Qon
