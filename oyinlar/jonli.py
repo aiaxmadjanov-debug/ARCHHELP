@@ -215,7 +215,11 @@ class Jonli:
             p.ix, p.iz, p.seq, p.seqt = x / n, z / n, int(d["s"]), self.sim.vaqt
         elif t == "b" and self.sim and u in self.O:
             p = self.sim.P[self.O.index(u)]
-            self.sim.ot(p, float(d["a"]) % 6.283185307)
+            a = float(d["a"]) % 6.283185307
+            if "v" in d and hasattr(self.sim, "zarb"):       # futbol: tepish (kuchi bilan) yoki chalish
+                self.sim.chal(p, a) if d.get("c") else self.sim.zarb(p, a, float(d["v"]))
+            else:
+                self.sim.ot(p, a)
             p.seq, p.seqt = int(d["s"]), self.sim.vaqt
         elif t == "q" and self.sim and u in self.O and hasattr(self.sim, "tanla"):
             self.sim.tanla(self.sim.P[self.O.index(u)], int(d["v"]), bool(d.get("k")))

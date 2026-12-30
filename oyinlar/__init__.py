@@ -4,7 +4,9 @@ Yoqish: serverda OYIN_TOKEN o'zgaruvchisiga @BotFather bergan token yoziladi. To
 import asyncio
 import logging
 import os
+import sqlite3
 import tempfile
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -16,7 +18,7 @@ from archhelp.sozlama import ADMIN_ID, BOT_TOKEN, PORT
 
 TOKEN = (os.getenv("OYIN_TOKEN") or "").strip()
 ZAXIRA = "oyin_zaxira.db"
-_h = {"bot": None, "dp": None, "soni": -1, "fon": []}
+_h = {"asosiy": None, "bot": None, "dp": None, "soni": -1, "fon": []}
 
 
 def yigish():
@@ -33,13 +35,42 @@ def yigish():
     return dp
 
 
+async def _ehtiyot():
+    """Admin o'yinlar botiga /start bosmagan bo'lsa, zaxira ARCHHELP orqali yuriladi: (vaqti, fayl raqami, xabar raqami)."""
+    from archhelp import server
+    p = await server.qadalgan(_h["asosiy"], server.NOM)      # ARCHHELP ning eng oxirgi zaxirasi ichida yozilgan
+    if not p:
+        return None
+    fd, yol = tempfile.mkstemp(suffix=".db")
+    os.write(fd, (await _h["asosiy"].download(p.document)).read())
+    os.close(fd)
+    k = sqlite3.connect(yol)
+    try:
+        x = k.execute("SELECT qiymat FROM holat WHERE kalit='oyin_zaxira'").fetchone()
+    finally:
+        k.close()
+        os.unlink(yol)
+    if not x:
+        return None
+    v, f, m = x[0].split("|")
+    return float(v), f, int(m)
+
+
 async def tikla(bot):
     from archhelp.server import qadalgan
     from . import ombor
-    p = await qadalgan(bot, ZAXIRA)
-    if p:
+    p, b = await qadalgan(bot, ZAXIRA), None
+    try:
+        x = await _ehtiyot()
+        if x and (not p or x[0] > p.date.timestamp()):
+            b = (await _h["asosiy"].download(x[1])).read()
+    except Exception as x:
+        logging.warning("Ehtiyot zaxira o'qilmadi: %s", x)
+    if p and b is None:
+        b = (await bot.download(p.document)).read()
+    if b:
         fd, yol = tempfile.mkstemp(suffix=".db")
-        os.write(fd, (await bot.download(p.document)).read())
+        os.write(fd, b)
         os.close(fd)
         logging.info("O'yin bazasi tiklandi: %s odam", ombor.tikla(yol))
         os.unlink(yol)
@@ -58,7 +89,17 @@ async def saqla(bot):
         if eski and eski.document and eski.document.file_name == ZAXIRA:
             await bot.delete_message(ADMIN_ID, eski.message_id)
     except Exception as x:
-        logging.warning("O'yin zaxirasi yuborilmadi (admin botga /start bosganmi?): %s", x)
+        logging.info("O'yin zaxirasi ARCHHELP orqali saqlanadi (admin o'yinlar botiga /start bosmagan): %s", x)
+        from archhelp import baza
+        try:
+            eski = (baza.holat("oyin_zaxira") or "||0").split("|")[2]
+            m = await _h["asosiy"].send_document(ADMIN_ID, BufferedInputFile(ombor.nusxa(), ZAXIRA), caption="💾 O‘yinlar bazasi zaxirasi (niklar, tangalar). Bu xabarni o‘chirmang.", disable_notification=True)
+            baza.holat("oyin_zaxira", f"{time.time():.0f}|{m.document.file_id}|{m.message_id}")
+            _h["soni"] = n
+            if int(eski):
+                await _h["asosiy"].delete_message(ADMIN_ID, int(eski))
+        except Exception as x:
+            logging.warning("O'yin zaxirasi saqlanmadi: %s", x)
 
 
 TAVSIF = ("🎮 Do‘stlar bilan jonli 3D o‘yinlar, 16 kishigacha birga!\n\n⚽ Ko‘cha futboli\n🐏 Qo‘chqor jangi\n❄️ Qor jangi\n✊ Tosh-Qaychi-Qog‘oz\n🌴 Changalzor\n\n👥 Yakka yoki jamoa bo‘lib\n😂 O‘yin ichida reaksiyalar\n🎁 Har o‘yinga tanga va sandiq\n\nBoshlash tugmasini bosing 👇")
@@ -112,6 +153,7 @@ async def ishga(asosiy):
         return logging.info("OYIN_TOKEN yo'q, o'yinlar boti o'chiq")
     if TOKEN == BOT_TOKEN:
         return logging.error("OYIN_TOKEN ARCHHELP tokeni bilan bir xil. Yangi bot tokeni kerak.")
+    _h["asosiy"] = asosiy
     if PORT:                                                 # yangilanishda eski nusxa zaxirani saqlab o'chib olsin
         await asyncio.sleep(25)
     from . import asos, jonli, ombor

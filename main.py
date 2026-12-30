@@ -73,6 +73,7 @@ async def main():
         fon.append(asyncio.create_task(server.zaxirachi(bot)))
         if server.MANZIL:
             fon.append(asyncio.create_task(server.uygoq()))
+        dp.shutdown.register(oyinlar.toxta)                  # avval o'yinlar, keyin umumiy zaxira
         dp.shutdown.register(server.saqla)
     try:
         await bot.send_message(ADMIN_ID, "✅ ARCHHELP ishga tushdi" + (f" (server, 24/7: {server.NOMI})" if PORT else " (kompyuter)"), disable_notification=True)
@@ -84,7 +85,8 @@ async def main():
         fon.append(asyncio.create_task(mehmon.taklif(bot)))
     fon.append(asyncio.create_task(oyin.soat(bot)))
     fon.append(asyncio.create_task(oyinlar.ishga(bot)))      # ikkinchi bot: o'yinlar (OYIN_TOKEN bo'lsa)
-    dp.shutdown.register(oyinlar.toxta)
+    if not PORT:
+        dp.shutdown.register(oyinlar.toxta)
     await dp.start_polling(bot)
 
 
