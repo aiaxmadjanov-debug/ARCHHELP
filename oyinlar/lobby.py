@@ -6,10 +6,12 @@ import re
 from collections import Counter
 from urllib.parse import quote
 
-from aiogram.types import BufferedInputFile
+from aiogram.types import BufferedInputFile, WebAppInfo
+
+from archhelp.server import MANZIL
 
 from . import chizma, ombor
-from .asos import FAOL, IB, KB, OYIN, SALYUT, T, XONA, ber, fon, havola, ism, kod, orin, sandiq, tahrir, yubor, yutuq
+from .asos import FAOL, IB, KB, MEN, OYIN, SALYUT, T, XONA, ber, fon, havola, ism, kod, orin, sandiq, tahrir, yubor, yutuq
 
 JNOM = ["🔴 Qizil", "🔵 Ko‘k", "🟢 Yashil"]
 RBELGI = ["🔴", "🔵", "🟢", "🟠", "🟣", "🩷"]
@@ -50,6 +52,36 @@ class Xona:
             for p in self.P:
                 self._joyla(p)
         self.Z, self.kutilyapti, self.pauza, self.tun = {}, None, 1.0, 0
+        self.oynada, self.suratlar, self.sahna, self.rn = {}, {}, None, 0      # sahifada ko'rinadigan oxirgi xabarlar va rasmlar, sahifaning o'zi
+
+    # ------------------------------------------------------------ sahifa (gaplashib o'ynash)
+    def ovozli(self):
+        """Sahifani ochadigan tugma. Botlar bilan yolg'iz o'ynalsa kerak emas."""
+        t = "🎤 Gaplashib o‘ynash"
+        if self.guruh:
+            return [IB(text=t, url=f"https://t.me/{self.mehmon or MEN['username']}?start=ovz_{self.kod}")]
+        return [IB(text=t, web_app=WebAppInfo(url=f"{MANZIL or 'https://archhelp.onrender.com'}/changalzor?k={self.kod}"))] if self.havolali else []
+
+    def _kor(self, X, t=None, kb=None, bayt=None, och=False):
+        """Chatga ketgan xabarning sahifadagi nusxasi."""
+        if not X:
+            return
+        k = "%d_%d" % next(iter(X.items()))
+        if och:
+            self.oynada.pop(k, None)
+        else:
+            q = self.oynada.setdefault(k, {"k": k, "r": 0})
+            if bayt:
+                self.rn += 1
+                q["r"], self.suratlar[self.rn] = self.rn, bayt
+                for eski in list(self.suratlar)[:-3]:
+                    del self.suratlar[eski]
+            q["m"] = t or ""
+            q["b"] = [r for r in ([[b.text, b.callback_data] for b in r if (b.callback_data or "").startswith("o:")] for r in (kb.inline_keyboard if kb else [])) if r]
+            while len(self.oynada) > 5:
+                self.oynada.pop(next(iter(self.oynada)))
+        if self.sahna:
+            self.sahna.yangi({"k": k, "och": 1, "b": []} if och else self.oynada[k])
 
     # ------------------------------------------------------------ xabarlar
     def ism(self, u):
@@ -60,9 +92,12 @@ class Xona:
 
     async def ayt(self, t, kb=None):
         R = await asyncio.gather(*(yubor(self.bot, c, t, kb, self.mavzu) for c in self.C))
-        return {c: m.message_id for c, m in zip(self.C, R) if m}
+        X = {c: m.message_id for c, m in zip(self.C, R) if m}
+        self._kor(X, t, kb)
+        return X
 
     async def tahr(self, X, t, kb=None):
+        self._kor(X, t, kb)
         await asyncio.gather(*(tahrir(self.bot, c, m, t, kb) for c, m in X.items()))
 
     async def rasm(self, bayt, t, kb=None):
@@ -77,10 +112,12 @@ class Xona:
                 m = await yubor(self.bot, c, t, kb, self.mavzu)
                 if m:
                     X[c] = m.message_id
+        self._kor(X, t, kb, bayt)
         return X
 
     async def izoh(self, X, t, kb=None):
         """Rasm ostidagi matnni yangilaydi."""
+        self._kor(X, t, kb)
         for c, m in X.items():
             try:
                 await self.bot.edit_message_caption(chat_id=c, message_id=m, caption=t, reply_markup=kb)
@@ -89,6 +126,7 @@ class Xona:
                     logging.warning("Izoh yangilanmadi: %s", x)
 
     async def ochir(self, X):
+        self._kor(X, och=True)
         for c, m in X.items():
             try:
                 await self.bot.delete_message(c, m)
@@ -126,6 +164,8 @@ class Xona:
             await self.ayt("⚠️ O‘yinda xatolik bo‘ldi, uni to‘xtatdim. Qayta boshlab ko‘ring.")
         finally:
             XONA.pop(self.kod, None)
+            if self.sahna:
+                self.sahna.tugadi()
             for c in self.C:
                 if FAOL.get(c) is self:
                     del FAOL[c]
@@ -144,7 +184,7 @@ class Xona:
             q = ([] if self.rejim == 1 else q) + [[IB(text="📤 Do‘stlarga yuborish", url=f"https://t.me/share/url?url={quote(h)}&text={quote(OYIN[self.tur] + ' o‘ynaymizmi? Kel, seni kutyapman 😎')}")]]
         q.append(([T({1: "👤 Rejim: yakka", 2: "👥 Rejim: 2 jamoa", 3: "👥 Rejim: 3 jamoa"}[self.rejim], o("rejim"))] if len(self.REJIM) > 1 else []) + ([T(f"📏 {self.uzun_nomi(self.n)}", o("uzun"))] if self.rejim == 1 else []))
         q.append(([T("🤖 Bot qo‘shish", o("bot"))] if self._botga_joy() else []) + [T("▶️ Boshlash", o("bosh"))])
-        return t, KB(*q, [T("❌ Bekor qilish", o("yop"))])
+        return t, KB(*q, self.ovozli(), [T("❌ Bekor qilish", o("yop"))])
 
     def jamoalar(self):
         return [[u for u in self.P if self.J.get(u) == j] for j in range(self.rejim)]

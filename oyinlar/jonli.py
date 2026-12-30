@@ -22,6 +22,7 @@ from .asos import FAOL, IB, KB, MEN, OYIN, T, XONA, ber, fon, havola, ism, kod, 
 from .fut_sim import FutSim
 from .jang_sim import JangSim
 from .jang_xarita import XARITALAR
+from .lobby import Xona
 from .qoch_sim import QochSim
 from .qor_sim import QorSim
 from .tqq_sim import TqqSim
@@ -40,6 +41,7 @@ TUR = {                                                      # dvigatel, manzil,
 }
 _h = {"tokenlar": [], "dam": {}}
 _fayl = {}
+SAHNA = {}                                                   # Changalzor xonasi kodi -> uning sahifasi
 YAKKA = {}                                                   # odam -> botlarga qarshi yakka xonasi (dvigateli faqat serverda bo'lgan o'yinlar)
 
 
@@ -62,11 +64,16 @@ def ovoz_blok(u, yop):
     if u == ADMIN_ID or not ombor.odam(u):
         return False
     ombor.y("UPDATE odam SET ovoz=? WHERE id=?", "0" if yop else "", u)
-    for o in list(XONA.values()):
-        if isinstance(o, Jonli) and u in o.ov:
+    for o in ovozlar():
+        if u in o.ov:
             o.ov[u][0] = 0
             o.ovoz_holati()
     return True
+
+
+def ovozlar():
+    """Ovozli aloqasi bor hamma ochiq xonalar."""
+    return [o for o in XONA.values() if isinstance(o, Jonli)] + list(SAHNA.values())
 
 
 def ulash(token):
@@ -78,6 +85,10 @@ def ulash(token):
 def tugma(matn, k="", yakka=False, tur="qoch"):
     """Shaxsiy chat uchun: sahifani ochadigan tugma."""
     return IB(text=matn, web_app=WebAppInfo(url=f"{MANZIL or 'https://archhelp.onrender.com'}/{TUR[tur][1]}" + (f"?k={k}" if k else "?yakka=1" if yakka else "")))
+
+
+def sahna_tugma(k):
+    return IB(text="🎤 Sahifani ochish", web_app=WebAppInfo(url=f"{MANZIL or 'https://archhelp.onrender.com'}/changalzor?k={k}"))
 
 
 def xona_havolasi(k, mehmon="", tur="qoch"):
@@ -432,6 +443,67 @@ class Jonli:
         self.natija, self.tegdi = m and m.message_id, time.monotonic()
 
 
+class Sahna(Jonli):
+    """Changalzor sahifasi: o'yin chatda ketadi, bu yerda uning nusxasi, tugmalari va ovozli aloqa."""
+    def __init__(self, x):
+        self.x, self.W, self.Z, self.ov, self.sim, self.O = x, {}, {}, {}, None, []
+        self.tegdi, x.sahna, SAHNA[x.kod] = time.monotonic(), self, self
+
+    def _jamoa(self):
+        return self.x.rejim > 1
+
+    def _quloq(self, u):
+        return self.x.J.get(u, -1) if self._jamoa() and self.x.bosqich not in ("xona", "bosh") and XONA.get(self.x.kod) is self.x else 0
+
+    def yangi(self, q):
+        self.tarqat({"t": "bir", "q": q, "jamoa": self._jamoa()})
+
+    def tugadi(self):
+        self.tarqat({"t": "oxir"})
+        if not self.W:
+            SAHNA.pop(self.x.kod, None)
+
+    def kir(self, u, w):
+        eski = self.W.get(u)
+        if not eski and len(self.W) >= 60:
+            return "Sahifa to‘la."
+        self.W[u], self.Z[u], self.ov[u] = w, hisob.nom(u), [0, 0, 0, 0.0, 0]
+        if eski and not eski.closed:
+            asyncio.create_task(eski.close())
+        self.tarqat({"t": "chz", "jamoa": self._jamoa(), "L": list(self.x.oynada.values())}, u)
+        self.ovoz_holati()
+
+    def chiq(self, u, w):
+        if self.W.get(u) is not w:
+            return
+        for d in (self.W, self.Z, self.ov):
+            d.pop(u, None)
+        self.ovoz_holati()
+        if not self.W and XONA.get(self.x.kod) is not self.x:
+            SAHNA.pop(self.x.kod, None)
+
+    def xabar_keldi(self, u, d):
+        if d.get("t") in ("ov", "ovb"):
+            return super().xabar_keldi(u, d)
+        if d.get("t") != "tug":
+            return
+        _, k, a = str(d["d"]).split(":", 2)
+        if k != self.x.kod or not a or XONA.get(k) is not self.x:
+            return self.tarqat({"t": "ayt", "m": "Bu o‘yin tugagan."}, u)
+
+        async def javob(m=None, show_alert=False, **_):
+            if m:
+                self.tarqat({"t": "ayt", "m": m}, u)
+        fon(self.x.tugma(SimpleNamespace(from_user=SimpleNamespace(id=u, full_name=self.Z.get(u, "")), data=d["d"], answer=javob), a))
+
+
+async def _chz_surat(rq):
+    """Taxta rasmi. Xona kodini bilgan odamgina oladi."""
+    o = SAHNA.get(rq.match_info["k"])
+    b = o and o.x.suratlar.get(int(rq.match_info["n"]))
+    return web.Response(body=b, headers={"Content-Type": "image/jpeg", "Cache-Control": "private, max-age=3600"}) if b else web.Response(status=404)
+
+
 # ================================================================ SAHIFA VA ULANISH
 def kim(init):
     """Telegram imzosini tekshiradi. Odam yoki None."""
@@ -471,6 +543,8 @@ async def _ws(rq):
             return w
         k = str(d.get("k"))
         o = yakka_xona(u, k[6:]) if k.startswith("yakka_") and k[6:] in JAMOAVIY else XONA.get(k)
+        if isinstance(o, Xona) or k in SAHNA:
+            o = SAHNA.get(k) or Sahna(o)
         if not isinstance(o, Jonli):
             await w.send_json({"t": "yop", "m": "Bu maydon yopilgan. Botdan yangisini oching."})
             return w
@@ -571,6 +645,7 @@ async def server(port):
     MIME = {".jpg": "image/jpeg", ".png": "image/png", ".glb": "model/gltf-binary", ".js": "text/javascript", ".bin": "application/octet-stream", ".webp": "image/webp"}
     a.add_routes([web.get(f"/jang/{f.name}", _ber(f"jang/{f.name}", MIME[f.suffix], f.suffix in (".js", ".glb"))) for f in sorted((SAHIFA / "jang").iterdir()) if f.suffix in MIME])
     a.add_routes([web.get(f"/jang/{f.stem}", _siqilgan(f)) for f in sorted((SAHIFA / "jang").glob("*.gz"))])       # oldindan siqilgan katta model
+    a.add_routes([web.get("/changalzor", _ber("chz.html", "text/html; charset=utf-8")), web.get(r"/chz/{k:\w+}/{n:\d+}.jpg", _chz_surat)])
     a.add_routes([web.get("/qochqor", _ber("qoch.html", "text/html; charset=utf-8")), web.get("/qorjangi", _ber("qor.html", "text/html; charset=utf-8")), web.get("/tqq", _ber("tqq.html", "text/html; charset=utf-8")), web.get("/futbol", _ber("futbol.html", "text/html; charset=utf-8")), web.get("/otishma", _ber("jang.html", "text/html; charset=utf-8")), web.get("/three.min.js", _ber("three.min.js", "text/javascript")), web.get("/ws", _ws), web.post("/yakka", _yakka), web.post("/hisob", _hisob), web.route("*", "/{x:.*}", bosh)])
     r = web.AppRunner(a, access_log=None, shutdown_timeout=2)
     await r.setup()

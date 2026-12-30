@@ -13,7 +13,7 @@ from archhelp.sozlama import ADMIN_ID
 from . import ombor
 from .asos import FAOL, KB, MEN, OYIN, T, XONA, yubor
 from .changalzor import Changalzor
-from .jonli import TUR, Jonli, tugma
+from .jonli import TUR, Jonli, sahna_tugma, tugma
 
 r = Router()
 _TUGMA = r"^(gx:|o:|(b|d|m|g):(menyu|jang|qoch|qor|tqq|fut|chz)$)"      # ARCHHELP ning o'z "d:KOD" tugmalariga tegmaydi
@@ -42,12 +42,14 @@ async def _taniqli(u):
     ombor.saqla(u)
 
 
-@r.message(CommandStart(deep_link=True, magic=F.args.regexp(r"^(jang|qoch|qor|tqq|fut|chz)_")), F.chat.type == "private")
+@r.message(CommandStart(deep_link=True, magic=F.args.regexp(r"^(jang|qoch|qor|tqq|fut|chz|ovz)_")), F.chat.type == "private")
 async def _kir(m: Message, command: CommandObject):
     tur, k = command.args.split("_", 1)
     o = XONA.get(k)
     if (not o or not getattr(o, "mehmon", "")) and await _kochdi(m):
         return
+    if o and tur == "ovz":
+        return await m.answer("🌴 <b>Changalzor: gaplashib o‘ynash</b>", reply_markup=KB([sahna_tugma(k)]))
     if not o or o.tur != tur:
         return await m.answer("⌛ Bu maydon yopilgan. Yangisini oching 👇", reply_markup=kb())
     if tur == "chz":

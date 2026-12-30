@@ -12,7 +12,7 @@ from . import hisob, juft, odob, ombor, panel
 from .changalzor import BIZOH, BUYUM, TOSH, Changalzor
 from .chizma import FIGURA
 from .asos import DARAJA, FAOL, IB, KB, OYIN, T, XONA, YUTUQ, bugungi, daraja, e, havola, ism, kochir, orin, rasm_yubor, yubor, yutuq
-from .jonli import TUR, Jonli, tugma as sahifa_tugma
+from .jonli import TUR, Jonli, sahna_tugma, tugma as sahifa_tugma
 from .turnir import Turnir
 
 r = Router()
@@ -92,6 +92,11 @@ async def _start(m: Message, command: CommandObject):
         await m.answer(f"{OYIN[p.split('_')[0]]}: xush kelibsiz!", reply_markup=MENYU)
         x = await o.qoshil(m.from_user.id, m.chat.id) if o else "Bu xona yopilgan. Yangisini oching."
         return await m.answer(f"ℹ️ {x}") if x else None
+    if p[:4] == "ovz_":                                      # guruhdagi Changalzorni gaplashib o'ynash
+        o = XONA.get(p[4:])
+        if not o:
+            return await m.answer("⌛ Bu o‘yin tugagan. Yangisini oching 👇", reply_markup=MENYU)
+        return await m.answer("🌴 <b>Changalzor: gaplashib o‘ynash</b>\n\nTaxta, tugmalar va mikrofon bitta sahifada. Do‘stlaringiz ham shu tugma orqali kirsin.", reply_markup=KB([sahna_tugma(p[4:])]))
     if p.split("_")[0] in TUR:
         k, p = p.split("_", 1)
         o = XONA.get(p)

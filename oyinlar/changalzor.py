@@ -150,7 +150,7 @@ class Changalzor(Xona):
         u, z = b.u, (b.joy - 1) // HUD
         t = (f"🌴 <b>{ZONA[z]['nom']}</b>  •  {b.joy} / {self.n}\n\n{self.holat(b)}\n\n👉 Navbat: {self.bnom(b)}" + (f", zarni <b>{self.ism(u)}</b> tashlaydi" if b.jamoa else "") + (f"\n⚡ Keyingi qadam ×{b.karra}!" if b.karra > 1 else ""))
         o = lambda x: f"o:{self.kod}:{x}"
-        kb = lambda: None if u < 0 else KB([T("🎲 Zar tashlash", o("r"))], *[[T(f"{BUYUM[x][0]} {BUYUM[x][1]}", o("b" + x))] for x in dict.fromkeys(b.B) if x != "qalqon"])
+        kb = lambda: None if u < 0 else KB([T("🎲 Zar tashlash", o("r"))], *[[T(f"{BUYUM[x][0]} {BUYUM[x][1]}", o("b" + x))] for x in dict.fromkeys(b.B) if x != "qalqon"], self.ovozli())
         X = await self.taxta_yubor(b, t, kb())
         await self.ochir(eski)
         self.bosqich, self.amal, s = "yur", None, 8 if b.uyqu > 1 else 40
@@ -177,6 +177,8 @@ class Changalzor(Xona):
         try:
             m = await self.bot.send_dice(c0, emoji="🎲", message_thread_id=self.mavzu)
             v = m.dice.value
+            if self.sahna:
+                self.sahna.tarqat({"t": "zar", "v": v})
             for c in self.C:
                 if c != c0:
                     try:

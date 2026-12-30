@@ -201,8 +201,8 @@ async def _ban(c: CallbackQuery):
 
 # ---------------- ovozli aloqa
 def _ovoz():
-    from .jonli import Jonli
-    H = {u: (o.Z.get(u) or str(u), v[0]) for o in XONA.values() if isinstance(o, Jonli) for u, v in o.ov.items() if u != ADMIN_ID}
+    from .jonli import ovozlar
+    H = {u: (o.Z.get(u) or str(u), v[0]) for o in ovozlar() for u, v in o.ov.items() if u != ADMIN_ID}
     Y = ombor.q("SELECT id,COALESCE(NULLIF(nik,''),ism) FROM odam WHERE ovoz='0' ORDER BY oxirgi DESC")
     y = {i for i, _ in Y}
     L = sorted((u for u in H if u not in y), key=lambda u: -H[u][1])
