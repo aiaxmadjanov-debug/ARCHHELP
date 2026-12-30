@@ -6,6 +6,8 @@ from . import odob, ombor
 
 KUCH = {"tez": ("⚡", "Tezlik", 25), "zarba": ("💥", "Zarba", 35), "qalqon": ("🛡", "Qalqon", 40)}      # belgi, nomi, narxi
 SHAPKA = {"doppi": ("Do‘ppi", 150), "telpak": ("Telpak", 200), "kovboy": ("Kovboy", 300), "sehrgar": ("Sehrgar", 500), "toj": ("Oltin toj", 1000)}
+QUROL = {"avtomat": ("Avtomat", 0, "Hamma masofada yaxshi"), "tezkor": ("Tezkor", 250, "Juda tez otadi, yaqin jangga"), "drobovik": ("Drobovik", 300, "Yaqindan bitta o‘q yetadi"),
+         "burgut": ("Burgut", 600, "Aniq va kuchli, optik pritsel"), "snayper": ("Snayper", 800, "Uzoqdan, 5 baravar optika"), "pulemyot": ("Pulemyot", 1000, "80 ta o‘q, to‘xtamaydi")}      # otishma qurollari
 SOVGA_KUCH, SOVGA_TANGA = 2, 50                              # birinchi marta nik qo'yganga: har kuchdan nechta va tanga
 
 
@@ -63,10 +65,20 @@ def sovga(uid):
     return n, tur, k
 
 
+def qurollar(uid):
+    return ["avtomat"] + [k for k in (ombor.odam(uid) or {}).get("qurollar", "").split() if k in QUROL]
+
+
+def tanlangan(uid):
+    """Otishmada qo'lidagi qurol."""
+    q = (ombor.odam(uid) or {}).get("qurol", "")
+    return q if q in qurollar(uid) else "avtomat"
+
+
 def holat(uid):
     o = ombor.odam(uid)
     return {"nik": o["nik"], "ism": nom(uid), "tanga": o["tanga"], "kuch": kuchlar(uid), "shapka": o["shapka"], "bor": o["shbor"].split(), "sovga": o["sovga"] != ombor.bugun(),
-            "narx": {k: v[2] for k, v in KUCH.items()}, "shnarx": {k: list(v) for k, v in SHAPKA.items()}}
+            "narx": {k: v[2] for k, v in KUCH.items()}, "qurol": tanlangan(uid), "qurollar": qurollar(uid), "qnarx": {k: list(v) for k, v in QUROL.items()}, "shnarx": {k: list(v) for k, v in SHAPKA.items()}}
 
 
 def amal(uid, a, v):
@@ -98,4 +110,12 @@ def amal(uid, a, v):
                 return False, f"Yana {n - o['tanga']} tanga kerak. O‘ynab yig‘ing!"
         ombor.y("UPDATE odam SET shapka=? WHERE id=?", v, uid)
         return True, f"{SHAPKA[v][0]} sizga yarashdi!"
+    if a == "qurol" and v in QUROL:
+        o = ombor.odam(uid)
+        if v not in qurollar(uid):
+            n = QUROL[v][1]
+            if not ombor.y("UPDATE odam SET tanga=tanga-?,qurollar=qurollar||' '||? WHERE id=? AND tanga>=?", n, v, uid, n):
+                return False, f"Yana {n - o['tanga']} tanga kerak. Boshiga otsangiz, ko‘proq tanga beriladi!"
+        ombor.y("UPDATE odam SET qurol=? WHERE id=?", v, uid)
+        return True, f"{QUROL[v][0]} qo‘lingizda!"
     return a == "kor", ""

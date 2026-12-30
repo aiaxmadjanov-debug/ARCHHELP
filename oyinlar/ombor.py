@@ -8,7 +8,7 @@ TZ = timezone(timedelta(hours=5))
 _c = sqlite3.connect(DATA_DIR / "oyin.db", check_same_thread=False)
 SXEMA = """
 CREATE TABLE IF NOT EXISTS odam(id INTEGER PRIMARY KEY, ism TEXT, username TEXT, kelgan TEXT, oxirgi TEXT, faol INTEGER DEFAULT 1, shaxsiy INTEGER DEFAULT 0,
-  tanga INTEGER DEFAULT 0, xp INTEGER DEFAULT 0, nishon TEXT DEFAULT '', bor TEXT DEFAULT '', sovga TEXT DEFAULT '', ketma INTEGER DEFAULT 0, seriya INTEGER DEFAULT 0, rekord INTEGER DEFAULT 0, yutuq TEXT DEFAULT '', figura TEXT DEFAULT '', sardor INTEGER DEFAULT 0, ban INTEGER DEFAULT 0, nik TEXT DEFAULT '', shapka TEXT DEFAULT '', shbor TEXT DEFAULT '');
+  tanga INTEGER DEFAULT 0, xp INTEGER DEFAULT 0, nishon TEXT DEFAULT '', bor TEXT DEFAULT '', sovga TEXT DEFAULT '', ketma INTEGER DEFAULT 0, seriya INTEGER DEFAULT 0, rekord INTEGER DEFAULT 0, yutuq TEXT DEFAULT '', figura TEXT DEFAULT '', sardor INTEGER DEFAULT 0, ban INTEGER DEFAULT 0, nik TEXT DEFAULT '', shapka TEXT DEFAULT '', shbor TEXT DEFAULT '', qurol TEXT DEFAULT '', qurollar TEXT DEFAULT '');
 CREATE TABLE IF NOT EXISTS kuch(id INTEGER, tur TEXT, soni INTEGER, PRIMARY KEY(id,tur));
 CREATE TABLE IF NOT EXISTS sok(id INTEGER, chat INTEGER, soni INTEGER, oxirgi REAL, gacha REAL, jami INTEGER, PRIMARY KEY(id,chat));
 CREATE TABLE IF NOT EXISTS taqiq(soz TEXT PRIMARY KEY);
@@ -24,7 +24,7 @@ CREATE TABLE IF NOT EXISTS vazifa(id INTEGER, sana TEXT, tur TEXT, soni INTEGER,
 CREATE TABLE IF NOT EXISTS holat(kalit TEXT PRIMARY KEY, qiymat TEXT);
 """
 _c.executescript("PRAGMA journal_mode=WAL;" + SXEMA)
-for _u in ("nik", "shapka", "shbor"):                        # eski bazaga yangi ustunlar
+for _u in ("nik", "shapka", "shbor", "qurol", "qurollar"):                        # eski bazaga yangi ustunlar
     if _u not in [x[1] for x in _c.execute("PRAGMA table_info(odam)")]:
         _c.execute(f"ALTER TABLE odam ADD COLUMN {_u} TEXT DEFAULT ''")
 OZGARDI = [0]
@@ -82,7 +82,7 @@ def hodisa(tur):
 
 
 def odam(uid):
-    k = ("id", "ism", "username", "kelgan", "tanga", "xp", "nishon", "bor", "sovga", "ketma", "seriya", "rekord", "yutuq", "figura", "sardor", "faol", "oxirgi", "ban", "shaxsiy", "nik", "shapka", "shbor")
+    k = ("id", "ism", "username", "kelgan", "tanga", "xp", "nishon", "bor", "sovga", "ketma", "seriya", "rekord", "yutuq", "figura", "sardor", "faol", "oxirgi", "ban", "shaxsiy", "nik", "shapka", "shbor", "qurol", "qurollar")
     x = q(f"SELECT {','.join(k)} FROM odam WHERE id=?", uid)
     return dict(zip(k, x[0])) if x else None
 

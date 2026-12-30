@@ -21,8 +21,9 @@ BOTLAR = {"chz": 2}      # yakka o'ynaganda nechta bot raqib
 GURUHDA = F.chat.type.in_({"group", "supergroup"})
 SHAXSIY = F.chat.type == "private"
 _kb = lambda *q: ReplyKeyboardMarkup(keyboard=[[KeyboardButton(text=t) for t in x] for x in q], resize_keyboard=True, input_field_placeholder="O‘yin tanlang 👇")
-MENYU = _kb([OYIN["fut"], OYIN["qoch"]], [OYIN["qor"], OYIN["tqq"]], [OYIN["chz"]], ["👥 Guruhga qo‘shish", "🏆 Reyting"], ["👤 Profilim", "💎 Toshlarim"], ["🎁 Kunlik sovg‘a", "📋 Vazifalar"], ["🛍 Do‘kon", "❓ Yordam"])
+MENYU = _kb([OYIN["jang"]], [OYIN["fut"], OYIN["qoch"]], [OYIN["qor"], OYIN["tqq"]], [OYIN["chz"]], ["👥 Guruhga qo‘shish", "🏆 Reyting"], ["👤 Profilim", "💎 Toshlarim"], ["🎁 Kunlik sovg‘a", "📋 Vazifalar"], ["🛍 Do‘kon", "❓ Yordam"])
 QOIDA = {
+    "jang": "Ikki jamoa: 🔵 Harbiylar va 🔴 Bosqinchilar. Har birining bazasi bor, o‘rtada uylar, qoplar, konteynerlar va portlaydigan bochkalar.\n\n👈 Chap barmoq: yurish\n👉 O‘ng barmoq: qarash va nishonga olish\n🔴 Otish tugmasi, 🔭 pritsel, ⤴️ sakrash, 💣 granata\n🎯 Boshiga otsangiz, zarar 2.4 baravar va +5 tanga!\n🔥 3 ta ketma-ket yo‘q qilsangiz, yana tanga\n🛍 Tangaga snayper, pulemyot va boshqa qurollar olasiz\n\nO‘lsangiz, 4 soniyadan keyin bazadan qaytasiz. 16 kishigacha birga, odam yetmasa bot qo‘shiladi. Telefonni yotqizsangiz qulayroq.",
     "fut": "Katta maydonda haqiqiy to‘p bilan futbol! 3 ta gol birinchi bo‘lib urgan jamoa yutadi (1 ga 1 da 5 ta).\n\n👆 Chapda barmoqni suring: yuguradi, to‘pni olib yuradi\n⚽ Tepish: bosib turib qo‘yib yuboring. Uzoqroq tursangiz, kuchliroq va balandroq uchadi. Qisqa bossangiz, pas\n🦵 Chalish: sirpanib to‘pni urib chiqaradi, raqibning oyog‘iga tegsa, yiqitadi!\n💥 Tez yugurib borib turtsangiz ham raqib yiqiladi\n\nNechta bo‘lsangiz ham bo‘ladi: jamoangizni o‘zingiz tanlaysiz, odam yetmasa bot qo‘shiladi.",
     "qoch": "Qo‘chqorlar tog‘ tepasida kallalashadi. Raqibni pastga tushiring, oxirgi qolgan yutadi!\n\n👆 Barmoqni suring: yuguradi\n💥 Qo‘yib yuboring: kalla uradi\n🥕 sabzi ulkan qiladi, 🔔 qo‘ng‘iroq hammani uloqtiradi\n🟧 maydon cheti qulab, joy torayadi\n\n3 ta raund olgan g‘olib. Yakka yoki 2 jamoa bo‘lib, 16 kishigacha birga, har kim o‘z telefonidan.",
     "qor": "Bolalar archa atrofida qor otishadi. Raqibga 3 marta tekkizing, qorboboga aylanadi!\n\n👆 Barmoqni suring: yuguradi\n❄️ Qo‘yib yuboring: qor otadi\n🧱 qor devori ortiga yashirinsa bo‘ladi, lekin u buziladi\n☕ choy jon qo‘shadi, ⛄ ulkan qorbo‘ron 2 baravar kuchli\n⛄ qorboboga aylansangiz ham yurasiz, faqat qor otolmaysiz\n🤝 jamoadoshingiz muzlasa, yonida turib eriting\n\nYakka yoki 2 jamoa bo‘lib, 16 kishigacha birga, har kim o‘z telefonidan.",
@@ -102,7 +103,7 @@ async def _start(m: Message, command: CommandObject):
         await m.answer("🎮 Raqibingiz topildi, boshladik!", reply_markup=MENYU)
         x = await juft.qabul(m.bot, p.split("_", 1)[1], m.from_user)
         return await m.answer(f"ℹ️ {x}", reply_markup=MENYU) if x else None
-    await m.answer(f"🎮 <b>Salom, {ism(m.from_user.id)}!</b>\n\nO‘yinlar maydoniga xush kelibsiz. Zerikish tugadi 😎\n\n⚽ Ko‘cha futboli, 🐏 qo‘chqor jangi, ❄️ qor jangi, 🌴 Changalzorda sarguzasht, ✊ Tosh-Qaychi-Qog‘oz!\n🤖 Bot bilan, 👤 do‘stlar bilan yoki 👥 guruhda jamoa bo‘lib.\n🪙 Tanga yig‘ing, darajangizni oshiring va hafta chempioni bo‘ling 👑\n\nO‘yinni tanlang 👇", reply_markup=MENYU)
+    await m.answer(f"🎮 <b>Salom, {ism(m.from_user.id)}!</b>\n\nO‘yinlar maydoniga xush kelibsiz. Zerikish tugadi 😎\n\n🔫 Otishma, ⚽ ko‘cha futboli, 🐏 qo‘chqor jangi, ❄️ qor jangi, 🌴 Changalzorda sarguzasht, ✊ Tosh-Qaychi-Qog‘oz!\n🤖 Bot bilan, 👤 do‘stlar bilan yoki 👥 guruhda jamoa bo‘lib.\n🪙 Tanga yig‘ing, darajangizni oshiring va hafta chempioni bo‘ling 👑\n\nO‘yinni tanlang 👇", reply_markup=MENYU)
 
 
 @r.message(CommandStart(), GURUHDA)
@@ -223,7 +224,7 @@ async def _g(c: CallbackQuery):
         await c.answer(x, show_alert=bool(x))
 
 
-BUYRUQ = {"changalzor": "chz", "qochqor": "qoch", "qorjangi": "qor", "futbol": "fut", "tqq": "tqq"}
+BUYRUQ = {"otishma": "jang", "changalzor": "chz", "qochqor": "qoch", "qorjangi": "qor", "futbol": "fut", "tqq": "tqq"}
 
 
 @r.message(Command(*BUYRUQ))

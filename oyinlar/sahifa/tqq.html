@@ -122,6 +122,7 @@ h1,h2,.big,.btn,.chip b{font-family:"Lilita One",Nunito,system-ui,sans-serif;fon
 <div class="hq"><h2 id="hz" style="overflow:hidden;text-overflow:ellipsis"></h2><button id="hx" aria-label="Yopish">✕</button></div>
 <div class="hq"><b class="tg" id="ht2" style="font-size:22px"></b><button class="hb2 oq" id="he" style="min-height:44px;font-size:15px">Nikni o‘zgartirish</button></div>
 <button class="hb2" id="hs">🎁 Kunlik sovg‘ani olish</button>
+<div id="hqs" hidden><h3>Qurollar</h3><div class="hg" id="hqu"></div></div>
 <h3>O‘yinda ishlatiladigan kuchlar</h3><div class="hg" id="hku"></div>
 <h3>Bosh kiyimlar: hammaga ko‘rinadi</h3><div class="hg" id="hsh"></div></div>
 <div id="hm" role="status"></div></div></section><!--/HIS-->
@@ -421,6 +422,7 @@ requestAnimationFrame(emFrame);
 /*/EMO*/
 /*HIS*/
 const KUA=(p,v)=>{if(v==='zarba')p.power=true;else p.qal=true;if(p.human>=0)buttons()},KUB_MUM=(p,v)=>p.hp>0&&(v==='zarba'?!p.power:!p.qal);
+const hisQ=()=>{};
 /* ---------- hisob: nik, tanga, do'kon, kuchlar, bosh kiyimlar ---------- */
 const HI=INIT||QS.get('init')||'',KUB={tez:['⚡','Tezlik'],zarba:['💥','Zarba'],qalqon:['🛡️','Qalqon']};let HB=null,ish=new Set(),oldEnd=true,hkS='';
 const KIZ={zarba:'Kuchli zarba yana bir marta',qalqon:'Bitta yutqazishni kechiradi'};
@@ -429,6 +431,7 @@ function hisCh(){
   if(!HB)return;$('hi').textContent=HB.nik||HB.ism;$('ht').textContent=$('ht2').textContent=HB.tanga;$('hz').textContent=HB.nik||HB.ism;$('hs').hidden=!HB.sovga;
   const ku=$('hku');ku.innerHTML='';for(const k in KUB){if(!KIZ[k])continue;const b=document.createElement('button'),e=document.createElement('em'),t=document.createElement('span'),s=document.createElement('small'),n=document.createElement('i');e.textContent=KUB[k][0];t.textContent=`${KUB[k][1]}: ${HB.kuch[k]} ta`;s.textContent=KIZ[k];n.className='tg';n.style.fontStyle='normal';n.textContent=HB.narx[k];b.append(e,t,s,n);b.onclick=()=>hisOl('ol',k);ku.append(b)}
   const sh=$('hsh');sh.innerHTML='';for(const k in HB.shnarx){const b=document.createElement('button'),t=document.createElement('span'),n=document.createElement('i'),bor=HB.bor.includes(k),on=HB.shapka===k;b.setAttribute('aria-pressed',on);t.textContent=HB.shnarx[k][0];n.style.fontStyle='normal';if(bor)n.textContent=on?'Kiyilgan':'Kiyish';else{n.className='tg';n.textContent=HB.shnarx[k][1]}b.append(shRasm(k),t,n);b.onclick=()=>hisOl('taq',k);sh.append(b)}
+  hisQ();
 }
 async function hisOl(a,v){wake();const d=await his(a,v);hm(d?d.m:'Internet aloqasini tekshiring');if(d?.ok){buzz(35);tone(660,990,.15,.14,'triangle');tone(990,1320,.18,.12,'triangle',.08);if(mode==='demo'||mode==='solo')P.forEach(p=>{if(p.human===0)p.sh=HB.shapka})}}
 const hm=t=>{$('hm').textContent=t||''};
@@ -459,9 +462,9 @@ const SHG={};function shG(k){return SHG[k]=SHG[k]||merge({
   sehrgar:()=>[[new T.CylinderGeometry(.6,.6,.05,16),'#3a2aa8',M(0,.03,0)],[new T.ConeGeometry(.38,1.05,12),'#4a37c9',M(0,.55,0,1,0,0,.08)],[new T.CylinderGeometry(.385,.39,.09,12),'#ffd23f',M(0,.09,0)],...[[.24,.35,.2],[-.2,.5,.18],[.06,.68,.17],[-.12,.28,.3],[.2,.4,-.2]].map(([x,y,z])=>[new T.OctahedronGeometry(.07),'#ffe98a',M(x,y,z)])],
   toj:()=>[[new T.CylinderGeometry(.42,.37,.24,12,1,true),'#ffd23f',M(0,.12,0)],[new T.CylinderGeometry(.365,.365,.12,12),'#d99a00',M(0,.07,0)],...[0,1,2,3,4,5].flatMap(i=>[[new T.ConeGeometry(.1,.26,4),'#ffd23f',M(Math.sin(i*PI/3)*.38,.34,Math.cos(i*PI/3)*.38)],[ball(1),i%2?'#ff3b5c':'#36c5ff',M(Math.sin(i*PI/3)*.41,.13,Math.cos(i*PI/3)*.41,.06)]])]
 }[k]())}
-const shC={};function shRasm(k){
+const shC={};function shRasm(k,geo){
   const c=document.createElement('canvas');c.width=c.height=144;const x=c.getContext('2d');
-  if(!shC[k]){try{const s=new T.Scene(),m=new T.Mesh(shG(k),mat),q=new T.PerspectiveCamera(30,1,.1,20),rt=new T.WebGLRenderTarget(144,144),b=new Uint8Array(144*144*4);rt.texture.encoding=T.sRGBEncoding;m.rotation.y=.45;m.position.y=k==='sehrgar'?-.45:-.14;s.add(m,new T.HemisphereLight(0xffffff,0x8a7ab0,.85));const l=new T.DirectionalLight(0xffffff,.75);l.position.set(-2,4,3);s.add(l);const w=k==='sehrgar'?3.1:2.7;q.position.set(0,w*.42,w);q.lookAt(0,k==='sehrgar'?.05:0,0);
+  if(!shC[k]){try{const s=new T.Scene(),m=new T.Mesh(geo||shG(k),mat),q=new T.PerspectiveCamera(30,1,.1,20),rt=new T.WebGLRenderTarget(144,144),b=new Uint8Array(144*144*4);rt.texture.encoding=T.sRGBEncoding;m.rotation.y=.45;m.position.y=k==='sehrgar'?-.45:-.14;s.add(m,new T.HemisphereLight(0xffffff,0x8a7ab0,.85));const l=new T.DirectionalLight(0xffffff,.75);l.position.set(-2,4,3);s.add(l);const w=k==='sehrgar'?3.1:2.7;q.position.set(0,w*.42,w);q.lookAt(0,k==='sehrgar'?.05:0,0);if(geo){geo.computeBoundingBox();const c=new T.Vector3(),z=new T.Vector3();geo.boundingBox.getCenter(c);geo.boundingBox.getSize(z);m.rotation.y=PI/2+.25;m.position.set(0,-c.y,0);m.position.x=-c.z;const d=Math.max(z.z,.42)*2.15;q.position.set(0,d*.16,d);q.lookAt(0,0,0)}
     const o=R.getClearAlpha();R.setRenderTarget(rt);R.setClearAlpha(0);R.clear();R.render(s,q);R.readRenderTargetPixels(rt,0,0,144,144,b);R.setRenderTarget(null);R.setClearAlpha(o);rt.dispose();const d=x.createImageData(144,144);for(let y=0;y<144;y++)d.data.set(b.subarray((143-y)*576,(144-y)*576),y*576);shC[k]=d}catch(e){return c}}
   x.putImageData(shC[k],0,0);return c}
 const SHJ=[0,0,1],QG=new T.SphereGeometry(1.2,22,14);

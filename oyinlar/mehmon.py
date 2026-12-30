@@ -16,8 +16,8 @@ from .changalzor import Changalzor
 from .jonli import TUR, Jonli, tugma
 
 r = Router()
-_TUGMA = r"^(gx:|o:|(b|d|m|g):(menyu|qoch|qor|tqq|fut|chz)$)"      # ARCHHELP ning o'z "d:KOD" tugmalariga tegmaydi
-MATN = ("🎮 <b>Do‘stlar bilan o‘yinlar</b>\n\n⚽ <b>Ko‘cha futboli</b>: ikki jamoa, haqiqiy to‘p\n🐏 <b>Qo‘chqor jangi</b>: raqiblarni kallalab tog‘dan tushiring\n❄️ <b>Qor jangi</b>: qor otib raqiblarni qorboboga aylantiring\n✊ <b>Tosh-Qaychi-Qog‘oz</b>: 3 jon, oxirgi qolgan yutadi\n"
+_TUGMA = r"^(gx:|o:|(b|d|m|g):(menyu|jang|qoch|qor|tqq|fut|chz)$)"      # ARCHHELP ning o'z "d:KOD" tugmalariga tegmaydi
+MATN = ("🎮 <b>Do‘stlar bilan o‘yinlar</b>\n\n🔫 <b>Otishma</b>: ikki baza, uylar, pritsel\n⚽ <b>Ko‘cha futboli</b>: ikki jamoa, haqiqiy to‘p\n🐏 <b>Qo‘chqor jangi</b>: raqiblarni kallalab tog‘dan tushiring\n❄️ <b>Qor jangi</b>: qor otib raqiblarni qorboboga aylantiring\n✊ <b>Tosh-Qaychi-Qog‘oz</b>: 3 jon, oxirgi qolgan yutadi\n"
         "🌴 <b>Changalzor</b>: zar tashlab, xavfli yo‘ldan ibodatxonagacha\n\n👥 16 kishigacha birga, yakka yoki jamoa bo‘lib! 😂 tugmasi bilan reaksiya yuborsa bo‘ladi.\nChapdagi tugma: botlarga qarshi, o‘ngdagi: do‘stlar bilan 👇")
 kb = lambda: KB(*([tugma(OYIN[k], yakka=True, tur=k), T("👥 Do‘stlar bilan", f"gx:{k}")] for k in TUR), [T(OYIN["chz"], "b:chz"), T("👥 Do‘stlar bilan", "gx:chz")])
 
@@ -34,7 +34,7 @@ def bizniki(ev):
     """Shu xabarlar til va obuna so'ralmasdan o'tadi."""
     if isinstance(ev, CallbackQuery):
         return bool(re.match(_TUGMA, ev.data or ""))
-    return bool(re.match(r"/oyin|/stop|/start (qoch|qor|tqq|fut|chz)_", ev.text or "")) or ev.chat.id in FAOL
+    return bool(re.match(r"/oyin|/stop|/start (jang|qoch|qor|tqq|fut|chz)_", ev.text or "")) or ev.chat.id in FAOL
 
 
 async def _taniqli(u):
@@ -42,7 +42,7 @@ async def _taniqli(u):
     ombor.saqla(u)
 
 
-@r.message(CommandStart(deep_link=True, magic=F.args.regexp(r"^(qoch|qor|tqq|fut|chz)_")), F.chat.type == "private")
+@r.message(CommandStart(deep_link=True, magic=F.args.regexp(r"^(jang|qoch|qor|tqq|fut|chz)_")), F.chat.type == "private")
 async def _kir(m: Message, command: CommandObject):
     tur, k = command.args.split("_", 1)
     o = XONA.get(k)
