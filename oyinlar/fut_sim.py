@@ -13,10 +13,11 @@ burchak = lambda w: atan2(sin(w), cos(w))
 
 class F:
     """Bitta futbolchi. tm 0 tepaga (-z), tm 1 pastga (+z) hujum qiladi."""
-    __slots__ = ("i", "bot", "tm", "x", "z", "vx", "vz", "a", "ix", "iz", "cd", "slip", "tep", "pod", "wins", "kos", "seq", "seqt", "at", "ax", "az", "xato", "shosh")
+    __slots__ = ("i", "bot", "tm", "x", "z", "vx", "vz", "a", "ix", "iz", "cd", "slip", "tep", "pod", "wins", "kos", "seq", "seqt", "at", "ax", "az", "xato", "shosh", "ildam", "qalqon", "zarba")
 
     def __init__(self, i, bot, tm):
         self.i, self.bot, self.tm, self.wins, self.kos, self.seq, self.seqt, self.ix, self.iz = i, bot, tm, 0, 0, 0, 0.0, 0.0, 0.0
+        self.zarba = False
 
 
 class FutSim:
@@ -45,7 +46,7 @@ class FutSim:
                 q, y = (k - 1) // 3, (k - 1) % 3
                 x, z = (-.5, .5, 0)[y] * self.W * (1 + .2 * (q % 2)), self.L * (.5 + .22 * q)
             p.x, p.z, p.a = x * s, min(z, self.L - 1) * s, pi if p.tm == 0 else 0.0
-            p.vx = p.vz = p.cd = p.slip = p.tep = p.pod = p.at = p.ax = p.az = p.xato = 0.0
+            p.vx = p.vz = p.cd = p.slip = p.tep = p.pod = p.at = p.ax = p.az = p.xato = p.ildam = p.qalqon = 0.0
             p.shosh = uniform(.85, 1)
         self.ega, self.ox = None, [None, None]
         self.faza, self.ft = "count", 1.9
@@ -90,12 +91,26 @@ class FutSim:
                     best, eng = w, (atan2(o.x + o.vx * t * .7 - b[0], o.z + o.vz * t * .7 - b[2]), 7.5 + d * .55, .6)
         return eng or (p.a, 14.0, 2.4)
 
+    def kuch(self, p, v):
+        """Do'kondan olingan kuch."""
+        if v == "tez":
+            p.ildam = 6.0
+        elif v == "zarba":
+            if p.zarba:
+                return False
+            p.zarba = True
+        else:
+            p.qalqon = 6.0
+        return True
+
     def _tep(self, p):
         b = self.b
         if hypot(b[0] - p.x, b[2] - p.z) > 2 or b[1] > 2:
             return
         a, v, u = self.nishon(p)
         a += p.xato
+        if p.zarba and v > 12:                               # to'pni yorib yuboradigan zarba (pasga sarflanmaydi)
+            v, u, p.zarba = v * 1.45, u * 1.15, False
         p.xato = 0.0
         b[3], b[4], b[5] = sin(a) * v + p.vx * .25, u, cos(a) * v + p.vz * .25
         self.ega = None
@@ -171,7 +186,7 @@ class FutSim:
         yaqin = 1.32
         for p in self.P:
             d = hypot(b[0] - p.x, b[2] - p.z)
-            if p.pod > 0 and d < 1.35 and b[1] < 1.2:        # podkat to'pni urib chiqaradi
+            if p.pod > 0 and d < 1.35 and b[1] < 1.2 and not any(o.qalqon > 0 and o.tm != p.tm and hypot(b[0] - o.x, b[2] - o.z) < 1.4 for o in self.P):        # podkat to'pni urib chiqaradi
                 b[3], b[4], b[5] = sin(p.a) * 9.5, 1.6, cos(p.a) * 9.5
                 self.ox[p.tm], p.pod = (p, self.vaqt), .05
                 self.ev.append(["poke", p.i])
@@ -271,7 +286,7 @@ class FutSim:
         d = hypot(ix, iz)
         if d > .12 and p.pod <= 0 and p.tep <= 0:
             p.a += burchak(atan2(ix, iz) - p.a) * min(1, DT * 11)
-            f = (9 if p.slip > 0 else 23 if self.ega is p else 25) * min(1, d)
+            f = (9 if p.slip > 0 else 23 if self.ega is p else 25) * min(1, d) * (1.3 if p.ildam > 0 else 1)
             p.vx += ix / d * f * DT
             p.vz += iz / d * f * DT
         k = exp(-DT * (2.6 if p.pod > 0 else 3.9))
@@ -311,6 +326,8 @@ class FutSim:
             p.cd -= DT
             p.slip -= DT
             p.pod -= DT
+            p.ildam -= DT
+            p.qalqon -= DT
             if p.bot and self.faza == "play":
                 self._oyla(p)
             elif p.bot:
@@ -341,7 +358,7 @@ class FutSim:
                         b.vx += nx * v * .6
                         b.vz += nz * v * .6
                     for p, o in ((a, b), (b, a)):            # podkat raqibni qoqiltiradi
-                        if p.pod > 0 and o.tm != p.tm and o.slip <= 0:
+                        if p.pod > 0 and o.tm != p.tm and o.slip <= 0 and o.qalqon <= 0:
                             o.slip = .55
                             ev.append(["qoq", o.i])
         if self.faza != "count":

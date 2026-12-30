@@ -14,7 +14,7 @@ burchak = lambda w: atan2(sin(w), cos(w))
 
 class B:
     """Bitta bola."""
-    __slots__ = ("i", "bot", "tm", "x", "z", "vx", "vz", "a", "ix", "iz", "cd", "slip", "hp", "muz", "tez", "mega", "hug", "safe", "wind", "thr", "foe", "err", "sovuq", "wins", "kos", "seq", "seqt", "at", "ax", "az", "afoe", "yon")
+    __slots__ = ("i", "bot", "tm", "x", "z", "vx", "vz", "a", "ix", "iz", "cd", "slip", "hp", "muz", "tez", "mega", "hug", "safe", "wind", "thr", "foe", "err", "sovuq", "wins", "kos", "seq", "seqt", "at", "ax", "az", "afoe", "yon", "ildam", "erit")
 
     def __init__(self, i, bot, tm):
         self.i, self.bot, self.tm, self.wins, self.kos, self.seq, self.seqt, self.ix, self.iz = i, bot, tm, 0, 0, 0, 0.0, 0.0, 0.0
@@ -37,8 +37,8 @@ class QorSim:
             a, d = (i + .5) / n * pi * 2, self.R * (.51 if i % 2 else .7)
             self.W.append([i, sin(a) * d, cos(a) * d, cos(a), sin(a), 3])      # raqam x z cos sin qatorlar
         for p, p.x, p.z, p.a in joylar(self.P, self.jamoa, self.R - 1.6):
-            p.vx = p.vz = p.cd = p.slip = p.tez = p.hug = p.safe = p.wind = p.thr = p.err = p.sovuq = p.at = p.ax = p.az = 0.0
-            p.hp, p.muz, p.mega, p.foe, p.afoe, p.yon = 3, False, 0, None, None, 1
+            p.vx = p.vz = p.cd = p.slip = p.tez = p.hug = p.safe = p.wind = p.thr = p.err = p.sovuq = p.at = p.ax = p.az = p.ildam = 0.0
+            p.hp, p.muz, p.mega, p.foe, p.afoe, p.yon, p.erit = 3, False, 0, None, None, 1, 0
         self.faza, self.ft, self.golib = "count", 0.0, None
         self.oxirgi = None
         self.ev.append(["round", self.round, self.R, [[round(p.x, 2), round(p.z, 2), round(p.a, 2)] for p in self.P]])
@@ -111,7 +111,7 @@ class QorSim:
         p.slip = .16
         self.ev.append(["hurt", p.i, p.hp, round(vx / d, 2), round(vz / d, 2), int(katta)])
         if p.hp <= 0:
-            p.muz, p.hug, p.wind, p.vx, p.vz, p.ix, p.iz, self.oxirgi = True, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, p
+            p.muz, p.hug, p.wind, p.vx, p.vz, p.at, self.oxirgi = True, 0.0, 0.0, 0.0, 0.0, 0.0, p
             if kim and kim is not p:
                 kim.kos += 1
             self.ev.append(["ice", p.i])
@@ -172,6 +172,30 @@ class QorSim:
             self.ot(p)
             p.foe = f
 
+    def _lapang(self, p):
+        """Qorboboga aylangan bot: jamoadoshiga boradi, bo'lmasa sayr qiladi."""
+        p.at -= DT
+        if p.at <= 0:
+            p.at = uniform(.5, 1.4)
+            o = min((o for o in self.P if o is not p and o.tm == p.tm and not o.muz), key=lambda o: hypot(o.x - p.x, o.z - p.z), default=None)
+            a = atan2(o.x - p.x, o.z - p.z) if o else uniform(0, 2 * pi) if hypot(p.x, p.z) < self.zona - 1.5 else atan2(-p.x, -p.z)
+            p.ix, p.iz = sin(a), cos(a)
+
+    def kuch(self, p, v):
+        """Do'kondan olingan kuch."""
+        if v == "qalqon":
+            if p.muz:                                        # muzni yorib chiqadi
+                p.muz, p.hp, p.hug = False, 2, 0.0
+                self.ev.append(["thaw", p.i])
+            p.safe = 5.0
+        elif p.muz:
+            return False
+        elif v == "tez":
+            p.tez = p.ildam = 6.0
+        else:
+            p.mega = 2
+        return True
+
     def _yur(self, p):
         oyin = self.faza == "play"
         ix, iz = (p.ix, p.iz) if oyin else (0.0, 0.0)
@@ -183,7 +207,7 @@ class QorSim:
         if w is not None:
             p.a += burchak(w - p.a) * min(1, DT * (20 if p.wind > 0 else 10))
         if d > .12:
-            f = (8 if p.slip > 0 else 21) * min(1, d) * (.6 if p.wind > 0 else 1)
+            f = (8 if p.slip > 0 else 21) * min(1, d) * (.6 if p.wind > 0 else 1) * (.5 if p.muz else 1.3 if p.ildam > 0 else 1)
             p.vx += ix / d * f * DT
             p.vz += iz / d * f * DT
         k = exp(-DT * 3.8)
@@ -273,14 +297,21 @@ class QorSim:
             p.thr -= DT
             p.slip -= DT
             p.tez -= DT
+            p.ildam -= DT
             p.safe -= DT
             if p.muz:
                 if self.faza == "play":
                     y = any(o is not p and o.tm == p.tm and not o.muz and hypot(o.x - p.x, o.z - p.z) < 1.8 for o in self.P)
                     p.hug = p.hug + DT if y else max(0, p.hug - DT * .5)
-                    if p.hug > 1.5:
+                    if self.ft > 70 or p.erit > 2:           # bir raundda 3 marta eriydi, oxirida umuman erimaydi: o'yin cho'zilmasin
+                        p.hug = 0.0
+                    if p.hug > 2 + p.erit:
+                        p.erit += 1
                         p.muz, p.hp, p.safe, p.hug = False, 2, 1.2, 0.0
                         ev.append(["thaw", p.i])
+                    elif p.bot:
+                        self._lapang(p)
+                self._yur(p)                                 # qorbobo ham sekin yuradi, faqat qor otolmaydi
                 continue
             if p.bot and self.faza == "play":
                 self._oyla(p)
@@ -306,7 +337,7 @@ class QorSim:
                 d = hypot(dx, dz) or .01
                 k = 2 * RP - d
                 if k > 0:
-                    nx, nz, fa = dx / d, dz / d, 0 if a.muz else 1 if b.muz else .5
+                    nx, nz, fa = dx / d, dz / d, (1 if b.muz else .4) / ((1 if a.muz else .4) + (1 if b.muz else .4))
                     v = (a.vx - b.vx) * nx + (a.vz - b.vz) * nz
                     a.x -= nx * k * fa
                     a.z -= nz * k * fa

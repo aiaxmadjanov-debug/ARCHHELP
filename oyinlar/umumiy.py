@@ -1,6 +1,5 @@
 """Menyu, profil, reyting, do'kon, kunlik sovg'a, guruhga qo'shilish va admin."""
 import asyncio
-import random
 from datetime import datetime
 
 from aiogram import BaseMiddleware, F, Router
@@ -9,7 +8,7 @@ from aiogram.types import CallbackQuery, ChatMemberUpdated, KeyboardButton, Mess
 
 from archhelp.sozlama import ADMIN_ID
 
-from . import juft, odob, ombor, panel
+from . import hisob, juft, odob, ombor, panel
 from .changalzor import BIZOH, BUYUM, TOSH, Changalzor
 from .chizma import FIGURA
 from .asos import DARAJA, FAOL, IB, KB, OYIN, T, XONA, YUTUQ, bugungi, daraja, e, havola, ism, kochir, orin, rasm_yubor, yubor, yutuq
@@ -26,7 +25,7 @@ MENYU = _kb([OYIN["fut"], OYIN["qoch"]], [OYIN["qor"], OYIN["tqq"]], [OYIN["chz"
 QOIDA = {
     "fut": "Mahalla maydonida haqiqiy to‘p bilan futbol! 3 ta gol birinchi bo‘lib urgan jamoa yutadi (1 ga 1 da 5 ta).\n\n👆 Barmoqni suring: yuguradi, to‘pni olib yuradi\n⚽ Qo‘yib yuboring: tepadi. Darvozaga qarasangiz zarba, sherigingizga qarasangiz pas bo‘ladi\n🦵 to‘p uzoqda bo‘lsa, podkat qiladi\n\nNechta bo‘lsangiz ham bo‘ladi: jamoangizni o‘zingiz tanlaysiz, odam yetmasa bot qo‘shiladi.",
     "qoch": "Qo‘chqorlar tog‘ tepasida kallalashadi. Raqibni pastga tushiring, oxirgi qolgan yutadi!\n\n👆 Barmoqni suring: yuguradi\n💥 Qo‘yib yuboring: kalla uradi\n🥕 sabzi ulkan qiladi, 🔔 qo‘ng‘iroq hammani uloqtiradi\n🟧 maydon cheti qulab, joy torayadi\n\n3 ta raund olgan g‘olib. Yakka yoki 2 jamoa bo‘lib, 16 kishigacha birga, har kim o‘z telefonidan.",
-    "qor": "Bolalar archa atrofida qor otishadi. Raqibga 3 marta tekkizing, qorboboga aylanadi!\n\n👆 Barmoqni suring: yuguradi\n❄️ Qo‘yib yuboring: qor otadi\n🧱 qor devori ortiga yashirinsa bo‘ladi, lekin u buziladi\n☕ choy jon qo‘shadi, ⛄ ulkan qorbo‘ron 2 baravar kuchli\n🤝 jamoadoshingiz muzlasa, yonida turib eriting\n\nYakka yoki 2 jamoa bo‘lib, 16 kishigacha birga, har kim o‘z telefonidan.",
+    "qor": "Bolalar archa atrofida qor otishadi. Raqibga 3 marta tekkizing, qorboboga aylanadi!\n\n👆 Barmoqni suring: yuguradi\n❄️ Qo‘yib yuboring: qor otadi\n🧱 qor devori ortiga yashirinsa bo‘ladi, lekin u buziladi\n☕ choy jon qo‘shadi, ⛄ ulkan qorbo‘ron 2 baravar kuchli\n⛄ qorboboga aylansangiz ham yurasiz, faqat qor otolmaysiz\n🤝 jamoadoshingiz muzlasa, yonida turib eriting\n\nYakka yoki 2 jamoa bo‘lib, 16 kishigacha birga, har kim o‘z telefonidan.",
     "chz": "Zar tashlab, xavfli yo‘ldan o‘tasiz. Ibodatxonaga birinchi yetgan yutadi!\n\n🟢 oldinga, 🔴 orqaga, 🕳 boshiga\n🪜 arqon yuqoriga, 🐍 ilon pastga\n🐯 xavf: hamma birga qochadi, ❤️ 3 ta\n❓ jumboq, ✊ duel, 🌀 sehr\n🎁 qutida buyum, 💎 xazinada tosh\n\nYo‘l 50 dan 500 katakkacha. Yakka, do‘stlar bilan yoki jamoa bo‘lib o‘ynaladi.",
     "tqq": "Tosh qaychini, qaychi qog‘ozni, qog‘oz toshni yengadi. Hamma bir vaqtda tanlaydi!\n\n❤️ har kimda 3 jon, oxirgi qolgan yutadi\n🔥 kuchli zarba bir marta: 2 jon oladi\n👀 raqibning oldingi tanlovlari ko‘rinib turadi, odatini toping!\n\nYakka yoki 2 jamoa bo‘lib, 16 kishigacha, har raundda yangi raqib. Har kim o‘z telefonidan."}
 MENYU_ADMIN = MENYU.model_copy(update={"keyboard": [[KeyboardButton(text="👑 Admin panel")]] + MENYU.keyboard})
@@ -301,7 +300,15 @@ def profil(uid):
 @r.message(F.text == "👤 Profilim", SHAXSIY)
 @r.message(Command("profil"))
 async def _profil(m: Message):
-    await m.answer(profil(m.from_user.id))
+    await m.answer(profil(m.from_user.id) + "\n\n✏️ Nikni o‘zgartirish: <code>/nik YangiNom</code>")
+
+
+@r.message(Command("nik"))
+async def _nik(m: Message, command: CommandObject):
+    if not command.args:
+        return await m.answer("✏️ O‘yinlardagi nomingizni shunday yozing: <code>/nik Sherzod</code>\nBir marta qo‘yasiz, hamma o‘yinda shu nom chiqadi.")
+    x = hisob.nik_qoy(m.from_user.id, command.args)
+    await m.answer(f"ℹ️ {x}" if x else f"✅ Endi hamma o‘yinda nomingiz: <b>{ism(m.from_user.id)}</b>")
 
 
 def _reyt(R, uid=None):
@@ -321,7 +328,7 @@ async def _reyting(m: Message):
         return await m.answer(guruh_reytingi(m.chat))
     u = m.from_user.id
     A = ombor.reyting()
-    B = ombor.q("SELECT id,ism,nishon,xp FROM odam WHERE xp>0 ORDER BY xp DESC,id LIMIT 5")
+    B = ombor.q("SELECT id,CASE WHEN nik<>'' THEN replace(nik,' ','_') ELSE ism END,nishon,xp FROM odam WHERE xp>0 ORDER BY xp DESC,id LIMIT 5")
     j = ombor.q("SELECT ball FROM hafta WHERE id=? AND chat=0 AND hafta=?", u, ombor.dushanba())
     o = f"\n\n👤 Sizning o‘rningiz: {ombor.q('SELECT COUNT(*) FROM hafta WHERE chat=0 AND hafta=? AND ball>?', ombor.dushanba(), j[0][0])[0][0] + 1}, ball: {j[0][0]}" if j else ""
     await m.answer("🏆 <b>Shu hafta eng zo‘rlari</b>\n\n" + (_reyt(A, u) or "Bu hafta hali hech kim o‘ynamadi. Birinchi bo‘ling!") + o + ("\n\n💎 <b>Barcha vaqtlar</b>\n" + _reyt(B, u) if B else ""))
@@ -335,14 +342,11 @@ async def _sovga(m: Message):
         h = datetime.now(ombor.TZ)
         q = 24 * 60 - h.hour * 60 - h.minute
         return await m.answer(f"🎁 Bugungi sovg‘ani oldingiz. Keyingisi {q // 60} soat {q % 60} daqiqadan keyin.\n🔥 Ketma-ket: {o['ketma']} kun")
-    k = o["ketma"] + 1 if o["sovga"] == ombor.bugun(1) else 1
-    n = random.randint(8, 15) + min(k, 10) * 2
-    ombor.y("UPDATE odam SET sovga=?,ketma=? WHERE id=?", ombor.bugun(), k, u)
-    ombor.tanga(u, n)
+    n, tur, k = hisob.sovga(u)
     L = []
     if k >= 7:
         yutuq(u, "hafta", L)
-    await m.answer(f"🎁 Qutini ochdingiz... <b>+{n} 🪙</b>!\n\n🔥 Ketma-ket: {k} kun. Ertaga ham kiring, sovg‘a kattalashadi" + ("\n" + "\n".join(L) if L else ""))
+    await m.answer(f"🎁 Qutini ochdingiz... <b>+{n} 🪙</b> va 1 ta {hisob.KUCH[tur][0]} {hisob.KUCH[tur][1]}!\n\n🔥 Ketma-ket: {k} kun. Ertaga ham kiring, sovg‘a kattalashadi" + ("\n" + "\n".join(L) if L else ""))
 
 
 @r.message(F.text == "📋 Vazifalar", SHAXSIY)

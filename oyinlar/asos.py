@@ -138,7 +138,7 @@ def ism(uid, chat=0, zaxira="O‘yinchi"):
         return e(zaxira)
     t = " ".join((o["ism"] or zaxira).split())
     toj = ombor.q("SELECT 1 FROM toj WHERE chat=? AND id=?", chat, uid) if chat else None
-    return ("👑 " if toj else "") + (o["nishon"] + " " if o["nishon"] else "") + e(t.split(" ")[0][:18] or zaxira)
+    return ("👑 " if toj else "") + (o["nishon"] + " " if o["nishon"] else "") + e(o["nik"] or t.split(" ")[0][:18] or zaxira)
 
 
 def yutuq(uid, k, L):
@@ -198,7 +198,13 @@ def sandiq(uid, L, chat=0):
     NODIR = ["🐲", "🔮", "🪬", "🦂", "🌪"]
     o = ombor.odam(uid)
     yoq = [x for x in NODIR if x not in o["bor"].split()]
-    if yoq and random.random() < .15:
+    r = random.random()
+    if .15 <= r < .45:                                       # o'yinda ishlatiladigan kuch
+        from .hisob import KUCH, kuch_ber
+        k = random.choice(list(KUCH))
+        kuch_ber(uid, k)
+        L.append(f"🎁 Sandiqdan {KUCH[k][0]} {KUCH[k][1]} chiqdi! Keyingi o‘yinda ishlating")
+    elif yoq and r < .15:
         x = random.choice(yoq)
         ombor.y("UPDATE odam SET bor=bor||' '||? WHERE id=?", x, uid)
         L.append(f"🎁 Sandiqdan nodir nishon chiqdi: {x} Do‘konda taqib oling!")

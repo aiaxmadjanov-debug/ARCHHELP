@@ -8,11 +8,11 @@ yengadi = lambda a, b: (b - a) % 3 == 1                      # 0 tosh, 1 qaychi,
 
 
 class T:
-    __slots__ = ("i", "bot", "tm", "hp", "kuch", "qol", "zarb", "tarix", "wins", "kos", "seq", "seqt", "ix", "iz", "at", "joy")
+    __slots__ = ("i", "bot", "tm", "hp", "kuch", "qol", "zarb", "tarix", "wins", "kos", "seq", "seqt", "ix", "iz", "at", "joy", "qalqon")
 
     def __init__(self, i, bot, tm):
         self.i, self.bot, self.tm, self.hp, self.kuch, self.qol, self.zarb, self.tarix = i, bot, tm, 3, True, None, False, []
-        self.wins = self.kos = self.seq = self.at = self.joy = 0
+        self.wins = self.kos = self.seq = self.at = self.joy = self.qalqon = 0
         self.seqt = self.ix = self.iz = 0.0
 
 
@@ -55,6 +55,16 @@ class TqqSim:
         p.qol, p.zarb = v, bool(zarb and p.kuch)
         self.ev.append(["tanladi", p.i])
 
+    def kuch(self, p, v):
+        """Do'kondan olingan kuch."""
+        if p.hp <= 0 or v == "tez" or v == "zarba" and p.kuch or v == "qalqon" and p.qalqon:
+            return False
+        if v == "zarba":
+            p.kuch = True
+        else:
+            p.qalqon = 1
+        return True
+
     def _oyla(self, p):
         """Bot raqibning odatini kuzatadi, lekin har doim emas."""
         r = self.raqib(p)
@@ -73,10 +83,11 @@ class TqqSim:
             z = 0
             if g:
                 y = b if g is a else a
-                z = 2 if g.zarb else 1
+                z = 0 if y.qalqon else 2 if g.zarb else 1      # qalqon bitta yutqazishni kechiradi
+                y.qalqon = 0
                 y.hp = max(y.hp - z, 0)
                 g.wins += 1
-                if not y.hp:
+                if z and not y.hp:
                     g.kos += 1
                     y.joy = len(self.tiriklar()) + 1
             R.append([a.i, b.i, a.qol, b.qol, g.i if g else -1, z, int(a.zarb), int(b.zarb)])

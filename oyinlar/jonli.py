@@ -3,6 +3,7 @@ import asyncio
 import gzip
 import json
 import logging
+import random
 import time
 from pathlib import Path
 from types import SimpleNamespace
@@ -14,7 +15,7 @@ from aiogram.utils.web_app import safe_parse_webapp_init_data
 
 from archhelp.server import BELGI, MANZIL
 
-from . import ombor
+from . import hisob, ombor
 from .asos import FAOL, IB, KB, MEN, OYIN, T, XONA, ber, fon, havola, ism, kod, orin, sandiq, tahrir, yubor, yutuq
 from .fut_sim import FutSim
 from .qoch_sim import QochSim
@@ -61,6 +62,7 @@ class Jonli:
         self.guruh, self.W, self.Z, self.botlar, self.sim, self.O = chat < 0, {}, {}, 0, None, []      # W: odam -> ulanish, Z: odam -> ism, O: o'rin -> odam yoki None
         self.v = self.xabar = self.natija = None
         self.C, self.bosqich, self.tegdi, self.jami, self.emo = [chat], "xona", time.monotonic(), {}, {}
+        self.ishlatdi, self.sh = set(), []                   # shu o'yinda kim qaysi kuchni ishlatdi; o'rindagilarning bosh kiyimi
 
     # ------------------------------------------------------------ Telegram tomoni
     def link(self):
@@ -175,7 +177,7 @@ class Jonli:
         if u not in self.Z and len(self.Z) >= 60:
             return "Maydon to‘la."
         self.W[u], self.tegdi = w, time.monotonic()
-        self.Z[u] = (ombor.odam(u) or {}).get("ism", "O‘yinchi").split(" ")[0][:14] or "O‘yinchi"
+        self.Z[u] = hisob.nom(u)
         if u not in self.J:
             self._jamoaga(u)
         if eski and not eski.closed:
@@ -217,6 +219,12 @@ class Jonli:
             p.seq, p.seqt = int(d["s"]), self.sim.vaqt
         elif t == "q" and self.sim and u in self.O and hasattr(self.sim, "tanla"):
             self.sim.tanla(self.sim.P[self.O.index(u)], int(d["v"]), bool(d.get("k")))
+        elif t == "k" and self.sim and u in self.O and self.sim.faza == "play":      # do'kondan olingan kuch: har biri o'yinda bir marta
+            v, p = d["v"], self.sim.P[self.O.index(u)]
+            if v in hisob.KUCH and (u, v) not in self.ishlatdi and hisob.kuchlar(u)[v] > 0 and self.sim.kuch(p, v):
+                self.ishlatdi.add((u, v))
+                hisob.kuch_ol(u, v)
+                self.sim.ev.append(["kuch", p.i, v])
         elif t == "bot" and u == self._ega() and not self.sim:
             self.botlar = max(min(self.botlar + (-1 if d.get("v") == -1 else 1), KOP - len(self.Z)), 0)
             self.tarqat(self.holat())
@@ -232,13 +240,14 @@ class Jonli:
                 return self.tarqat({"t": "ayt", "m": "Kamida 2 kishi kerak. Do‘stingizni kuting yoki bot qo‘shing."}, u)
             self.O, self.nomlar = [x[0] for x in L], [x[1] for x in L]
             self.sim = self.Sim([x is None for x in self.O], self.jamoa, [x[2] for x in L])
+            self.ishlatdi, self.sh = set(), [(ombor.odam(x) or {}).get("shapka", "") if x else random.choice(["", "", *hisob.SHAPKA]) for x in self.O]
             self.tarqat(self._boshi())
         elif t == "ping":
             self.tarqat({"t": "pong", "v": d.get("v")}, u)
 
     def _boshi(self):
         s = self.sim
-        return {"t": "bosh", "O": [[x or 0, self.nomlar[i]] for i, x in enumerate(self.O)], "w": [p.wins for p in s.P], **s.boshi(), "r": s.round, "f": s.faza,
+        return {"t": "bosh", "O": [[x or 0, self.nomlar[i], self.sh[i]] for i, x in enumerate(self.O)], "ish": [f"{u}{v}" for u, v in self.ishlatdi], "w": [p.wins for p in s.P], **s.boshi(), "r": s.round, "f": s.faza,
                 "I": [[i[0], i[1], round(i[2], 2), round(i[3], 2)] for i in s.items], "P": s.surat(), "ft": round(s.ft, 2)}
 
     async def _oyna(self):
@@ -401,6 +410,24 @@ async def _yakka(rq):
     return web.json_response({"n": n, "jami": ombor.odam(u.id)["tanga"]})
 
 
+async def _hisob(rq):
+    """Sahifadagi nik, do'kon va sovg'a."""
+    try:
+        d = json.loads(await rq.content.read(8192))
+        u, a, v = kim(d.get("init")), str(d["a"]), str(d.get("v", ""))
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return web.json_response({}, status=400)
+    if not u:
+        return web.json_response({}, status=403)
+    ok, m = hisob.amal(u.id, a, v)
+    if ok and a == "nik":                                    # ochiq xonalarda ham yangilanadi
+        for o in list(XONA.values()):
+            if isinstance(o, Jonli) and u.id in o.Z:
+                o.Z[u.id] = hisob.nom(u.id)
+                o.tarqat(o.holat())
+    return web.json_response({"ok": ok, "m": m, "h": hisob.holat(u.id)})
+
+
 def _ber(nom, tur):
     async def f(rq):
         if nom not in _fayl:
@@ -416,7 +443,7 @@ async def server(port):
     async def bosh(rq):
         return web.Response(body=BELGI, content_type="text/plain")
     a = web.Application(client_max_size=16384)
-    a.add_routes([web.get("/qochqor", _ber("qoch.html", "text/html; charset=utf-8")), web.get("/qorjangi", _ber("qor.html", "text/html; charset=utf-8")), web.get("/tqq", _ber("tqq.html", "text/html; charset=utf-8")), web.get("/futbol", _ber("futbol.html", "text/html; charset=utf-8")), web.get("/three.min.js", _ber("three.min.js", "text/javascript")), web.get("/ws", _ws), web.post("/yakka", _yakka), web.route("*", "/{x:.*}", bosh)])
+    a.add_routes([web.get("/qochqor", _ber("qoch.html", "text/html; charset=utf-8")), web.get("/qorjangi", _ber("qor.html", "text/html; charset=utf-8")), web.get("/tqq", _ber("tqq.html", "text/html; charset=utf-8")), web.get("/futbol", _ber("futbol.html", "text/html; charset=utf-8")), web.get("/three.min.js", _ber("three.min.js", "text/javascript")), web.get("/ws", _ws), web.post("/yakka", _yakka), web.post("/hisob", _hisob), web.route("*", "/{x:.*}", bosh)])
     r = web.AppRunner(a, access_log=None, shutdown_timeout=2)
     await r.setup()
     await web.TCPSite(r, "0.0.0.0", port).start()

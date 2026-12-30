@@ -22,9 +22,12 @@ def joylar(P, jamoa, R):
         yield p, sin(a) * R, cos(a) * R, a + pi
 
 
+_ogir = lambda p: (2.5 if p.big > 0 else 1) * (5 if p.qalqon > 0 else 1)      # qalqonli qo'chqorni joyidan siljitib bo'lmaydi
+
+
 class Q:
     """Bitta qo'chqor."""
-    __slots__ = ("i", "bot", "tm", "x", "y", "z", "vx", "vy", "vz", "a", "ix", "iz", "dash", "cd", "slip", "big", "sc", "tush", "olik", "hit", "wins", "kos", "seq", "seqt", "at", "ax", "az", "foe")
+    __slots__ = ("i", "bot", "tm", "x", "y", "z", "vx", "vy", "vz", "a", "ix", "iz", "dash", "cd", "slip", "big", "sc", "tush", "olik", "hit", "wins", "kos", "seq", "seqt", "at", "ax", "az", "foe", "ildam", "qalqon")
 
     def __init__(self, i, bot, tm):
         self.i, self.bot, self.tm, self.wins, self.kos, self.seq, self.seqt = i, bot, tm, 0, 0, 0, 0.0
@@ -54,7 +57,7 @@ class QochSim:
         R = HX * S3 * (n - 1)
         for p, p.x, p.z, p.a in joylar(self.P, self.jamoa, R):
             p.y = 0.0
-            p.vx = p.vy = p.vz = p.dash = p.cd = p.slip = p.big = p.at = p.ax = p.az = 0.0
+            p.vx = p.vy = p.vz = p.dash = p.cd = p.slip = p.big = p.at = p.ax = p.az = p.ildam = p.qalqon = 0.0
             p.sc, p.tush, p.olik, p.hit, p.foe = 1.28, False, False, None, None
         self.faza, self.ft, self.golib, self.sanoq = "count", 0.0, None, 4
         self.ev.append(["round", self.round, n, [[round(p.x, 2), round(p.z, 2), round(p.a, 2)] for p in self.P]])
@@ -84,10 +87,22 @@ class QochSim:
         self.ev.append(["butt", p.i])
         return True
 
+    def kuch(self, p, v):
+        """Do'kondan olingan kuch."""
+        if p.tush:
+            return False
+        if v == "tez":
+            p.ildam = 5.0
+        elif v == "zarba":
+            p.big = 6.5
+        else:
+            p.qalqon = 4.0
+        return True
+
     def _zarba(self, p):
         self.ev.append(["shock", p.i])
         for o in self.P:
-            if o.tm != p.tm and not o.tush:
+            if o.tm != p.tm and not o.tush and o.qalqon <= 0:
                 dx, dz = o.x - p.x, o.z - p.z
                 d = hypot(dx, dz) or 1
                 if d < 6.5:
@@ -200,13 +215,15 @@ class QochSim:
             p.dash -= DT
             p.slip -= DT
             p.big -= DT
+            p.ildam -= DT
+            p.qalqon -= DT
             p.sc += ((1.95 if p.big > 0 else 1.28) - p.sc) * min(1, DT * 7)
             ix, iz = (p.ix, p.iz) if oyin else (0.0, 0.0)
             d = hypot(ix, iz)
             if d > .12 and p.dash <= 0:
                 w = atan2(ix, iz) - p.a
                 p.a += atan2(sin(w), cos(w)) * min(1, DT * (4 if p.slip > 0 else 13))
-                f = (13 if p.slip > 0 else 27) * min(1, d)
+                f = (13 if p.slip > 0 else 27) * min(1, d) * (1.35 if p.ildam > 0 else 1)
                 p.vx += ix / d * f * DT
                 p.vz += iz / d * f * DT
             k = exp(-DT * (2.3 if p.slip > 0 else 1.9 if p.dash > 0 else 3.9))
@@ -241,7 +258,7 @@ class QochSim:
                 d, m = hypot(dx, dz) or .01, .7 * (a.sc + b.sc)
                 if d >= m:
                     continue
-                nx, nz, ma, mb, o = dx / d, dz / d, 2.5 if a.big > 0 else 1, 2.5 if b.big > 0 else 1, m - d
+                nx, nz, ma, mb, o = dx / d, dz / d, _ogir(a), _ogir(b), m - d
                 a.x -= nx * o * mb / (ma + mb)
                 a.z -= nz * o * mb / (ma + mb)
                 b.x += nx * o * ma / (ma + mb)
