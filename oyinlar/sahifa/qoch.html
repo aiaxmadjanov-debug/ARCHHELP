@@ -101,6 +101,28 @@ h1,h2,.big,.btn,.chip b{font-family:"Lilita One",Nunito,system-ui,sans-serif;fon
 <h3>O‘yinda ishlatiladigan kuchlar</h3><div class="hg" id="hku"></div>
 <h3>Bosh kiyimlar: hammaga ko‘rinadi</h3><div class="hg" id="hsh"></div></div>
 <div id="hm" role="status"></div></div></section><!--/HIS-->
+<!--OVZ--><style>
+#mb,#ob{position:fixed;right:62px;top:calc(8px + env(safe-area-inset-top));width:46px;height:46px;border:0;border-radius:50%;background:#0009;color:#fff;font-size:23px;line-height:1;cursor:pointer;padding:0;z-index:5}
+#ob{right:10px;top:calc(114px + env(safe-area-inset-top))}#ob.lob{right:114px;top:calc(8px + env(safe-area-inset-top))}#hb{max-width:calc(100vw - 180px)}
+#mb:after{content:"";position:absolute;left:9px;top:21px;width:28px;height:4px;border-radius:3px;background:#ff5a4f;transform:rotate(-45deg);box-shadow:0 0 0 1.5px #000a}
+#mb[aria-pressed=true]{background:#1f9d55}#mb[aria-pressed=true]:after{display:none}
+#mb.gap{box-shadow:0 0 0 4px #7dffb0}
+#mb:focus-visible,#ob:focus-visible,#oq button:focus-visible{outline:3px solid #fff}
+#ol{position:fixed;left:50%;top:calc(60px + env(safe-area-inset-top));transform:translateX(-50%);display:flex;flex-wrap:wrap;justify-content:center;gap:5px;max-width:60vw;pointer-events:none;z-index:4}
+#ol span{padding:4px 11px;border-radius:99px;background:#0b3d22e0;color:#d9ffe6;font:900 13px/1.3 Nunito,system-ui,sans-serif;max-width:40vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#ol span[data-a]{max-width:60vw;white-space:normal;text-align:center;border-radius:14px}
+#oq{position:fixed;inset:0;display:flex;justify-content:center;background:#10122bf2;color:#fff;z-index:9;overflow-y:auto;touch-action:pan-y;padding:calc(16px + env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom));font:700 16px/1.4 Nunito,system-ui,sans-serif}
+#oq[hidden],#mb[hidden],#ob[hidden]{display:none}
+#oq>div{width:min(100%,460px);margin:auto 0;display:grid;gap:12px}
+#oq h2{margin:0;font:400 28px/1.1 "Lilita One",Nunito,sans-serif}#oq p{margin:0;color:#cfd3ff}
+.oh{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#oq button{min-width:46px;min-height:46px;border:0;border-radius:15px;background:#2b2f63;color:#fff;font:900 16px Nunito,sans-serif;padding:4px 14px;cursor:pointer}
+#oq button[aria-pressed=true]{background:#1f9d55}#oq button.qz{background:#b3261e}
+#os{display:grid;gap:8px}#os>div{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 14px;border-radius:17px;background:#ffffff14}
+#os b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#ox{min-height:22px;color:#ffd84a!important;font-weight:900;text-align:center}
+#mb:not(.lob){right:10px;top:calc(114px + env(safe-area-inset-top))}#ob:not(.lob){top:calc(166px + env(safe-area-inset-top))}</style><button id="mb" aria-label="Mikrofon" aria-pressed="false" hidden>🎤</button><button id="ob" aria-label="Kimlar gaplashyapti" hidden>🎧</button><div id="ol" role="status"></div>
+<section id="oq" role="dialog" aria-modal="true" aria-label="Ovozli aloqa" hidden><div><div class="oh"><h2>Ovozli aloqa</h2><button id="oy" aria-label="Yopish">✕</button></div><p id="oi"></p>
+<div class="oh"><span>Mikrofonim</span><button id="om"></button></div><div class="oh"><span>Boshqalarni eshitish</span><button id="oe"></button></div><div id="os"></div><p id="ox" role="status"></p></div></section><!--/OVZ-->
 <style>
 .pan{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:16px;text-align:center;padding:calc(64px + env(safe-area-inset-top)) 18px calc(26px + env(safe-area-inset-bottom));background:linear-gradient(#2b1b4a99,#2b1b4a00 38%,#2b1b4a00 50%,#2b1b4acc)}
 .pan h1{margin:0;font-size:clamp(50px,14vw,104px);line-height:.95;color:var(--sun);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:0 6px 0 var(--ink)}
@@ -467,7 +489,7 @@ const ON={
 function connect(){
   ws=new WebSocket((location.protocol==='https:'?'wss://':'ws://')+location.host+'/ws');
   ws.onopen=()=>{ws.send(JSON.stringify({init:INIT||QS.get('init')||'',k:KOD}));setTimeout(()=>send({t:'ping',v:performance.now()}),300)};
-  ws.onmessage=e=>{const d=JSON.parse(e.data);ON[d.t]?.(d)};
+  ws.binaryType='arraybuffer';ws.onmessage=e=>{if(typeof e.data!=='string')return ovKel(e.data);const d=JSON.parse(e.data);ON[d.t]?.(d)};
   ws.onclose=()=>{if(done)return;if(++tries>8)return stop('Internet aloqasi uzildi. Qaytadan kiring.');mode==='net'?tip('Aloqa uzildi, qayta ulanyapman...'):$('rtxt').textContent='Ulanyapman...';setTimeout(connect,Math.min(1200*tries,5000))};
 }
 
@@ -592,6 +614,65 @@ function hisFrame(){
 }
 requestAnimationFrame(hisFrame);
 /*/HIS*/
+/*OVZ*/
+/* ---------- ovozli gaplashish ---------- */
+const OV={on:false,esh:true,opus:false,umum:false,L:[],K:new Map(),jim:new Set(),s:null,enc:null,sh:.004,gapT:-9e9,old:null,blok:false,ts:0,band:false,adm:false},ovHz=()=>performance.now();
+try{JSON.parse(localStorage.getItem('ovjim')||'[]').forEach(x=>OV.jim.add(x));OV.esh=localStorage.getItem('ovesh')!=='0'}catch(e){}
+const OPK={codec:'opus',sampleRate:16000,numberOfChannels:1,bitrate:18000,opus:{frameDuration:60000,application:'voip'}};
+(async()=>{try{if(window.AudioEncoder&&window.AudioDecoder&&(await AudioEncoder.isConfigSupported(OPK)).supported&&(await AudioDecoder.isConfigSupported({codec:'opus',sampleRate:48000,numberOfChannels:1})).supported)OV.opus=true}catch(e){}ovHolat()})();
+function ovHolat(){send({t:'ov',m:OV.on?1:0,e:OV.esh?1:0,o:OV.opus?1:0})}
+/* ADPCM: Opus bo'lmagan telefonlar uchun, 16 kHz, 4 bit */
+const STP=[];for(let i=0,v=7;i<89;i++){STP.push(Math.floor(v));v=Math.max(v*1.1,v+1)}const IXT=[-1,-1,-1,-1,2,4,6,8];
+function adEnc(f){const n=f.length,o=new Uint8Array(4+(n>>1));let p=clamp(f[0],-1,1)*32767|0,x=30;o[1]=p&255;o[2]=p>>8&255;o[3]=x;for(let i=0;i<n;i++){const s=clamp(f[i],-1,1)*32767|0,st=STP[x];let d=s-p,c=0;if(d<0){c=8;d=-d}c|=Math.min(7,Math.floor(d*4/st));p=clamp(p+(c&8?-1:1)*(st*((c&7)+.5)/4),-32768,32767);x=clamp(x+IXT[c&7],0,88);o[4+(i>>1)]|=i&1?c<<4:c}o[0]=2;return o}
+function adDec(b){let p=(b[1]|b[2]<<8)<<16>>16,x=b[3];const n=(b.length-4)*2,f=new Float32Array(n);for(let i=0;i<n;i++){const c=i&1?b[4+(i>>1)]>>4:b[4+(i>>1)]&15,st=STP[x]||7;p=clamp(p+(c&8?-1:1)*(st*((c&7)+.5)/4),-32768,32767);x=clamp(x+IXT[c&7],0,88);f[i]=p/32768}return f}
+/* yozish */
+const OVW=`class O extends AudioWorkletProcessor{constructor(){super();this.b=new Float32Array(960);this.n=0;this.q=0;this.s=0;this.k=0}process(i){const a=i[0][0];if(!a)return true;const r=sampleRate/16000;for(let j=0;j<a.length;j++){this.s+=a[j];this.k++;this.q++;if(this.q>=r){this.q-=r;this.b[this.n++]=this.s/this.k;this.s=0;this.k=0;if(this.n===960){this.port.postMessage(this.b.slice());this.n=0}}}return true}}registerProcessor('ovz',O)`;
+function ovKadr(f){
+  if(!OV.on||!ws||ws.readyState!==1)return;let e=0;for(const v of f)e+=v*v;e=Math.sqrt(e/f.length);const t=ovHz();
+  if(e>Math.max(.006,OV.sh*2.6))OV.gapT=t;else OV.sh+=(Math.min(e,.03)-OV.sh)*.05;
+  const gap=t-OV.gapT<420;$('mb').classList.toggle('gap',gap);if(!gap){OV.old=f;return}
+  if(ws.bufferedAmount>6000)return;if(OV.old){const o=OV.old;OV.old=null;ovYubor(o)}ovYubor(f);
+}
+function ovYubor(f){
+  if(OV.opus&&OV.umum){try{if(!OV.enc||OV.enc.state!=='configured'){OV.enc=new AudioEncoder({output:c=>{const o=new Uint8Array(1+c.byteLength);o[0]=1;c.copyTo(o.subarray(1));ws&&ws.readyState===1&&ws.send(o)},error:()=>{OV.enc=null;OV.opus=false;ovHolat()}});OV.enc.configure(OPK)}const a=new AudioData({format:'f32-planar',sampleRate:16000,numberOfFrames:f.length,numberOfChannels:1,timestamp:OV.ts,data:f});OV.ts+=60000;OV.enc.encode(a);a.close();return}catch(e){OV.enc=null;OV.opus=false;ovHolat()}}
+  ws.send(adEnc(f));
+}
+async function ovYoq(){
+  if(OV.band)return;if(OV.blok)return ovAyt('Admin ovozingizni bloklagan');if(!navigator.mediaDevices?.getUserMedia)return ovAyt('Bu telefonda mikrofon ochilmadi. Telegramni yangilab ko‘ring');OV.band=true;wake();
+  try{
+    const s=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true,channelCount:1}});OV.s=s;await AC.resume().catch(()=>{});OV.src=AC.createMediaStreamSource(s);const o=AC.createGain();o.gain.value=0;o.connect(AC.destination);
+    if(AC.audioWorklet&&!OV.sp){if(!OV.wk){const u=URL.createObjectURL(new Blob([OVW],{type:'text/javascript'}));await AC.audioWorklet.addModule(u).catch(()=>AC.audioWorklet.addModule('data:text/javascript,'+encodeURIComponent(OVW)));OV.wk=true}OV.n=new AudioWorkletNode(AC,'ovz');OV.n.port.onmessage=e=>ovKadr(e.data)}
+    else{const n=OV.n=AC.createScriptProcessor(2048,1,1);let q=[],r=AC.sampleRate/16000,c=0,a=0,k=0;n.onaudioprocess=e=>{for(const v of e.inputBuffer.getChannelData(0)){a+=v;k++;c++;if(c>=r){c-=r;q.push(a/k);a=k=0;if(q.length===960){ovKadr(Float32Array.from(q));q=[]}}}}}
+    OV.src.connect(OV.n);OV.n.connect(o);s.getAudioTracks()[0].onended=()=>ovOch();OV.on=true;ovHolat();buzz(30);tone(520,780,.1,.1,'triangle');
+    ovAyt(OV.L.length<2?'Mikrofon yoqildi. Hozir xonada boshqa odam yo‘q':jam&&mode==='net'?'Mikrofon yoqildi: jamoangiz eshitadi':'Mikrofon yoqildi: xonadagilar eshitadi');
+  }catch(e){ovUz();ovAyt(e&&e.name==='NotAllowedError'?'Mikrofonga ruxsat bering: Telegram sozlamalari → Mikrofon':e&&e.name==='NotFoundError'?'Mikrofon topilmadi':'Mikrofon ochilmadi, boshqa dastur band qilgan bo‘lishi mumkin')}
+  OV.band=false;ovCh();
+}
+function ovUz(){try{OV.s?.getTracks().forEach(t=>{t.onended=null;t.stop()});OV.src?.disconnect();OV.n?.disconnect()}catch(e){}OV.s=OV.src=OV.n=null;OV.on=false;$('mb').classList.remove('gap')}
+function ovOch(jim){if(!OV.on)return;ovUz();ovHolat();ovCh();if(!jim){tone(620,390,.1,.09,'triangle');ovAyt('Mikrofon o‘chirildi')}}
+/* eshitish */
+function ovKel(b){
+  if(!OV.esh)return;const u=new DataView(b).getFloat64(0),d=new Uint8Array(b,8);if(OV.jim.has(u)||d.length<2)return;wake();if(!AC||AC.state!=='running')return;
+  let k=OV.K.get(u);if(!k){k={t:0,g:AC.createGain(),ko:-9e9,ts:0};if(!OV.chiq){const c=AC.createDynamicsCompressor();c.connect(AC.destination);OV.chiq=c}k.g.gain.value=1.5;k.g.connect(OV.chiq);OV.K.set(u,k)}k.ko=ovHz();
+  if(d[0]===2)return ovChal(k,adDec(d),16000);if(d[0]!==1||!OV.opus)return;
+  try{if(!k.dec||k.dec.state!=='configured'){k.dec=new AudioDecoder({output:a=>{const f=new Float32Array(a.numberOfFrames);a.copyTo(f,{planeIndex:0,format:'f32-planar'});const r=a.sampleRate;a.close();ovChal(k,f,r)},error:()=>{k.dec=null}});k.dec.configure({codec:'opus',sampleRate:48000,numberOfChannels:1})}k.dec.decode(new EncodedAudioChunk({type:'key',timestamp:k.ts,data:d.subarray(1)}));k.ts+=60000}catch(e){k.dec=null}
+}
+function ovChal(k,f,r){const n=AC.currentTime;if(k.t<n+.01)k.t=n+.13;if(k.t>n+.7)return;const b=AC.createBuffer(1,f.length,r);b.copyToChannel(f,0);const s=AC.createBufferSource();s.buffer=b;s.connect(k.g);s.start(k.t);k.t+=f.length/r;OV.eshitildi=(OV.eshitildi||0)+f.length/r}
+/* ko'rinishi */
+let ovA=0;function ovAyt(t){$('ox').textContent=t;if($('oq').hidden){const s=document.createElement('span');s.textContent=t;$('ol').prepend(s);s.dataset.a=1;clearTimeout(ovA);ovA=setTimeout(()=>s.remove(),3200);$('ol').querySelectorAll('[data-a]').forEach(x=>x!==s&&x.remove())}}
+function ovCh(){
+  const m=$('mb'),y=(b,q)=>{b.textContent=q?'Yoqilgan':'O‘chiq';b.setAttribute('aria-pressed',q)};m.setAttribute('aria-pressed',OV.on);y($('om'),OV.on);y($('oe'),OV.esh);
+  $('oi').textContent=OV.blok?'Admin ovozingizni bloklagan, gapira olmaysiz.':room&&room.jamoa?'O‘yin paytida faqat o‘z jamoangiz eshitadi, kutish xonasida hamma.':'Xonadagi hamma eshitadi.';if($('oq').hidden)return;
+  const s=$('os');s.innerHTML='';for(const[u,n,mk,bl]of OV.L){if(u===ME)continue;const d=document.createElement('div'),b=document.createElement('b'),q=document.createElement('button'),j=OV.jim.has(u);b.textContent=(bl?'⛔ ':mk?'🎤 ':'')+n;q.textContent=j?'🔇':'🔊';q.setAttribute('aria-label',n+(j?' ovozini ochish':' ovozini o‘chirish'));q.onclick=()=>{j?OV.jim.delete(u):OV.jim.add(u);try{localStorage.setItem('ovjim',JSON.stringify([...OV.jim].slice(-200)))}catch(e){}ovCh()};d.append(b,q);if(OV.adm){const a=document.createElement('button');a.textContent=bl?'Ochish':'Bloklash';a.className=bl?'':'qz';a.onclick=()=>send({t:'ovb',u,v:bl?0:1});d.append(a)}s.append(d)}
+  if(!s.children.length)s.textContent='Hozir xonada boshqa odam yo‘q.';
+}
+ON.ovh=d=>{OV.L=d.L;OV.umum=!!d.op;OV.adm=!!d.a;const m=d.L.find(x=>x[0]===ME);if(m){const b=!!m[3];if(b&&!OV.blok){OV.blok=true;if(OV.on)ovOch(true);ovAyt('⛔ Admin ovozingizni blokladi')}else if(!b&&OV.blok){OV.blok=false;ovAyt('✅ Admin ovozingizni ochdi')}}ovCh()};
+ON.men=(f=>d=>{f&&f(d);setTimeout(ovHolat,60)})(ON.men);
+$('mb').onclick=()=>OV.on?ovOch():ovYoq();$('om').onclick=()=>OV.on?ovOch():ovYoq();$('ob').onclick=()=>{wake();document.exitPointerLock?.();$('oq').hidden=false;$('ox').textContent='';ovCh();$('oy').focus()};$('oy').onclick=()=>$('oq').hidden=true;
+$('oe').onclick=()=>{OV.esh=!OV.esh;try{localStorage.setItem('ovesh',OV.esh?'1':'0')}catch(e){}ovHolat();ovCh()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)ovOch(true)});
+setInterval(()=>{const n=!!ws&&ws.readyState===1&&!!ME&&(mode==='net'||!!room&&!$('room').hidden);$('ob').classList.toggle('lob',mode!=='net');$('mb').classList.toggle('lob',mode!=='net');if($('mb').hidden===n){$('mb').hidden=$('ob').hidden=!n;if(!n)ovOch(true)}const t=ovHz(),E=[...OV.K].filter(([,k])=>t-k.ko<450).map(([u])=>u),S=E.join();if(S!==OV.kS){OV.kS=S;$('ol').querySelectorAll('span:not([data-a])').forEach(x=>x.remove());for(const u of E.slice(0,4)){const s=document.createElement('span');s.textContent='🔊 '+(OV.L.find(x=>x[0]===u)||[0,'O‘yinchi'])[1];$('ol').append(s)}}},180);
+/*/OVZ*/
 requestAnimationFrame(frame);
 }
 </script>

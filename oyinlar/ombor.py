@@ -24,7 +24,7 @@ CREATE TABLE IF NOT EXISTS vazifa(id INTEGER, sana TEXT, tur TEXT, soni INTEGER,
 CREATE TABLE IF NOT EXISTS holat(kalit TEXT PRIMARY KEY, qiymat TEXT);
 """
 _c.executescript("PRAGMA journal_mode=WAL;" + SXEMA)
-for _u in ("nik", "shapka", "shbor", "qurol", "qurollar"):                        # eski bazaga yangi ustunlar
+for _u in ("nik", "shapka", "shbor", "qurol", "qurollar", "ovoz"):                        # eski bazaga yangi ustunlar
     if _u not in [x[1] for x in _c.execute("PRAGMA table_info(odam)")]:
         _c.execute(f"ALTER TABLE odam ADD COLUMN {_u} TEXT DEFAULT ''")
 OZGARDI = [0]
@@ -82,7 +82,7 @@ def hodisa(tur):
 
 
 def odam(uid):
-    k = ("id", "ism", "username", "kelgan", "tanga", "xp", "nishon", "bor", "sovga", "ketma", "seriya", "rekord", "yutuq", "figura", "sardor", "faol", "oxirgi", "ban", "shaxsiy", "nik", "shapka", "shbor", "qurol", "qurollar")
+    k = ("id", "ism", "username", "kelgan", "tanga", "xp", "nishon", "bor", "sovga", "ketma", "seriya", "rekord", "yutuq", "figura", "sardor", "faol", "oxirgi", "ban", "shaxsiy", "nik", "shapka", "shbor", "qurol", "qurollar", "ovoz")
     x = q(f"SELECT {','.join(k)} FROM odam WHERE id=?", uid)
     return dict(zip(k, x[0])) if x else None
 

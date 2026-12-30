@@ -4,6 +4,7 @@ import gzip
 import json
 import logging
 import random
+import struct
 import time
 from pathlib import Path
 from types import SimpleNamespace
@@ -14,6 +15,7 @@ from aiogram.types import WebAppInfo
 from aiogram.utils.web_app import safe_parse_webapp_init_data
 
 from archhelp.server import BELGI, MANZIL
+from archhelp.sozlama import ADMIN_ID
 
 from . import hisob, ombor
 from .asos import FAOL, IB, KB, MEN, OYIN, T, XONA, ber, fon, havola, ism, kod, orin, sandiq, tahrir, yubor, yutuq
@@ -51,6 +53,22 @@ def yakka_xona(u, tur):
     return o
 
 
+def ovoz_yopiq(u):
+    return (ombor.odam(u) or {}).get("ovoz") == "0"
+
+
+def ovoz_blok(u, yop):
+    """Admin odamning mikrofonini yopadi yoki ochadi. O'ynab turgan bo'lsa, shu zahoti ishlaydi."""
+    if u == ADMIN_ID or not ombor.odam(u):
+        return False
+    ombor.y("UPDATE odam SET ovoz=? WHERE id=?", "0" if yop else "", u)
+    for o in list(XONA.values()):
+        if isinstance(o, Jonli) and u in o.ov:
+            o.ov[u][0] = 0
+            o.ovoz_holati()
+    return True
+
+
 def ulash(token):
     """Sahifani shu bot orqali ochgan odamlar taniladi."""
     if token and token not in _h["tokenlar"]:
@@ -80,6 +98,7 @@ class Jonli:
         self.v = self.xabar = self.natija = None
         self.C, self.bosqich, self.tegdi, self.jami, self.emo = [chat], "xona", time.monotonic(), {}, {}
         self.xar, self.rej, self.navb = "", "jang", random.randrange(len(XARITALAR))      # otishma: tanlangan xarita (bo'sh: navbat bilan) va rejim
+        self.ov = {}                                         # ovozli aloqa: odam -> [mikrofoni, eshitadimi, opus, sekund boshi, soni]
         self.ishlatdi, self.sh = set(), []                   # shu o'yinda kim qaysi kuchni ishlatdi; o'rindagilarning bosh kiyimi
 
     # ------------------------------------------------------------ Telegram tomoni
@@ -95,7 +114,7 @@ class Jonli:
         else:
             L = "\n".join(f"{self.belgi} {x}" for x in self.Z.values()) or "Hali hech kim kirmadi"
         return (f"<b>{OYIN[self.tur].upper()}</b>\n\n{self.tarif}\n\n👥 <b>Maydonda: {len(self.Z)} kishi</b>\n{L}\n\n"
-                "👇 Tugmani bosing, har kim o‘z telefonidan o‘ynaydi. Nechta bo‘lsangiz, hammangiz birga!",
+                "👇 Tugmani bosing, har kim o‘z telefonidan o‘ynaydi. Nechta bo‘lsangiz, hammangiz birga!\n🎤 O‘yin ichida mikrofonni yoqib, gaplashib o‘ynaysiz.",
                 KB([IB(text=self.belgi + " Maydonga kirish", url=self.link())] if self.guruh else [tugma(self.belgi + " Maydonga kirish", self.kod, tur=self.tur)],
                    [] if self.guruh else [IB(text="📤 Do‘stlarga yuborish", url=f"https://t.me/share/url?url={quote(self.link(), safe='')}&text=" + quote(OYIN[self.tur] + ": seni jangga chaqiraman!"))]))
 
@@ -207,7 +226,9 @@ class Jonli:
         if self.sim and u in self.O:                         # aloqa uzilib qaytgan
             self.sim.P[self.O.index(u)].bot = False
         self.botlar = min(self.botlar, max(KOP - len(self.Z), 0))
+        self.ov[u] = [0, 0, 0, 0.0, 0]
         self.tarqat(self.holat())
+        self.ovoz_holati()
         if self.sim:
             self.tarqat(self._boshi(), u)
 
@@ -215,6 +236,7 @@ class Jonli:
         if self.W.get(u) is not w:
             return
         del self.W[u]
+        self.ov.pop(u, None)
         if self.sim and u in self.O:
             p = self.sim.P[self.O.index(u)]
             p.bot, p.ix, p.iz = True, 0.0, 0.0               # o'rniga bot o'ynab turadi
@@ -222,9 +244,49 @@ class Jonli:
             self.Z.pop(u, None)
             self.J.pop(u, None)
         self.tarqat(self.holat())
+        self.ovoz_holati()
+
+    # ------------------------------------------------------------ ovozli aloqa
+    def ovoz_holati(self):
+        L = [[u, self.Z.get(u) or hisob.nom(u), self.ov[u][0], int(ovoz_yopiq(u))] for u in self.W if u in self.ov]
+        op = int(all(v[2] for v in self.ov.values() if v[1]))
+        for u in list(self.W):
+            self.tarqat({"t": "ovh", "L": L, "op": op, "a": int(u == ADMIN_ID)}, u)
+
+    def _quloq(self, u):
+        """Kim kimni eshitadi: jamoaviy o'yin ketayotganda faqat o'z jamoasi, navbatdagilar o'zaro."""
+        if self.sim and self.sim.jamoa:
+            return self.sim.P[self.O.index(u)].tm if u in self.O else 2
+        return 0
+
+    def ovoz(self, u, b):
+        """Mikrofondan kelgan 60 ms bo'lak: o'zgartirilmay eshitadiganlarga uzatiladi, hech qayerda saqlanmaydi."""
+        v = self.ov.get(u)
+        if not v or not v[0] or not 2 <= len(b) <= 700 or b[0] not in (1, 2):
+            return
+        hozir = time.monotonic()
+        if hozir - v[3] >= 1:
+            v[3], v[4] = hozir, 0
+        v[4] += 1
+        if v[4] > 26:
+            return
+        q, p = self._quloq(u), struct.pack(">d", u) + b
+        for x, w in list(self.W.items()):
+            o = self.ov.get(x)
+            if x != u and o and o[1] and not w.closed and w.navbat.qsize() < 14 and self._quloq(x) == q:
+                w.navbat.put_nowait(p)
 
     def xabar_keldi(self, u, d):
         t = d.get("t")
+        if t == "ov":
+            if u in self.ov:
+                self.ov[u][:3] = [int(bool(d.get("m")) and not ovoz_yopiq(u)), int(bool(d.get("e"))), int(bool(d.get("o")))]
+                self.ovoz_holati()
+            return
+        if t == "ovb":
+            if u == ADMIN_ID:
+                ovoz_blok(int(d["u"]), bool(d.get("v")))
+            return
         if t == "em":                                        # reaksiya: hammaga, kim yuborgani bilan
             v, hozir = int(d["v"]), time.monotonic()
             if 0 <= v < 10 and hozir - self.emo.get(u, -9) >= .8 and u in self.Z:
@@ -397,7 +459,8 @@ async def _ws(rq):
 
     async def yoz():
         while not w.closed:
-            await w.send_str(await w.navbat.get())
+            x = await w.navbat.get()
+            await (w.send_bytes(x) if type(x) is bytes else w.send_str(x))
     y = asyncio.create_task(yoz())
     o = u = None
     try:
@@ -418,7 +481,7 @@ async def _ws(rq):
             return w
         n, t0 = 0, time.monotonic()
         async for m in w:
-            if m.type != WSMsgType.TEXT:
+            if m.type not in (WSMsgType.TEXT, WSMsgType.BINARY):
                 continue
             n += 1
             if time.monotonic() - t0 > 5:
@@ -426,6 +489,9 @@ async def _ws(rq):
             if n > 400:                                      # juda ko'p xabar yuborsa
                 continue
             try:
+                if m.type == WSMsgType.BINARY:
+                    o.ovoz(u.id, m.data)
+                    continue
                 o.xabar_keldi(u.id, json.loads(m.data))
             except (ValueError, KeyError, TypeError, AttributeError, OverflowError):
                 pass

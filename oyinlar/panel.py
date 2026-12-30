@@ -110,7 +110,7 @@ def bosh():
     b = sonlar(ombor.bugun())
     return (f"👑 <b>O‘yinlar boti: admin panel</b>\n\n👥 O‘yinchilar: <b>{son('SELECT COUNT(*) FROM odam WHERE faol=1 AND shaxsiy=1')}</b> ta\n💬 Guruhlar: <b>{son('SELECT COUNT(*) FROM guruh WHERE faol=1')}</b> ta\n🟢 Bugun qo‘shildi: {b['keldi']} ta\n🔴 Bugun chiqib ketdi: {b['ketdi']} ta\n🔥 Bugun o‘ynadi: {b['oynadi']} kishi",
             KB([A("📊 Hisobot", "hisob:0"), A("👥 O‘yinchilar", "odam:0:0")], [A("💬 Guruhlar", "guruh:0"), A("🔎 Qidirish", "qidir")], [A("📣 Xabar yuborish", "xabar"), A("🤬 So‘kinish nazorati", "sok")],
-               [A("🔔 Xabarnomalar", "sozla"), A("📄 Ro‘yxat (Excel)", "csv")], [A("💾 Zaxira olish", "zaxira"), A("🖥 Server holati", "server")]))
+               [A("🔔 Xabarnomalar", "sozla"), A("📄 Ro‘yxat (Excel)", "csv")], [A("🎤 Ovozli aloqa", "ovoz"), A("💾 Zaxira olish", "zaxira")], [A("🖥 Server holati", "server")]))
 
 
 async def koz(c, t, k):
@@ -170,7 +170,8 @@ def karta(uid):
     t = (f"👤 <b>{kim(uid, o['ism'], o['username'])}</b>\n\n🆔 <code>{uid}</code>\n📅 Qo‘shilgan: {f(o['kelgan'])}\n🕐 Oxirgi marta: {f(o['oxirgi'])}\n{'⛔ Bloklangan' if o['ban'] else '🟢 Botda' if o['faol'] and o['shaxsiy'] else '💬 Faqat guruhda' if o['faol'] else '🔴 Chiqib ketgan'}\n\n"
          f"{daraja(o['xp'])[0]}, {o['xp']} tajriba, {o['tanga']} 🪙\n🎮 O‘yinlar: {n}, g‘alaba: {y}\n🎖 Sardor: {o['sardor']} marta\n🤬 So‘kinish: {son('SELECT SUM(jami) FROM sok WHERE id=?', uid)} marta")
     q = [] if uid == ADMIN_ID else ([A("✉️ Xabar yozish", f"yoz:{uid}")] if o["faol"] and o["shaxsiy"] else []) + [A("✅ Blokdan chiqarish" if o["ban"] else "⛔ Bloklash", f"ban:{uid}:{0 if o['ban'] else 1}")]
-    return t, KB(q, [A("🎁 +50 🪙", f"tanga:{uid}:50"), A("🎁 +200 🪙", f"tanga:{uid}:200")], [A("👥 O‘yinchilar", "odam:0:0")], ORQA)
+    ov = [] if uid == ADMIN_ID else [A("🎤 Ovozini ochish" if o["ovoz"] == "0" else "🔇 Ovozini bloklash", f"ovb:{uid}:{0 if o['ovoz'] == '0' else 1}:k")]
+    return t + ("\n🔇 Mikrofoni bloklangan" if o["ovoz"] == "0" else ""), KB(q, ov, [A("🎁 +50 🪙", f"tanga:{uid}:50"), A("🎁 +200 🪙", f"tanga:{uid}:200")], [A("👥 O‘yinchilar", "odam:0:0")], ORQA)
 
 
 @r.callback_query(F.data.startswith("ad:kim:"))
@@ -196,6 +197,35 @@ async def _ban(c: CallbackQuery):
     ombor.y("UPDATE odam SET ban=? WHERE id=?", int(b), int(u))
     await c.answer("⛔ Bloklandi. U o‘yinlarda qatnasha olmaydi." if b == "1" else "✅ Blokdan chiqarildi.", show_alert=True)
     await koz(c, *karta(int(u)))
+
+
+# ---------------- ovozli aloqa
+def _ovoz():
+    from .jonli import Jonli
+    H = {u: (o.Z.get(u) or str(u), v[0]) for o in XONA.values() if isinstance(o, Jonli) for u, v in o.ov.items() if u != ADMIN_ID}
+    Y = ombor.q("SELECT id,COALESCE(NULLIF(nik,''),ism) FROM odam WHERE ovoz='0' ORDER BY oxirgi DESC")
+    y = {i for i, _ in Y}
+    L = sorted((u for u in H if u not in y), key=lambda u: -H[u][1])
+    t = ("🎤 <b>Ovozli aloqa</b>\n\nBloklangan odam o‘yinda gapira olmaydi, lekin eshitadi va o‘ynayveradi. Blok darrov ishlaydi.\n\n"
+         f"🎮 Hozir o‘yin xonalarida: <b>{len(H)}</b> kishi, mikrofoni yoqilgan: <b>{sum(v[1] for v in H.values())}</b>\n🔇 Bloklangan: <b>{len(Y)}</b> kishi"
+         "\n\nRo‘yxatda yo‘q odamni «🔎 Qidirish» orqali topib, sahifasidan bloklaysiz.")
+    ch = lambda s: " ".join((s or "Ismsiz").split())[:24]
+    return t, KB(*[[A(("🎤 " if H[u][1] else "👤 ") + ch(H[u][0]) + "  →  bloklash", f"ovb:{u}:1:o")] for u in L[:20]], *[[A(f"🔇 {ch(n)}  →  ochish", f"ovb:{i}:0:o")] for i, n in Y[:20]], [A("🔄 Yangilash", "ovoz"), A("🔎 Qidirish", "qidir")], ORQA)
+
+
+@r.callback_query(F.data == "ad:ovoz")
+async def _ovz(c: CallbackQuery):
+    await c.answer()
+    await koz(c, *_ovoz())
+
+
+@r.callback_query(F.data.startswith("ad:ovb:"))
+async def _ovb(c: CallbackQuery):
+    from .jonli import ovoz_blok
+    _, _, u, v, qayer = c.data.split(":")
+    ok = ovoz_blok(int(u), v == "1")
+    await c.answer("Bu odamni bloklab bo‘lmaydi." if not ok else "🔇 Ovozi bloklandi" if v == "1" else "🎤 Ovozi ochildi")
+    await koz(c, *(karta(int(u)) if qayer == "k" else _ovoz()))
 
 
 # ---------------- guruhlar
