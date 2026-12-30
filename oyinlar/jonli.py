@@ -18,12 +18,14 @@ from . import ombor
 from .asos import FAOL, IB, KB, MEN, OYIN, T, XONA, ber, fon, havola, ism, kod, orin, sandiq, tahrir, yubor, yutuq
 from .qoch_sim import QochSim
 from .qor_sim import QorSim
+from .tqq_sim import TqqSim
 
 SAHIFA = Path(__file__).with_name("sahifa")
 KOP = 6
 TUR = {                                                      # dvigatel, manzil, belgi, qisqa ta'rif, botlar ismi, "nechta ..." matni
     "qoch": (QochSim, "qochqor", "🐏", "Raqiblarni kallalab tog‘dan tushiring. Oxirgi qolgan yutadi!", ["Shoxdor", "Momiq", "Bo‘ron", "Tosh kalla", "Qoraqosh"], "ta tushirdi"),
     "qor": (QorSim, "qorjangi", "❄️", "Qor otib raqiblarni qorboboga aylantiring. Yakka yoki 2 jamoa bo‘lib!", ["Jasur", "Nilufar", "Bekzod", "Malika", "Doston"], "ta muzlatdi"),
+    "tqq": (TqqSim, "tqq", "✊", "Hamma bir vaqtda tanlaydi, qo‘llar to‘qnashadi. Har kimda 3 jon, oxirgi qolgan yutadi!", ["Aziz", "Lola", "Javohir", "Zilola", "Otabek"], "ta chiqardi"),
 }
 _h = {"tokenlar": [], "dam": {}}
 _fayl = {}
@@ -172,6 +174,8 @@ class Jonli:
             p = self.sim.P[self.O.index(u)]
             self.sim.ot(p, float(d["a"]) % 6.283185307)
             p.seq, p.seqt = int(d["s"]), self.sim.vaqt
+        elif t == "q" and self.sim and u in self.O and hasattr(self.sim, "tanla"):
+            self.sim.tanla(self.sim.P[self.O.index(u)], int(d["v"]), bool(d.get("k")))
         elif t == "bot" and u == self._ega() and not self.sim:
             self.botlar = (self.botlar + 1) % (max(KOP - len(self.Z), 0) + 1)
             self.tarqat(self.holat())
@@ -217,7 +221,7 @@ class Jonli:
     async def _natija(self, s):
         odam = [u for u in self.O if u]
         yutgan = lambda p: p is s.tamom or getattr(s, "jamoa", False) and p.tm == s.tamom.tm
-        L = sorted(range(len(s.P)), key=lambda i: (-s.P[i].wins, -s.P[i].kos))
+        L = sorted(range(len(s.P)), key=lambda i: s.tartib(s.P[i]) if hasattr(s, "tartib") else (-s.P[i].wins, -s.P[i].kos))
         botga, J, Q, chat = len(odam) < 2, [], [], self.chat if self.guruh else 0
         yangi = {}
         for i, k in enumerate(L):
@@ -351,7 +355,7 @@ async def server(port):
     async def bosh(rq):
         return web.Response(body=BELGI, content_type="text/plain")
     a = web.Application(client_max_size=16384)
-    a.add_routes([web.get("/qochqor", _ber("qoch.html", "text/html; charset=utf-8")), web.get("/qorjangi", _ber("qor.html", "text/html; charset=utf-8")), web.get("/three.min.js", _ber("three.min.js", "text/javascript")), web.get("/ws", _ws), web.post("/yakka", _yakka), web.route("*", "/{x:.*}", bosh)])
+    a.add_routes([web.get("/qochqor", _ber("qoch.html", "text/html; charset=utf-8")), web.get("/qorjangi", _ber("qor.html", "text/html; charset=utf-8")), web.get("/tqq", _ber("tqq.html", "text/html; charset=utf-8")), web.get("/three.min.js", _ber("three.min.js", "text/javascript")), web.get("/ws", _ws), web.post("/yakka", _yakka), web.route("*", "/{x:.*}", bosh)])
     r = web.AppRunner(a, access_log=None, shutdown_timeout=2)
     await r.setup()
     await web.TCPSite(r, "0.0.0.0", port).start()

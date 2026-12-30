@@ -27,7 +27,7 @@ QOIDA = {
     "qoch": "Qo‘chqorlar tog‘ tepasida kallalashadi. Raqibni pastga tushiring, oxirgi qolgan yutadi!\n\n👆 Barmoqni suring: yuguradi\n💥 Qo‘yib yuboring: kalla uradi\n🥕 sabzi ulkan qiladi, 🔔 qo‘ng‘iroq hammani uloqtiradi\n🟧 maydon cheti qulab, joy torayadi\n\n3 ta raund olgan g‘olib. 6 kishigacha, har kim o‘z telefonidan.",
     "qor": "Bolalar archa atrofida qor otishadi. Raqibga 3 marta tekkizing, qorboboga aylanadi!\n\n👆 Barmoqni suring: yuguradi\n❄️ Qo‘yib yuboring: qor otadi\n🧱 qor devori ortiga yashirinsa bo‘ladi, lekin u buziladi\n☕ choy jon qo‘shadi, ⛄ ulkan qorbo‘ron 2 baravar kuchli\n🤝 jamoadoshingiz muzlasa, yonida turib eriting\n\nYakka yoki 2 jamoa, 6 kishigacha, har kim o‘z telefonidan.",
     "chz": "Zar tashlab, xavfli yo‘ldan o‘tasiz. Ibodatxonaga birinchi yetgan yutadi!\n\n🟢 oldinga, 🔴 orqaga, 🕳 boshiga\n🪜 arqon yuqoriga, 🐍 ilon pastga\n🐯 xavf: hamma birga qochadi, ❤️ 3 ta\n❓ jumboq, ✊ duel, 🌀 sehr\n🎁 qutida buyum, 💎 xazinada tosh\n\nYo‘l 50 dan 500 katakkacha. Yakka, do‘stlar bilan yoki jamoa bo‘lib o‘ynaladi.",
-    "tqq": "Tosh qaychini, qaychi qog‘ozni, qog‘oz toshni yengadi. 3 ta raund yutgan g‘olib bo‘ladi.\n\n🤖 Bot odatingizni kuzatadi, bir xil bosavermang 😏\n👥 Guruhda turnir bo‘ladi: oxirida bitta chempion qoladi."}
+    "tqq": "Tosh qaychini, qaychi qog‘ozni, qog‘oz toshni yengadi. Hamma bir vaqtda tanlaydi!\n\n❤️ har kimda 3 jon, oxirgi qolgan yutadi\n🔥 kuchli zarba bir marta: 2 jon oladi\n👀 raqibning oldingi tanlovlari ko‘rinib turadi, odatini toping!\n\n6 kishigacha, har raundda yangi raqib. Har kim o‘z telefonidan."}
 MENYU_ADMIN = MENYU.model_copy(update={"keyboard": [[KeyboardButton(text="👑 Admin panel")]] + MENYU.keyboard})
 DOKON = [("🍀", 40), ("⚡", 60), ("🌟", 80), ("🐺", 120), ("🦁", 120), ("🦅", 150), ("🐉", 250), ("🚀", 300), ("💎", 500), ("🦄", 700)]
 
@@ -154,8 +154,9 @@ async def _bot_bilan(c: CallbackQuery):
     if c.message.chat.type != "private":
         return await c.answer("Bot bilan shaxsiy chatda o‘ynang.", show_alert=True)
     await c.answer()
-    if k == "tqq":
-        juft.fon(juft.TqqBot(c.bot, [u]).yur())
+    if k in TUR:
+        t, kb = oyin_xabari(k)
+        await c.message.answer(t, reply_markup=kb)
     elif k in SINF:
         SINF[k](c.bot, [u], u, botlar=BOTLAR[k]).boshla()
 
@@ -167,9 +168,6 @@ async def _dost_bilan(c: CallbackQuery):
         Jonli(c.bot, c.message.chat.id, c.from_user.id, tur=c.data[2:]).boshla()
     if c.data[2:] in SINF:
         SINF[c.data[2:]](c.bot, [c.from_user.id], c.from_user.id, havolali=True).boshla()
-    if c.data[2:] == "tqq":
-        _, t, k = juft.taklif_xabari(c.data[2:], c.from_user.id)
-        await c.message.answer(t, reply_markup=k, disable_web_page_preview=True)
 
 
 @r.callback_query(F.data.startswith("rev:"))

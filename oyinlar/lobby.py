@@ -31,6 +31,7 @@ class Xona:
     tur, QOIDA, SARDOR_ISHI = "", "", ""
     UZUN = [1]                                               # tanlanadigan uzunliklar
     REJIM = (1, 2, 3)                                        # 1 - yakka (yoki birga), 2/3 - jamoa
+    mehmon = ""                                              # boshqa bot (ARCHHELP) orqali ochilgan bo'lsa, uning username'i
     KOP, KAM, BIRGA, BOTLI, BOTLI_JAMOA = 6, 2, False, True, False
 
     def uzun_nomi(self, n):
@@ -138,7 +139,7 @@ class Xona:
         o = lambda x: f"o:{self.kod}:{x}"
         q = [[T("✋ Qo‘shilaman", o("kir"))]] if self.rejim == 1 else [[T(JNOM[j], o(f"kir{j}")) for j in range(self.rejim)]]
         if self.havolali:
-            h = havola(f"{self.tur}_{self.kod}")
+            h = f"https://t.me/{self.mehmon}?start={self.tur}_{self.kod}" if self.mehmon else havola(f"{self.tur}_{self.kod}")
             t += f"\n\n🔗 Do‘stlaringizga yuboring:\n{h}"
             q = ([] if self.rejim == 1 else q) + [[IB(text="📤 Do‘stlarga yuborish", url=f"https://t.me/share/url?url={quote(h)}&text={quote(OYIN[self.tur] + ' o‘ynaymizmi? Kel, seni kutyapman 😎')}")]]
         q.append(([T({1: "👤 Rejim: yakka", 2: "👥 Rejim: 2 jamoa", 3: "👥 Rejim: 3 jamoa"}[self.rejim], o("rejim"))] if len(self.REJIM) > 1 else []) + ([T(f"📏 {self.uzun_nomi(self.n)}", o("uzun"))] if self.rejim == 1 else []))
