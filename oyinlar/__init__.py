@@ -62,7 +62,7 @@ async def saqla(bot):
 
 
 NOM = "Game Time"
-TAVSIF = ("🎮 Zerikish tugadi! Do‘stlar bilan, guruhda yoki botga qarshi:\n\n🐏 Qo‘chqor jangi: 3D maydonda kallalashuv\n🌴 Changalzor: 10 dunyo bo‘ylab sarguzasht\n✊ Tosh-Qaychi-Qog‘oz turnirlari\n\nTanga yig‘ing va hafta chempioni bo‘ling 👑")
+TAVSIF = ("🎮 Zerikish tugadi! Do‘stlar bilan, guruhda yoki botga qarshi:\n\n🐏 Qo‘chqor jangi: 3D maydonda kallalashuv\n❄️ Qor jangi: do‘stlar bilan qor otishuv\n🌴 Changalzor: 10 dunyo bo‘ylab sarguzasht\n✊ Tosh-Qaychi-Qog‘oz turnirlari\n\nTanga yig‘ing va hafta chempioni bo‘ling 👑")
 
 
 async def _bezak(bot, u):
@@ -131,7 +131,7 @@ async def ishga(asosiy):
             logging.warning("O'yin bazasini tiklab bo'lmadi: %s", x)
     _h["soni"] = ombor.OZGARDI[0]
     await bot.delete_webhook()
-    G = [("oyin", "🎮 O‘yinlar"), ("qochqor", "🐏 Qo‘chqor jangi"), ("changalzor", "🌴 Changalzor"), ("tqq", "✊ Tosh-Qaychi-Qog‘oz"), ("reyting", "🏆 Reyting"), ("profil", "👤 Profilim"), ("stop", "🛑 O‘yinni to‘xtatish")]
+    G = [("oyin", "🎮 O‘yinlar"), ("qochqor", "🐏 Qo‘chqor jangi"), ("qorjangi", "❄️ Qor jangi"), ("changalzor", "🌴 Changalzor"), ("tqq", "✊ Tosh-Qaychi-Qog‘oz"), ("reyting", "🏆 Reyting"), ("profil", "👤 Profilim"), ("stop", "🛑 O‘yinni to‘xtatish")]
     K = lambda L: [BotCommand(command=a, description=b) for a, b in L]
     try:
         await bot.set_my_commands(K(G), scope=BotCommandScopeAllGroupChats())

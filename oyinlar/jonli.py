@@ -17,9 +17,14 @@ from archhelp.server import BELGI, MANZIL
 from . import ombor
 from .asos import FAOL, IB, KB, MEN, OYIN, T, XONA, ber, fon, havola, ism, kod, orin, sandiq, tahrir, yubor, yutuq
 from .qoch_sim import QochSim
+from .qor_sim import QorSim
 
 SAHIFA = Path(__file__).with_name("sahifa")
 KOP = 6
+TUR = {                                                      # dvigatel, manzil, belgi, qisqa ta'rif, botlar ismi, "nechta ..." matni
+    "qoch": (QochSim, "qochqor", "🐏", "Raqiblarni kallalab tog‘dan tushiring. Oxirgi qolgan yutadi!", ["Shoxdor", "Momiq", "Bo‘ron", "Tosh kalla", "Qoraqosh"], "ta tushirdi"),
+    "qor": (QorSim, "qorjangi", "❄️", "Qor otib raqiblarni qorboboga aylantiring. Yakka yoki 2 jamoa bo‘lib!", ["Jasur", "Nilufar", "Bekzod", "Malika", "Doston"], "ta muzlatdi"),
+}
 _h = {"tokenlar": [], "dam": {}}
 _fayl = {}
 
@@ -30,23 +35,23 @@ def ulash(token):
         _h["tokenlar"].append(token)
 
 
-def tugma(matn, k="", yakka=False):
+def tugma(matn, k="", yakka=False, tur="qoch"):
     """Shaxsiy chat uchun: sahifani ochadigan tugma."""
-    return IB(text=matn, web_app=WebAppInfo(url=f"{MANZIL or 'https://archhelp.onrender.com'}/qochqor" + (f"?k={k}" if k else "?yakka=1" if yakka else "")))
+    return IB(text=matn, web_app=WebAppInfo(url=f"{MANZIL or 'https://archhelp.onrender.com'}/{TUR[tur][1]}" + (f"?k={k}" if k else "?yakka=1" if yakka else "")))
 
 
-def xona_havolasi(k, mehmon=""):
+def xona_havolasi(k, mehmon="", tur="qoch"):
     """@BotFather da asosiy sahifa yoqilgan bo'lsa, bitta bosishda ochiladi. Bo'lmasa, botga kirib ochiladi."""
     if mehmon:
-        return f"https://t.me/{mehmon}?start=qoch_{k}"
-    return havola(f"qoch_{k}", "startapp" if MEN.get("sahifa") else "start")
+        return f"https://t.me/{mehmon}?start={tur}_{k}"
+    return havola(f"{tur}_{k}", "startapp" if MEN.get("sahifa") else "start")
 
 
 class Jonli:
     """Bitta xona: kutish, o'yin, natija, yana o'yin."""
-    tur = "qoch"
-
-    def __init__(self, bot, chat, egasi, nom="", mavzu=None, mehmon=""):
+    def __init__(self, bot, chat, egasi, nom="", mavzu=None, mehmon="", tur="qoch"):
+        self.tur, self.jamoa = tur, False
+        self.Sim, _, self.belgi, self.tarif, self.botnom, self.soz = TUR[tur]
         self.mehmon = mehmon                                 # boshqa bot (ARCHHELP) orqali ochilgan bo'lsa, uning username'i
         self.bot, self.chat, self.egasi, self.nom, self.mavzu, self.kod = bot, chat, egasi, nom, mavzu, kod()
         self.guruh, self.W, self.Z, self.botlar, self.sim, self.O = chat < 0, {}, {}, 0, None, []      # W: odam -> ulanish, Z: odam -> ism, O: o'rin -> odam yoki None
@@ -55,17 +60,17 @@ class Jonli:
 
     # ------------------------------------------------------------ Telegram tomoni
     def link(self):
-        return xona_havolasi(self.kod, self.mehmon)
+        return xona_havolasi(self.kod, self.mehmon, self.tur)
 
     async def matn(self, m):
         """Chatga yozilgan xabar: jonli o'yinga aloqasi yo'q."""
 
     def xona_matni(self):
-        L = "\n".join(f"🐏 {x}" for x in self.Z.values()) or "Hali hech kim kirmadi"
-        return (f"<b>{OYIN['qoch'].upper()}</b>\n\nRaqiblarni kallalab tog‘dan tushiring. Oxirgi qolgan yutadi!\n\n👥 <b>Maydonda ({len(self.Z)}/{KOP}):</b>\n{L}\n\n"
+        L = "\n".join(f"{self.belgi} {x}" for x in self.Z.values()) or "Hali hech kim kirmadi"
+        return (f"<b>{OYIN[self.tur].upper()}</b>\n\n{self.tarif}\n\n👥 <b>Maydonda ({len(self.Z)}/{KOP}):</b>\n{L}\n\n"
                 "👇 Tugmani bosing, har kim o‘z telefonidan o‘ynaydi.",
-                KB([IB(text="🐏 Maydonga kirish", url=self.link())] if self.guruh else [tugma("🐏 Maydonga kirish", self.kod)],
-                   [] if self.guruh else [IB(text="📤 Do‘stlarga yuborish", url=f"https://t.me/share/url?url={quote(self.link(), safe='')}&text=" + "Qo‘chqor%20jangiga%20chaqiraman!%20🐏")]))
+                KB([IB(text=self.belgi + " Maydonga kirish", url=self.link())] if self.guruh else [tugma(self.belgi + " Maydonga kirish", self.kod, tur=self.tur)],
+                   [] if self.guruh else [IB(text="📤 Do‘stlarga yuborish", url=f"https://t.me/share/url?url={quote(self.link(), safe='')}&text=" + quote(OYIN[self.tur] + ": seni jangga chaqiraman!"))]))
 
     def boshla(self):
         eski = FAOL.get(self.chat)
@@ -100,7 +105,7 @@ class Jonli:
 
     async def _yangila(self, t=None):
         a, k = self.xona_matni()
-        await tahrir(self.bot, self.chat, self.xabar, t or a, KB([T("🔁 Yangi maydon", "gx:yangi" if self.mehmon else "g:qoch" if self.guruh else "d:qoch")]) if t else k)
+        await tahrir(self.bot, self.chat, self.xabar, t or a, KB([T("🔁 Yangi maydon", f"gx:{self.tur}" if self.mehmon else f"g:{self.tur}" if self.guruh else f"d:{self.tur}")]) if t else k)
 
     async def _yop(self, t):
         self.tarqat({"t": "yop", "m": t})
@@ -110,7 +115,7 @@ class Jonli:
             except Exception:
                 pass
         if self.xabar:
-            await self._yangila(f"<b>{OYIN['qoch'].upper()}</b>\n\n{t}")
+            await self._yangila(f"<b>{OYIN[self.tur].upper()}</b>\n\n{t}")
 
     async def tugma(self, c, x):
         await c.answer()
@@ -125,7 +130,7 @@ class Jonli:
 
     def holat(self):
         """Kutish xonasi."""
-        return {"t": "xona", "ega": self._ega(), "L": [[u, n] for u, n in self.Z.items()], "b": self.botlar, "kop": KOP, "g": self.nom if self.guruh else "", "oyin": bool(self.sim), "jami": self.jami}
+        return {"t": "xona", "ega": self._ega(), "L": [[u, n] for u, n in self.Z.items()], "b": self.botlar, "kop": KOP, "g": self.nom if self.guruh else "", "oyin": bool(self.sim), "tur": self.tur, "jamoa": self.jamoa, "jami": self.jami}
 
     def _ega(self):
         return self.egasi if self.egasi in self.W else next(iter(self.W), self.egasi)
@@ -165,10 +170,13 @@ class Jonli:
             p.ix, p.iz, p.seq, p.seqt = x / n, z / n, int(d["s"]), self.sim.vaqt
         elif t == "b" and self.sim and u in self.O:
             p = self.sim.P[self.O.index(u)]
-            self.sim.kalla(p, float(d["a"]) % 6.283185307)
+            self.sim.ot(p, float(d["a"]) % 6.283185307)
             p.seq, p.seqt = int(d["s"]), self.sim.vaqt
         elif t == "bot" and u == self._ega() and not self.sim:
             self.botlar = (self.botlar + 1) % (max(KOP - len(self.Z), 0) + 1)
+            self.tarqat(self.holat())
+        elif t == "rejim" and self.tur == "qor" and u == self._ega() and not self.sim:
+            self.jamoa = not self.jamoa
             self.tarqat(self.holat())
         elif t == "bosh" and u == self._ega() and not self.sim:
             odam = [x for x in self.Z if x in self.W][:KOP]
@@ -176,16 +184,15 @@ class Jonli:
             if len(odam) + b < 2:
                 return self.tarqat({"t": "ayt", "m": "Kamida 2 kishi kerak. Do‘stingizni kuting yoki bot qo‘shing."}, u)
             self.O = odam + [None] * b
-            self.sim = QochSim([x is None for x in self.O])
+            self.sim = self.Sim([x is None for x in self.O], self.jamoa)
             self.tarqat(self._boshi())
         elif t == "ping":
             self.tarqat({"t": "pong", "v": d.get("v")}, u)
 
     def _boshi(self):
         s = self.sim
-        BOT = ["Shoxdor", "Momiq", "Bo‘ron", "Tosh kalla", "Qoraqosh"]
-        return {"t": "bosh", "O": [[x or 0, self.Z.get(x, "O‘yinchi") if x else BOT[i % 5]] for i, x in enumerate(self.O)], "w": [p.wins for p in s.P], "N": s.N, "ring": s.ring, "r": s.round, "f": s.faza,
-                "T": [t[5] for t in s.tiles], "I": [[i[0], i[1], round(i[2], 2), round(i[3], 2)] for i in s.items], "P": s.surat(), "ft": round(s.ft, 2)}
+        return {"t": "bosh", "O": [[x or 0, self.Z.get(x, "O‘yinchi") if x else self.botnom[i % 5]] for i, x in enumerate(self.O)], "w": [p.wins for p in s.P], **s.boshi(), "r": s.round, "f": s.faza,
+                "I": [[i[0], i[1], round(i[2], 2), round(i[3], 2)] for i in s.items], "P": s.surat(), "ft": round(s.ft, 2)}
 
     async def _oyna(self):
         s, bosh, n = self.sim, time.monotonic(), 0
@@ -209,6 +216,7 @@ class Jonli:
 
     async def _natija(self, s):
         odam = [u for u in self.O if u]
+        yutgan = lambda p: p is s.tamom or getattr(s, "jamoa", False) and p.tm == s.tamom.tm
         L = sorted(range(len(s.P)), key=lambda i: (-s.P[i].wins, -s.P[i].kos))
         botga, J, Q, chat = len(odam) < 2, [], [], self.chat if self.guruh else 0
         yangi = {}
@@ -217,13 +225,13 @@ class Jonli:
             if not u:
                 J.append(f"{orin(i)} 🤖 {self._boshi()['O'][k][1]}: {p.wins} raund")
                 continue
-            yutdi = p is s.tamom
-            n, R = ber(u, "qoch", (30 if yutdi else 15 if i == 1 else 8) + min(p.kos, 10) * 2, yutdi, chat, botga)
+            yutdi = yutgan(p)
+            n, R = ber(u, self.tur, (30 if yutdi else 15 if i == 1 else 8) + min(p.kos, 10) * 2, yutdi, chat, botga)
             if yutdi and not botga:
                 sandiq(u, R, chat)
-                yutuq(u, "qoch", R)
+                yutuq(u, self.tur, R)
             yangi[u], self.jami[str(u)] = n, self.jami.get(str(u), 0) + int(yutdi)
-            J.append(f"{orin(i)} {ism(u, chat)}: {p.wins} raund, {p.kos} ta tushirdi  +{n} 🪙")
+            J.append(f"{orin(i)} {ism(u, chat)}: {p.wins} raund, {p.kos} {self.soz}  +{n} 🪙")
             Q += [f"{ism(u, chat)}: {x}" for x in R]
         self.tarqat({"t": "tamom", "g": s.tamom.i, "tanga": {str(u): n for u, n in yangi.items()}, "jami": {str(u): (ombor.odam(u) or {}).get("tanga", 0) for u in odam}, "kos": [p.kos for p in s.P], "w": [p.wins for p in s.P]})
         self.sim, self.O = None, []
@@ -235,8 +243,8 @@ class Jonli:
                 await self.bot.delete_message(self.chat, self.natija)
             except Exception:
                 pass
-        t = f"🏁 <b>{OYIN['qoch']}</b>\n\n" + "\n".join(J) + ("\n\n" + "\n".join(Q[:8]) if Q else "")
-        m = await yubor(self.bot, self.chat, t, KB([IB(text="🐏 Maydonga kirish", url=self.link())] if self.guruh else [tugma("🐏 Yana jang", self.kod)], [] if self.mehmon else [T("🎮 Boshqa o‘yin", "g:menyu" if self.guruh else "m:menyu")]), self.mavzu)
+        t = f"🏁 <b>{OYIN[self.tur]}</b>\n\n" + "\n".join(J) + ("\n\n" + "\n".join(Q[:8]) if Q else "")
+        m = await yubor(self.bot, self.chat, t, KB([IB(text=self.belgi + " Maydonga kirish", url=self.link())] if self.guruh else [tugma(self.belgi + " Yana jang", self.kod, tur=self.tur)], [] if self.mehmon else [T("🎮 Boshqa o‘yin", "g:menyu" if self.guruh else "m:menyu")]), self.mavzu)
         self.natija, self.tegdi = m and m.message_id, time.monotonic()
 
 
@@ -313,7 +321,9 @@ async def _yakka(rq):
     """Botlarga qarshi o'yin telefonning o'zida ketadi. Mukofoti kunlik chegaradan oshmaydi."""
     try:
         d = json.loads(await rq.content.read(8192))
-        u = kim(d.get("init"))
+        u, tur = kim(d.get("init")), d.get("tur", "qoch")
+        if tur not in TUR:
+            raise ValueError
         yutdi, kos = bool(d["yutdi"]), min(max(int(d["kos"]), 0), 10)
     except (ValueError, KeyError, TypeError):
         return web.json_response({}, status=400)
@@ -322,7 +332,7 @@ async def _yakka(rq):
     if time.monotonic() - _h["dam"].get(u.id, -99) < 25:     # bitta o'yin bundan tez tugamaydi
         return web.json_response({"n": 0, "jami": ombor.odam(u.id)["tanga"]})
     _h["dam"][u.id] = time.monotonic()
-    n, _ = ber(u.id, "qoch", (15 if yutdi else 4) + kos, yutdi, 0, True)
+    n, _ = ber(u.id, tur, (15 if yutdi else 4) + kos, yutdi, 0, True)
     return web.json_response({"n": n, "jami": ombor.odam(u.id)["tanga"]})
 
 
@@ -341,7 +351,7 @@ async def server(port):
     async def bosh(rq):
         return web.Response(body=BELGI, content_type="text/plain")
     a = web.Application(client_max_size=16384)
-    a.add_routes([web.get("/qochqor", _ber("qoch.html", "text/html; charset=utf-8")), web.get("/three.min.js", _ber("three.min.js", "text/javascript")), web.get("/ws", _ws), web.post("/yakka", _yakka), web.route("*", "/{x:.*}", bosh)])
+    a.add_routes([web.get("/qochqor", _ber("qoch.html", "text/html; charset=utf-8")), web.get("/qorjangi", _ber("qor.html", "text/html; charset=utf-8")), web.get("/three.min.js", _ber("three.min.js", "text/javascript")), web.get("/ws", _ws), web.post("/yakka", _yakka), web.route("*", "/{x:.*}", bosh)])
     r = web.AppRunner(a, access_log=None, shutdown_timeout=2)
     await r.setup()
     await web.TCPSite(r, "0.0.0.0", port).start()

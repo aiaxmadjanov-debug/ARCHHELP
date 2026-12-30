@@ -16,7 +16,7 @@ class Q:
 
 
 class QochSim:
-    def __init__(self, botlar):
+    def __init__(self, botlar, jamoa=False):
         """botlar: har o'rin uchun True (bot) yoki False (odam)."""
         self.P = [Q(i, b) for i, b in enumerate(botlar)]
         self.ev, self.vaqt, self.round, self.tamom = [], 0.0, 0, None
@@ -255,3 +255,9 @@ class QochSim:
         """Hamma qo'chqorning hozirgi holati."""
         r = round
         return [[r(p.x, 2), r(p.z, 2), r(p.vx, 2), r(p.vz, 2), r(p.a, 2), r(max(p.dash, 0), 2), r(max(p.cd, 0), 2), r(max(p.slip, 0), 2), r(max(p.big, 0), 1), int(p.tush), r(p.ix, 2), r(p.iz, 2)] for p in self.P]
+
+    ot = kalla
+
+    def boshi(self):
+        """Kech kirgan yoki qayta ulangan odam uchun."""
+        return {"N": self.N, "ring": self.ring, "T": [t[5] for t in self.tiles]}
