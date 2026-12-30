@@ -9,7 +9,7 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.exceptions import TelegramUnauthorizedError
 from aiogram.types import BotCommand, BotCommandScopeChat, ErrorEvent
 
-from archhelp import admin, ai, baza, bilim, hisob, modellar, oyin, server, shnq, sinov, til, umumiy
+from archhelp import admin, ai, baza, bilim, hisob, loyiha, modellar, oyin, server, shnq, sinov, til, umumiy
 from archhelp.sozlama import ADMIN_ID, BOT_TOKEN, DATA_DIR, PORT
 import oyinlar
 from oyinlar import jonli, mehmon
@@ -23,7 +23,7 @@ def yigish():
     for x in (til.Til(), umumiy.Obuna()):
         dp.message.outer_middleware(x)
         dp.callback_query.outer_middleware(x)
-    dp.include_routers(mehmon.r, til.r, umumiy.r, admin.r, sinov.r, oyin.r, bilim.r, shnq.r, ai.r, modellar.r, hisob.r, umumiy.oxirgi)
+    dp.include_routers(mehmon.r, til.r, umumiy.r, admin.r, sinov.r, oyin.r, loyiha.r, bilim.r, shnq.r, ai.r, modellar.r, hisob.r, umumiy.oxirgi)
 
     @dp.errors()
     async def xato(ev: ErrorEvent):

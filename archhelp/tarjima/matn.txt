@@ -360,3 +360,110 @@ Rasm bo‘yicha o‘xshashini qidirish hozir ishlamayapti. Buyumning nomini yozi
 {} ta topildi, hammasi kamida {}% o‘xshaydi (foizi taxminiy, AI bahosi). Yuklab olish uchun raqamini bosing.¦Найдено: {}, сходство каждой от {}% (примерная оценка AI). Нажмите номер, чтобы скачать.¦{} found, each at least {}% similar (rough AI estimate). Tap a number to download.
 🧩 <b>3ds Max modellari: {}</b>¦🧩 <b>Модели для 3ds Max: {}</b>¦🧩 <b>3ds Max models: {}</b>
 🔎 Aynan shu rasm kanallarda yo‘q. O‘xshashlarini qidiryapman, bir daqiqagacha kuting.¦🔎 Такой картинки в каналах нет. Ищу похожие, подождите до минуты.¦🔎 This picture is not in the channels. Looking for similar ones, this takes up to a minute.
+📋 <b>Loyiha tahlili</b>¦📋 <b>Анализ проекта</b>¦📋 <b>Project check</b>
+• Loyihani (DWG, PDF) ShNQ bo‘yicha tekshirish va SWOT tahlil¦• Проверка проекта (DWG, PDF) по ШНК и SWOT-анализ¦• Project check (DWG, PDF) against SHNQ with a SWOT analysis
+Tayyor loyihangizni <b>DWG</b>, <b>DXF</b> yoki <b>PDF</b> qilib yuboring (20 MB gacha). O‘lchamlarni ShNQ bilan solishtiraman, SWOT tahlil va maslahat yozib, PDF hisobot beraman.¦Отправьте готовый проект в <b>DWG</b>, <b>DXF</b> или <b>PDF</b> (до 20 МБ). Сравню размеры с ШНК, напишу SWOT-анализ и рекомендации, пришлю отчёт в PDF.¦Send your finished project as <b>DWG</b>, <b>DXF</b> or <b>PDF</b> (up to 20 MB). I will compare its dimensions with SHNQ, write a SWOT analysis and advice, and send a PDF report.
+• Rejada xona nomi va o‘lchamlari yozilgan bo‘lsin¦• На плане должны быть названия и размеры помещений¦• The plan should show room names and dimensions
+• Kesim ham bo‘lsa, balandliklarni ham tekshiraman¦• Если есть разрез, проверю и высоты¦• If there is a section, I will check heights too
+🔒 Fayl tekshirilgach o‘chiriladi. Tahlil Google Gemini orqali qilinadi, shuning uchun maxfiy loyihani yubormang.¦🔒 После проверки файл удаляется. Анализ идёт через Google Gemini, поэтому не отправляйте секретные проекты.¦🔒 The file is deleted after the check. The analysis runs through Google Gemini, so do not send confidential projects.
+❌ Fayl 20 MB dan katta. DWG da PURGE va AUDIT qiling yoki faqat kerakli varaqlarni PDF qilib yuboring.¦❌ Файл больше 20 МБ. Выполните в DWG команды PURGE и AUDIT или отправьте только нужные листы в PDF.¦❌ The file is over 20 MB. Run PURGE and AUDIT in the DWG or send only the needed sheets as PDF.
+🤖 Loyiha tahlili vaqtincha ishlamayapti. Keyinroq urinib ko‘ring.¦🤖 Анализ проекта временно не работает. Попробуйте позже.¦🤖 The project check is temporarily unavailable. Please try later.
+⏳ Bugungi limitingiz tugadi. Ertaga yana yuboring.¦⏳ Лимит на сегодня исчерпан. Отправьте снова завтра.¦⏳ Your limit for today is used up. Please send it again tomorrow.
+🏛 Bu qanday bino? Shunga mos ShNQ bilan tekshiraman.¦🏛 Что это за здание? Проверю по соответствующему ШНК.¦🏛 What kind of building is it? I will check it against the matching SHNQ.
+📄 Loyihani DWG, DXF yoki PDF fayl qilib yuboring.¦📄 Отправьте проект файлом DWG, DXF или PDF.¦📄 Send the project as a DWG, DXF or PDF file.
+❌ Chizma juda og‘ir. DWG da PURGE va AUDIT qiling yoki kerakli varaqlarni PDF qilib yuboring.¦❌ Чертёж слишком тяжёлый. Выполните в DWG команды PURGE и AUDIT или отправьте нужные листы в PDF.¦❌ The drawing is too heavy. Run PURGE and AUDIT in the DWG or send the needed sheets as PDF.
+❌ Faylni ochib bo‘lmadi. AutoCAD’da qayta saqlab (SAVEAS, 2018 formati) yoki PDF qilib yuboring.¦❌ Файл не открылся. Пересохраните его в AutoCAD (SAVEAS, формат 2018) или отправьте в PDF.¦❌ The file could not be opened. Save it again in AutoCAD (SAVEAS, 2018 format) or send a PDF.
+❌ Faylda chizma topilmadi.¦❌ В файле не нашлось чертежей.¦❌ No drawing was found in the file.
+⏳ Loyiha tekshirilyapti. Odatda 1-3 daqiqa oladi.¦⏳ Проверяю проект. Обычно это занимает 1-3 минуты.¦⏳ Checking the project. It usually takes 1-3 minutes.
+❌ Tekshiruv oxiriga yetmadi. Birozdan keyin qayta yuboring.¦❌ Проверка не завершилась. Отправьте файл чуть позже ещё раз.¦❌ The check did not finish. Please send the file again shortly.
+📄 To‘liq hisobot: SWOT tahlil, mos kelgan bandlar va chizmadan o‘qilgan xonalar.¦📄 Полный отчёт: SWOT-анализ, соблюдённые пункты и помещения, прочитанные с чертежа.¦📄 Full report: SWOT analysis, clauses that are met and the rooms read from the drawing.
+⚠️ Bu dastlabki tekshiruv. O‘lcham xato o‘qilgan bo‘lsa, «Tuzatish» ni bosing.¦⚠️ Это предварительная проверка. Если размер прочитан неверно, нажмите «Исправить».¦⚠️ This is a preliminary check. If a dimension was read wrongly, tap “Correct”.
+ℹ️ Faylda {} ta varaq bor, {} tasi tekshirildi. Qolganini alohida fayl qilib yuboring.¦ℹ️ В файле листов: {}, проверено: {}. Остальные отправьте отдельным файлом.¦ℹ️ The file has {} sheets, {} were checked. Send the rest as a separate file.
+Faylni qayta yuboring.¦Отправьте файл ещё раз.¦Please send the file again.
+✏️ Nima xato o‘qilganini yozing.¦✏️ Напишите, что прочитано неверно.¦✏️ Write what was read wrongly.
+Masalan: <i>koridor eni 1,2 m, yotoqxona 2 da deraza bor</i>¦Например: <i>ширина коридора 1,2 м, в спальне 2 есть окно</i>¦For example: <i>corridor width is 1.2 m, bedroom 2 has a window</i>
+❌ Mos emas: <b>{}</b>¦❌ Не соответствует: <b>{}</b>¦❌ Not compliant: <b>{}</b>
+✅ Mos: <b>{}</b>¦✅ Соответствует: <b>{}</b>¦✅ Compliant: <b>{}</b>
+⚠️ Tekshirib bo‘lmadi: <b>{}</b>¦⚠️ Не удалось проверить: <b>{}</b>¦⚠️ Could not be checked: <b>{}</b>
+❌ <b>ShNQga mos emas</b>¦❌ <b>Не соответствует ШНК</b>¦❌ <b>Not compliant with SHNQ</b>
+🤖 AI topgan band: matnini o‘qib, loyihangizga tegishli ekanini tasdiqlang.¦🤖 Пункт нашёл AI: прочитайте текст и убедитесь, что он относится к вашему проекту.¦🤖 This clause was found by AI: read it and make sure it applies to your project.
+Qolganlari PDF hisobotda.¦Остальное в отчёте PDF.¦The rest is in the PDF report.
+✅ Tekshirilgan o‘lchamlarda ShNQga zid joy topilmadi.¦✅ В проверенных размерах нарушений ШНК не найдено.¦✅ No SHNQ violations were found in the checked dimensions.
+⚠️ Chizmada tekshirsa bo‘ladigan o‘lcham topilmadi. Xona nomlari va o‘lchamlari yozilgan reja yuboring.¦⚠️ На чертеже нет размеров для проверки. Отправьте план с названиями и размерами помещений.¦⚠️ No checkable dimensions were found. Send a plan with room names and dimensions.
+💡 <b>Maslahat</b>¦💡 <b>Рекомендации</b>¦💡 <b>Advice</b>
+🤖 Maslahat va SWOT yozilmadi: AI javob bermadi. Birozdan keyin qayta yuboring.¦🤖 Рекомендации и SWOT не готовы: AI не ответил. Отправьте файл чуть позже ещё раз.¦🤖 Advice and SWOT are missing: the AI did not answer. Please send the file again shortly.
+📎 <b>Alohida tekshirish kerak</b>¦📎 <b>Нужно проверить отдельно</b>¦📎 <b>Check separately</b>
+Yong‘in xavfsizligi me’yori (2.01.02) bazada yo‘q: evakuatsiya va olovbardoshlikni alohida tekshiring¦Норм пожарной безопасности (2.01.02) в базе нет: эвакуацию и огнестойкость проверьте отдельно¦The fire safety code (2.01.02) is not in the database: check evacuation and fire resistance separately
+SHNQ 2.08.01-24 asosan ko‘p kvartirali uylar uchun: hovli uyda bu talablarni tavsiya deb oling¦ШНК 2.08.01-24 в основном для многоквартирных домов: для частного дома считайте требования рекомендацией¦SHNQ 2.08.01-24 is mainly for apartment buildings: treat it as a recommendation for a private house
+LOYIHA TAHLILI¦АНАЛИЗ ПРОЕКТА¦PROJECT CHECK
+mos emas¦не соответствует¦not compliant
+mos¦соответствует¦compliant
+tekshirib bo‘lmadi¦не проверено¦not checked
+ShNQga mos emas¦Не соответствует ШНК¦Not compliant with SHNQ
+ShNQga mos¦Соответствует ШНК¦Compliant with SHNQ
+Maslahat¦Рекомендации¦Advice
+SWOT tahlil¦SWOT-анализ¦SWOT analysis
+KUCHLI TOMONLARI¦СИЛЬНЫЕ СТОРОНЫ¦STRENGTHS
+ZAIF TOMONLARI¦СЛАБЫЕ СТОРОНЫ¦WEAKNESSES
+IMKONIYATLAR¦ВОЗМОЖНОСТИ¦OPPORTUNITIES
+XAVFLAR¦УГРОЗЫ¦THREATS
+Tekshirib bo‘lmadi yoki yetishmaydi¦Не проверено или не хватает¦Not checked or missing
+Chizmadan o‘qilgan xonalar¦Помещения, прочитанные с чертежа¦Rooms read from the drawing
+Shu ma’lumot asosida tekshirildi. Xato o‘qilgan bo‘lsa, botda «Tuzatish» tugmasini bosing.¦Проверка сделана по этим данным. Если что-то прочитано неверно, нажмите в боте «Исправить».¦The check is based on this data. If something was read wrongly, tap “Correct” in the bot.
+Dastlabki tekshiruv, davlat ekspertizasi o‘rnini bosmaydi¦Предварительная проверка, не заменяет госэкспертизу¦Preliminary check, does not replace the state review
+AI topdi, tegishli ekanini tasdiqlang¦Нашёл AI, проверьте применимость¦Found by AI, confirm it applies
+Xona¦Помещение¦Room
+Maydon¦Площадь¦Area
+Eni × bo‘yi¦Ширина × длина¦Width × length
+Deraza¦Окно¦Window
+Kirish¦Вход из¦Entered from
+bor¦есть¦yes
+yo‘q¦нет¦no
+eni {} m¦ширина {} м¦width {} m
+maydoni {} m²¦площадь {} м²¦area {} m²
+deraza yo‘q¦окна нет¦no window
+deraza {} m², pol {} m²¦окно {} м², пол {} м²¦window {} m², floor {} m²
+o‘lchami yozilmagan¦размер не указан¦dimension not given
+eshigi {}ga ochiladi¦вход из: {}¦entered from: {}
+kirish: {}¦вход из: {}¦entered from: {}
+eshigi qayerga ochilishi aniqlanmadi¦не удалось определить, откуда вход¦could not tell where its door leads
+{} × {} m, lekin maydoni {} m²¦{} × {} м, но площадь {} м²¦{} × {} m, but the area is {} m²
+yuqori qavat poli {} m, lift {}¦пол верхнего этажа {} м, лифт: {}¦top floor level {} m, lift: {}
+ko‘rinmadi¦не виден¦not seen
+{} xonali, {} m²¦комнат: {}, {} м²¦{} rooms, {} m²
+O‘lcham va maydon bir-biriga mos emas, chizmani tekshiring¦Размеры и площадь не сходятся, проверьте чертёж¦Dimensions and area do not match, check the drawing
+Mehmonxona (umumiy xona) maydoni kamida 16 m²¦Площадь гостиной (общей комнаты) не менее 16 м²¦Living room area at least 16 m²
+Yotoqxona maydoni kamida 8 m² (ikki kishilik 12 m²)¦Площадь спальни не менее 8 м² (на двоих 12 м²)¦Bedroom area at least 8 m² (12 m² for two)
+Oshxona maydoni kamida 8 m² (bir xonali kvartirada 6 m²)¦Площадь кухни не менее 8 м² (в однокомнатной квартире 6 м²)¦Kitchen area at least 8 m² (6 m² in a one-room flat)
+Bir xonali kvartirada oshxona maydoni kamida 6 m²¦В однокомнатной квартире площадь кухни не менее 6 м²¦Kitchen area in a one-room flat at least 6 m²
+Bir xonali kvartirada xona maydoni kamida 14 m²¦В однокомнатной квартире площадь комнаты не менее 14 м²¦Room area in a one-room flat at least 14 m²
+Mehmonxona eni kamida 3 m¦Ширина гостиной не менее 3 м¦Living room width at least 3 m
+Yotoqxona eni kamida 2,4 m¦Ширина спальни не менее 2,4 м¦Bedroom width at least 2.4 m
+Oshxona eni kamida 1,7 m (jihoz ikki tomonda bo‘lsa 2,2 m)¦Ширина кухни не менее 1,7 м (при двустороннем оборудовании 2,2 м)¦Kitchen width at least 1.7 m (2.2 m with units on both sides)
+Dahliz eni kamida 1,4 m¦Ширина прихожей не менее 1,4 м¦Hallway width at least 1.4 m
+Yashash xonalariga olib boradigan yo‘lak eni kamida 1,1 m (yordamchi xonalarga 0,9 m)¦Ширина коридора к жилым комнатам не менее 1,1 м (к подсобным 0,9 м)¦Corridor to living rooms at least 1.1 m wide (0.9 m to utility rooms)
+Hojatxona eni kamida 1,6 m¦Ширина туалета не менее 1,6 м¦Toilet width at least 1.6 m
+Birlashtirilgan sanuzel eni kamida 2,2 m¦Ширина совмещённого санузла не менее 2,2 м¦Combined bathroom width at least 2.2 m
+Umumiy yo‘lak eni kamida 1,4 m (uzunligi 40 m dan oshsa 1,6 m)¦Ширина общего коридора не менее 1,4 м (при длине более 40 м 1,6 м)¦Common corridor width at least 1.4 m (1.6 m if longer than 40 m)
+Yashash xonasi va oshxona balandligi kamida 2,7 m¦Высота жилых комнат и кухни не менее 2,7 м¦Height of living rooms and kitchen at least 2.7 m
+Zina, balkon, terrasa to‘siqlari kamida 1,2 m¦Ограждения лестниц, балконов и террас не ниже 1,2 м¦Railings of stairs, balconies and terraces at least 1.2 m
+Umumiy zina marshi eni kamida 1,05 m (yo‘lakli uyda 1,2 m)¦Ширина марша общей лестницы не менее 1,05 м (в коридорном доме 1,2 м)¦Common stair flight width at least 1.05 m (1.2 m in corridor-type houses)
+Kvartira ichidagi zina marshi eni kamida 0,9 m¦Ширина марша внутриквартирной лестницы не менее 0,9 м¦Stair flight width inside a flat at least 0.9 m
+Pandus eni kamida 1,2 m¦Ширина пандуса не менее 1,2 м¦Ramp width at least 1.2 m
+Kirish xonasi poli trotuardan kamida 0,15 m baland¦Пол входного помещения выше тротуара не менее чем на 0,15 м¦Entrance floor at least 0.15 m above the pavement
+Ichki avtoturargoh balandligi kamida 2,7 m¦Высота встроенной автостоянки не менее 2,7 м¦Built-in parking height at least 2.7 m
+Yashash xonasi va oshxonada tabiiy yorug‘lik bo‘lishi, deraza yuzasi polning kamida 1/10 qismi bo‘lishi kerak¦В жилой комнате и кухне нужен естественный свет, площадь окна не менее 1/10 площади пола¦Living rooms and kitchens need daylight, window area at least 1/10 of the floor
+Deraza yuzasi polning kamida 1/10 qismi: {} m²¦Площадь окна не менее 1/10 площади пола: {} м²¦Window area at least 1/10 of the floor: {} m²
+Oshxona va yashash xonasidan hojatxonaga bevosita kirish mumkin emas¦Прямой вход в туалет из кухни или жилой комнаты не допускается¦A toilet must not be entered directly from a kitchen or living room
+Yuqori qavat poli 13 m va undan baland bo‘lsa lift kerak¦При отметке пола верхнего этажа 13 м и выше нужен лифт¦A lift is needed if the top floor level is 13 m or higher
+{} xonali kvartira kamida {} m² (ijtimoiy uylar uchun)¦Квартира, комнат: {}, не менее {} м² (для социального жилья)¦A {}-room flat at least {} m² (for social housing)
+Xona balandligi¦Высота помещения¦Room height
+To‘siq balandligi¦Высота ограждения¦Railing height
+Umumiy zina eni¦Ширина общей лестницы¦Common stair width
+Ichki zina eni¦Ширина внутренней лестницы¦Inner stair width
+Pandus eni¦Ширина пандуса¦Ramp width
+Kirish poli balandligi¦Уровень пола входа¦Entrance floor level
+Avtoturargoh balandligi¦Высота автостоянки¦Parking height
+Kvartira¦Квартира¦Flat
+Umumiy¦Общее¦General
+⚠️ Faylda XREF ulangan, uning chizmasi faylda yo‘q: {}. XREF oynasida Bind qilib qayta yuboring yoki PDF yuboring.¦⚠️ В файле подключены XREF, их чертежей в нём нет: {}. Сделайте Bind в окне XREF и отправьте снова или пришлите PDF.¦⚠️ The file uses XREFs whose drawings are not inside it: {}. Bind them in the XREF palette and send it again, or send a PDF.

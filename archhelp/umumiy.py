@@ -69,7 +69,7 @@ class Obuna(BaseMiddleware):
 
 
 SALOM = ("🏗 <b>ARCHHELP ga xush kelibsiz!</b>\n\nArxitektura, Revit va AutoCAD bo‘yicha yordamchingiz.\n\n• Revit va AutoCAD xatolari, buyruqlari\n• Qurilish hisoblagichlari\n• ShNQ / QMQ bandlarini qidirish\n"
-         "• ShNQ bo‘yicha arxitektura testi\n• Rasm yoki nom bo‘yicha 3D model topish\n\n💡 Tugma bosmasdan ham yozavering, o‘zim topib beraman. Masalan: <i>Revit sekin ishlayapti</i>")
+         "• Loyihani (DWG, PDF) ShNQ bo‘yicha tekshirish va SWOT tahlil\n• ShNQ bo‘yicha arxitektura testi\n• Rasm yoki nom bo‘yicha 3D model topish\n\n💡 Tugma bosmasdan ham yozavering, o‘zim topib beraman. Masalan: <i>Revit sekin ishlayapti</i>")
 
 
 async def salom(m, u):

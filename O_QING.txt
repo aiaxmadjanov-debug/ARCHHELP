@@ -9,6 +9,9 @@ FAYLLAR
   archhelp/bilim.py          Revit va AutoCAD bo'limlari
   archhelp/hisob.py          hisoblagichlar
   archhelp/shnq.py           ShNQ / QMQ qidiruvi
+  archhelp/loyiha.py         loyiha tahlili: DWG/DXF/PDF ni ShNQ bilan solishtirish, SWOT, maslahat, PDF hisobot
+  archhelp/chizma.py         loyiha faylini ochib, varaqlarga ajratadi (alohida jarayonda ishlaydi)
+  archhelp/meyor.py          ShNQ talablari jadvali va son bilan taqqoslash
   archhelp/modellar.py       rasm yoki nom bo'yicha 3D model topish
   archhelp/moslik.py         skrinshotdan rasmni ajratish va ikki rasm bir xilligini tekshirish
   archhelp/saytlar.py        kanallar va Poly Haven'dan 3ds Max modellarini qidirish (kanallar ro'yxati: sozlama.py, MODEL_KANALLAR)

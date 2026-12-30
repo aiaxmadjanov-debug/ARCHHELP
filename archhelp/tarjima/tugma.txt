@@ -112,3 +112,11 @@ Keyingi ▶️¦Следующая ▶️¦Next ▶️
 📄 PDF (chop etish uchun)¦📄 PDF (для печати)¦📄 PDF (for printing)
 ✏️ Ismni o‘zgartirish¦✏️ Изменить имя¦✏️ Change the name
 👑 Admin panel¦👑 Админ-панель¦👑 Admin dashboard
+📋 Loyiha tahlili¦📋 Анализ проекта¦📋 Project check
+🏢 Ko‘p qavatli turar joy¦🏢 Многоэтажное жильё¦🏢 Apartment building
+🏡 Hovli uy, kottej¦🏡 Частный дом, коттедж¦🏡 Private house, cottage
+🏫 Maktab, bog‘cha, o‘quv binosi¦🏫 Школа, детсад, учебное здание¦🏫 School, kindergarten, education
+🏥 Tibbiyot binosi¦🏥 Медицинское здание¦🏥 Medical building
+🏭 Ishlab chiqarish, ofis¦🏭 Производство, офис¦🏭 Industrial, office
+🚗 Avtoturargoh¦🚗 Автостоянка¦🚗 Parking
+✏️ Tuzatish¦✏️ Исправить¦✏️ Correct
