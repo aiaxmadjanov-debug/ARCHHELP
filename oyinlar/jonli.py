@@ -462,12 +462,12 @@ async def _hisob(rq):
     return web.json_response({"ok": ok, "m": m, "h": hisob.holat(u.id)})
 
 
-def _ber(nom, tur):
+def _ber(nom, tur, siq=True):
     async def f(rq):
         if nom not in _fayl:
             b = (SAHIFA / nom).read_bytes()
-            _fayl[nom] = b, gzip.compress(b, 9)
-        z = "gzip" in rq.headers.get("Accept-Encoding", "")
+            _fayl[nom] = b, gzip.compress(b, 9) if siq else b
+        z = siq and "gzip" in rq.headers.get("Accept-Encoding", "")
         return web.Response(body=_fayl[nom][z], headers={"Content-Type": tur, "Cache-Control": "no-cache" if nom.endswith("html") else "public, max-age=604800", **({"Content-Encoding": "gzip"} if z else {})})
     return f
 
@@ -477,6 +477,8 @@ async def server(port):
     async def bosh(rq):
         return web.Response(body=BELGI, content_type="text/plain")
     a = web.Application(client_max_size=16384)
+    MIME = {".jpg": "image/jpeg", ".png": "image/png", ".glb": "model/gltf-binary", ".js": "text/javascript"}
+    a.add_routes([web.get(f"/jang/{f.name}", _ber(f"jang/{f.name}", MIME[f.suffix], f.suffix in (".js", ".glb"))) for f in sorted((SAHIFA / "jang").iterdir()) if f.suffix in MIME])
     a.add_routes([web.get("/qochqor", _ber("qoch.html", "text/html; charset=utf-8")), web.get("/qorjangi", _ber("qor.html", "text/html; charset=utf-8")), web.get("/tqq", _ber("tqq.html", "text/html; charset=utf-8")), web.get("/futbol", _ber("futbol.html", "text/html; charset=utf-8")), web.get("/otishma", _ber("jang.html", "text/html; charset=utf-8")), web.get("/three.min.js", _ber("three.min.js", "text/javascript")), web.get("/ws", _ws), web.post("/yakka", _yakka), web.post("/hisob", _hisob), web.route("*", "/{x:.*}", bosh)])
     r = web.AppRunner(a, access_log=None, shutdown_timeout=2)
     await r.setup()

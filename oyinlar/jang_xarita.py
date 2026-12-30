@@ -1,7 +1,7 @@
 """Otishma maydoni: ikki baza, uylar, tosiqlar. Bitta ro'yxat ham serverga, ham sahifaga (sahifa/jang.html yig'ilganda ichiga yoziladi).
 Quti: (x0, y0, z0, x1, y1, z1, tur). Maydon markazga nisbatan burilgan holda bir xil: ikkala jamoaga imkoniyat teng."""
 X, Z = 22.0, 33.0                                            # maydonning yarim eni va yarim bo'yi
-QUTI, BOCHKA = [], []
+QUTI, BOCHKA, ROM = [], [], []                               # ROM: eshik va deraza romlari, faqat ko'rinish uchun
 
 
 def q(x0, y0, z0, x1, y1, z1, t, juft=True):
@@ -18,7 +18,18 @@ def devor(x0, z0, x1, z1, t, h=3.1, teshik=()):
     def bol(s, e, y0, y1):
         if e - s > .02 and y1 - y0 > .02:
             q(*((s, y0, z0, e, y1, z1) if uz else (x0, y0, s, x1, y1, e)), t)
+    def rom(s, e, y0, y1):
+        for m in (1, -1):
+            r = (s, y0, z0 - .04, e, y1, z1 + .04) if uz else (x0 - .04, y0, s, x1 + .04, y1, e)
+            ROM.append(r if m > 0 else (-r[3], r[1], -r[5], -r[0], r[4], -r[2]))
+
     for s, e, p, y in sorted(teshik):
+        if y < h and t != "beton":
+            rom(s - .09, s + .02, max(p - .06, 0), y + .1)
+            rom(e - .02, e + .09, max(p - .06, 0), y + .1)
+            rom(s - .14, e + .14, y - .01, y + .11)
+            if p:
+                rom(s - .16, e + .16, p - .09, p + .015)
         bol(a, s, 0, h)
         bol(s, e, 0, p)
         bol(s, e, y, h)
@@ -38,6 +49,12 @@ q(-12.2, 3.1, 27.8, -4.8, 3.35, 32.7, "tom")
 q(4.2, 0, 27.2, 5.4, 1.2, 28.4, "yogoch"); q(4.2, 1.2, 27.2, 5.4, 2.4, 28.4, "yogoch"); q(5.5, 0, 27.5, 6.7, 1.2, 28.7, "yogoch")
 q(-3.4, 0, 20, -.6, 1.05, 20.8, "qop"); q(.9, 0, 19.2, 3.6, 1.05, 20, "qop")
 q(-20.6, 0, 26, -19.4, 1.2, 27.2, "yogoch")
+# harbiy chodirlar, tuproqli himoya bloklari
+q(-21.4, 0, 27.6, -17.6, 2.5, 32.5, "chodir"); q(17.7, 0, 28.6, 21.4, 2.5, 32.6, "chodir")
+q(-12.4, 0, 24.8, -8.8, 1.35, 25.9, "gesko"); q(3.2, 0, 23.6, 6.8, 1.35, 24.7, "gesko"); q(-20.9, 0, 23.4, -18.4, 1.35, 24.5, "gesko")
+q(-7.6, 0, 13.2, -5.0, 1.35, 14.3, "gesko")
+# hovlidagi tapchan
+q(17.3, 0, 7.4, 19.7, .72, 9.4, "tapchan")
 # kuzatuv minorasi va zinasi
 q(8, 2.75, 24, 11.5, 3, 27.4, "yogoch")
 for x, z in ((8, 24), (11.25, 24), (8, 27.15), (11.25, 27.15)):
@@ -72,9 +89,9 @@ q(-6, 0, 10.4, -4.8, 1.2, 11.6, "yogoch"); q(-6.1, 1.2, 10.5, -5, 2.3, 11.6, "yo
 q(17.6, 0, 1.2, 20.6, 1.05, 2, "qop"); q(18.2, 0, 11, 19.4, 1.2, 12.2, "yogoch"); q(5.2, 0, 14.6, 6.4, 1.2, 15.8, "yogoch"); q(5.4, 0, 15.9, 6.4, .6, 16.7, "yogoch")
 q(-20.8, 0, 17.4, -18, 1.05, 18.2, "qop"); q(9.4, 0, 18.6, 12.2, 1.05, 19.4, "qop")
 q(-9.4, 0, 18.4, -5.2, 1.35, 20.3, "mashina"); q(-8.5, 1.35, 18.55, -6.2, 2.0, 20.15, "mashina")
-for x, z in ((19.6, 6), (-3.2, 16.6), (18.8, 19.6)):         # daraxt tanasi
+for x, z in ((20.4, 5), (-3.2, 16.6), (18.8, 19.6), (-20.4, 6.4), (7.4, 17.4), (-20.6, 20.6), (20.6, 13.4), (1.2, 26)):         # daraxt tanasi
     q(x - .22, 0, z - .22, x + .22, 3.4, z + .22, "daraxt")
 for x, z in ((3.6, 4.8), (-6.4, 6.6), (7.6, 12), (-14.8, 4.6), (17.4, 16.6), (-2.6, 21.6), (-19.5, 1)):      # portlaydigan bochkalar
     BOCHKA += [(x, z), (-x, -z)]
 
-TUGILISH = [(-1.5, 30), (1.5, 30), (-3.5, 26.5), (3, 25.5), (0, 27.5), (7, 30.5), (-15, 30), (-16.5, 26.5), (15, 30), (17.5, 27.5)]      # 1-jamoa (z > 0), 0-jamoaniki teskarisi
+TUGILISH = [(-1.5, 30), (1.5, 30), (-3.5, 26.5), (3, 25.5), (0, 27.5), (7, 30.5), (-15, 30), (-16.5, 26.5), (15, 30), (16.2, 27.8)]      # 1-jamoa (z > 0), 0-jamoaniki teskarisi
