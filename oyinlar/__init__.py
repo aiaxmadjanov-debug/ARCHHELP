@@ -123,7 +123,7 @@ async def ishga(asosiy):
             pass
         return
     asos.MEN.update(username=u.username, id=u.id, oqiydi=bool(u.can_read_all_group_messages), sahifa=bool(u.has_main_web_app))
-    jonli.ulash(bot, TOKEN)
+    jonli.ulash(TOKEN)
     if PORT:
         try:
             await tikla(bot)

@@ -12,6 +12,7 @@ from aiogram.types import BotCommand, BotCommandScopeChat, ErrorEvent
 from archhelp import admin, ai, baza, bilim, hisob, modellar, oyin, server, shnq, sinov, til, umumiy
 from archhelp.sozlama import ADMIN_ID, BOT_TOKEN, DATA_DIR, PORT
 import oyinlar
+from oyinlar import jonli, mehmon
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", handlers=[
     logging.StreamHandler(sys.stdout), RotatingFileHandler(DATA_DIR / "bot.log", maxBytes=1_000_000, backupCount=2, encoding="utf-8")])
@@ -22,7 +23,7 @@ def yigish():
     for x in (til.Til(), umumiy.Obuna()):
         dp.message.outer_middleware(x)
         dp.callback_query.outer_middleware(x)
-    dp.include_routers(til.r, umumiy.r, admin.r, sinov.r, oyin.r, bilim.r, shnq.r, ai.r, modellar.r, hisob.r, umumiy.oxirgi)
+    dp.include_routers(mehmon.r, til.r, umumiy.r, admin.r, sinov.r, oyin.r, bilim.r, shnq.r, ai.r, modellar.r, hisob.r, umumiy.oxirgi)
 
     @dp.errors()
     async def xato(ev: ErrorEvent):
@@ -42,8 +43,7 @@ async def main():
         sys.exit("BOT_TOKEN topilmadi: .env faylini tekshiring.")
     baza.eski_json()
     if PORT:
-        from oyinlar.jonli import server as veb
-        await veb(int(PORT))
+        await jonli.server(int(PORT))
     bot = Bot(BOT_TOKEN, default=DefaultBotProperties(parse_mode="HTML"))
     bot.session.middleware(til.chiqish)
     dp = yigish()
@@ -79,6 +79,9 @@ async def main():
     except Exception:
         pass
     oyin.BOT[0] = u.username
+    jonli.ulash(BOT_TOKEN)
+    if PORT:
+        fon.append(asyncio.create_task(mehmon.taklif(bot)))
     fon.append(asyncio.create_task(oyin.soat(bot)))
     fon.append(asyncio.create_task(oyinlar.ishga(bot)))      # ikkinchi bot: o'yinlar (OYIN_TOKEN bo'lsa)
     dp.shutdown.register(oyinlar.toxta)

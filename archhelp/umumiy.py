@@ -13,6 +13,7 @@ from . import admin, baza, bilim, menyu, shnq, til
 
 KUTGAN = {}                                                  # havola bilan kelgan odam: til va obunadan keyin davom etadi
 from .sozlama import ADMIN_ID, KANAL
+from oyinlar.mehmon import bizniki
 
 r, oxirgi = Router(), Router()
 _kesh, _ogoh = {}, [0]
@@ -50,6 +51,8 @@ class Obuna(BaseMiddleware):
             return
         if baza.banmi(u.id):
             return await (ev.answer("⛔ Siz botdan foydalana olmaysiz.") if isinstance(ev, Message) else ev.answer("⛔ Siz botdan foydalana olmaysiz.", show_alert=True))
+        if bizniki(ev):                                          # o'yin havolasi: til va obuna so'ralmaydi
+            return await handler(ev, data)
         if isinstance(ev, CallbackQuery) and (ev.data == "obuna" or ev.data.startswith("til:")):
             return await handler(ev, data)
         if isinstance(ev, Message) and (ev.text or "").startswith("/start ") and re.fullmatch(r"/start [ds]_[A-Z0-9]{4,12}", ev.text):

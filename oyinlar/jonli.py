@@ -6,6 +6,7 @@ import logging
 import time
 from pathlib import Path
 from types import SimpleNamespace
+from urllib.parse import quote
 
 from aiohttp import WSMsgType, web
 from aiogram.types import WebAppInfo
@@ -19,13 +20,14 @@ from .qoch_sim import QochSim
 
 SAHIFA = Path(__file__).with_name("sahifa")
 KOP = 6
-_h = {"bot": None, "token": "", "dam": {}}
+_h = {"tokenlar": [], "dam": {}}
 _fayl = {}
 
 
-def ulash(bot, token):
-    """O'yinlar boti ishga tushganda chaqiriladi."""
-    _h.update(bot=bot, token=token)
+def ulash(token):
+    """Sahifani shu bot orqali ochgan odamlar taniladi."""
+    if token and token not in _h["tokenlar"]:
+        _h["tokenlar"].append(token)
 
 
 def tugma(matn, k="", yakka=False):
@@ -33,8 +35,10 @@ def tugma(matn, k="", yakka=False):
     return IB(text=matn, web_app=WebAppInfo(url=f"{MANZIL or 'https://archhelp.onrender.com'}/qochqor" + (f"?k={k}" if k else "?yakka=1" if yakka else "")))
 
 
-def xona_havolasi(k):
+def xona_havolasi(k, mehmon=""):
     """@BotFather da asosiy sahifa yoqilgan bo'lsa, bitta bosishda ochiladi. Bo'lmasa, botga kirib ochiladi."""
+    if mehmon:
+        return f"https://t.me/{mehmon}?start=qoch_{k}"
     return havola(f"qoch_{k}", "startapp" if MEN.get("sahifa") else "start")
 
 
@@ -42,13 +46,17 @@ class Jonli:
     """Bitta xona: kutish, o'yin, natija, yana o'yin."""
     tur = "qoch"
 
-    def __init__(self, bot, chat, egasi, nom="", mavzu=None):
+    def __init__(self, bot, chat, egasi, nom="", mavzu=None, mehmon=""):
+        self.mehmon = mehmon                                 # boshqa bot (ARCHHELP) orqali ochilgan bo'lsa, uning username'i
         self.bot, self.chat, self.egasi, self.nom, self.mavzu, self.kod = bot, chat, egasi, nom, mavzu, kod()
         self.guruh, self.W, self.Z, self.botlar, self.sim, self.O = chat < 0, {}, {}, 0, None, []      # W: odam -> ulanish, Z: odam -> ism, O: o'rin -> odam yoki None
         self.v = self.xabar = self.natija = None
         self.C, self.bosqich, self.tegdi, self.jami = [chat], "xona", time.monotonic(), {}
 
     # ------------------------------------------------------------ Telegram tomoni
+    def link(self):
+        return xona_havolasi(self.kod, self.mehmon)
+
     async def matn(self, m):
         """Chatga yozilgan xabar: jonli o'yinga aloqasi yo'q."""
 
@@ -56,8 +64,8 @@ class Jonli:
         L = "\n".join(f"🐏 {x}" for x in self.Z.values()) or "Hali hech kim kirmadi"
         return (f"<b>{OYIN['qoch'].upper()}</b>\n\nRaqiblarni kallalab tog‘dan tushiring. Oxirgi qolgan yutadi!\n\n👥 <b>Maydonda ({len(self.Z)}/{KOP}):</b>\n{L}\n\n"
                 "👇 Tugmani bosing, har kim o‘z telefonidan o‘ynaydi.",
-                KB([IB(text="🐏 Maydonga kirish", url=xona_havolasi(self.kod))] if self.guruh else [tugma("🐏 Maydonga kirish", self.kod)],
-                   [] if self.guruh else [IB(text="📤 Do‘stlarga yuborish", url=f"https://t.me/share/url?url={xona_havolasi(self.kod)}&text=" + "Qo‘chqor%20jangiga%20chaqiraman!%20🐏")]))
+                KB([IB(text="🐏 Maydonga kirish", url=self.link())] if self.guruh else [tugma("🐏 Maydonga kirish", self.kod)],
+                   [] if self.guruh else [IB(text="📤 Do‘stlarga yuborish", url=f"https://t.me/share/url?url={quote(self.link(), safe='')}&text=" + "Qo‘chqor%20jangiga%20chaqiraman!%20🐏")]))
 
     def boshla(self):
         eski = FAOL.get(self.chat)
@@ -92,7 +100,7 @@ class Jonli:
 
     async def _yangila(self, t=None):
         a, k = self.xona_matni()
-        await tahrir(self.bot, self.chat, self.xabar, t or a, KB([T("🔁 Yangi maydon", "g:qoch" if self.guruh else "d:qoch")]) if t else k)
+        await tahrir(self.bot, self.chat, self.xabar, t or a, KB([T("🔁 Yangi maydon", "gx:yangi" if self.mehmon else "g:qoch" if self.guruh else "d:qoch")]) if t else k)
 
     async def _yop(self, t):
         self.tarqat({"t": "yop", "m": t})
@@ -228,20 +236,21 @@ class Jonli:
             except Exception:
                 pass
         t = f"🏁 <b>{OYIN['qoch']}</b>\n\n" + "\n".join(J) + ("\n\n" + "\n".join(Q[:8]) if Q else "")
-        m = await yubor(self.bot, self.chat, t, KB([IB(text="🐏 Maydonga kirish", url=xona_havolasi(self.kod))] if self.guruh else [tugma("🐏 Yana jang", self.kod)], [T("🎮 Boshqa o‘yin", "g:menyu" if self.guruh else "m:menyu")]), self.mavzu)
+        m = await yubor(self.bot, self.chat, t, KB([IB(text="🐏 Maydonga kirish", url=self.link())] if self.guruh else [tugma("🐏 Yana jang", self.kod)], [] if self.mehmon else [T("🎮 Boshqa o‘yin", "g:menyu" if self.guruh else "m:menyu")]), self.mavzu)
         self.natija, self.tegdi = m and m.message_id, time.monotonic()
 
 
 # ================================================================ SAHIFA VA ULANISH
 def kim(init):
     """Telegram imzosini tekshiradi. Odam yoki None."""
-    if not _h["token"] or not init:
-        return None
-    try:
-        d = safe_parse_webapp_init_data(_h["token"], init)
-    except Exception:
-        return None
-    if not d.user or time.time() - d.auth_date.timestamp() > 86400:
+    d = None
+    for t in _h["tokenlar"]:
+        try:
+            d = safe_parse_webapp_init_data(t, init or "")
+            break
+        except Exception:
+            pass
+    if not d or not d.user or time.time() - d.auth_date.timestamp() > 86400:
         return None
     u = SimpleNamespace(id=d.user.id, full_name=" ".join(filter(None, [d.user.first_name, d.user.last_name])), username=d.user.username)
     ombor.saqla(u)
