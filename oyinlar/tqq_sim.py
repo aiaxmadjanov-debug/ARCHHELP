@@ -8,21 +8,20 @@ yengadi = lambda a, b: (b - a) % 3 == 1                      # 0 tosh, 1 qaychi,
 
 
 class T:
-    __slots__ = ("i", "bot", "hp", "kuch", "qol", "zarb", "tarix", "wins", "kos", "seq", "seqt", "ix", "iz", "at", "joy")
+    __slots__ = ("i", "bot", "tm", "hp", "kuch", "qol", "zarb", "tarix", "wins", "kos", "seq", "seqt", "ix", "iz", "at", "joy")
 
-    def __init__(self, i, bot):
-        self.i, self.bot, self.hp, self.kuch, self.qol, self.zarb, self.tarix = i, bot, 3, True, None, False, []
+    def __init__(self, i, bot, tm):
+        self.i, self.bot, self.tm, self.hp, self.kuch, self.qol, self.zarb, self.tarix = i, bot, tm, 3, True, None, False, []
         self.wins = self.kos = self.seq = self.at = self.joy = 0
         self.seqt = self.ix = self.iz = 0.0
 
 
 class TqqSim:
-    jamoa = False
-
-    def __init__(self, botlar, jamoa=False):
-        self.P = [T(i, b) for i, b in enumerate(botlar)]
+    def __init__(self, botlar, jamoa=False, tm=None):
+        self.jamoa = jamoa and len(botlar) > 2
+        self.P = [T(i, b, tm[i] if self.jamoa else i) for i, b in enumerate(botlar)]
         self.ev, self.vaqt, self.round, self.tamom, self.items = [], 0.0, 0, None, []
-        self.faza, self.ft, self.J, self.dam, self.oldingi = "count", 0.0, [], -1, -1
+        self.faza, self.ft, self.J, self.dam, self.oldingi = "count", 0.0, [], [], []
 
     def tiriklar(self):
         return [p for p in self.P if p.hp > 0]
@@ -31,10 +30,16 @@ class TqqSim:
         self.round += 1
         L = self.tiriklar()
         shuffle(L)
-        if len(L) % 2 and L[-1].i == self.oldingi:           # bir odam ketma-ket ikki marta dam olmaydi
-            L[0], L[-1] = L[-1], L[0]
-        self.dam = self.oldingi = L[-1].i if len(L) % 2 else -1
-        self.J = [(L[i], L[i + 1]) for i in range(0, len(L) - 1, 2)]
+        if self.jamoa:                                       # jamoalararo juftliklar, ortiqchasi dam oladi
+            L.sort(key=lambda p: p.i in self.oldingi, reverse=True)      # oldingi raundda dam olgan albatta o'ynaydi
+            A, C = [p for p in L if p.tm == 0], [p for p in L if p.tm == 1]
+            k = min(len(A), len(C))
+            self.J, D = list(zip(A[:k], C[:k])), A[k:] + C[k:]
+        else:
+            if len(L) % 2 and L[-1].i in self.oldingi:       # bir odam ketma-ket ikki marta dam olmaydi
+                L[0], L[-1] = L[-1], L[0]
+            self.J, D = [(L[i], L[i + 1]) for i in range(0, len(L) - 1, 2)], L[-1:] if len(L) % 2 else []
+        self.dam = self.oldingi = [p.i for p in D]
         for p in self.P:
             p.qol, p.zarb = None, False
             p.at = uniform(.8, 2.6)
@@ -91,9 +96,10 @@ class TqqSim:
                 self._och()
         elif self.faza == "ochish" and self.ft > OCHISH:
             L = self.tiriklar()
-            if len(L) == 1:
-                self.faza, self.tamom = "end", L[0]
-                L[0].joy = 1
+            if len({p.tm for p in L}) == 1:
+                self.faza, self.tamom = "end", max(L, key=lambda p: (not p.bot, p.wins))
+                for p in L:
+                    p.joy = 1
             else:
                 self._raund()
 
@@ -101,10 +107,10 @@ class TqqSim:
         """Bu o'yinda zarba tugmasi yo'q."""
 
     def tartib(self, p):
-        return p.joy or 99
+        return (p.tm != self.tamom.tm, p.joy or 99, -p.wins)
 
     def surat(self):
         return []
 
     def boshi(self):
-        return {"hp": [p.hp for p in self.P], "kuch": [int(p.kuch) for p in self.P], "J": [[a.i, b.i] for a, b in self.J], "dam": self.dam, "tayyor": [int(p.qol is not None) for p in self.P], "tarix": [p.tarix[-5:] for p in self.P]}
+        return {"jamoa": self.jamoa, "tm": [p.tm for p in self.P], "hp": [p.hp for p in self.P], "kuch": [int(p.kuch) for p in self.P], "J": [[a.i, b.i] for a, b in self.J], "dam": self.dam, "tayyor": [int(p.qol is not None) for p in self.P], "tarix": [p.tarix[-5:] for p in self.P]}

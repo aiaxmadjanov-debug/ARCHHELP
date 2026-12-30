@@ -99,7 +99,7 @@ def kunlik():
     s, b, o = ombor.bugun(), sonlar(ombor.bugun()), sonlar(ombor.bugun(1), ombor.bugun())
     Y = ombor.q("SELECT o.id,o.ism,o.username FROM harakat h JOIN odam o ON o.id=h.id WHERE h.tur='keldi' AND h.vaqt>=? AND o.id<>? ORDER BY h.vaqt DESC", s, ADMIN_ID)
     R = ombor.q("SELECT id,ball FROM hafta WHERE chat=0 AND hafta=? ORDER BY ball DESC LIMIT 3", ombor.dushanba())
-    return (f"📊 <b>Game Time: kunlik hisobot</b>  •  {_dm(s)}.{s[:4]}\n\n🟢 Qo‘shildi: <b>{b['keldi']}</b> ta (kecha {o['keldi']})\n🔵 Qaytib keldi: {b['qaytdi']} ta\n🔴 Chiqib ketdi: <b>{b['ketdi']}</b> ta (kecha {o['ketdi']})\n🔥 O‘ynadi: {b['oynadi']} kishi (kecha {o['oynadi']})\n"
+    return (f"📊 <b>O‘yinlar: kunlik hisobot</b>  •  {_dm(s)}.{s[:4]}\n\n🟢 Qo‘shildi: <b>{b['keldi']}</b> ta (kecha {o['keldi']})\n🔵 Qaytib keldi: {b['qaytdi']} ta\n🔴 Chiqib ketdi: <b>{b['ketdi']}</b> ta (kecha {o['ketdi']})\n🔥 O‘ynadi: {b['oynadi']} kishi (kecha {o['oynadi']})\n"
             f"🟣 Yangi guruhlar: {b['guruh']} ta\n🤬 So‘kinish: {b['sok']} marta\n\n🎮 <b>O‘yinlar</b>\n{_oyinlar(b)}\n\n👥 Hozir o‘yinchilar: <b>{son('SELECT COUNT(*) FROM odam WHERE faol=1 AND shaxsiy=1')}</b> ta, guruhlar: <b>{son('SELECT COUNT(*) FROM guruh WHERE faol=1')}</b> ta"
             + ("\n\n<b>Bugun kelganlar</b>\n" + "\n".join("• " + kim(*x) for x in Y[:15]) + (f"\n… va yana {len(Y) - 15} ta" if len(Y) > 15 else "") if Y else "")
             + ("\n\n🏆 <b>Shu hafta yetakchilari</b>\n" + "\n".join(f"{orin(i)} {ism(u)}: {n}" for i, (u, n) in enumerate(R)) if R else ""))
@@ -108,7 +108,7 @@ def kunlik():
 # ================================================================ PANEL
 def bosh():
     b = sonlar(ombor.bugun())
-    return (f"👑 <b>Game Time: admin panel</b>\n\n👥 O‘yinchilar: <b>{son('SELECT COUNT(*) FROM odam WHERE faol=1 AND shaxsiy=1')}</b> ta\n💬 Guruhlar: <b>{son('SELECT COUNT(*) FROM guruh WHERE faol=1')}</b> ta\n🟢 Bugun qo‘shildi: {b['keldi']} ta\n🔴 Bugun chiqib ketdi: {b['ketdi']} ta\n🔥 Bugun o‘ynadi: {b['oynadi']} kishi",
+    return (f"👑 <b>O‘yinlar boti: admin panel</b>\n\n👥 O‘yinchilar: <b>{son('SELECT COUNT(*) FROM odam WHERE faol=1 AND shaxsiy=1')}</b> ta\n💬 Guruhlar: <b>{son('SELECT COUNT(*) FROM guruh WHERE faol=1')}</b> ta\n🟢 Bugun qo‘shildi: {b['keldi']} ta\n🔴 Bugun chiqib ketdi: {b['ketdi']} ta\n🔥 Bugun o‘ynadi: {b['oynadi']} kishi",
             KB([A("📊 Hisobot", "hisob:0"), A("👥 O‘yinchilar", "odam:0:0")], [A("💬 Guruhlar", "guruh:0"), A("🔎 Qidirish", "qidir")], [A("📣 Xabar yuborish", "xabar"), A("🤬 So‘kinish nazorati", "sok")],
                [A("🔔 Xabarnomalar", "sozla"), A("📄 Ro‘yxat (Excel)", "csv")], [A("💾 Zaxira olish", "zaxira"), A("🖥 Server holati", "server")]))
 
@@ -312,7 +312,7 @@ async def _yubor(m: Message, state: FSMContext):
     u = (await state.get_data())["u"]
     await state.clear()
     try:
-        await m.bot.send_message(u, "📩 <b>Game Time adminidan xabar:</b>")
+        await m.bot.send_message(u, "📩 <b>O‘yinlar boti adminidan xabar:</b>")
         await m.bot.copy_message(u, m.chat.id, m.message_id)
         t = "✅ Yuborildi."
     except TelegramForbiddenError:

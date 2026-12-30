@@ -22,12 +22,13 @@ BOTLAR = {"chz": 2}      # yakka o'ynaganda nechta bot raqib
 GURUHDA = F.chat.type.in_({"group", "supergroup"})
 SHAXSIY = F.chat.type == "private"
 _kb = lambda *q: ReplyKeyboardMarkup(keyboard=[[KeyboardButton(text=t) for t in x] for x in q], resize_keyboard=True, input_field_placeholder="O‘yin tanlang 👇")
-MENYU = _kb([OYIN["qoch"], OYIN["qor"]], [OYIN["chz"], OYIN["tqq"]], ["👥 Guruhga qo‘shish", "🏆 Reyting"], ["👤 Profilim", "💎 Toshlarim"], ["🎁 Kunlik sovg‘a", "📋 Vazifalar"], ["🛍 Do‘kon", "❓ Yordam"])
+MENYU = _kb([OYIN["fut"], OYIN["qoch"]], [OYIN["qor"], OYIN["tqq"]], [OYIN["chz"]], ["👥 Guruhga qo‘shish", "🏆 Reyting"], ["👤 Profilim", "💎 Toshlarim"], ["🎁 Kunlik sovg‘a", "📋 Vazifalar"], ["🛍 Do‘kon", "❓ Yordam"])
 QOIDA = {
-    "qoch": "Qo‘chqorlar tog‘ tepasida kallalashadi. Raqibni pastga tushiring, oxirgi qolgan yutadi!\n\n👆 Barmoqni suring: yuguradi\n💥 Qo‘yib yuboring: kalla uradi\n🥕 sabzi ulkan qiladi, 🔔 qo‘ng‘iroq hammani uloqtiradi\n🟧 maydon cheti qulab, joy torayadi\n\n3 ta raund olgan g‘olib. 6 kishigacha, har kim o‘z telefonidan.",
-    "qor": "Bolalar archa atrofida qor otishadi. Raqibga 3 marta tekkizing, qorboboga aylanadi!\n\n👆 Barmoqni suring: yuguradi\n❄️ Qo‘yib yuboring: qor otadi\n🧱 qor devori ortiga yashirinsa bo‘ladi, lekin u buziladi\n☕ choy jon qo‘shadi, ⛄ ulkan qorbo‘ron 2 baravar kuchli\n🤝 jamoadoshingiz muzlasa, yonida turib eriting\n\nYakka yoki 2 jamoa, 6 kishigacha, har kim o‘z telefonidan.",
+    "fut": "Mahalla maydonida haqiqiy to‘p bilan futbol! 3 ta gol birinchi bo‘lib urgan jamoa yutadi (1 ga 1 da 5 ta).\n\n👆 Barmoqni suring: yuguradi, to‘pni olib yuradi\n⚽ Qo‘yib yuboring: tepadi. Darvozaga qarasangiz zarba, sherigingizga qarasangiz pas bo‘ladi\n🦵 to‘p uzoqda bo‘lsa, podkat qiladi\n\nNechta bo‘lsangiz ham bo‘ladi: jamoangizni o‘zingiz tanlaysiz, odam yetmasa bot qo‘shiladi.",
+    "qoch": "Qo‘chqorlar tog‘ tepasida kallalashadi. Raqibni pastga tushiring, oxirgi qolgan yutadi!\n\n👆 Barmoqni suring: yuguradi\n💥 Qo‘yib yuboring: kalla uradi\n🥕 sabzi ulkan qiladi, 🔔 qo‘ng‘iroq hammani uloqtiradi\n🟧 maydon cheti qulab, joy torayadi\n\n3 ta raund olgan g‘olib. Yakka yoki 2 jamoa bo‘lib, 16 kishigacha birga, har kim o‘z telefonidan.",
+    "qor": "Bolalar archa atrofida qor otishadi. Raqibga 3 marta tekkizing, qorboboga aylanadi!\n\n👆 Barmoqni suring: yuguradi\n❄️ Qo‘yib yuboring: qor otadi\n🧱 qor devori ortiga yashirinsa bo‘ladi, lekin u buziladi\n☕ choy jon qo‘shadi, ⛄ ulkan qorbo‘ron 2 baravar kuchli\n🤝 jamoadoshingiz muzlasa, yonida turib eriting\n\nYakka yoki 2 jamoa bo‘lib, 16 kishigacha birga, har kim o‘z telefonidan.",
     "chz": "Zar tashlab, xavfli yo‘ldan o‘tasiz. Ibodatxonaga birinchi yetgan yutadi!\n\n🟢 oldinga, 🔴 orqaga, 🕳 boshiga\n🪜 arqon yuqoriga, 🐍 ilon pastga\n🐯 xavf: hamma birga qochadi, ❤️ 3 ta\n❓ jumboq, ✊ duel, 🌀 sehr\n🎁 qutida buyum, 💎 xazinada tosh\n\nYo‘l 50 dan 500 katakkacha. Yakka, do‘stlar bilan yoki jamoa bo‘lib o‘ynaladi.",
-    "tqq": "Tosh qaychini, qaychi qog‘ozni, qog‘oz toshni yengadi. Hamma bir vaqtda tanlaydi!\n\n❤️ har kimda 3 jon, oxirgi qolgan yutadi\n🔥 kuchli zarba bir marta: 2 jon oladi\n👀 raqibning oldingi tanlovlari ko‘rinib turadi, odatini toping!\n\n6 kishigacha, har raundda yangi raqib. Har kim o‘z telefonidan."}
+    "tqq": "Tosh qaychini, qaychi qog‘ozni, qog‘oz toshni yengadi. Hamma bir vaqtda tanlaydi!\n\n❤️ har kimda 3 jon, oxirgi qolgan yutadi\n🔥 kuchli zarba bir marta: 2 jon oladi\n👀 raqibning oldingi tanlovlari ko‘rinib turadi, odatini toping!\n\nYakka yoki 2 jamoa bo‘lib, 16 kishigacha, har raundda yangi raqib. Har kim o‘z telefonidan."}
 MENYU_ADMIN = MENYU.model_copy(update={"keyboard": [[KeyboardButton(text="👑 Admin panel")]] + MENYU.keyboard})
 DOKON = [("🍀", 40), ("⚡", 60), ("🌟", 80), ("🐺", 120), ("🦁", 120), ("🦅", 150), ("🐉", 250), ("🚀", 300), ("💎", 500), ("🦄", 700)]
 
@@ -102,7 +103,7 @@ async def _start(m: Message, command: CommandObject):
         await m.answer("🎮 Raqibingiz topildi, boshladik!", reply_markup=MENYU)
         x = await juft.qabul(m.bot, p.split("_", 1)[1], m.from_user)
         return await m.answer(f"ℹ️ {x}", reply_markup=MENYU) if x else None
-    await m.answer(f"🎮 <b>Salom, {ism(m.from_user.id)}!</b>\n\n<b>Game Time</b> ga xush kelibsiz. Zerikish tugadi 😎\n\n🐏 Qo‘chqor jangi, ❄️ qor jangi, 🌴 Changalzorda sarguzasht, ✊ Tosh-Qaychi-Qog‘oz!\n🤖 Bot bilan, 👤 do‘stlar bilan yoki 👥 guruhda jamoa bo‘lib.\n🪙 Tanga yig‘ing, darajangizni oshiring va hafta chempioni bo‘ling 👑\n\nO‘yinni tanlang 👇", reply_markup=MENYU)
+    await m.answer(f"🎮 <b>Salom, {ism(m.from_user.id)}!</b>\n\nO‘yinlar maydoniga xush kelibsiz. Zerikish tugadi 😎\n\n⚽ Ko‘cha futboli, 🐏 qo‘chqor jangi, ❄️ qor jangi, 🌴 Changalzorda sarguzasht, ✊ Tosh-Qaychi-Qog‘oz!\n🤖 Bot bilan, 👤 do‘stlar bilan yoki 👥 guruhda jamoa bo‘lib.\n🪙 Tanga yig‘ing, darajangizni oshiring va hafta chempioni bo‘ling 👑\n\nO‘yinni tanlang 👇", reply_markup=MENYU)
 
 
 @r.message(CommandStart(), GURUHDA)
@@ -223,7 +224,7 @@ async def _g(c: CallbackQuery):
         await c.answer(x, show_alert=bool(x))
 
 
-BUYRUQ = {"changalzor": "chz", "qochqor": "qoch", "qorjangi": "qor", "tqq": "tqq"}
+BUYRUQ = {"changalzor": "chz", "qochqor": "qoch", "qorjangi": "qor", "futbol": "fut", "tqq": "tqq"}
 
 
 @r.message(Command(*BUYRUQ))
@@ -449,7 +450,7 @@ async def _azo(ev: ChatMemberUpdated):
     if ombor.guruh(ev.chat.id, ev.chat.title):
         panel.navbat("guruh", ev.chat.id, ev.chat.title)
     if ev.old_chat_member.status in ("left", "kicked"):
-        await yubor(ev.bot, ev.chat.id, "🎮 <b>Salom! Zerikish tugadi.</b>\n\n🐏 Qo‘chqor jangi, ❄️ Qor jangi, 🌴 Changalzor, ✊ turnir... Har hafta guruh chempioni aniqlanadi 👑\n\n🛡 So‘kinishni ham kuzataman: xabarni o‘chirib, ogohlantiraman. Buning uchun meni <b>admin</b> qiling va xabarlarni o‘chirish hamda foydalanuvchini cheklash huquqini bering.\n\nNima o‘ynaymiz?", guruh_menyusi())
+        await yubor(ev.bot, ev.chat.id, "🎮 <b>Salom! Zerikish tugadi.</b>\n\n⚽ Futbol, 🐏 Qo‘chqor jangi, ❄️ Qor jangi, 🌴 Changalzor, ✊ turnir... Har hafta guruh chempioni aniqlanadi 👑\n\n🛡 So‘kinishni ham kuzataman: xabarni o‘chirib, ogohlantiraman. Buning uchun meni <b>admin</b> qiling va xabarlarni o‘chirish hamda foydalanuvchini cheklash huquqini bering.\n\nNima o‘ynaymiz?", guruh_menyusi())
 
 
 # ================================================================ HAFTA CHEMPIONI

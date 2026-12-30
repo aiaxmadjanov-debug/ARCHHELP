@@ -3,29 +3,47 @@ from math import atan2, cos, exp, hypot, pi, sin, sqrt
 from random import choice, random, uniform
 
 HX, S3, DT = 1.16, sqrt(3), 1 / 60
+olcham = lambda n: 4 if n <= 4 else 5 if n <= 6 else 6 if n <= 10 else 7      # o'yinchilar soniga qarab maydon
 GALABA = 3                                                   # nechta raund olgan yutadi
+
+
+def joylar(P, jamoa, R):
+    """Boshlang'ich joylar: yakka bo'lsa doira bo'ylab, jamoa bo'lsa ikki qarama-qarshi tomonda."""
+    n, t = {}, {}
+    for p in P:
+        n[p.tm] = n.get(p.tm, 0) + 1
+    for k, p in enumerate(P):
+        if jamoa:
+            j = t[p.tm] = t.get(p.tm, -1) + 1
+            m = n[p.tm]
+            a = p.tm * pi + (j - (m - 1) / 2) * min(.6, 2.5 / m)
+        else:
+            a = k / len(P) * pi * 2
+        yield p, sin(a) * R, cos(a) * R, a + pi
 
 
 class Q:
     """Bitta qo'chqor."""
-    __slots__ = ("i", "bot", "x", "y", "z", "vx", "vy", "vz", "a", "ix", "iz", "dash", "cd", "slip", "big", "sc", "tush", "olik", "hit", "wins", "kos", "seq", "seqt", "at", "ax", "az", "foe")
+    __slots__ = ("i", "bot", "tm", "x", "y", "z", "vx", "vy", "vz", "a", "ix", "iz", "dash", "cd", "slip", "big", "sc", "tush", "olik", "hit", "wins", "kos", "seq", "seqt", "at", "ax", "az", "foe")
 
-    def __init__(self, i, bot):
-        self.i, self.bot, self.wins, self.kos, self.seq, self.seqt = i, bot, 0, 0, 0, 0.0
+    def __init__(self, i, bot, tm):
+        self.i, self.bot, self.tm, self.wins, self.kos, self.seq, self.seqt = i, bot, tm, 0, 0, 0, 0.0
         self.ix = self.iz = 0.0
 
 
 class QochSim:
-    def __init__(self, botlar, jamoa=False):
+    def __init__(self, botlar, jamoa=False, tm=None):
         """botlar: har o'rin uchun True (bot) yoki False (odam)."""
-        self.P = [Q(i, b) for i, b in enumerate(botlar)]
+        self.jamoa = jamoa and len(botlar) > 2
+        self.P = [Q(i, b, tm[i] if self.jamoa else i) for i, b in enumerate(botlar)]
+        self.kerak = GALABA if self.jamoa or len(botlar) <= 6 else 2      # ko'pchilik yakka o'ynasa, o'yin cho'zilib ketmasin
         self.ev, self.vaqt, self.round, self.tamom = [], 0.0, 0, None
         self.yangi()
 
     # ------------------------------------------------------------ maydon
     def yangi(self):
         self.round += 1
-        n = self.N = self.ring = 5 if len(self.P) > 4 else 4
+        n = self.N = self.ring = olcham(len(self.P))
         self.tiles, self.grid = [], {}
         for q in range(-n, n + 1):
             for r in range(max(-n, -q - n), min(n, -q + n) + 1):
@@ -34,13 +52,12 @@ class QochSim:
                 self.tiles.append(t)
         self.ringT, self.itemT, self.items, self.itemN = 0.0, 4.0, [], 0
         R = HX * S3 * (n - 1)
-        for k, p in enumerate(self.P):
-            a = k / len(self.P) * pi * 2
-            p.x, p.z, p.y, p.a = sin(a) * R, cos(a) * R, 0.0, a + pi
+        for p, p.x, p.z, p.a in joylar(self.P, self.jamoa, R):
+            p.y = 0.0
             p.vx = p.vy = p.vz = p.dash = p.cd = p.slip = p.big = p.at = p.ax = p.az = 0.0
             p.sc, p.tush, p.olik, p.hit, p.foe = 1.28, False, False, None, None
         self.faza, self.ft, self.golib, self.sanoq = "count", 0.0, None, 4
-        self.ev.append(["round", self.round, n])
+        self.ev.append(["round", self.round, n, [[round(p.x, 2), round(p.z, 2), round(p.a, 2)] for p in self.P]])
 
     def tile(self, x, z):
         r = z / (HX * 1.5)
@@ -70,7 +87,7 @@ class QochSim:
     def _zarba(self, p):
         self.ev.append(["shock", p.i])
         for o in self.P:
-            if o is not p and not o.tush:
+            if o.tm != p.tm and not o.tush:
                 dx, dz = o.x - p.x, o.z - p.z
                 d = hypot(dx, dz) or 1
                 if d < 6.5:
@@ -84,7 +101,7 @@ class QochSim:
         if p.at <= 0:
             p.at, best, bs = uniform(.16, .38), None, 1e9
             for o in self.P:
-                if o is not p and not o.tush:
+                if o.tm != p.tm and not o.tush:
                     d = hypot(o.x - p.x, o.z - p.z) - hypot(o.x, o.z) * .15 + (4 if o.big > 0 else 0) - (1.2 if o is p.foe else 0)
                     if d < bs:
                         bs, best = d, o
@@ -202,12 +219,13 @@ class QochSim:
                 if not self.tile(p.x - p.x / e * .4, p.z - p.z / e * .4):
                     p.tush, p.vy = True, 2.2
                     ev.append(["fall", p.i, round(p.x, 2), round(p.z, 2), round(p.vx, 2), round(p.vz, 2)])
-                    if p.hit and p.hit is not p:
+                    if p.hit and p.hit.tm != p.tm:
                         p.hit.kos += 1
                     L = [o for o in self.P if not o.tush]
-                    if self.faza == "play" and len(L) <= 1:
+                    if self.faza == "play" and len({o.tm for o in L}) <= 1:
                         self.golib = L[0] if L else p
-                        self.golib.wins += 1
+                        for o in self.P:
+                            o.wins += o.tm == self.golib.tm
                         self.faza, self.ft = "over", 0.0
                         ev.append(["win", self.golib.i, [o.wins for o in self.P]])
         n = len(self.P)
@@ -246,7 +264,7 @@ class QochSim:
         if self.faza == "over":
             self.ft += DT
             if self.ft > 3.2:
-                if self.golib.wins >= GALABA:
+                if self.golib.wins >= self.kerak:
                     self.faza, self.tamom = "end", self.golib
                 else:
                     self.yangi()
@@ -260,4 +278,4 @@ class QochSim:
 
     def boshi(self):
         """Kech kirgan yoki qayta ulangan odam uchun."""
-        return {"N": self.N, "ring": self.ring, "T": [t[5] for t in self.tiles]}
+        return {"jamoa": self.jamoa, "tm": [p.tm for p in self.P], "N": self.N, "ring": self.ring, "T": [t[5] for t in self.tiles]}

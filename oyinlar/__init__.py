@@ -61,22 +61,26 @@ async def saqla(bot):
         logging.warning("O'yin zaxirasi yuborilmadi (admin botga /start bosganmi?): %s", x)
 
 
-NOM = "Game Time"
-TAVSIF = ("🎮 Zerikish tugadi! Do‘stlar bilan, guruhda yoki botga qarshi:\n\n🐏 Qo‘chqor jangi: 3D maydonda kallalashuv\n❄️ Qor jangi: do‘stlar bilan qor otishuv\n🌴 Changalzor: 10 dunyo bo‘ylab sarguzasht\n✊ Tosh-Qaychi-Qog‘oz turnirlari\n\nTanga yig‘ing va hafta chempioni bo‘ling 👑")
+TAVSIF = ("🎮 Do‘stlar bilan jonli 3D o‘yinlar, 16 kishigacha birga!\n\n⚽ Ko‘cha futboli\n🐏 Qo‘chqor jangi\n❄️ Qor jangi\n✊ Tosh-Qaychi-Qog‘oz\n🌴 Changalzor\n\n👥 Yakka yoki jamoa bo‘lib\n😂 O‘yin ichida reaksiyalar\n🎁 Har o‘yinga tanga va sandiq\n\nBoshlash tugmasini bosing 👇")
 
 
 async def _bezak(bot, u):
-    """Nomi, tavsifi va rasmi: faqat bir marta qo'yiladi, keyin @BotFather da o'zgartirilsa tegilmaydi."""
+    """Tavsifi va rasmi (nomini egasi @BotFather da qo'ygan): faqat bir marta qo'yiladi, keyin @BotFather da o'zgartirilsa tegilmaydi."""
     from . import ombor
-    if ombor.holat("bezak") == "3":
+    from .asos import MEN
+    belgi = f"{u.id}:5"                                      # har bir yangi botga alohida
+    if ombor.holat("bezak") == belgi or not MEN["tirik"]:
         return
-    for ish in (lambda: bot.set_my_name(name=NOM) if u.first_name != NOM else asyncio.sleep(0), lambda: bot.set_my_description(description=TAVSIF), lambda: bot.set_my_short_description(short_description="🎮 Do‘stlar va guruh uchun qiziqarli o‘yinlar"),
+    soni = 0
+    for ish in (lambda: bot.set_my_description(description=TAVSIF), lambda: bot.set_my_short_description(short_description="🎮 Do‘stlar bilan jonli 3D o‘yinlar: futbol, qo‘chqor jangi, qor jangi. 16 kishigacha!"),
                 lambda: bot.set_my_profile_photo(photo=InputProfilePhotoStatic(photo=FSInputFile(Path(__file__).with_name("avatar.jpg"))))):
         try:
             await ish()
+            soni += 1
         except Exception as x:
             logging.warning("Bot bezagi: %s", x)
-    ombor.holat("bezak", "3")
+    if soni == 3:
+        ombor.holat("bezak", belgi)
 
 
 async def _soat(bot):
@@ -131,13 +135,16 @@ async def ishga(asosiy):
             logging.warning("O'yin bazasini tiklab bo'lmadi: %s", x)
     _h["soni"] = ombor.OZGARDI[0]
     await bot.delete_webhook()
-    G = [("oyin", "🎮 O‘yinlar"), ("qochqor", "🐏 Qo‘chqor jangi"), ("qorjangi", "❄️ Qor jangi"), ("changalzor", "🌴 Changalzor"), ("tqq", "✊ Tosh-Qaychi-Qog‘oz"), ("reyting", "🏆 Reyting"), ("profil", "👤 Profilim"), ("stop", "🛑 O‘yinni to‘xtatish")]
+    G = [("oyin", "🎮 O‘yinlar"), ("futbol", "⚽ Ko‘cha futboli"), ("qochqor", "🐏 Qo‘chqor jangi"), ("qorjangi", "❄️ Qor jangi"), ("changalzor", "🌴 Changalzor"), ("tqq", "✊ Tosh-Qaychi-Qog‘oz"), ("reyting", "🏆 Reyting"), ("profil", "👤 Profilim"), ("stop", "🛑 O‘yinni to‘xtatish")]
     K = lambda L: [BotCommand(command=a, description=b) for a, b in L]
+    muz = False                                              # Telegram muzlatgan bot: o'yinlar ARCHHELP da ochilaveradi
     try:
         await bot.set_my_commands(K(G), scope=BotCommandScopeAllGroupChats())
         await bot.set_my_commands(K([("start", "🎮 Boshlash")] + G + [("yordam", "❓ Yordam")]), scope=BotCommandScopeAllPrivateChats())
     except Exception as x:
         logging.warning("Buyruqlar ro'yxati: %s", x)
+        muz = "FROZEN" in str(x).upper()
+    asos.MEN["tirik"] = not muz
     await _bezak(bot, u)
     try:
         await bot.set_my_commands(K([("start", "🎮 Boshlash"), ("admin", "👑 Admin panel")] + G + [("yordam", "❓ Yordam")]), scope=BotCommandScopeChat(chat_id=ADMIN_ID))
@@ -148,7 +155,7 @@ async def ishga(asosiy):
     _h["fon"].append(asyncio.create_task(_soat(bot)))
     logging.info("O'yinlar boti ishga tushdi: @%s", u.username)
     try:
-        await bot.send_message(ADMIN_ID, "✅ Game Time ishga tushdi. Hisobot: /admin", disable_notification=True)
+        await bot.send_message(ADMIN_ID, "✅ O‘yinlar boti ishga tushdi. O‘yinlar: /oyin, hisobot: /admin", disable_notification=True)
     except Exception:
         pass
     await dp.start_polling(bot, handle_signals=False)

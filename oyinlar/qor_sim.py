@@ -2,7 +2,10 @@
 from math import atan2, copysign, cos, exp, hypot, pi, sin
 from random import choice, random, uniform
 
-DT, RAD, TREE, RP, G, VH, BR = 1 / 60, 9.0, 1.5, .62, 19.6, 16.5, .24
+from .qoch_sim import joylar
+
+olcham = lambda n: 9.0 if n <= 6 else 11.0 if n <= 10 else 13.5      # o'yinchilar soniga qarab maydon radiusi
+DT, TREE, RP, G, VH, BR = 1 / 60, 1.5, .62, 19.6, 16.5, .24
 WW, WD, WH = 1.15, .42, .64                                  # devor: yarim eni, yarim qalinligi, bir qator balandligi
 GALABA = 3
 qis = lambda x, a, b: max(a, min(b, x))
@@ -18,26 +21,27 @@ class B:
 
 
 class QorSim:
-    def __init__(self, botlar, jamoa=False):
+    def __init__(self, botlar, jamoa=False, tm=None):
         self.jamoa = jamoa and len(botlar) > 2
-        self.P = [B(i, b, i % 2 if self.jamoa else i) for i, b in enumerate(botlar)]
+        self.P = [B(i, b, tm[i] if self.jamoa else i) for i, b in enumerate(botlar)]
+        self.R = olcham(len(botlar))
+        self.kerak = GALABA if self.jamoa or len(botlar) <= 6 else 2      # ko'pchilik yakka o'ynasa, o'yin cho'zilib ketmasin
         self.ev, self.vaqt, self.round, self.tamom, self.shid = [], 0.0, 0, None, 0
         self.yangi()
 
     def yangi(self):
         self.round += 1
-        self.zona, self.itemT, self.items, self.itemN, self.S, self.W = RAD, 4.0, [], 0, [], []
-        for i in range(6):
-            a, d = (i + .5) / 6 * pi * 2, 4.6 if i % 2 else 6.3
+        self.zona, self.itemT, self.items, self.itemN, self.S, self.W = self.R, 4.0, [], 0, [], []
+        n = round(self.R * 2 / 3)
+        for i in range(n):
+            a, d = (i + .5) / n * pi * 2, self.R * (.51 if i % 2 else .7)
             self.W.append([i, sin(a) * d, cos(a) * d, cos(a), sin(a), 3])      # raqam x z cos sin qatorlar
-        for k, p in enumerate(self.P):
-            a = (pi if p.tm else 0) + ((k >> 1) - 1) * .55 if self.jamoa else k / len(self.P) * pi * 2
-            p.x, p.z, p.a = sin(a) * (RAD - 1.6), cos(a) * (RAD - 1.6), a + pi
+        for p, p.x, p.z, p.a in joylar(self.P, self.jamoa, self.R - 1.6):
             p.vx = p.vz = p.cd = p.slip = p.tez = p.hug = p.safe = p.wind = p.thr = p.err = p.sovuq = p.at = p.ax = p.az = 0.0
             p.hp, p.muz, p.mega, p.foe, p.afoe, p.yon = 3, False, 0, None, None, 1
         self.faza, self.ft, self.golib = "count", 0.0, None
         self.oxirgi = None
-        self.ev.append(["round", self.round, 0])
+        self.ev.append(["round", self.round, self.R, [[round(p.x, 2), round(p.z, 2), round(p.a, 2)] for p in self.P]])
 
     # ------------------------------------------------------------ to'siqlar
     @staticmethod
@@ -195,8 +199,8 @@ class QorSim:
             if q < RP:
                 self._it(p, RP - q, nx, nz)
         d = hypot(p.x, p.z) or .01
-        if d > RAD - .3:
-            self._it(p, d - RAD + .3, -p.x / d, -p.z / d)
+        if d > self.R - .3:
+            self._it(p, d - self.R + .3, -p.x / d, -p.z / d)
 
     @staticmethod
     def _it(p, k, nx, nz):
@@ -227,7 +231,7 @@ class QorSim:
                     self.W.remove(w)
                 return True
         d = hypot(x, z)
-        return y < r * .6 or d < (0 if y > 5 else max(.15, 1.75 * (1 - (y - .35) / 4.9))) + r * .5 or d > RAD + .6 and y < 1.15 or y < -3
+        return y < r * .6 or d < (0 if y > 5 else max(.15, 1.75 * (1 - (y - .35) / 4.9))) + r * .5 or d > self.R + .6 and y < 1.15 or y < -3
 
     def qadam(self):
         self.vaqt += DT
@@ -240,12 +244,12 @@ class QorSim:
         if self.faza == "play":
             self.ft += DT
             if self.ft > 24:
-                self.zona = max(3.9, RAD - (self.ft - 24) * .24)
+                self.zona = max(3.9, self.R - (self.ft - 24) * .24)
             self.itemT -= DT
-            if self.itemT <= 0 and len(self.items) < 2:
+            if self.itemT <= 0 and len(self.items) < 2 + len(self.P) // 7:
                 self.itemT = uniform(5.5, 8)
                 for _ in range(20):
-                    a, d = uniform(0, 2 * pi), uniform(2.6, min(self.zona - 1.2, 7.6))
+                    a, d = uniform(0, 2 * pi), uniform(2.6, min(self.zona - 1.2, self.R - 1.4))
                     x, z = sin(a) * d, cos(a) * d
                     if not self.tosiq(x, z, .7):
                         self.itemN += 1
@@ -317,7 +321,7 @@ class QorSim:
         if self.faza == "over":
             self.ft += DT
             if self.ft > 3.4:
-                if self.golib.wins >= GALABA:
+                if self.golib.wins >= self.kerak:
                     self.faza, self.tamom = "end", self.golib
                 else:
                     self.yangi()
@@ -328,4 +332,4 @@ class QorSim:
 
     def boshi(self):
         """Kech kirgan yoki qayta ulangan odam uchun."""
-        return {"W": [[w[0], w[5]] for w in self.W], "z": round(self.zona, 2), "jamoa": self.jamoa, "tm": [p.tm for p in self.P]}
+        return {"R": self.R, "W": [[w[0], w[5]] for w in self.W], "z": round(self.zona, 2), "jamoa": self.jamoa, "tm": [p.tm for p in self.P]}
