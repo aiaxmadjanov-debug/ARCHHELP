@@ -19,6 +19,7 @@ from . import hisob, ombor
 from .asos import FAOL, IB, KB, MEN, OYIN, T, XONA, ber, fon, havola, ism, kod, orin, sandiq, tahrir, yubor, yutuq
 from .fut_sim import FutSim
 from .jang_sim import JangSim
+from .jang_xarita import XARITALAR
 from .qoch_sim import QochSim
 from .qor_sim import QorSim
 from .tqq_sim import TqqSim
@@ -78,6 +79,7 @@ class Jonli:
         self.guruh, self.W, self.Z, self.botlar, self.sim, self.O = chat < 0, {}, {}, 0, None, []      # W: odam -> ulanish, Z: odam -> ism, O: o'rin -> odam yoki None
         self.v = self.xabar = self.natija = None
         self.C, self.bosqich, self.tegdi, self.jami, self.emo = [chat], "xona", time.monotonic(), {}, {}
+        self.xar, self.rej, self.navb = "", "jang", random.randrange(len(XARITALAR))      # otishma: tanlangan xarita (bo'sh: navbat bilan) va rejim
         self.ishlatdi, self.sh = set(), []                   # shu o'yinda kim qaysi kuchni ishlatdi; o'rindagilarning bosh kiyimi
 
     # ------------------------------------------------------------ Telegram tomoni
@@ -178,7 +180,10 @@ class Jonli:
         """Kutish xonasi."""
         L, navbat = self.tarkib()
         return {"t": "xona", "ega": self._ega(), "L": [[u or 0, x, tm] for u, x, tm in L], "nav": [self.Z[u] for u in navbat], "b": self.botlar, "kop": KOP, "g": self.nom if self.guruh else "", "oyin": bool(self.sim), "tur": self.tur, "jamoa": self.jamoa,
-                "tanlov": self.tur not in JAMOAVIY, "jami": self.jami}
+                "tanlov": self.tur not in JAMOAVIY, "jami": self.jami, **({"xar": self.xar, "keyxar": self._xarita(), "rej": self.rej} if self.tur == "jang" else {})}
+
+    def _xarita(self):
+        return self.xar or list(XARITALAR)[self.navb % len(XARITALAR)]
 
     def _jamoaga(self, u, tm=None):
         """tm berilmasa, kichikroq jamoaga."""
@@ -259,12 +264,19 @@ class Jonli:
         elif t == "jamoa" and self.jamoa and not self.sim and u in self.Z:
             self._jamoaga(u, int(bool(d["v"])))
             self.tarqat(self.holat())
+        elif t == "xar" and self.tur == "jang" and u == self._ega() and not self.sim and (d["v"] in XARITALAR or d["v"] == ""):
+            self.xar = d["v"]
+            self.tarqat(self.holat())
+        elif t == "rejj" and self.tur == "jang" and u == self._ega() and not self.sim:
+            self.rej = "bomba" if d["v"] == "bomba" else "jang"
+            self.tarqat(self.holat())
         elif t == "bosh" and u == self._ega() and not self.sim:
             L, _ = self.tarkib()
             if len(L) < 2:
                 return self.tarqat({"t": "ayt", "m": "Kamida 2 kishi kerak. Do‘stingizni kuting yoki bot qo‘shing."}, u)
             self.O, self.nomlar = [x[0] for x in L], [x[1] for x in L]
-            self.sim = self.Sim([x is None for x in self.O], self.jamoa, [x[2] for x in L])
+            self.sim = self.Sim([x is None for x in self.O], self.jamoa, [x[2] for x in L], **({"xarita": self._xarita(), "rejim": self.rej} if self.tur == "jang" else {}))
+            self.navb += 1
             self.ishlatdi, self.sh = set(), [(ombor.odam(x) or {}).get("shapka", "") if x else random.choice(["", "", *hisob.SHAPKA]) for x in self.O]
             if hasattr(self.sim, "qurol"):                   # har kim o'z quroli bilan boshlaydi
                 for p, x in zip(self.sim.P, self.O):
@@ -289,6 +301,9 @@ class Jonli:
                 return
             for _ in range(m):
                 s.qadam()
+            if getattr(s, "qayta", False):                   # tomonlar almashdi: sahifa hammasini qaytadan oladi
+                s.qayta = False
+                self.tarqat(self._boshi())
             d = {"t": "s", "P": s.surat(), "q": [[p.seq, round(s.vaqt - p.seqt, 3)] for p in s.P]}
             if hasattr(s, "qoshimcha"):
                 d.update(s.qoshimcha())
@@ -477,7 +492,7 @@ async def server(port):
     async def bosh(rq):
         return web.Response(body=BELGI, content_type="text/plain")
     a = web.Application(client_max_size=16384)
-    MIME = {".jpg": "image/jpeg", ".png": "image/png", ".glb": "model/gltf-binary", ".js": "text/javascript"}
+    MIME = {".jpg": "image/jpeg", ".png": "image/png", ".glb": "model/gltf-binary", ".js": "text/javascript", ".bin": "application/octet-stream"}
     a.add_routes([web.get(f"/jang/{f.name}", _ber(f"jang/{f.name}", MIME[f.suffix], f.suffix in (".js", ".glb"))) for f in sorted((SAHIFA / "jang").iterdir()) if f.suffix in MIME])
     a.add_routes([web.get("/qochqor", _ber("qoch.html", "text/html; charset=utf-8")), web.get("/qorjangi", _ber("qor.html", "text/html; charset=utf-8")), web.get("/tqq", _ber("tqq.html", "text/html; charset=utf-8")), web.get("/futbol", _ber("futbol.html", "text/html; charset=utf-8")), web.get("/otishma", _ber("jang.html", "text/html; charset=utf-8")), web.get("/three.min.js", _ber("three.min.js", "text/javascript")), web.get("/ws", _ws), web.post("/yakka", _yakka), web.post("/hisob", _hisob), web.route("*", "/{x:.*}", bosh)])
     r = web.AppRunner(a, access_log=None, shutdown_timeout=2)
