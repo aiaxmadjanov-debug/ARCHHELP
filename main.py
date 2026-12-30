@@ -37,27 +37,13 @@ def yigish():
     return dp
 
 
-async def tirik(port):
-    """Server botning ishlab turganini shu manzil orqali tekshiradi."""
-    async def j(rd, wr):
-        try:
-            await asyncio.wait_for(rd.read(1024), 5)
-            wr.write(b"HTTP/1.1 200 OK\r\nContent-Type: text/plain\r\nContent-Length: %d\r\nConnection: close\r\n\r\n%b" % (len(server.BELGI), server.BELGI))
-            await wr.drain()
-        except Exception:
-            pass
-        finally:
-            wr.close()
-    await asyncio.start_server(j, "0.0.0.0", port)
-    logging.info("Server porti: %s", port)
-
-
 async def main():
     if not BOT_TOKEN:
         sys.exit("BOT_TOKEN topilmadi: .env faylini tekshiring.")
     baza.eski_json()
     if PORT:
-        await tirik(int(PORT))
+        from oyinlar.jonli import server as veb
+        await veb(int(PORT))
     bot = Bot(BOT_TOKEN, default=DefaultBotProperties(parse_mode="HTML"))
     bot.session.middleware(til.chiqish)
     dp = yigish()

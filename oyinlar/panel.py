@@ -420,6 +420,22 @@ async def _csv(c: CallbackQuery):
     await c.message.answer_document(BufferedInputFile(ruyxat(), f"game_time_{ombor.bugun()}.csv"), caption="📄 O‘yinchilar ro‘yxati. Excel’da ochiladi. Ichida odamlarning ma’lumoti bor, boshqalarga bermang.")
 
 
+@r.message(F.document.file_name.startswith("oyin_zaxira"))
+async def _fayldan(m: Message):
+    """Bot boshqa akkauntga ko'chganda: eski botdagi zaxira faylini admin shu yerga yuboradi."""
+    from archhelp.server import fayldan
+    try:
+        yol = await fayldan(m.bot, m.document)
+        n = ombor.tikla(yol) if yol else None
+        if yol:
+            os.unlink(yol)
+            ombor.OZGARDI[0] += 1
+    except Exception as x:
+        logging.exception("Zaxira faylidan tiklash: %s", x)
+        n = None
+    await m.answer("❌ Bu fayldan tiklab bo‘lmadi. <b>oyin_zaxira.db</b> faylini o‘zgartirmasdan yuboring." if n is None else f"✅ Ma’lumotlar tiklandi. O‘yinchilar: <b>{n}</b> ta.")
+
+
 @r.callback_query(F.data == "ad:zaxira")
 async def _zaxira(c: CallbackQuery):
     from . import _h, saqla

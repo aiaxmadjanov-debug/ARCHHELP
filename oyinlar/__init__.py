@@ -34,9 +34,10 @@ def yigish():
 
 
 async def tikla(bot):
+    from archhelp.server import qadalgan
     from . import ombor
-    p = (await bot.get_chat(ADMIN_ID)).pinned_message
-    if p and p.document and p.document.file_name == ZAXIRA:
+    p = await qadalgan(bot, ZAXIRA)
+    if p:
         fd, yol = tempfile.mkstemp(suffix=".db")
         os.write(fd, (await bot.download(p.document)).read())
         os.close(fd)
@@ -61,13 +62,13 @@ async def saqla(bot):
 
 
 NOM = "Game Time"
-TAVSIF = ("🎮 Zerikish tugadi! Do‘stlar bilan, guruhda yoki botga qarshi:\n\n🌴 Changalzor: 10 dunyo bo‘ylab sarguzasht\n🏰 Qal’a jangi: raqib saroyini qulating\n🔐 Qulflangan xona: birga qochib chiqing\n🏺 Xazina ovi: orolni qaziymiz\n✊ Tosh-Qaychi-Qog‘oz turnirlari\n\nTanga yig‘ing va hafta chempioni bo‘ling 👑")
+TAVSIF = ("🎮 Zerikish tugadi! Do‘stlar bilan, guruhda yoki botga qarshi:\n\n🐏 Qo‘chqor jangi: 3D maydonda kallalashuv\n🌴 Changalzor: 10 dunyo bo‘ylab sarguzasht\n✊ Tosh-Qaychi-Qog‘oz turnirlari\n\nTanga yig‘ing va hafta chempioni bo‘ling 👑")
 
 
 async def _bezak(bot, u):
     """Nomi, tavsifi va rasmi: faqat bir marta qo'yiladi, keyin @BotFather da o'zgartirilsa tegilmaydi."""
     from . import ombor
-    if ombor.holat("bezak") == "2":
+    if ombor.holat("bezak") == "3":
         return
     for ish in (lambda: bot.set_my_name(name=NOM) if u.first_name != NOM else asyncio.sleep(0), lambda: bot.set_my_description(description=TAVSIF), lambda: bot.set_my_short_description(short_description="🎮 Do‘stlar va guruh uchun qiziqarli o‘yinlar"),
                 lambda: bot.set_my_profile_photo(photo=InputProfilePhotoStatic(photo=FSInputFile(Path(__file__).with_name("avatar.jpg"))))):
@@ -75,7 +76,7 @@ async def _bezak(bot, u):
             await ish()
         except Exception as x:
             logging.warning("Bot bezagi: %s", x)
-    ombor.holat("bezak", "2")
+    ombor.holat("bezak", "3")
 
 
 async def _soat(bot):
@@ -108,8 +109,8 @@ async def ishga(asosiy):
     if TOKEN == BOT_TOKEN:
         return logging.error("OYIN_TOKEN ARCHHELP tokeni bilan bir xil. Yangi bot tokeni kerak.")
     if PORT:                                                 # yangilanishda eski nusxa zaxirani saqlab o'chib olsin
-        await asyncio.sleep(110)
-    from . import asos, ombor
+        await asyncio.sleep(25)
+    from . import asos, jonli, ombor
     try:
         bot = Bot(TOKEN, default=DefaultBotProperties(parse_mode="HTML"))
         bot.session.middleware(asos.kutish)
@@ -121,7 +122,8 @@ async def ishga(asosiy):
         except Exception:
             pass
         return
-    asos.MEN.update(username=u.username, id=u.id, oqiydi=bool(u.can_read_all_group_messages))
+    asos.MEN.update(username=u.username, id=u.id, oqiydi=bool(u.can_read_all_group_messages), sahifa=bool(u.has_main_web_app))
+    jonli.ulash(bot, TOKEN)
     if PORT:
         try:
             await tikla(bot)
@@ -129,7 +131,7 @@ async def ishga(asosiy):
             logging.warning("O'yin bazasini tiklab bo'lmadi: %s", x)
     _h["soni"] = ombor.OZGARDI[0]
     await bot.delete_webhook()
-    G = [("oyin", "🎮 O‘yinlar"), ("changalzor", "🌴 Changalzor"), ("qala", "🏰 Qal’a jangi"), ("xona", "🔐 Qulflangan xona"), ("xazina", "🏺 Xazina ovi"), ("tqq", "✊ Tosh-Qaychi-Qog‘oz"), ("reyting", "🏆 Reyting"), ("profil", "👤 Profilim"), ("stop", "🛑 O‘yinni to‘xtatish")]
+    G = [("oyin", "🎮 O‘yinlar"), ("qochqor", "🐏 Qo‘chqor jangi"), ("changalzor", "🌴 Changalzor"), ("tqq", "✊ Tosh-Qaychi-Qog‘oz"), ("reyting", "🏆 Reyting"), ("profil", "👤 Profilim"), ("stop", "🛑 O‘yinni to‘xtatish")]
     K = lambda L: [BotCommand(command=a, description=b) for a, b in L]
     try:
         await bot.set_my_commands(K(G), scope=BotCommandScopeAllGroupChats())
@@ -161,3 +163,5 @@ async def toxta():
             pass
         if PORT:
             await saqla(_h["bot"])
+        from . import asos
+        await asyncio.gather(*(asos.yubor(_h["bot"], c, "🔄 Bot yangilanyapti, 1–2 daqiqada qaytadi. Bu o‘yin to‘xtadi, keyin qaytadan boshlang 🙏") for c in list(asos.FAOL)[:30]))

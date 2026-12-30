@@ -12,24 +12,20 @@ from archhelp.sozlama import ADMIN_ID
 from . import juft, odob, ombor, panel
 from .changalzor import BIZOH, BUYUM, TOSH, Changalzor
 from .chizma import FIGURA
-from .asos import DARAJA, FAOL, IB, KB, OYIN, T, XONA, YUTUQ, bugungi, daraja, e, havola, ism, orin, rasm_yubor, yubor, yutuq
-from .qala import Qala
-from .qulf import Qulf
+from .asos import DARAJA, FAOL, IB, KB, OYIN, T, XONA, YUTUQ, bugungi, daraja, e, havola, ism, kochir, orin, rasm_yubor, yubor, yutuq
+from .jonli import Jonli, tugma as sahifa_tugma
 from .turnir import Turnir
-from .xazina import Xazina
 
 r = Router()
-SINF = {"chz": Changalzor, "qala": Qala, "xona": Qulf, "xazina": Xazina}
-BOTLAR = {"chz": 2, "qala": 1, "xona": 0, "xazina": 2}      # yakka o'ynaganda nechta bot raqib
+SINF = {"chz": Changalzor}
+BOTLAR = {"chz": 2}      # yakka o'ynaganda nechta bot raqib
 GURUHDA = F.chat.type.in_({"group", "supergroup"})
 SHAXSIY = F.chat.type == "private"
 _kb = lambda *q: ReplyKeyboardMarkup(keyboard=[[KeyboardButton(text=t) for t in x] for x in q], resize_keyboard=True, input_field_placeholder="O‘yin tanlang 👇")
-MENYU = _kb([OYIN["chz"]], [OYIN["qala"], OYIN["xona"]], [OYIN["xazina"], OYIN["tqq"]], ["👥 Guruhga qo‘shish", "🏆 Reyting"], ["👤 Profilim", "💎 Toshlarim"], ["🎁 Kunlik sovg‘a", "📋 Vazifalar"], ["🛍 Do‘kon", "❓ Yordam"])
+MENYU = _kb([OYIN["qoch"]], [OYIN["chz"], OYIN["tqq"]], ["👥 Guruhga qo‘shish", "🏆 Reyting"], ["👤 Profilim", "💎 Toshlarim"], ["🎁 Kunlik sovg‘a", "📋 Vazifalar"], ["🛍 Do‘kon", "❓ Yordam"])
 QOIDA = {
+    "qoch": "Qo‘chqorlar tog‘ tepasida kallalashadi. Raqibni pastga tushiring, oxirgi qolgan yutadi!\n\n👆 Barmoqni suring: yuguradi\n💥 Qo‘yib yuboring: kalla uradi\n🥕 sabzi ulkan qiladi, 🔔 qo‘ng‘iroq hammani uloqtiradi\n🟧 maydon cheti qulab, joy torayadi\n\n3 ta raund olgan g‘olib. 6 kishigacha, har kim o‘z telefonidan.",
     "chz": "Zar tashlab, xavfli yo‘ldan o‘tasiz. Ibodatxonaga birinchi yetgan yutadi!\n\n🟢 oldinga, 🔴 orqaga, 🕳 boshiga\n🪜 arqon yuqoriga, 🐍 ilon pastga\n🐯 xavf: hamma birga qochadi, ❤️ 3 ta\n❓ jumboq, ✊ duel, 🌀 sehr\n🎁 qutida buyum, 💎 xazinada tosh\n\nYo‘l 50 dan 500 katakkacha. Yakka, do‘stlar bilan yoki jamoa bo‘lib o‘ynaladi.",
-    "qala": "Ikki qal’a bir-birini o‘qqa tutadi. Har raundda yashirincha tanlaysiz:\n⚔️ raqibning qayeriga urish yoki 🔧 ta’mirlash\n🛡 o‘zingizning qayeringizni qo‘riqlash\n🏹 aniq, 🪨 kuchli, lekin adashadi, 🔥 yondiradi\n\nAvval darvozani, keyin 👑 saroyni buzing. Jamoada qurolni sardor tanlaydi.",
-    "xona": "Hamma sirli xonada qamalib qolgan! Har qulfda yangi jumboq.\n\n🔍 Buyumni bosing: undagi ishorani <b>faqat siz ko‘rasiz</b>, do‘stlarga ayting\n🔢 Kodni tugmalar bilan tering\n❌ xato −20 soniya, 💡 yordam −45 soniya\n\nVaqt tugamasdan hamma qulfni oching!",
-    "xazina": "Orolda navbat bilan katak qaziysiz. Raqam eng yaqin xazinagacha necha qadam qolganini aytadi.\n\n💰 10 ball, 👑 shoh toji 20 ball, 🪙 3 ball\n💣 tuzoq, 🧭 yana qazish, 🗺 sirli xarita, 🦜 to‘ti ba’zan yolg‘on gapiradi",
     "tqq": "Tosh qaychini, qaychi qog‘ozni, qog‘oz toshni yengadi. 3 ta raund yutgan g‘olib bo‘ladi.\n\n🤖 Bot odatingizni kuzatadi, bir xil bosavermang 😏\n👥 Guruhda turnir bo‘ladi: oxirida bitta chempion qoladi."}
 MENYU_ADMIN = MENYU.model_copy(update={"keyboard": [[KeyboardButton(text="👑 Admin panel")]] + MENYU.keyboard})
 DOKON = [("🍀", 40), ("⚡", 60), ("🌟", 80), ("🐺", 120), ("🦁", 120), ("🦅", 150), ("🐉", 250), ("🚀", 300), ("💎", 500), ("🦄", 700)]
@@ -94,11 +90,17 @@ async def _start(m: Message, command: CommandObject):
         await m.answer(f"{OYIN[p.split('_')[0]]}: xush kelibsiz!", reply_markup=MENYU)
         x = await o.qoshil(m.from_user.id, m.chat.id) if o else "Bu xona yopilgan. Yangisini oching."
         return await m.answer(f"ℹ️ {x}") if x else None
+    if p[:5] == "qoch_":
+        o = XONA.get(p[5:])
+        if not isinstance(o, Jonli):
+            return await m.answer("⌛ Bu maydon yopilgan. Yangisini oching 👇", reply_markup=MENYU)
+        await m.answer("🐏 <b>Qo‘chqor jangi</b>\n\nMaydon tayyor, sizni kutishyapti!", reply_markup=KB([sahifa_tugma("🐏 Maydonga kirish", p[5:])]))
+        return
     if p[:4] == "tqq_":
         await m.answer("🎮 Raqibingiz topildi, boshladik!", reply_markup=MENYU)
         x = await juft.qabul(m.bot, p.split("_", 1)[1], m.from_user)
         return await m.answer(f"ℹ️ {x}", reply_markup=MENYU) if x else None
-    await m.answer(f"🎮 <b>Salom, {ism(m.from_user.id)}!</b>\n\n<b>Game Time</b> ga xush kelibsiz. Zerikish tugadi 😎\n\n🌴 Changalzorda sarguzasht, 🏰 qal’alar jangi, 🔐 sirli xonadan qochish, 🏺 xazina ovi, ✊ Tosh-Qaychi-Qog‘oz!\n🤖 Bot bilan, 👤 do‘stlar bilan yoki 👥 guruhda jamoa bo‘lib.\n🪙 Tanga yig‘ing, darajangizni oshiring va hafta chempioni bo‘ling 👑\n\nO‘yinni tanlang 👇", reply_markup=MENYU)
+    await m.answer(f"🎮 <b>Salom, {ism(m.from_user.id)}!</b>\n\n<b>Game Time</b> ga xush kelibsiz. Zerikish tugadi 😎\n\n🐏 Qo‘chqorlar jangi, 🌴 Changalzorda sarguzasht, ✊ Tosh-Qaychi-Qog‘oz!\n🤖 Bot bilan, 👤 do‘stlar bilan yoki 👥 guruhda jamoa bo‘lib.\n🪙 Tanga yig‘ing, darajangizni oshiring va hafta chempioni bo‘ling 👑\n\nO‘yinni tanlang 👇", reply_markup=MENYU)
 
 
 @r.message(CommandStart(), GURUHDA)
@@ -119,7 +121,9 @@ async def _mm(c: CallbackQuery):
 
 
 def oyin_xabari(k):
-    q = [[T("🤖 Bot bilan" if k in ("tqq", "qala") else "▶️ Yakka o‘ynash" if k == "xona" else "🤖 Botlar bilan", f"b:{k}"), T("👤 Do‘st bilan" if k == "tqq" else "👥 Do‘stlar bilan", f"d:{k}")]]
+    if k == "qoch":
+        return f"<b>{OYIN[k]}</b>\n\n{QOIDA[k]}", KB([sahifa_tugma("🐏 O‘ynash", yakka=True)], [T("👥 Do‘stlar bilan", "d:qoch")], QOSH())
+    q = [[T("🤖 Bot bilan" if k == "tqq" else "🤖 Botlar bilan", f"b:{k}"), T("👤 Do‘st bilan" if k == "tqq" else "👥 Do‘stlar bilan", f"d:{k}")]]
     return f"<b>{OYIN[k]}</b>\n\n{QOIDA[k]}", KB(*q, QOSH())
 
 
@@ -157,6 +161,8 @@ async def _bot_bilan(c: CallbackQuery):
 @r.callback_query(F.data.startswith("d:"))
 async def _dost_bilan(c: CallbackQuery):
     await c.answer()
+    if c.data == "d:qoch":
+        Jonli(c.bot, c.message.chat.id, c.from_user.id).boshla()
     if c.data[2:] in SINF:
         SINF[c.data[2:]](c.bot, [c.from_user.id], c.from_user.id, havolali=True).boshla()
     if c.data[2:] == "tqq":
@@ -190,9 +196,12 @@ async def _qb(c: CallbackQuery):
 async def guruhda(bot, m, u, k):
     """Guruhda o'yin ochadi. Xato bo'lsa qisqa matn qaytaradi."""
     chat, mavzu = m.chat.id, m.message_thread_id if m.is_topic_message else None
-    if chat in FAOL:
+    x = FAOL.get(chat)
+    if x and not (isinstance(x, Jonli) and not x.sim):          # kutib turgan maydon yangi o'yinga xalaqit bermaydi
         return "Bu guruhda o‘yin ketyapti. To‘xtatish: /stop"
-    if k in SINF:
+    if k == "qoch":
+        Jonli(bot, chat, u.id, m.chat.title or "", mavzu).boshla()
+    elif k in SINF:
         SINF[k](bot, [chat], u.id, m.chat.title or "", mavzu).boshla()
     else:
         Turnir(bot, chat, u.id, m.chat.title or "", mavzu).boshla()
@@ -214,7 +223,7 @@ async def _g(c: CallbackQuery):
         await c.answer(x, show_alert=bool(x))
 
 
-BUYRUQ = {"changalzor": "chz", "qala": "qala", "xona": "xona", "xazina": "xazina", "tqq": "tqq"}
+BUYRUQ = {"changalzor": "chz", "qochqor": "qoch", "tqq": "tqq"}
 
 
 @r.message(Command(*BUYRUQ))
@@ -401,7 +410,22 @@ async def _toshlar(m: Message):
 @r.message(Command("yordam", "help"))
 async def _yordam(m: Message):
     await m.answer("❓ <b>Qanday o‘ynaladi?</b>\n\n" + "\n\n".join(f"<b>{OYIN[k]}</b>\n{v}" for k, v in QOIDA.items()) + "\n\n<b>🎒 Buyumlar</b>\n" + "\n".join(f"{BUYUM[k][0]} {BUYUM[k][1]}: {BIZOH[k]}" for k in BUYUM)
-                   + "\n\n<b>🎖 Sardor</b>\nJamoa a’zolari o‘z sardorini ovoz bilan saylaydi. U o‘yin davomiyligini va qurolni tanlaydi, buyumlarni ishlatadi, uxlab qolgan a’zo o‘rniga yuradi.\n\n<b>🎲 Zar</b>\nZarni Telegram serveri tashlaydi, bot unga ta’sir qilolmaydi.\n\n<b>Guruhda</b>: /oyin menyu, /reyting reyting, /stop to‘xtatish, /sokinish so‘kinish nazorati.\n\n🛡 So‘kinish taqiqlanadi: xabar o‘chiriladi, 3-ogohlantirishda 1 soatga cheklanasiz.\n\n🪙 Tangalar faqat o‘yin uchun, ular pulga almashtirilmaydi.")
+                   + "\n\n<b>🎖 Sardor</b>\nJamoa a’zolari o‘z sardorini ovoz bilan saylaydi. U o‘yin davomiyligini tanlaydi, buyumlarni ishlatadi, uxlab qolgan a’zo o‘rniga yuradi.\n\n<b>🎲 Zar</b>\nZarni Telegram serveri tashlaydi, bot unga ta’sir qilolmaydi.\n\n<b>Guruhda</b>: /oyin menyu, /reyting reyting, /stop to‘xtatish, /sokinish so‘kinish nazorati.\n\n🛡 So‘kinish taqiqlanadi: xabar o‘chiriladi, 3-ogohlantirishda 1 soatga cheklanasiz.\n\n🪙 Tangalar faqat o‘yin uchun, ular pulga almashtirilmaydi.")
+
+
+@r.message(Command("id"), SHAXSIY)
+async def _id(m: Message):
+    await m.answer(f"🆔 Sizning Telegram ID raqamingiz: <code>{m.from_user.id}</code>")
+
+
+@r.message(F.migrate_to_chat_id)
+async def _kochdi(m: Message):
+    kochir(m.chat.id, m.migrate_to_chat_id)
+
+
+@r.message(F.migrate_from_chat_id)
+async def _kochib_keldi(m: Message):
+    kochir(m.migrate_from_chat_id, m.chat.id)
 
 
 # ================================================================ GURUHGA QO'SHILISH, KELDI/KETDI
@@ -425,7 +449,7 @@ async def _azo(ev: ChatMemberUpdated):
     if ombor.guruh(ev.chat.id, ev.chat.title):
         panel.navbat("guruh", ev.chat.id, ev.chat.title)
     if ev.old_chat_member.status in ("left", "kicked"):
-        await yubor(ev.bot, ev.chat.id, "🎮 <b>Salom! Zerikish tugadi.</b>\n\n🌴 Changalzor, 🏰 qal’alar jangi, 🔐 sirli xona, 🏺 xazina ovi, ✊ turnir... Har hafta guruh chempioni aniqlanadi 👑\n\n🛡 So‘kinishni ham kuzataman: xabarni o‘chirib, ogohlantiraman. Buning uchun meni <b>admin</b> qiling va xabarlarni o‘chirish hamda foydalanuvchini cheklash huquqini bering.\n\nNima o‘ynaymiz?", guruh_menyusi())
+        await yubor(ev.bot, ev.chat.id, "🎮 <b>Salom! Zerikish tugadi.</b>\n\n🐏 Qo‘chqor jangi, 🌴 Changalzor, ✊ turnir... Har hafta guruh chempioni aniqlanadi 👑\n\n🛡 So‘kinishni ham kuzataman: xabarni o‘chirib, ogohlantiraman. Buning uchun meni <b>admin</b> qiling va xabarlarni o‘chirish hamda foydalanuvchini cheklash huquqini bering.\n\nNima o‘ynaymiz?", guruh_menyusi())
 
 
 # ================================================================ HAFTA CHEMPIONI

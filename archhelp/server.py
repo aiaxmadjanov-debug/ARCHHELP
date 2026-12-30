@@ -12,7 +12,7 @@ import aiohttp
 from aiogram.types import BufferedInputFile
 
 from . import baza
-from .sozlama import ADMIN_ID
+from .sozlama import ADMIN_ID, ADMINLAR
 
 NOM = "archhelp_zaxira.db"
 MANZIL = os.getenv("RENDER_EXTERNAL_URL")
@@ -23,10 +23,35 @@ _oxirgi = [None]
 _pin = [None]
 
 
+async def qadalgan(bot, nom):
+    """Admin chatida qadab qo'yilgan zaxira xabari (topilmasa None)."""
+    for a in ADMINLAR:
+        try:
+            p = (await bot.get_chat(a)).pinned_message
+        except Exception as x:
+            logging.warning("%s chati ochilmadi: %s", a, x)
+            continue
+        if p and p.document and p.document.file_name == nom:
+            return p
+
+
+async def fayldan(bot, hujjat):
+    """Admin yuborgan zaxira faylining vaqtinchalik nusxasi. Fayl baza bo'lmasa None."""
+    if (hujjat.file_size or 0) > 19_000_000:
+        return None
+    b = (await bot.download(hujjat)).read()
+    if not b.startswith(b"SQLite format 3"):
+        return None
+    fd, yol = tempfile.mkstemp(suffix=".db")
+    os.write(fd, b)
+    os.close(fd)
+    return yol
+
+
 async def tikla(bot, birlashtir=False):
     try:
-        p = (await bot.get_chat(ADMIN_ID)).pinned_message
-        if not (p and p.document and p.document.file_name == NOM):
+        p = await qadalgan(bot, NOM)
+        if not p:
             return logging.info("Zaxira topilmadi, baza noldan boshlanadi")
         if birlashtir and p.message_id == _pin[0]:
             return

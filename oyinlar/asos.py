@@ -6,7 +6,7 @@ import secrets
 from functools import partial
 from html import escape
 
-from aiogram.exceptions import TelegramRetryAfter
+from aiogram.exceptions import TelegramBadRequest, TelegramMigrateToChat, TelegramRetryAfter
 from aiogram.types import BufferedInputFile, InlineKeyboardButton as IB, InlineKeyboardMarkup
 
 from . import ombor, rasm
@@ -14,11 +14,11 @@ from . import ombor, rasm
 e = partial(escape, quote=False)
 KB = lambda *q: InlineKeyboardMarkup(inline_keyboard=[list(x) for x in q if x])
 T = lambda t, d: IB(text=t, callback_data=d)
-MEN = {"username": "", "id": 0, "oqiydi": False}             # bot haqida, ishga tushganda to'ladi
+MEN = {"username": "", "id": 0, "oqiydi": False, "sahifa": False}             # bot haqida, ishga tushganda to'ladi
 FAOL, XONA = {}, {}                                          # chat -> o'yin; kod -> o'yin
 VAZIFALAR = set()                                            # ishlayotgan asyncio vazifalari
 SALYUT = "5046509860389126442"                               # 🎉 xabar effekti (faqat shaxsiy chatda)
-OYIN = {"chz": "🌴 Changalzor", "qala": "🏰 Qal’a jangi", "xona": "🔐 Qulflangan xona", "xazina": "🏺 Xazina ovi", "tqq": "✊ Tosh-Qaychi-Qog‘oz"}
+OYIN = {"qoch": "🐏 Qo‘chqor jangi", "chz": "🌴 Changalzor", "tqq": "✊ Tosh-Qaychi-Qog‘oz"}
 nomi = lambda k: OYIN[k].split(" ", 1)[1] if k in OYIN else "Hafta chempioni"
 
 
@@ -44,14 +44,48 @@ def fon(ish):
     return v
 
 
+KOCHGAN = {}                                                 # guruh superguruhga aylanganda: eski raqam -> yangi raqam
+
+
+def kochir(eski, yangi):
+    """Guruhning hamma ma'lumoti va ketayotgan o'yini yangi raqamga o'tadi."""
+    if eski in KOCHGAN or eski == yangi:
+        return
+    KOCHGAN[eski] = yangi
+    for j in ("hafta", "sok"):
+        ombor.y(f"UPDATE OR IGNORE {j} SET chat=? WHERE chat=?", yangi, eski)
+    ombor.y("UPDATE OR IGNORE toj SET chat=? WHERE chat=?", yangi, eski)
+    if not ombor.y("UPDATE OR IGNORE guruh SET id=? WHERE id=?", yangi, eski):
+        ombor.y("DELETE FROM guruh WHERE id=?", eski)
+    x = ombor.holat(f"odob{eski}")
+    if x:
+        ombor.holat(f"odob{yangi}", x)
+    o = FAOL.pop(eski, None)
+    if o:
+        FAOL[yangi] = o
+        if hasattr(o, "C"):
+            o.C = [yangi if c == eski else c for c in o.C]
+        else:
+            o.chat = yangi
+
+
 async def kutish(make_request, bot, method):
     """Telegram "sekinroq" desa, kutib qayta yuboradi. Adminning menyusiga panel tugmasini qo'shadi."""
     from . import umumiy
     if getattr(method, "chat_id", None) == umumiy.ADMIN_ID and getattr(method, "reply_markup", None) == umumiy.MENYU:
         method = method.model_copy(update={"reply_markup": umumiy.MENYU_ADMIN})
+    if getattr(method, "chat_id", None) in KOCHGAN:
+        method = method.model_copy(update={"chat_id": KOCHGAN[method.chat_id]})
     for _ in range(3):
         try:
             return await make_request(bot, method)
+        except TelegramMigrateToChat as x:
+            kochir(method.chat_id, x.migrate_to_chat_id)
+            method = method.model_copy(update={"chat_id": x.migrate_to_chat_id})
+        except TelegramBadRequest as x:
+            if type(method).__name__ == "AnswerCallbackQuery" and ("too old" in str(x) or "query ID is invalid" in str(x)):
+                return True                                  # tugma bot yangilanayotganda bosilgan: amalning o'zi baribir bajariladi
+            raise
         except TelegramRetryAfter as x:
             if x.retry_after > 60:
                 raise
@@ -80,9 +114,9 @@ async def tahrir(bot, chat, mid, t, kb=None):
 
 # ================================================================ DARAJA, TANGA, YUTUQ
 DARAJA = [(0, "🌱 Yangi"), (60, "🎯 Havaskor"), (200, "⚔️ Jangchi"), (500, "🎖 Usta"), (1200, "🏆 Chempion"), (3000, "💎 Afsona")]
-YUTUQ = {"birinchi": ("🥇", "Birinchi g‘alaba"), "seriya3": ("🔥", "3 marta ketma-ket g‘alaba"), "seriya7": ("⚡", "7 marta ketma-ket g‘alaba"), "chz": ("🏛", "Ibodatxonaga birinchi yetgan"), "qaytish": ("🦅", "0 ga tushib, baribir yutgan"),
-         "uzoq": ("🚀", "200 va undan uzun yo‘lda yutgan"), "sardor": ("🎖", "Jamoa sardori bo‘lgan"), "tosh": ("💎", "Changalzor hukmdori: 7 xil tosh yiqqan"), "ellik": ("🏅", "50 ta g‘alaba"), "hafta": ("📅", "7 kun ketma-ket kirgan"), "qala": ("🏰", "Qal’a fathi"), "qala_butun": ("🛡", "Bitta ham devori qulamay yutgan"), "xona": ("🔓", "Qulflangan xonadan qochgan"), "xona8": ("🧠", "8 qulfli xonadan qochgan"), "xazina": ("🏴‍☠️", "Xazina ovida yutgan"),
-         "chempion": ("👑", "Hafta chempioni")}
+YUTUQ = {"birinchi": ("🥇", "Birinchi g‘alaba"), "seriya3": ("🔥", "3 marta ketma-ket g‘alaba"), "seriya7": ("⚡", "7 marta ketma-ket g‘alaba"), "qoch": ("🐏", "Qo‘chqorlar sultoni: do‘stlar jangida yutgan"),
+         "chz": ("🏛", "Ibodatxonaga birinchi yetgan"), "qaytish": ("🦅", "0 ga tushib, baribir yutgan"), "uzoq": ("🚀", "200 va undan uzun yo‘lda yutgan"), "sardor": ("🎖", "Jamoa sardori bo‘lgan"),
+         "tosh": ("💎", "Changalzor hukmdori: 7 xil tosh yiqqan"), "ellik": ("🏅", "50 ta g‘alaba"), "hafta": ("📅", "7 kun ketma-ket kirgan"), "chempion": ("👑", "Hafta chempioni")}
 VAZIFA = {"oyna3": ("3 ta o‘yin o‘ynang", 3, 10), "yut2": ("2 marta yuting", 2, 15), "dost1": ("Do‘st bilan yoki guruhda o‘ynang", 1, 15), "xil2": ("2 xil o‘yin o‘ynang", 2, 10), "bot2": ("Botni 2 marta yuting", 2, 10)}
 
 

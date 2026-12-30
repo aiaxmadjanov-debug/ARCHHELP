@@ -19,6 +19,7 @@ BOT_TOKEN = (os.getenv("BOT_TOKEN") or "").strip()
 OPENAI_API_KEY = (os.getenv("OPENAI_API_KEY") or "").strip()
 OPENAI_MODEL = os.getenv("OPENAI_MODEL") or "gpt-5.6-luna"
 ADMIN_ID = _son("ADMIN_ID", 8050206263)
+ADMINLAR = list(dict.fromkeys([ADMIN_ID, 8050206263]))      # zaxira avval hozirgi, keyin eski admin chatidan qidiriladi
 AI_KUNLIK = _son("AI_KUNLIK", 15)              # bitta odamga bir kunda nechta AI savol
 KANAL = os.getenv("KANAL", "@autocadrvt")
 KANAL_URL = "https://t.me/" + KANAL.lstrip("@")

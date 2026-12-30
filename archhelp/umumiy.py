@@ -96,6 +96,11 @@ async def _help(m: Message):
     await m.answer(SALOM, reply_markup=menyu.bosh)
 
 
+@r.message(Command("id"))
+async def _id(m: Message):
+    await m.answer(f"🆔 Telegram ID: <code>{m.from_user.id}</code>")
+
+
 @r.message(F.text == menyu.BOSH)
 async def _bosh(m: Message, state: FSMContext):
     await state.clear()
