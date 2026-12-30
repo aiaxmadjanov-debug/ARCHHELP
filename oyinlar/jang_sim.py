@@ -3,7 +3,8 @@ O'q o'tgan vaqtdagi joyga qarab tekshiriladi: internet sekin bo'lsa ham, nishong
 Ikki rejim: "jang" (o'lgan qaytib tug'iladi) va "bomba" (raundlar, pul, do'kon, bomba qo'yish va zararsizlantirish)."""
 import hashlib
 import json
-from collections import deque
+from collections import defaultdict, deque
+from heapq import heappop, heappush
 from math import atan2, cos, exp, hypot, pi, sin, sqrt
 from pathlib import Path
 from random import choice, gauss, random, shuffle, uniform
@@ -24,12 +25,15 @@ RAUND, BOMBA_T, MUZLASH, YUTISH, QOYISH, ZARAR = 105.0, 38.0, 7.0, 5, 3.0, 7.0  
 NARX = {"zilzila": 650, "tezkor": 1500, "drobovik": 1700, "avtomat": 2500, "burgut": 3300, "snayper": 4750, "pulemyot": 5000, "bron": 650, "kaska": 1000, "kit": 200, "portlovchi": 300, "kor": 200, "tutun": 300}
 burchak = lambda w: atan2(sin(w), cos(w))
 qis = lambda x, a, b: max(a, min(b, x))
+LIFT_T = 4.4                                                 # bir qavat yurish vaqti
 K = 1.5                                                      # botlar yo'li: 1.5 m katakchalar
 _n = lambda v: round(v / K)
 
 
 class Maydon:
     """Bitta xaritaning hisob-kitobi: nur, to'qnashuv va botlar yo'li."""
+    K = K
+    ESHIK, LIFT, SIN = (), (), ()
     def __init__(self, x, tayyor):
         self.x, self.kod, self.X, self.Z, self.QUTI, self.BOCHKA = x, x.kod, x.X, x.Z, x.QUTI, x.BOCHKA
         self.belgi = hashlib.md5(repr((x.QUTI, x.BOCHKA)).encode()).hexdigest()
@@ -91,10 +95,25 @@ class Maydon:
                     N.append(b)
         return {a: Q[a] for a in sorted(S)}
 
-    def yaqin_katak(self, x, z):
+    def yaqin_katak(self, x, z, y=0.0):
         a = (_n(x), _n(z))
         return a if a in self.KATAK else min(self.KATAK, key=lambda b: (b[0] * K - x) ** 2 + (b[1] * K - z) ** 2)
 
+
+    def joy(self, x, z, y=0.0):
+        """Shu nuqtadagi pol balandligi."""
+        return 0.0
+
+    def tugilish(self, tm):
+        s = 1 if tm else -1
+        return [(x * s, z * s) for x, z in self.x.TUGILISH]
+
+    def nigoh(self, tm, x, z):
+        return pi if tm else 0.0
+
+    def uyda(self, p):
+        """O'z jamoasining do'koni yonidami."""
+        return hypot(p.x, p.z - (self.Z - 4) * (1 if p.tm else -1)) < 24
 
     def yol(self, a, b):
         """Kengligi bo'yicha qidiruv: a dan b gacha kataklar."""
@@ -115,14 +134,213 @@ class Maydon:
                     N.append(d)
         return []
 
+
+class Katta(Maydon):
+    """Katta bino: minglab quti kataklarga bo'linadi, ikki qavat, zina, eshik va liftlar. Botlar yo'li A* bilan."""
+    K, G_ = 1.0, 2.0
+
+    def __init__(self, x, tayyor):
+        self.X, self.Z = x.X, x.Z
+        self.ESHIK, self.LIFT, self.SIN = x.ESHIK, x.LIFT, x.SIN
+        self.T, self.H, self.S = defaultdict(list), defaultdict(list), defaultdict(list)      # T: hamma quti, H: o'q o'tmaydigani, S: sinadigan narsalar
+        g = self.G_
+        for b in x.QUTI:
+            for i in range(int((b[0] - .4) // g), int((b[3] + .4) // g) + 1):
+                for j in range(int((b[2] - .4) // g), int((b[5] + .4) // g) + 1):
+                    self.T[i, j].append(b)
+                    if b[6] != "oynak" and b[0] < (i + 1) * g and b[3] > i * g and b[2] < (j + 1) * g and b[5] > j * g:
+                        self.H[i, j].append(b)
+        for n, s in enumerate(self.SIN):
+            r = s[4]
+            if s[0] == 6:
+                r = self.ESHIK[s[4]][5] / 2
+            for i in range(int((s[1] - r) // g), int((s[1] + r) // g) + 1):
+                for j in range(int((s[3] - r) // g), int((s[3] + r) // g) + 1):
+                    self.S[i, j].append(n)
+        super().__init__(x, tayyor)
+        self.UY = [self._uy(j) for j in (0, 1)]
+        self.TEPA = [a for a in self.QATOR if a[2] > 400]
+
+    def _uy(self, tm):
+        """Tug'iladigan joylar: markazga yaqin, bir-biridan 1.7 m uzoq bo'sh kataklar."""
+        mx, mz = self.x.MARKAZ[tm]
+        L = []
+        for a in sorted(self.QOSHNI, key=lambda a: hypot(a[0] - mx, a[1] - mz)):
+            if a[2] == 0 and self.bosh_joy(a[0], a[1], .6) and all(hypot(a[0] - x, a[1] - z) > 1.7 for x, z in L):
+                L.append((float(a[0]), float(a[1])))
+                if len(L) == 14:
+                    break
+        return L
+
+    def tugilish(self, tm):
+        return self.UY[tm][:]
+
+    def nigoh(self, tm, x, z):
+        a, b = self.x.NIGOH[tm]
+        return atan2(a - x, b - z) % (2 * pi)
+
+    def uyda(self, p):
+        return min(hypot(p.x - x, p.z - z) for x, z in self.UY[p.tm]) < 7 and p.y < 2
+
+    def kataklar(self, ox, oz, dx, dz, mx):
+        """Nur o'tadigan kataklar, yaqinidan uzog'iga; har biri bilan chiqish masofasi."""
+        g = self.G_
+        i, j = int(ox // g), int(oz // g)
+        si, sj = (1 if dx > 0 else -1), (1 if dz > 0 else -1)
+        tx = ((i + (dx > 0)) * g - ox) / dx if abs(dx) > 1e-9 else 1e9
+        tz = ((j + (dz > 0)) * g - oz) / dz if abs(dz) > 1e-9 else 1e9
+        ax, az = g / abs(dx) if abs(dx) > 1e-9 else 1e9, g / abs(dz) if abs(dz) > 1e-9 else 1e9
+        t = 0.0
+        while t < mx:
+            n = min(tx, tz)
+            yield i, j, n
+            t = n
+            if tx < tz:
+                i, tx = i + si, tx + ax
+            else:
+                j, tz = j + sj, tz + az
+
+    def nur(self, ox, oy, oz, dx, dy, dz, mx):
+        ix, iy, iz = 1 / (dx or 1e-9), 1 / (dy or 1e-9), 1 / (dz or 1e-9)
+        eng, oq, H = mx, -1, self.H
+        if dy < 0 and oy * -iy < eng:
+            eng, oq = -oy * iy, 1
+        for i, j, chiq in self.kataklar(ox, oz, dx, dz, eng):
+            L = H.get((i, j))
+            if L:
+                for x0, y0, z0, x1, y1, z1, _ in L:
+                    a, b = (x0 - ox) * ix, (x1 - ox) * ix
+                    if a > b:
+                        a, b = b, a
+                    if a > eng or b < 0:
+                        continue
+                    c, d = (z0 - oz) * iz, (z1 - oz) * iz
+                    if c > d:
+                        c, d = d, c
+                    o = 0
+                    if c > a:
+                        a, o = c, 2
+                    if d < b:
+                        b = d
+                    if a > b or a > eng or b < 0:
+                        continue
+                    c, d = (y0 - oy) * iy, (y1 - oy) * iy
+                    if c > d:
+                        c, d = d, c
+                    if c > a:
+                        a, o = c, 1
+                    if d < b:
+                        b = d
+                    if a <= b and 0 < a < eng:
+                        eng, oq = a, o
+                if eng <= chiq:
+                    break
+        return eng, oq
+
+    def bosh_joy(self, x, z, r=R, y=0.0):
+        return abs(x) < self.X - .3 - r and abs(z) < self.Z - .3 - r and not any(x0 - r < x < x1 + r and z0 - r < z < z1 + r and y1 > y + QADAM and y0 < y + BOY - .05 for x0, y0, z0, x1, y1, z1, _ in self.T.get((int(x // self.G_), int(z // self.G_)), ()))
+
+    def joy(self, x, z, y=0.0):
+        g, r = 0.0, .2
+        for x0, y0, z0, x1, y1, z1, t in self.T.get((int(x // self.G_), int(z // self.G_)), ()):
+            if g < y1 <= y + QADAM and x0 - r < x < x1 + r and z0 - r < z < z1 + r:
+                g = y1
+        return g
+
+    def _hisobla(self):
+        """Yuriladigan kataklar: (x, z, balandlik sm). Zina orqali qavatma-qavat tarqaladi."""
+        bosh = (round(self.x.MARKAZ[1][0]), round(self.x.MARKAZ[1][1]), 0)
+        Q, N = {}, [bosh]
+        S = {bosh}
+        lift = lambda x, z: any(a - .2 < x < c + .3 and b - .2 < z < d + .2 for a, b, c, d, *_ in self.LIFT)
+        for a in N:
+            L = []
+            for i in (-1, 0, 1):
+                for j in (-1, 0, 1):
+                    if not (i or j):
+                        continue
+                    y, ok = a[2] / 100, True
+                    for k in range(1, 7):
+                        x, z = a[0] + i * k / 6, a[1] + j * k / 6
+                        y = self.joy(x, z, y)
+                        if not self.bosh_joy(x, z, R, y) or lift(x, z):
+                            ok = False
+                            break
+                    if ok:
+                        b = (a[0] + i, a[1] + j, round(y * 100))
+                        L.append(b)
+                        if b not in S:
+                            S.add(b)
+                            N.append(b)
+            Q[a] = L
+        # faqat borib-keladigan yo'llar
+        Q = {a: [b for b in L if a in Q.get(b, ())] for a, L in Q.items()}
+        N, S = [bosh], {bosh}
+        for a in N:
+            for b in Q[a]:
+                if b not in S:
+                    S.add(b)
+                    N.append(b)
+        return {a: Q[a] for a in sorted(S)}
+
+    def yaqin_katak(self, x, z, y=0.0):
+        i, j, eng = round(x), round(z), None
+        for r in (1, 2, 4, 9):
+            for a in range(i - r, i + r + 1):
+                for b in range(j - r, j + r + 1):
+                    for h in self.QAV.get((a, b), ()):
+                        d = (a - x) ** 2 + (b - z) ** 2 + ((h / 100 - y) * 3) ** 2
+                        if eng is None or d < eng[0]:
+                            eng = d, (a, b, h)
+            if eng and eng[0] < (r + 1) ** 2:
+                return eng[1]
+        return eng[1] if eng else self.QATOR[0]
+
+    @property
+    def QAV(self):
+        if not hasattr(self, "_qav"):
+            self._qav = defaultdict(list)
+            for a in self.QOSHNI:
+                self._qav[a[0], a[1]].append(a[2])
+        return self._qav
+
+    def yol(self, a, b):
+        if a == b:
+            return [b]
+        h = lambda c: hypot(c[0] - b[0], c[1] - b[1]) + abs(c[2] - b[2]) / 60
+        O, g, kel = [(h(a), 0, a)], {a: 0.0}, {a: None}
+        n, Y = 0, set()
+        while O:
+            _, _, c = heappop(O)
+            if c == b:
+                L = []
+                while c:
+                    L.append(c)
+                    c = kel[c]
+                return L[::-1]
+            if c in Y:
+                continue
+            Y.add(c)
+            for d in self.QOSHNI[c]:
+                q = g[c] + (1.414 if c[0] != d[0] and c[1] != d[1] else 1) + abs(c[2] - d[2]) / 80
+                if q < g.get(d, 1e9):
+                    n += 1
+                    g[d], kel[d] = q, c
+                    heappush(O, (q + h(d) * 1.15, n, d))
+        return []
+
+
 _f = Path(__file__).with_name("jang_yol.json")
 _d = json.loads(_f.read_text()) if _f.exists() else {}
-MAYDON = {k: Maydon(x, _d.get(k) if isinstance(_d.get(k), dict) else None) for k, x in XARITALAR.items()}
+MAYDON = {k: (Katta if x.katta else Maydon)(x, _d.get(k) if isinstance(_d.get(k), dict) else None) for k, x in XARITALAR.items()}
 if any(m.yangi for m in MAYDON.values()):                    # xarita o'zgardi: yo'llar qayta hisoblandi (serverga yuklashdan oldin)
     _d = {}
     for _k, _m in MAYDON.items():
         _i = {a: i for i, a in enumerate(_m.QOSHNI)}
         _d[_k] = {"belgi": _m.belgi, "K": list(_m.QOSHNI), "Q": [[_i[b] for b in q] for q in _m.QOSHNI.values()]}
+    for _m in MAYDON.values():
+        if isinstance(_m, Katta):
+            _m.UY = [_m._uy(j) for j in (0, 1)]
     try:
         _f.write_text(json.dumps(_d, separators=(",", ":")))
     except OSError:
@@ -152,7 +370,10 @@ class JangSim:
 
     def __init__(self, botlar, jamoa=True, tm=None, xarita="mahalla", rejim="jang"):
         self.m, self.bomba = MAYDON.get(xarita) or MAYDON["mahalla"], rejim == "bomba"
-        self.nur = self.m.nur
+        self.nur = self._nur if self.m.ESHIK else self.m.nur
+        self.E = [[0.0, 0, 0.0] for _ in self.m.ESHIK]       # ochilishi (0..1), tomoni, yopilishiga qolgan vaqt
+        self.L = [[0, 0.0, "och", 1.0, 0.0, 0, 0.0] for _ in self.m.LIFT]      # qavat, balandlik, holat, eshigi (0..1), vaqt, boradigan qavat, kutish
+        self.singan, self.darz, self.navb = set(), set(), -1.0
         self.P = [A(i, b, tm[i] if tm else i % 2) for i, b in enumerate(botlar)]
         n = len(botlar)
         self.gol = YUTISH if self.bomba else 10 if n <= 2 else 20 if n <= 6 else 30 if n <= 10 else 40
@@ -164,7 +385,7 @@ class JangSim:
         self.ev.clear()
 
     def _joylash(self):
-        L = [self.m.x.TUGILISH[:], self.m.x.TUGILISH[:]]
+        L = [self.m.tugilish(0), self.m.tugilish(1)]
         shuffle(L[0]), shuffle(L[1])
         for p in self.P:
             self._tugil(p, L[p.tm].pop() if L[p.tm] else None)
@@ -185,12 +406,12 @@ class JangSim:
 
     # ------------------------------------------------------------ tug'ilish
     def _tugil(self, p, j=None):
-        s, TUG = 1 if p.tm else -1, self.m.x.TUGILISH
+        TUG = self.m.tugilish(p.tm)
         if not j:
             D = [(o.x, o.z) for o in self.P if o is not p and hasattr(o, "x") and o.olik <= 0]
-            j = max(TUG, key=lambda j: min((hypot(j[0] * s - x, j[1] * s - z) for x, z in D), default=9) + random())
+            j = max(TUG, key=lambda j: min((min(hypot(j[0] - x, j[1] - z), 40) for x, z in D), default=9) + random())
         yangi = not self.bomba or p.olik > 0                 # bomba rejimida tirik qolgan odam qurolini saqlaydi
-        p.x, p.y, p.z, p.a, p.p = j[0] * s, 0.0, j[1] * s, pi if p.tm else 0.0, 0.0
+        p.x, p.y, p.z, p.a, p.p = j[0], 0.0, j[1], self.m.nigoh(p.tm, *j), 0.0
         p.hp = 100.0
         if yangi:
             p.bron, p.kaska, p.kit, p.q2 = 0.0, False, False, "topponcha"
@@ -213,7 +434,7 @@ class JangSim:
     # ------------------------------------------------------------ sahifadan kelgan xabarlar
     def xabar(self, p, d):
         t = d.get("t")
-        if t not in ("i", "b", "r", "w", "g", "e", "sot", "ol", "rad"):
+        if t not in ("i", "b", "r", "w", "g", "e", "sot", "ol", "rad", "lift"):
             return False
         if p.olik > 0 or self.faza == "count" and t not in ("i", "w", "sot", "rad"):
             return True
@@ -243,6 +464,8 @@ class JangSim:
             self.sotib(p, str(d["v"]))
         elif t == "ol":
             self._yerdan(p, True)
+        elif t == "lift":                                    # liftni chaqirish yoki ichida qavat tugmasi
+            self.lift(p, int(d["i"]), int(d["v"]))
         elif t == "rad":                                     # ratsiya: faqat o'z jamoasiga ko'rinadi
             v = int(d["v"])
             if 0 <= v < 8 and self.vaqt - p.grt > .8:
@@ -261,7 +484,7 @@ class JangSim:
 
     # ------------------------------------------------------------ do'kon (bomba rejimi)
     def sotib(self, p, k):
-        if not self.bomba or k not in NARX or not (self.faza == "count" or self.faza == "play" and self.soat < 15 and hypot(p.x, p.z - (self.m.Z - 4) * (1 if p.tm else -1)) < 24):
+        if not self.bomba or k not in NARX or not (self.faza == "count" or self.faza == "play" and self.soat < 15 and self.m.uyda(p)):
             return False
         n = NARX[k]
         if k == "kaska" and p.bron >= 100 and not p.kaska:
@@ -303,8 +526,8 @@ class JangSim:
         if not p.q or not self.bomba:
             return
         self.gid += 1
-        self.Y[self.gid] = [p.q, p.x + sin(p.a) * .5, p.z + cos(p.a) * .5, p.oq.pop(p.q, 0), self.vaqt]
-        if not self.m.bosh_joy(self.Y[self.gid][1], self.Y[self.gid][2], .1):
+        self.Y[self.gid] = [p.q, p.x + sin(p.a) * .5, p.z + cos(p.a) * .5, p.oq.pop(p.q, 0), self.vaqt, p.y]
+        if not self.m.bosh_joy(self.Y[self.gid][1], self.Y[self.gid][2], .1, p.y):
             self.Y[self.gid][1:3] = [p.x, p.z]
         self.ev.append(["yer", self.gid, NOMER.index(p.q), round(self.Y[self.gid][1], 2), round(self.Y[self.gid][2], 2), round(p.y, 2)])
         p.q = ""
@@ -315,11 +538,11 @@ class JangSim:
 
     def _yerdan(self, p, tugma=False):
         """Yerdagi qurolni olish: qo'li bo'sh bo'lsa ustidan o'tganda, bo'lmasa tugma bilan almashadi."""
-        if not self.Y or p.olik > 0 or p.y > 1 or p.q and not tugma:
+        if not self.Y or p.olik > 0 or p.q and not tugma:
             return
         k = min(self.Y, key=lambda k: hypot(self.Y[k][1] - p.x, self.Y[k][2] - p.z))
         y = self.Y[k]
-        if hypot(y[1] - p.x, y[2] - p.z) > (1.7 if tugma else .9) or self.vaqt - y[4] < .7:
+        if abs(y[5] - p.y) > 1 or hypot(y[1] - p.x, y[2] - p.z) > (1.7 if tugma else .9) or self.vaqt - y[4] < .7:
             return
         del self.Y[k]
         self.ev.append(["yerol", k])
@@ -377,6 +600,8 @@ class JangSim:
             dx, dy, dz = sin(b) * cos(c), sin(c), cos(b) * cos(c)
             m, oq = self.nur(ox, oy, oz, dx, dy, dz, 90)
             nishon, boshi, bo = None, False, None
+            if self.m.SIN:
+                m, oq = self._sindir(p, ox, oy, oz, dx, dy, dz, m, oq, w[0])
             for j, (bx, bz, bt) in enumerate(self.B):        # bochka
                 if bt <= 0:
                     u = (bx - ox) * dx + (bz - oz) * dz
@@ -473,8 +698,8 @@ class JangSim:
             o.olik = 9e9                                     # keyingi raundgacha
             self._tashla(o)
             if self.bom["kim"] == o.i and not self.bom["q"]:
-                self.bom.update(kim=None, x=o.x, z=o.z)
-                self.ev.append(["btush", round(o.x, 2), round(o.z, 2)])
+                self.bom.update(kim=None, x=o.x, z=o.z, y=o.y)
+                self.ev.append(["btush", round(o.x, 2), round(o.z, 2), round(o.y, 2)])
             self._raund_tekshir()
         elif max(self.hisob) >= self.gol or self.oltin:
             self._yakun(int(self.hisob[1] > self.hisob[0]))
@@ -558,6 +783,9 @@ class JangSim:
             d = sqrt(dx * dx + dy * dy + dz * dz) or .01
             if d < r and (w == 92 or self.nur(x, y + .15, z, dx / d, dy / d, dz / d, d)[1] < 0):
                 self._zarar(o, zarar * (1 - d / r) ** .8, kim, w, False, dx / d, dz / d)
+        for n, s in enumerate(self.m.SIN):                   # yaqindagi oyna va idishlar sinadi
+            if n not in self.singan and abs(s[1] - x) < r and abs(s[3] - z) < r and (s[1] - x) ** 2 + (s[2] - y) ** 2 + (s[3] - z) ** 2 < r * r * .8:
+                self._sindi(n)
         for j, b in enumerate(self.B):
             if b[2] <= 0 and hypot(b[0] - x, b[1] - z) < r * .6:
                 self._bochka(j, kim)
@@ -569,6 +797,144 @@ class JangSim:
         b[2] = 25.0
         self.ev.append(["boch", j, 0])
         self._portla(b[0], .6, b[1], kim, 5.2, 115, 91)
+
+    # ------------------------------------------------------------ eshik, lift, sinadigan narsalar
+    def _nur(self, ox, oy, oz, dx, dy, dz, mx):
+        """Devorlardan tashqari yopiq eshiklar ham to'sadi."""
+        m, oq = self.m.nur(ox, oy, oz, dx, dy, dz, mx)
+        for i, e in enumerate(self.m.ESHIK):
+            if self.E[i][0] > .45 or e[7] and ("e", i) in self.singan:
+                continue
+            n = -(ox - e[0]) * e[4] + (oz - e[1]) * e[3]     # eshik tekisligigacha
+            v = -dx * e[4] + dz * e[3]
+            if n * v >= 0:
+                continue
+            t = -n / v
+            if t < m and abs((ox + dx * t - e[0]) * e[3] + (oz + dz * t - e[1]) * e[4]) < e[5] / 2 and e[2] < oy + dy * t < e[2] + e[6]:
+                m, oq = t, 0
+        if self.m.LIFT and dx:
+            t = (self.m.x.LX - ox) / dx                      # lift eshiklari bitta tekislikda
+            if 0 < t < m:
+                z, y = oz + dz * t, oy + dy * t
+                for i, l in enumerate(self.m.LIFT):
+                    if abs(z - l[4]) < l[5] / 2:
+                        for q, h in enumerate(self.m.x.QAVAT):
+                            if h < y < h + 2.15 and not (self.L[i][3] > .5 and self.L[i][0] == q):
+                                m, oq = t, 0
+        return m, oq
+
+    def _sindir(self, p, ox, oy, oz, dx, dy, dz, m, oq, zarar):
+        """O'q yo'lidagi oyna va idishlar: birinchi o'qda darz ketadi, ikkinchisida (kuchli qurolda darrov) sinadi. O'q oynadan o'tib ketadi."""
+        kor = set()
+        for i, j, _ in self.m.kataklar(ox, oz, dx, dz, m + .8):
+            for n in self.m.S.get((i, j), ()):
+                if n in kor or n in self.singan:
+                    continue
+                kor.add(n)
+                s = self.m.SIN[n]
+                if s[0] == 0:
+                    v = -dx * s[7] + dz * s[6]
+                    if abs(v) < 1e-6:
+                        continue
+                    t = ((ox - s[1]) * s[7] - (oz - s[3]) * s[6]) / v
+                    if 0 < t < m + .8 and abs((ox + dx * t - s[1]) * s[6] + (oz + dz * t - s[3]) * s[7]) < s[4] and abs(oy + dy * t - s[2]) < s[5]:
+                        self._sindi(n, zarar, ox + dx * t, oy + dy * t, oz + dz * t)
+                elif s[0] == 6:
+                    e = self.m.ESHIK[s[4]]
+                    if oq == 0 and self.E[s[4]][0] <= .45 and abs(-(ox + dx * m - e[0]) * e[4] + (oz + dz * m - e[1]) * e[3]) < .05:
+                        if self._sindi(n, zarar, ox + dx * m, oy + dy * m, oz + dz * m):
+                            self.singan.add(("e", s[4]))
+                            m, oq = self._nur(ox, oy, oz, dx, dy, dz, 90)
+                else:
+                    cx, cy, cz = s[1] - ox, s[2] - oy, s[3] - oz
+                    t = cx * dx + cy * dy + cz * dz
+                    if 0 < t < m + .3 and cx * cx + cy * cy + cz * cz - t * t < s[4] * s[4]:
+                        self._sindi(n, 99, s[1], s[2], s[3])
+        return m, oq
+
+    def _sindi(self, n, zarar=99, x=None, y=None, z=None):
+        s = self.m.SIN[n]
+        if zarar < 40 and n not in self.darz and s[0] in (0, 6):
+            self.darz.add(n)
+            self.ev.append(["sin", n, 0, round(x, 2), round(y, 2), round(z, 2)])
+            return False
+        self.singan.add(n)
+        if s[0] == 6:
+            self.singan.add(("e", s[4]))
+        self.ev.append(["sin", n, 1])
+        return True
+
+    def lift(self, p, i, v):
+        """v: 0 yoki 1 (qavat). Ichidan yoki eshik yonidan bosiladi."""
+        if not (0 <= i < len(self.L) and v in (0, 1)) or p.olik > 0:
+            return
+        a, l = self.m.LIFT[i], self.L[i]
+        if not (a[0] - .5 < p.x < a[2] + 2.8 and a[1] - 1.6 < p.z < a[3] + 1.6):
+            return
+        l[5] = v
+        if l[2] == "och" and l[0] == v:
+            l[6] = 5.0                                       # shu qavatda ochiq: kutib turadi
+        elif l[2] == "yop" and l[0] == v:
+            l[2] = "och"
+            self.ev.append(["lift", i, "och", v, round(l[3], 2)])
+        elif l[2] == "och":
+            l[6] = min(l[6], .6)
+        elif l[2] == "tur":
+            l[2], l[4] = ("och", 0.0) if l[0] == v else ("yur", 0.0)
+            self.ev.append(["lift", i, l[2], v, 0])
+
+    def _liftlar(self):
+        for i, l in enumerate(self.L):
+            a, h = self.m.LIFT[i], self.m.x.QAVAT
+            if l[2] == "och":
+                if l[3] < 1:
+                    l[3] = min(1, l[3] + DT / 1.1)
+                    if l[3] >= 1:
+                        l[6] = 5.0
+                elif l[5] != l[0]:
+                    l[6] -= DT
+                    ostona = any(o.olik <= 0 and abs(o.y - h[l[0]]) < 1.5 and a[2] - .15 < o.x < a[2] + .75 and abs(o.z - a[4]) < a[5] / 2 + .2 for o in self.P)
+                    if l[6] <= 0 and not ostona:             # eshik orasida odam bo'lsa yopilmaydi
+                        l[2] = "yop"
+                        self.ev.append(["lift", i, "yop", l[5], 1])
+            elif l[2] == "yop":
+                l[3] -= DT / 1.1
+                if l[3] <= 0:
+                    l[3], l[4] = 0.0, 0.0
+                    l[2] = "yur" if l[5] != l[0] else "och"
+                    self.ev.append(["lift", i, l[2], l[5], 0])
+            elif l[2] == "yur":
+                l[4] += DT
+                if l[4] >= LIFT_T:
+                    l[0], l[2], l[4] = l[5], "och", 0.0
+                    self.ev.append(["lift", i, "och", l[0], 0])
+
+    def _eshiklar(self):
+        """Odam yaqinlashsa eshik undan nariga qarab ochiladi, uzoqlashsa sekin yopiladi."""
+        for i, e in enumerate(self.m.ESHIK):
+            q = self.E[i]
+            yaqin = None
+            for o in self.P:
+                if o.olik <= 0 and abs(o.y - e[2]) < 1.2:
+                    dx, dz = o.x - e[0], o.z - e[1]
+                    s, n = dx * e[3] + dz * e[4], -dx * e[4] + dz * e[3]
+                    if abs(s) < e[5] / 2 + .5 and abs(n) < 1.75:
+                        yaqin = n
+                        break
+            if yaqin is not None:
+                q[2] = .9
+                if not q[1]:
+                    q[1] = -1 if yaqin > 0 else 1            # normalga nisbatan qaysi tomonga ochiladi
+                    self.ev.append(["esh", i, q[1]])
+                q[0] = min(1, q[0] + DT / .5)
+            elif q[1]:
+                q[2] -= DT
+                if q[2] <= 0:
+                    if q[2] + DT > 0:
+                        self.ev.append(["esh", i, 0])
+                    q[0] -= DT / .8
+                    if q[0] <= 0:
+                        q[0], q[1] = 0.0, 0
 
     # ------------------------------------------------------------ bot
     def _koradi(self, p, o):
@@ -633,6 +999,10 @@ class JangSim:
         p.p *= .9
         if self.bomba and self._bomba_ishi(p):
             return
+        if not p.yol and self.m.ESHIK:                       # katta xaritada yo'l qidirish qimmat: bir qadamda bitta bot
+            if self.navb == self.vaqt:
+                return
+            self.navb = self.vaqt
         if not p.yol:
             D = [o for o in self.P if o.tm != p.tm and o.olik <= 0]
             M = self._maqsad(p) if self.bomba else None
@@ -640,10 +1010,12 @@ class JangSim:
                 n = self.m.yaqin_katak(M[0] + uniform(-1, 1) * M[2], M[1] + uniform(-1, 1) * M[2])
             elif D and random() < .65:
                 o = choice(D)
-                n = self.m.yaqin_katak(o.x + uniform(-6, 6), o.z + uniform(-6, 6))
+                n = self.m.yaqin_katak(o.x + uniform(-6, 6), o.z + uniform(-6, 6), o.y)
+            elif self.m.ESHIK and random() < .45:
+                n = choice(self.m.TEPA)                      # 2-qavat galereyasidan ham jang qiladi
             else:
                 n = choice(self.m.QATOR)
-            p.yol = self.m.yol(self.m.yaqin_katak(p.x, p.z), n)[:26 if not M else 60]
+            p.yol = self.m.yol(self.m.yaqin_katak(p.x, p.z, p.y), n)[:26 if not M else 110]
             if len(p.yol) <= 1:
                 p.yol = []
             elif M and p.tm and not self.bom["q"] and hypot(p.x - M[0], p.z - M[1]) < M[2] + 1.5 and p.qidir is None:
@@ -651,13 +1023,13 @@ class JangSim:
         if p.qidir is not None:
             if self.vaqt < p.qidir and not self.bom["q"]:
                 p.yol, p.vx, p.vz = [], 0.0, 0.0
-                p.a += qis(burchak(atan2(-p.x * .6, -p.z - 6) + sin(self.vaqt * .8 + p.i * 2) * .9 - p.a), -2.4 * DT, 2.4 * DT)
+                p.a += qis(burchak((self.m.nigoh(1, p.x, p.z) if self.m.ESHIK else atan2(-p.x * .6, -p.z - 6)) + sin(self.vaqt * .8 + p.i * 2) * .9 - p.a), -2.4 * DT, 2.4 * DT)
                 return
             if self.vaqt > p.qidir + 1.5:
                 p.qidir = None
         if p.yol:
             c = p.yol[0]
-            dx, dz = c[0] * K - p.x, c[1] * K - p.z
+            dx, dz = c[0] * self.m.K - p.x, c[1] * self.m.K - p.z
             d = hypot(dx, dz)
             if d < .35:
                 p.yol.pop(0)
@@ -738,7 +1110,7 @@ class JangSim:
                     self._pul(p, 300)
                     self.ev.append(["bzar", p.i])
                     return self._raund_tugadi(1, "zarar")
-            elif p.tm == 0 and b["kim"] is None and not b["q"] and hypot(p.x - b["x"], p.z - b["z"]) < 1.0 and p.y < 1:
+            elif p.tm == 0 and b["kim"] is None and not b["q"] and hypot(p.x - b["x"], p.z - b["z"]) < 1.0 and abs(p.y - b.get("y", 0)) < 1:
                 b["kim"] = p.i
                 p.maqsad = self.joyi
                 p.yol = []
@@ -781,6 +1153,7 @@ class JangSim:
         self.faza, self.ft, self.soat, self.G, self.T, self.Y = "count", 0.0, 0.0, [], [], {}
         for b in self.B:
             b[2] = 0.0
+        self.singan.clear(), self.darz.clear()
         if self.round == YUTISH:                             # yarmida tomonlar almashadi, pul boshidan
             self.hisob.reverse()
             self.maglub = [0, 0]
@@ -797,7 +1170,7 @@ class JangSim:
         p.vx += (x / d * v - p.vx) * min(1, DT * 8)
         p.vz += (z / d * v - p.vz) * min(1, DT * 8)
         a, b = p.x + p.vx * DT, p.z + p.vz * DT
-        if self.m.bosh_joy(a, b):
+        if self.m.bosh_joy(a, b, R, p.y):
             p.x, p.z = a, b
         else:
             p.vx = p.vz = 0.0
@@ -837,8 +1210,9 @@ class JangSim:
             if p.hp < 100 and self.vaqt - p.vt > 6 and not self.bomba:
                 p.hp = min(100, p.hp + 9 * DT)
             if p.bot and self.faza == "play":
-                if p.y > 0:
-                    p.y = max(0, p.y - 6 * DT)
+                g = self.m.joy(p.x, p.z, p.y) if self.m.ESHIK else 0.0
+                if p.y != g:
+                    p.y = max(g, p.y - 6 * DT) if p.y > g else min(g, p.y + 3.5 * DT)
                 k = 1 if p.q and (p.oq.get(p.q, 0) > 0 or p.dam > 0 or not p.nish) else 2
                 if k != p.sl:
                     p.sl, p.dam = k, 0.0
@@ -852,10 +1226,13 @@ class JangSim:
                         if d < .75:
                             k = (.75 - d) / d * .25
                             dx, dz = (b.x - a.x) * k, (b.z - a.z) * k
-                            if self.m.bosh_joy(a.x - dx, a.z - dz):
+                            if self.m.bosh_joy(a.x - dx, a.z - dz, R, a.y):
                                 a.x, a.z = a.x - dx, a.z - dz
-                            if self.m.bosh_joy(b.x + dx, b.z + dz):
+                            if self.m.bosh_joy(b.x + dx, b.z + dz, R, b.y):
                                 b.x, b.z = b.x + dx, b.z + dz
+        if self.m.ESHIK:
+            self._eshiklar()
+            self._liftlar()
         self._granatalar()
         if self.bomba and self.faza == "play":
             self._bomba()
@@ -908,4 +1285,4 @@ class JangSim:
 
     def boshi(self):
         return {"jamoa": True, "tm": [p.tm for p in self.P], "h": self.hisob, "gol": self.gol, "oltin": self.oltin, "B": [int(b[2] <= 0) for b in self.B], "tan": [p.tanlov for p in self.P], "K": [[p.kos, p.ol] for p in self.P], "xar": self.m.kod, "rej": "bomba" if self.bomba else "jang", "muz": self.muz, "A": [self._anjom(p) for p in self.P],
-                "Y": [[k, NOMER.index(y[0]), round(y[1], 2), round(y[2], 2)] for k, y in self.Y.items()], "bom": self.bom, "tut": [[round(v, 2) for v in t] for t in self.T], **self.qoshimcha()}
+                "Y": [[k, NOMER.index(y[0]), round(y[1], 2), round(y[2], 2), round(y[5], 2)] for k, y in self.Y.items()], "bom": self.bom, "tut": [[round(v, 2) for v in t] for t in self.T], **({"E": [e[1] if e[2] > 0 else 0 for e in self.E], "L": [[l[0], l[2], round(l[3], 2), round(l[4], 2), l[5]] for l in self.L], "S": [n for n in self.singan if isinstance(n, int)], "D": list(self.darz)} if self.m.ESHIK else {}), **self.qoshimcha()}

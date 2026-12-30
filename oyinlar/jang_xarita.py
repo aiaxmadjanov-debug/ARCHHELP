@@ -7,7 +7,7 @@ class Xarita:
     def __init__(self, kod, nom, X, Z):
         self.kod, self.nom, self.X, self.Z = kod, nom, X, Z     # maydonning yarim eni va yarim bo'yi
         self.QUTI, self.BOCHKA, self.ROM, self.BEZAK = [], [], [], []      # ROM: eshik va deraza romlari, BEZAK: faqat ko'rinish uchun narsalar
-        self.TUGILISH, self.BOMBA = [], []                     # 1-jamoa (z > 0) joylari, 0-jamoaniki teskarisi
+        self.katta, self.TUGILISH, self.BOMBA = False, [], []                     # 1-jamoa (z > 0) joylari, 0-jamoaniki teskarisi
 
     def q(self, x0, y0, z0, x1, y1, z1, t, juft=True):
         self.QUTI.append((x0, y0, z0, x1, y1, z1, t))
@@ -291,4 +291,18 @@ def shahar():
     return m
 
 
-XARITALAR = {m.kod: m for m in (mahalla(), qish(), zavod(), shahar())}
+# ================================================================ 5. HILOL HOTEL: foydalanuvchining 3ds Max dagi loyihasi (devorlari hilol_x.json da)
+def hilol():
+    import json
+    from pathlib import Path
+    x = Xarita("hilol", "Hilol Hotel", 48, 46.5)
+    d = json.loads(Path(__file__).with_name("hilol_x.json").read_text())
+    x.QUTI = [(*(v / 100 for v in b[:6]), "oynak" if b[6] else "beton") for b in d["q"]]
+    x.katta, x.ESHIK, x.LIFT, x.SIN, x.QAVAT, x.LX = True, d["esh"], d["lift"], d["sin"], d["qavat"], d["lx"]
+    x.BOMBA = [(7.2, 28.0), (31.5, 2.5)]                     # A: vestibyul, B: restoran
+    x.MARKAZ = [(-13.0, -29.0), (19.0, 40.0)]                # bosqinchilar favvora yonidan, harbiylar atriumdan chiqadi
+    x.NIGOH = [(0.0, 12.0), (24.0, 14.0)]                    # tug'ilganda qaraydigan tomoni
+    return x
+
+
+XARITALAR = {m.kod: m for m in (mahalla(), qish(), zavod(), shahar(), hilol())}

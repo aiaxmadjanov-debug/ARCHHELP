@@ -477,6 +477,16 @@ async def _hisob(rq):
     return web.json_response({"ok": ok, "m": m, "h": hisob.holat(u.id)})
 
 
+def _siqilgan(f):
+    """Oldindan siqilgan katta fayl (Hilol Hotel modeli): server siqib o'tirmaydi, brauzer o'zi ochadi."""
+    b = f.read_bytes()
+    n = str(int.from_bytes(b[-4:], "little"))
+
+    async def ber(rq):
+        return web.Response(body=b, headers={"Content-Type": "application/octet-stream", "Content-Encoding": "gzip", "Cache-Control": "public, max-age=604800", "X-Hajm": n})
+    return ber
+
+
 def _ber(nom, tur, siq=True):
     async def f(rq):
         if nom not in _fayl:
@@ -492,8 +502,9 @@ async def server(port):
     async def bosh(rq):
         return web.Response(body=BELGI, content_type="text/plain")
     a = web.Application(client_max_size=16384)
-    MIME = {".jpg": "image/jpeg", ".png": "image/png", ".glb": "model/gltf-binary", ".js": "text/javascript", ".bin": "application/octet-stream"}
+    MIME = {".jpg": "image/jpeg", ".png": "image/png", ".glb": "model/gltf-binary", ".js": "text/javascript", ".bin": "application/octet-stream", ".webp": "image/webp"}
     a.add_routes([web.get(f"/jang/{f.name}", _ber(f"jang/{f.name}", MIME[f.suffix], f.suffix in (".js", ".glb"))) for f in sorted((SAHIFA / "jang").iterdir()) if f.suffix in MIME])
+    a.add_routes([web.get(f"/jang/{f.stem}", _siqilgan(f)) for f in sorted((SAHIFA / "jang").glob("*.gz"))])       # oldindan siqilgan katta model
     a.add_routes([web.get("/qochqor", _ber("qoch.html", "text/html; charset=utf-8")), web.get("/qorjangi", _ber("qor.html", "text/html; charset=utf-8")), web.get("/tqq", _ber("tqq.html", "text/html; charset=utf-8")), web.get("/futbol", _ber("futbol.html", "text/html; charset=utf-8")), web.get("/otishma", _ber("jang.html", "text/html; charset=utf-8")), web.get("/three.min.js", _ber("three.min.js", "text/javascript")), web.get("/ws", _ws), web.post("/yakka", _yakka), web.post("/hisob", _hisob), web.route("*", "/{x:.*}", bosh)])
     r = web.AppRunner(a, access_log=None, shutdown_timeout=2)
     await r.setup()
