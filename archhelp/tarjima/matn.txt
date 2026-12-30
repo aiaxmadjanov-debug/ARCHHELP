@@ -90,9 +90,8 @@ Savolingizni shu yerga yozavering: Revit, AutoCAD va ShNQ bazasidan o‘zim topi
 🧹 Suhbat tozalandi. Yangi savolingizni yozing.¦🧹 Диалог очищен. Напишите новый вопрос.¦🧹 Chat cleared. Type a new question.
 🔎 <b>3D model topish</b>¦🔎 <b>Поиск 3D-модели</b>¦🔎 <b>Find a 3D model</b>
 Ikki usul bor:¦Есть два способа:¦There are two ways:
-📷 <b>Rasm yuboring.</b> Model rasmi bazada bo‘lsa, o‘sha postni topaman.¦📷 <b>Отправьте фото.</b> Если картинка модели есть в базе, найду этот пост.¦📷 <b>Send a picture.</b> If the model's picture is in the database, I will find the post.
 ⌨️ <b>Nomini yozing.</b> Masalan: <i>divan</i>, <i>lyustra</i>, <i>daraxt</i>, <i>office chair</i>¦⌨️ <b>Напишите название.</b> Например: <i>диван</i>, <i>люстра</i>, <i>office chair</i>¦⌨️ <b>Type a name.</b> For example: <i>sofa</i>, <i>chandelier</i>, <i>office chair</i>
-Bazada 132 000 dan ortiq post bor.¦В базе более 132 000 постов.¦The database has over 132,000 posts.
+Bazada 135 000 dan ortiq post bor.¦В базе более 135 000 постов.¦The database has over 135,000 posts.
 ❌ Bu nom bilan topilmadi. Boshqacharoq yozing yoki inglizcha nomini kiriting (sofa, lamp, tree) yoki rasmini yuboring.¦❌ По этому названию ничего нет. Напишите иначе, по-английски (sofa, lamp, tree) или отправьте фото.¦❌ Nothing found for this name. Rephrase it (sofa, lamp, tree) or send a picture.
 🔎 <b>«{}» bo‘yicha topildi:</b>¦🔎 <b>Найдено по запросу «{}»:</b>¦🔎 <b>Results for “{}”:</b>
 📷 Menga rasm yuboring (JPG yoki PNG).¦📷 Отправьте изображение (JPG или PNG).¦📷 Please send a picture (JPG or PNG).
@@ -278,7 +277,6 @@ Jami: {} m, {} kg¦Итого: {} м, {} кг¦Total: {} m, {} kg
 Sof: {} m, {} kg¦Чистый: {} м, {} кг¦Net: {} m, {} kg
 ✅ <b>5% zaxira bilan: {} m, {} kg</b>¦✅ <b>С запасом 5%: {} м, {} кг</b>¦✅ <b>With 5% reserve: {} m, {} kg</b>
 ⚠️ Bu material miqdori hisobi. Ustma-ust ulash (naxlyost) kirmagan. Diametr, qadam va sonini konstruktor yuk hisobiga ko‘ra belgilaydi.¦⚠️ Это расчёт количества материала, без нахлёстов. Диаметр, шаг и число стержней назначает конструктор по расчёту нагрузок.¦⚠️ This is a material quantity only, laps are not included. A structural engineer sets the diameter, spacing and number of bars from the load calculation.
-🌐 <b>Tilni tanlang / Выберите язык / Choose a language</b>¦🌐 <b>Tilni tanlang / Выберите язык / Choose a language</b>¦🌐 <b>Tilni tanlang / Выберите язык / Choose a language</b>
 ✅ Til: O‘zbekcha¦✅ Язык: Русский¦✅ Language: English
 📝 <b>Arxitektura testi</b>¦📝 <b>Тест по архитектуре</b>¦📝 <b>Architecture quiz</b>
 Savollar faqat amaldagi ShNQ bandlaridan tuzilgan. Bazada {} ta savol bor.¦Вопросы составлены только по пунктам действующих ШНК. В базе {} вопросов.¦All questions come from clauses of the current SHNQ codes. The database has {} questions.
@@ -353,3 +351,12 @@ QR kod orqali uning haqiqiyligini tekshirsa bo‘ladi.¦Подлинность �
 ❌ Bunday raqamli sertifikat topilmadi.¦❌ Сертификат с таким номером не найден.¦❌ No certificate with this number was found.
 ⛔ Siz botdan foydalana olmaysiz.¦⛔ Вы не можете пользоваться ботом.¦⛔ You cannot use this bot.
 📩 <b>ARCHHELP adminidan xabar:</b>¦📩 <b>Сообщение от администратора ARCHHELP:</b>¦📩 <b>Message from the ARCHHELP admin:</b>
+Yuklab olish uchun raqamini bosing.¦Нажмите номер, чтобы скачать.¦Tap a number to download.
+❌ Saytlar javob bermadi. Birozdan keyin urinib ko‘ring.¦❌ Сайты не ответили. Попробуйте чуть позже.¦❌ The sites did not respond. Try again later.
+📷 <b>Rasm yuboring.</b> 3ds Max modelining aynan o‘zini va o‘xshashlarini topaman.¦📷 <b>Отправьте фото.</b> Найду точно такую модель для 3ds Max и похожие.¦📷 <b>Send a picture.</b> I will find the exact 3ds Max model and similar ones.
+Rasm bo‘yicha o‘xshashini qidirish hozir ishlamayapti. Buyumning nomini yozing: <i>divan</i>, <i>lyustra</i>, <i>office chair</i>¦Поиск похожих по фото сейчас недоступен. Напишите название: <i>диван</i>, <i>люстра</i>, <i>office chair</i>¦Similar search by picture is unavailable right now. Type the name: <i>sofa</i>, <i>chandelier</i>, <i>office chair</i>
+❌ Kamida {}% o‘xshaydigan 3ds Max modeli topilmadi.¦❌ Моделей для 3ds Max со сходством от {}% не нашлось.¦❌ No 3ds Max model with at least {}% similarity was found.
+🧩 <b>O‘xshash 3ds Max modellari: {}</b>¦🧩 <b>Похожие модели для 3ds Max: {}</b>¦🧩 <b>Similar 3ds Max models: {}</b>
+{} ta topildi, hammasi kamida {}% o‘xshaydi (foizi taxminiy, AI bahosi). Yuklab olish uchun raqamini bosing.¦Найдено: {}, сходство каждой от {}% (примерная оценка AI). Нажмите номер, чтобы скачать.¦{} found, each at least {}% similar (rough AI estimate). Tap a number to download.
+🧩 <b>3ds Max modellari: {}</b>¦🧩 <b>Модели для 3ds Max: {}</b>¦🧩 <b>3ds Max models: {}</b>
+🔎 Aynan shu rasm kanallarda yo‘q. O‘xshashlarini qidiryapman, bir daqiqagacha kuting.¦🔎 Такой картинки в каналах нет. Ищу похожие, подождите до минуты.¦🔎 This picture is not in the channels. Looking for similar ones, this takes up to a minute.

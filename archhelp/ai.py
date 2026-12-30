@@ -1,6 +1,8 @@
-"""AI yordamchi (OpenAI). Kalit bo'lmasa yoki xato bersa, bot baribir ishlayveradi."""
+"""AI yordamchi (Gemini yoki OpenAI). Kalit bo'lmasa yoki xato bersa, bot baribir ishlayveradi."""
+import base64
 import json
 import logging
+import re
 from functools import partial
 from html import escape
 
@@ -12,13 +14,15 @@ from aiogram.types import Message
 
 from . import baza, menyu
 from .matn import bolak
-from .sozlama import ADMIN_ID, AI_KUNLIK, OPENAI_API_KEY, OPENAI_MODEL
+from .sozlama import ADMIN_ID, AI_KUNLIK, GEMINI_API_KEY, GEMINI_MODEL, OPENAI_API_KEY, OPENAI_MODEL
 
 e = partial(escape, quote=False)
 r = Router()
-BOR = bool(OPENAI_API_KEY)
+BOR = bool(GEMINI_API_KEY or OPENAI_API_KEY)
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
 YANGI = "🧹 Yangi suhbat"
-_cl = None
+_cl = {}
+_model = [GEMINI_MODEL]
 
 
 class AI(StatesGroup):
@@ -38,45 +42,101 @@ Parchalarda aniq javob bo'lmasa, "Berilgan bandlarda bu savolga aniq javob yo'q"
 Format: avval 1-2 gapda javob, keyin yangi qatorda "Asos: hujjat kodi, band". Markdown ishlatma."""
 
 
+def _mijoz(nom):
+    if nom not in _cl:
+        from openai import AsyncOpenAI
+        _cl[nom] = AsyncOpenAI(api_key=GEMINI_API_KEY, base_url=GEMINI_URL, timeout=60, max_retries=1) if nom == "gemini" else AsyncOpenAI(api_key=OPENAI_API_KEY, timeout=60, max_retries=1)
+    return _cl[nom]
+
+
+async def _gemini(xabarlar):
+    c = _mijoz("gemini")
+    try:
+        r = await c.chat.completions.create(model=_model[0], messages=xabarlar)
+    except Exception as x:
+        if getattr(x, "status_code", 0) != 404:
+            raise
+        M = [m.id.removeprefix("models/") async for m in await c.models.list()]                 # model nomi eskirgan: hozirgi eng yangi Flash-Lite
+        M = sorted((m for m in M if re.fullmatch(r"gemini-[\d.]+-flash-lite(-latest|-\d+)?", m)), key=lambda m: [int(n) for n in re.findall(r"\d+", m)[:2]])
+        if not M or M[-1] == _model[0]:
+            raise
+        logging.warning("Gemini modeli %s topilmadi, %s ishlatiladi", _model[0], M[-1])
+        _model[0] = M[-1]
+        r = await c.chat.completions.create(model=_model[0], messages=xabarlar)
+    return r.choices[0].message.content
+
+
+async def _openai(xabarlar):
+    def bolim(rol, b):
+        if b["type"] == "image_url":
+            return {"type": "input_image", "image_url": b["image_url"]["url"]}
+        return {"type": "output_text" if rol == "assistant" else "input_text", "text": b["text"]}
+    I = [dict(role=m["role"], content=m["content"] if isinstance(m["content"], str) else [bolim(m["role"], b) for b in m["content"]]) for m in xabarlar]
+    return (await _mijoz("openai").responses.create(model=OPENAI_MODEL, input=I)).output_text
+
+
+async def sora(xabarlar):
+    """Ulangan AI larga navbat bilan yuboradi: avval Gemini, u xato bersa OpenAI. Hammasi xato bersa, birinchisining xatosi chiqadi."""
+    xato = None
+    for bor, f in ((GEMINI_API_KEY, _gemini), (OPENAI_API_KEY, _openai)):
+        if not bor:
+            continue
+        try:
+            t = (await f(xabarlar) or "").strip()
+            if t:
+                return t
+            raise RuntimeError("bo'sh javob")
+        except Exception as x:
+            logging.error("AI xatosi (%s): %s: %s", f.__name__.strip("_"), type(x).__name__, str(x)[:300])
+            xato = xato or x
+    raise xato or RuntimeError("AI kaliti yo'q")
+
+
 async def javob(uid, tarix, qoida=QOIDA):
-    global _cl
     if not BOR:
         return "🤖 AI hozircha ulanmagan.", False
     if uid != ADMIN_ID and baza.ai_soni(uid) >= AI_KUNLIK:
         return f"⏳ Bugungi AI limitingiz tugadi ({AI_KUNLIK} ta savol). Ertaga yana yozing. Botning qolgan bo‘limlari cheklovsiz ishlaydi.", False
     try:
-        if _cl is None:
-            from openai import AsyncOpenAI
-            _cl = AsyncOpenAI(api_key=OPENAI_API_KEY, timeout=60, max_retries=1)
-        x = await _cl.responses.create(model=OPENAI_MODEL, instructions=qoida, input=tarix)
-        t = (x.output_text or "").strip()
-        if not t:
-            raise RuntimeError("bo'sh javob")
+        t = await sora([{"role": "system", "content": qoida}, *tarix])
         baza.ai_qosh(uid)
         return t, True
     except Exception as x:
-        logging.error("AI xatosi: %s: %s", type(x).__name__, str(x)[:300])
         s = str(x).lower()
         if uid == ADMIN_ID:
-            sabab = ("OpenAI hisobida mablag‘ tugagan" if "quota" in s or "billing" in s else "API kalit noto‘g‘ri yoki bekor qilingan" if "api key" in s or "401" in s else
-                     f"«{OPENAI_MODEL}» modeli topilmadi, .env da OPENAI_MODEL ni o‘zgartiring" if "model" in s else str(x)[:200])
+            n = "Gemini" if GEMINI_API_KEY else "OpenAI"
+            sabab = (f"{n} limiti yoki mablag‘i tugagan" if "quota" in s or "billing" in s or "429" in s else f"{n} API kaliti noto‘g‘ri yoki muddati tugagan" if "api key" in s or "401" in s else
+                     f"{n} modeli topilmadi, .env da {n.upper()}_MODEL ni o‘zgartiring" if "model" in s else str(x)[:200])
             return f"❌ AI ishlamadi. Sabab (faqat admin ko‘radi): {sabab}", False
         return "❌ AI hozir javob bera olmadi. Birozdan keyin urinib ko‘ring.", False
 
 
+async def korish(uid, topshiriq, *rasmlar):
+    """Rasm(lar)ga qarab JSON javob; rasmlar orasida izoh matni ham bo'lishi mumkin. AI ulanmagan yoki xato bo'lsa None."""
+    if not BOR:
+        return None
+    try:
+        s = await sora([{"role": "user", "content": [{"type": "text", "text": topshiriq}] + [{"type": "text", "text": b} if isinstance(b, str) else
+            {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(b).decode()}} for b in rasmlar]}])
+        return json.loads(s[s.index("{"):s.rindex("}") + 1])
+    except Exception as x:
+        logging.error("AI rasmga javob bermadi: %s: %s", type(x).__name__, str(x)[:200])
+        return None
+
+
+def limit_bor(uid):
+    return BOR and (uid == ADMIN_ID or baza.ai_soni(uid) < AI_KUNLIK)
+
+
 async def tarjima(L, t):
     """Bilim bazasidagi o'zbekcha qatorlarni tarjima qiladi va bazada eslab qoladi: har bir qator faqat bir marta tarjima qilinadi."""
-    global _cl
     d = baza.tarjima_ol(t, L)
     yoq = [x for x in dict.fromkeys(L) if x not in d]
     if yoq and BOR:
         try:
-            if _cl is None:
-                from openai import AsyncOpenAI
-                _cl = AsyncOpenAI(api_key=OPENAI_API_KEY, timeout=60, max_retries=1)
-            x = await _cl.responses.create(model=OPENAI_MODEL, input=json.dumps(yoq, ensure_ascii=False), instructions=f"Translate each string of this JSON array from Uzbek to {'Russian' if t == 'ru' else 'English'}. "
-                                           "The topic is Revit, AutoCAD and construction. Keep command, menu and tool names as they are. Return only a JSON array of the same length, same order.")
-            s = x.output_text
+            s = await sora([{"role": "system", "content": f"Translate each string of this JSON array from Uzbek to {'Russian' if t == 'ru' else 'English'}. "
+                                           "The topic is Revit, AutoCAD and construction. Keep command, menu and tool names as they are. Return only a JSON array of the same length, same order."},
+                            {"role": "user", "content": json.dumps(yoq, ensure_ascii=False)}])
             y = json.loads(s[s.index("["):s.rindex("]") + 1])
             if len(y) == len(yoq) and all(isinstance(z, str) and z.strip() for z in y):
                 y = dict(zip(yoq, y))
@@ -91,7 +151,7 @@ async def tarjima(L, t):
 async def _bosh(m: Message, state: FSMContext):
     await state.clear()
     if not BOR:
-        izoh = "\n\n🔧 <i>Admin uchun: serverdagi Environment bo‘limiga OPENAI_API_KEY qo‘shing.</i>" if m.from_user.id == ADMIN_ID else ""
+        izoh = "\n\n🔧 <i>Admin uchun: serverdagi Environment bo‘limiga GEMINI_API_KEY qo‘shing.</i>" if m.from_user.id == ADMIN_ID else ""
         return await m.answer("🤖 <b>AI yordamchi</b> vaqtincha ishlamayapti.\n\nSavolingizni shu yerga yozavering: Revit, AutoCAD va ShNQ bazasidan o‘zim topib beraman." + izoh, reply_markup=menyu.bosh)
     await state.set_state(AI.suhbat)
     await m.answer(f"🤖 <b>AI yordamchi</b>\n\nArxitektura, qurilish, Revit yoki AutoCAD bo‘yicha savolingizni yozing.\nKuniga {AI_KUNLIK} ta savol.", reply_markup=menyu.kb([[YANGI, menyu.BOSH]], "Savolingizni yozing"))

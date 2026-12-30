@@ -17,7 +17,7 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import BufferedInputFile, CallbackQuery, ChatMemberUpdated, InlineKeyboardButton as IB, InlineKeyboardMarkup, Message
 
 from . import baza, menyu, til
-from .sozlama import ADMIN_ID, KANAL, OPENAI_API_KEY
+from .sozlama import ADMIN_ID, GEMINI_API_KEY, KANAL, OPENAI_API_KEY
 
 e = partial(escape, quote=False)
 r = Router()
@@ -441,4 +441,4 @@ async def _server(c: CallbackQuery):
     except Exception:
         kanal = "⚠️ tekshirib bo‘lmadi, botni kanalga admin qiling"
     await koz(c, f"🖥 <b>Server holati</b>\n\n✅ Bot ishlayapti: {f'{n // 86400} kun ' if n >= 86400 else ''}{n % 86400 // 3600} soat {n % 3600 // 60} daqiqa\n🌍 Joyi: {e(server.NOMI) if server.MANZIL else 'kompyuter'}\n"
-                 f"🧩 Versiya: {e((os.getenv('RENDER_GIT_COMMIT') or 'mahalliy')[:7])}\n📢 {KANAL}: {kanal}\n🤖 AI: {'✅ ulangan' if OPENAI_API_KEY else '⚠️ kalit qo‘yilmagan'}\n💾 Zaxira: {'✅ bor' if server._pin[0] else 'hali olinmagan'}", KB([T("🔄 Yangilash", "server")], ORQA))
+                 f"🧩 Versiya: {e((os.getenv('RENDER_GIT_COMMIT') or 'mahalliy')[:7])}\n📢 {KANAL}: {kanal}\n🤖 AI: {'✅ Gemini' if GEMINI_API_KEY else '✅ OpenAI' if OPENAI_API_KEY else '⚠️ kalit qo‘yilmagan'}\n💾 Zaxira: {'✅ bor' if server._pin[0] else 'hali olinmagan'}", KB([T("🔄 Yangilash", "server")], ORQA))

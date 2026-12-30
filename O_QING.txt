@@ -9,8 +9,10 @@ FAYLLAR
   archhelp/bilim.py          Revit va AutoCAD bo'limlari
   archhelp/hisob.py          hisoblagichlar
   archhelp/shnq.py           ShNQ / QMQ qidiruvi
-  archhelp/modellar.py       rasm bo'yicha 3D model topish
-  archhelp/ai.py             AI yordamchi
+  archhelp/modellar.py       rasm yoki nom bo'yicha 3D model topish
+  archhelp/moslik.py         skrinshotdan rasmni ajratish va ikki rasm bir xilligini tekshirish
+  archhelp/saytlar.py        kanallar va Poly Haven'dan 3ds Max modellarini qidirish (kanallar ro'yxati: sozlama.py, MODEL_KANALLAR)
+  archhelp/ai.py             AI yordamchi (avval GEMINI_API_KEY, javob bermasa OPENAI_API_KEY)
   archhelp/admin.py          admin panel (/admin), keldi/ketdi xabarnomasi, kunlik hisobot
   archhelp/menyu.py          tugmalar
   archhelp/til.py            uch til (lug'atlar: archhelp/tarjima/*.txt)
@@ -27,7 +29,7 @@ ADMIN BUYRUQLARI
   /xabar   xabarga javob qilib yozilsa, o'sha xabarni hammaga yuboradi (oldin tasdiq so'raydi)
 
 YANGI ShNQ QO'SHISH: shnq_catalog ga hujjat qo'shilgach, python shnq_bazasini_qurish.py
-YANGI 3D MODELLAR: pip install -r requirements-vosita.txt, keyin python telegram_model_search.py (Telegram akkaunt kerak, faqat kompyuterda)
+YANGI 3D MODELLAR: python modellar_yangilash.py, keyin serverga_yuklash.bat (Telegram akkaunt kerak emas, oyiga bir marta yetadi)
 
 .env va *.session fayllarini hech kimga bermang.
 
