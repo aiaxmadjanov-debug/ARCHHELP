@@ -295,9 +295,10 @@ def shahar():
 def hilol():
     import json
     from pathlib import Path
-    x = Xarita("hilol", "Hilol Hotel", 48, 46.5)
+    x = Xarita("hilol", "Hilol Hotel", 48, 103.6)
     d = json.loads(Path(__file__).with_name("hilol_x.json").read_text())
     x.QUTI = [(*(v / 100 for v in b[:6]), "oynak" if b[6] else "beton") for b in d["q"]]
+    x.CHEG = d["chegara"]
     x.katta, x.ESHIK, x.LIFT, x.SIN, x.QAVAT, x.LX = True, d["esh"], d["lift"], d["sin"], d["qavat"], d["lx"]
     x.BOMBA = [(7.2, 28.0), (31.5, 2.5)]                     # A: vestibyul, B: restoran
     x.MARKAZ = [(-13.0, -29.0), (19.0, 40.0)]                # bosqinchilar favvora yonidan, harbiylar atriumdan chiqadi

@@ -25,7 +25,6 @@ RAUND, BOMBA_T, MUZLASH, YUTISH, QOYISH, ZARAR = 105.0, 38.0, 7.0, 5, 3.0, 7.0  
 NARX = {"zilzila": 650, "tezkor": 1500, "drobovik": 1700, "avtomat": 2500, "burgut": 3300, "snayper": 4750, "pulemyot": 5000, "bron": 650, "kaska": 1000, "kit": 200, "portlovchi": 300, "kor": 200, "tutun": 300}
 burchak = lambda w: atan2(sin(w), cos(w))
 qis = lambda x, a, b: max(a, min(b, x))
-LIFT_T = 4.4                                                 # bir qavat yurish vaqti
 K = 1.5                                                      # botlar yo'li: 1.5 m katakchalar
 _n = lambda v: round(v / K)
 
@@ -159,7 +158,7 @@ class Katta(Maydon):
                     self.S[i, j].append(n)
         super().__init__(x, tayyor)
         self.UY = [self._uy(j) for j in (0, 1)]
-        self.TEPA = [a for a in self.QATOR if a[2] > 400]
+        self.TEPA = [a for a in self.QATOR if 400 < a[2] < 700] * 4 + [a for a in self.QATOR if a[2] >= 700]
 
     def _uy(self, tm):
         """Tug'iladigan joylar: markazga yaqin, bir-biridan 1.7 m uzoq bo'sh kataklar."""
@@ -238,7 +237,8 @@ class Katta(Maydon):
         return eng, oq
 
     def bosh_joy(self, x, z, r=R, y=0.0):
-        return abs(x) < self.X - .3 - r and abs(z) < self.Z - .3 - r and not any(x0 - r < x < x1 + r and z0 - r < z < z1 + r and y1 > y + QADAM and y0 < y + BOY - .05 for x0, y0, z0, x1, y1, z1, _ in self.T.get((int(x // self.G_), int(z // self.G_)), ()))
+        C = self.x.CHEG
+        return C[0] + .3 + r < x < C[1] - .3 - r and C[2] + .3 + r < z < C[3] - .3 - r and not any(x0 - r < x < x1 + r and z0 - r < z < z1 + r and y1 > y + QADAM and y0 < y + BOY - .05 for x0, y0, z0, x1, y1, z1, _ in self.T.get((int(x // self.G_), int(z // self.G_)), ()))
 
     def joy(self, x, z, y=0.0):
         g, r = 0.0, .2
@@ -372,7 +372,7 @@ class JangSim:
         self.m, self.bomba = MAYDON.get(xarita) or MAYDON["mahalla"], rejim == "bomba"
         self.nur = self._nur if self.m.ESHIK else self.m.nur
         self.E = [[0.0, 0, 0.0] for _ in self.m.ESHIK]       # ochilishi (0..1), tomoni, yopilishiga qolgan vaqt
-        self.L = [[0, 0.0, "och", 1.0, 0.0, 0, 0.0] for _ in self.m.LIFT]      # qavat, balandlik, holat, eshigi (0..1), vaqt, boradigan qavat, kutish
+        self.L = [[0, 0.0, "och", 1.0, 0.0, 0, 0.0, []] for _ in self.m.LIFT]      # qavat, balandlik, holat, eshigi (0..1), vaqt, boradigan qavat, kutish, navbat
         self.singan, self.darz, self.navb = set(), set(), -1.0
         self.P = [A(i, b, tm[i] if tm else i % 2) for i, b in enumerate(botlar)]
         n = len(botlar)
@@ -441,7 +441,7 @@ class JangSim:
         if t == "i":
             x, y, z = float(d["x"]), float(d["y"]), float(d["z"])
             u, v = hypot(x - p.x, z - p.z), self.vaqt - p.zv
-            if not (abs(x) < self.m.X and abs(z) < self.m.Z and -.1 < y < 9) or u > 9.5 * v + 1.6 or self.faza == "count" and u > .5:
+            if not (abs(x) < self.m.X and abs(z) < self.m.Z and -.1 < y < (23 if self.m.ESHIK else 9)) or u > 9.5 * v + 1.6 or self.faza == "count" and u > .5:
                 p.zv = self.vaqt
                 self.ev.append(["joy", p.i, round(p.x, 2), round(p.y, 2), round(p.z, 2)])
                 return True
@@ -865,49 +865,55 @@ class JangSim:
         return True
 
     def lift(self, p, i, v):
-        """v: 0 yoki 1 (qavat). Ichidan yoki eshik yonidan bosiladi."""
-        if not (0 <= i < len(self.L) and v in (0, 1)) or p.olik > 0:
+        """v: qavat (0 dan). Ichidan yoki eshik yonidan bosiladi. Yo'lda bo'lsa navbatga yoziladi."""
+        if not (0 <= i < len(self.L) and 0 <= v < len(self.m.x.QAVAT)) or p.olik > 0:
             return
         a, l = self.m.LIFT[i], self.L[i]
         if not (a[0] - .5 < p.x < a[2] + 2.8 and a[1] - 1.6 < p.z < a[3] + 1.6):
+            return
+        if l[2] == "yur" or l[5] != l[0] and v not in (l[0], l[5]):
+            if v != l[5] and v not in l[7]:
+                l[7].append(v)
             return
         l[5] = v
         if l[2] == "och" and l[0] == v:
             l[6] = 5.0                                       # shu qavatda ochiq: kutib turadi
         elif l[2] == "yop" and l[0] == v:
             l[2] = "och"
-            self.ev.append(["lift", i, "och", v, round(l[3], 2)])
+            self.ev.append(["lift", i, "och", v, round(l[3], 2), v])
         elif l[2] == "och":
             l[6] = min(l[6], .6)
-        elif l[2] == "tur":
-            l[2], l[4] = ("och", 0.0) if l[0] == v else ("yur", 0.0)
-            self.ev.append(["lift", i, l[2], v, 0])
 
     def _liftlar(self):
+        h = self.m.x.QAVAT
         for i, l in enumerate(self.L):
-            a, h = self.m.LIFT[i], self.m.x.QAVAT
+            a = self.m.LIFT[i]
             if l[2] == "och":
                 if l[3] < 1:
                     l[3] = min(1, l[3] + DT / 1.1)
                     if l[3] >= 1:
-                        l[6] = 5.0
+                        l[6] = 4.0
+                        if l[5] == l[0] and l[7]:
+                            l[5] = l[7].pop(0)
                 elif l[5] != l[0]:
                     l[6] -= DT
                     ostona = any(o.olik <= 0 and abs(o.y - h[l[0]]) < 1.5 and a[2] - .15 < o.x < a[2] + .75 and abs(o.z - a[4]) < a[5] / 2 + .2 for o in self.P)
                     if l[6] <= 0 and not ostona:             # eshik orasida odam bo'lsa yopilmaydi
                         l[2] = "yop"
-                        self.ev.append(["lift", i, "yop", l[5], 1])
+                        self.ev.append(["lift", i, "yop", l[5], 1, l[0]])
+                elif l[7]:
+                    l[5] = l[7].pop(0)
             elif l[2] == "yop":
                 l[3] -= DT / 1.1
                 if l[3] <= 0:
                     l[3], l[4] = 0.0, 0.0
                     l[2] = "yur" if l[5] != l[0] else "och"
-                    self.ev.append(["lift", i, l[2], l[5], 0])
+                    self.ev.append(["lift", i, l[2], l[5], 0, l[0]])
             elif l[2] == "yur":
                 l[4] += DT
-                if l[4] >= LIFT_T:
+                if l[4] >= 1.6 + abs(h[l[5]] - h[l[0]]) / 1.7:
                     l[0], l[2], l[4] = l[5], "och", 0.0
-                    self.ev.append(["lift", i, "och", l[0], 0])
+                    self.ev.append(["lift", i, "och", l[0], 0, l[0]])
 
     def _eshiklar(self):
         """Odam yaqinlashsa eshik undan nariga qarab ochiladi, uzoqlashsa sekin yopiladi."""
