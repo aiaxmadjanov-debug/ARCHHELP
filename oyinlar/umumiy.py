@@ -1,10 +1,11 @@
 """Menyu, profil, reyting, do'kon, kunlik sovg'a, guruhga qo'shilish va admin."""
 import asyncio
+import os
 from datetime import datetime
 
 from aiogram import BaseMiddleware, F, Router
 from aiogram.filters import Command, CommandObject, CommandStart
-from aiogram.types import CallbackQuery, ChatMemberUpdated, KeyboardButton, Message, ReplyKeyboardMarkup
+from aiogram.types import CallbackQuery, ChatMemberUpdated, KeyboardButton, Message, ReplyKeyboardMarkup, WebAppInfo
 
 from archhelp.sozlama import ADMIN_ID
 
@@ -21,7 +22,9 @@ BOTLAR = {"chz": 2}      # yakka o'ynaganda nechta bot raqib
 GURUHDA = F.chat.type.in_({"group", "supergroup"})
 SHAXSIY = F.chat.type == "private"
 _kb = lambda *q: ReplyKeyboardMarkup(keyboard=[[KeyboardButton(text=t) for t in x] for x in q], resize_keyboard=True, input_field_placeholder="O‘yin tanlang 👇")
-MENYU = _kb([OYIN["jang"]], [OYIN["fut"], OYIN["qoch"]], [OYIN["qor"], OYIN["tqq"]], [OYIN["chz"]], ["👥 Guruhga qo‘shish", "🏆 Reyting"], ["👤 Profilim", "💎 Toshlarim"], ["🎁 Kunlik sovg‘a", "📋 Vazifalar"], ["🛍 Do‘kon", "❓ Yordam"])
+TAQU = "🏛 TAQU GAME"
+TAQU_URL = os.getenv("TAQU_URL", "https://aiaxmadjanov-debug.github.io/taqu-game/").strip()      # 3D o'yin manzili; serverda TAQU_URL bo'sh qilib qo'yilsa, bo'lim yo'qoladi
+MENYU = _kb(*([[TAQU]] if TAQU_URL else []), [OYIN["jang"]], [OYIN["fut"], OYIN["qoch"]], [OYIN["qor"], OYIN["tqq"]], [OYIN["chz"]], ["👥 Guruhga qo‘shish", "🏆 Reyting"], ["👤 Profilim", "💎 Toshlarim"], ["🎁 Kunlik sovg‘a", "📋 Vazifalar"], ["🛍 Do‘kon", "❓ Yordam"])
 QOIDA = {
     "jang": "Ikki jamoa: 🔵 Harbiylar va 🔴 Bosqinchilar, har birining o‘z bazasi bor.\n\n🗺 <b>5 xarita:</b> Mahalla, Qishki baza, Tungi zavod, Eski shahar, 🏨 Hilol Hotel\n🏨 <b>Hilol Hotel:</b> 6 qavat, tomoshabinlar zali, trenajyor, restoran, nomer. Lift 1–5-qavatga, zina 6-qavatgacha olib chiqadi, yo‘lni oltin strelkalar ko‘rsatadi. Oyna va idishlar otilsa sinadi\n🔫 <b>Jang:</b> o‘lsangiz, 4 soniyada qaytasiz\n💣 <b>Bomba:</b> 🔴 A yoki B joyiga bomba qo‘yadi, 🔵 to‘xtatadi yoki zararsizlantiradi. O‘lgan keyingi raundni kutadi, qurol do‘kondan olinadi. 5 raund yutgan jamoa g‘olib\n\n👈 Chap barmoq: yurish, 👉 o‘ng barmoq: qarash\n🔥 otish, 🔭 pritsel, ⤴️ sakrash, ⤵️ cho‘kkalash, 1/3 qurol va pichoq\n💣 portlovchi, ✨ ko‘z qamashtiruvchi, 💨 tutun granatasi\n📋 jadval, 📻 ratsiya\n\n🎯 Boshiga otsangiz, ko‘proq zarar va tanga! 🔪 Orqadan pichoq bir zarbada yiqitadi\n🛍 Tangaga snayper, pulemyot va boshqa qurollar olasiz (Jang rejimi)\n\n16 kishigacha birga, odam yetmasa bot qo‘shiladi. Quloqchin taqib, telefonni yotqizib o‘ynang.",
     "fut": "Katta maydonda haqiqiy to‘p bilan futbol! 3 ta gol birinchi bo‘lib urgan jamoa yutadi (1 ga 1 da 5 ta).\n\n👆 Chapda barmoqni suring: yuguradi, to‘pni olib yuradi\n⚽ Tepish: bosib turib qo‘yib yuboring. Uzoqroq tursangiz, kuchliroq va balandroq uchadi. Qisqa bossangiz, pas\n🦵 Chalish: sirpanib to‘pni urib chiqaradi, raqibning oyog‘iga tegsa, yiqitadi!\n💥 Tez yugurib borib turtsangiz ham raqib yiqiladi\n\nNechta bo‘lsangiz ham bo‘ladi: jamoangizni o‘zingiz tanlaysiz, odam yetmasa bot qo‘shiladi.",
@@ -146,6 +149,14 @@ async def _moyin(c: CallbackQuery):
 async def _tanla(m: Message):
     t, k = oyin_xabari(next(k for k, v in OYIN.items() if v == m.text))
     await m.answer(t, reply_markup=k)
+
+
+@r.message(SHAXSIY, F.text == TAQU)
+@r.message(SHAXSIY, Command("taqu"))
+async def _taqu(m: Message):
+    if not TAQU_URL:
+        return await m.answer("🏛 TAQU GAME tez orada ochiladi.")
+    await m.answer("🏛 <b>TAQU GAME</b>\n\nAbituriyentdan talabagacha: 3D kampus, darslar, missiyalar va hazillar. O‘yin qolgan joyidan davom etadi.\n\n<i>Pul, Face ID va HEMIS faqat o‘yin ichida, haqiqiysi emas.</i>", reply_markup=KB([IB(text="🏛 O‘yinni ochish", web_app=WebAppInfo(url=TAQU_URL))]))
 
 
 @r.message(SHAXSIY, F.text == "👥 Guruhga qo‘shish")
