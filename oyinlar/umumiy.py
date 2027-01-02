@@ -12,7 +12,7 @@ from archhelp.sozlama import ADMIN_ID
 from . import azo, hisob, juft, odob, ombor, panel
 from .changalzor import BIZOH, BUYUM, TOSH, Changalzor
 from .chizma import FIGURA
-from .asos import DARAJA, FAOL, IB, KB, OYIN, T, XONA, YUTUQ, bugungi, daraja, e, havola, ism, kochir, orin, rasm_yubor, yubor, yutuq
+from .asos import DARAJA, FAOL, IB, KB, OYIN, T, XONA, YUTUQ, bugungi, daraja, e, faollar, havola, ism, kochir, orin, rasm_yubor, yubor, yutuq
 from .jonli import TUR, Jonli, sahna_tugma, tugma as sahifa_tugma
 from .turnir import Turnir
 
@@ -215,9 +215,8 @@ async def _qb(c: CallbackQuery):
 async def guruhda(bot, m, u, k):
     """Guruhda o'yin ochadi. Xato bo'lsa qisqa matn qaytaradi."""
     chat, mavzu = m.chat.id, m.message_thread_id if m.is_topic_message else None
-    x = FAOL.get(chat)
-    if x and not (isinstance(x, Jonli) and not x.sim):          # kutib turgan maydon yangi o'yinga xalaqit bermaydi
-        return "Bu guruhda o‘yin ketyapti. To‘xtatish: /stop"
+    if sum(o.egasi == u.id for o in faollar(chat)) >= 3:        # o'yinlar soni cheklanmaydi, faqat bitta odam guruhni to'ldirib tashlamasin
+        return "Sizning 3 ta o‘yiningiz ochiq turibdi. Avval o‘shalarni tugating yoki /stop yozing."
     if k in TUR:
         Jonli(bot, chat, u.id, m.chat.title or "", mavzu, tur=k).boshla()
     elif k in SINF:
@@ -258,12 +257,15 @@ async def _buyruq(m: Message, command: CommandObject):
 
 @r.message(Command("stop"), GURUHDA)
 async def _stop(m: Message):
-    o = FAOL.get(m.chat.id)
-    if not o:
+    L = faollar(m.chat.id)
+    if not L:
         return await m.answer("Hozir o‘yin yo‘q. Boshlash: /oyin")
-    if m.from_user.id != o.egasi and (await m.bot.get_chat_member(m.chat.id, m.from_user.id)).status not in ("creator", "administrator"):
+    meniki = [o for o in L if o.egasi == m.from_user.id]     # har kim faqat o'z o'yinini, admin esa hammasini to'xtatadi
+    if not meniki and (await m.bot.get_chat_member(m.chat.id, m.from_user.id)).status not in ("creator", "administrator"):
         return await m.answer("O‘yinni uni ochgan odam yoki guruh admini to‘xtata oladi.")
-    o.v.cancel()
+    for o in meniki or L:
+        if o.v:
+            o.v.cancel()
     await m.answer("🛑 O‘yin to‘xtatildi.", reply_markup=KB([T("🎮 O‘yinlar", "g:menyu")]))
 
 
@@ -498,7 +500,8 @@ async def chempionlar(bot):
 async def _matn(m: Message):
     o = FAOL.get(m.chat.id)
     if o and not m.text.startswith("/"):
-        await o.matn(m)
+        for x in faollar(m.chat.id):
+            await x.matn(m)
         if m.chat.type != "private" or o.bosqich != "xona":
             return
     if m.chat.type == "private":

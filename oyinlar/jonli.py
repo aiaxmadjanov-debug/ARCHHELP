@@ -18,7 +18,7 @@ from archhelp.server import BELGI, MANZIL
 from archhelp.sozlama import ADMIN_ID
 
 from . import hisob, ombor
-from .asos import FAOL, IB, KB, MEN, OYIN, T, XONA, ber, fon, havola, ism, kod, orin, sandiq, tahrir, yubor, yutuq
+from .asos import IB, KB, MEN, OYIN, T, XONA, ber, boshat, fon, havola, ism, joyla, kod, orin, sandiq, tahrir, yubor, yutuq
 from .fut_sim import FutSim
 from .jang_sim import JangSim
 from .jang_xarita import XARITALAR
@@ -110,6 +110,7 @@ class Jonli:
         self.C, self.bosqich, self.tegdi, self.jami, self.emo = [chat], "xona", time.monotonic(), {}, {}
         self.xar, self.rej, self.navb = "", "jang", random.randrange(len(XARITALAR))      # otishma: tanlangan xarita (bo'sh: navbat bilan) va rejim
         self.ov = {}                                         # ovozli aloqa: odam -> [mikrofoni, eshitadimi, opus, sekund boshi, soni]
+        self.asl = self.kod                                  # qo'shimcha maydon bo'lsa, asosiysining kodi
         self.ishlatdi, self.sh = set(), []                   # shu o'yinda kim qaysi kuchni ishlatdi; o'rindagilarning bosh kiyimi
 
     # ------------------------------------------------------------ Telegram tomoni
@@ -130,10 +131,8 @@ class Jonli:
                    [] if self.guruh else [IB(text="📤 Do‘stlarga yuborish", url=f"https://t.me/share/url?url={quote(self.link(), safe='')}&text=" + quote(OYIN[self.tur] + ": seni jangga chaqiraman!"))]))
 
     def boshla(self):
-        eski = FAOL.get(self.chat)
-        if eski and eski.v:
-            eski.v.cancel()
-        FAOL[self.chat] = XONA[self.kod] = self
+        XONA[self.kod] = self
+        joyla(self, self.chat)
         self.v = fon(self._yasha())
         return self
 
@@ -158,8 +157,7 @@ class Jonli:
             raise
         finally:
             XONA.pop(self.kod, None)
-            if FAOL.get(self.chat) is self:
-                del FAOL[self.chat]
+            boshat(self, self.chat)
             YAKKA.pop(self.egasi, None) if YAKKA.get(self.egasi) is self else None
 
     async def _yangila(self, t=None):
@@ -224,6 +222,31 @@ class Jonli:
     def _ega(self):
         return self.egasi if self.egasi in self.W else next(iter(self.W), self.egasi)
 
+    def _bot_orni(self):
+        """Ketayotgan o'yinda bot o'ynayotgan o'rin (avval tirigi). Yo'q bo'lsa None."""
+        if not self.sim or self.sim.tamom:
+            return None
+        L = [i for i, x in enumerate(self.O) if x is None]
+        return min(L, key=lambda i: getattr(self.sim.P[i], "hp", 1) <= 0 or bool(getattr(self.sim.P[i], "olik", 0))) if L else None
+
+    def joy_bor(self, u):
+        """Shu odam kirishi bilan o'ynay oladimi (kutib turmaydimi)."""
+        if u in self.W or u in self.Z or u in self.O:
+            return True
+        return self._bot_orni() is not None if self.sim else len(self.Z) < KOP
+
+    def maydon(self, u):
+        """Asosiy maydonda joy bo'lmasa, shu havolaning o'zida yangi maydon ochiladi: hech kim birovning o'yini tugashini kutmaydi."""
+        if self.jim and self.asl == self.kod:                # botlarga qarshi yakka xona
+            return self
+        L = [self] + [o for o in XONA.values() if type(o) is Jonli and o is not self and o.asl == self.asl]
+        o = next((o for o in L if u in o.W or u in o.Z or u in o.O), None) or next((o for o in L if o.joy_bor(u)), None)
+        if not o:
+            o = Jonli(self.bot, self.chat, u, self.nom, self.mavzu, self.mehmon, self.tur)
+            o.jim, o.asl, XONA[o.kod] = True, self.asl, o
+            o.v = fon(o._yasha())
+        return o
+
     def kir(self, u, w):
         eski = self.W.get(u)
         if u not in self.Z and len(self.Z) >= 60:
@@ -234,7 +257,12 @@ class Jonli:
             self._jamoaga(u)
         if eski and not eski.closed:
             asyncio.create_task(eski.close())
-        if self.sim and u in self.O:                         # aloqa uzilib qaytgan
+        if self.sim and u not in self.O:                     # o'yin ketyapti: kutmaydi, botning o'rniga kiradi
+            i = self._bot_orni()
+            if i is not None:
+                self.O[i], self.nomlar[i], self.J[u] = u, self.Z[u], self.sim.P[i].tm
+                self.sh[i] = (ombor.odam(u) or {}).get("shapka", "")
+        if self.sim and u in self.O:                         # aloqa uzilib qaytgan yoki endi kirgan
             self.sim.P[self.O.index(u)].bot = False
         self.botlar = min(self.botlar, max(KOP - len(self.Z), 0))
         self.ov[u] = [0, 0, 0, 0.0, 0]
@@ -548,6 +576,8 @@ async def _ws(rq):
         if not isinstance(o, Jonli):
             await w.send_json({"t": "yop", "m": "Bu maydon yopilgan. Botdan yangisini oching."})
             return w
+        if type(o) is Jonli:
+            o = o.maydon(u.id)
         w.navbat.put_nowait(json.dumps({"t": "men", "id": u.id}))
         x = o.kir(u.id, w)
         if x:

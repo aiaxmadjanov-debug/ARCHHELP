@@ -11,7 +11,7 @@ from aiogram.types import BufferedInputFile, WebAppInfo
 from archhelp.server import MANZIL
 
 from . import chizma, ombor
-from .asos import FAOL, IB, KB, MEN, OYIN, SALYUT, T, XONA, ber, fon, havola, ism, kod, orin, sandiq, tahrir, yubor, yutuq
+from .asos import FAOL, IB, KB, MEN, OYIN, SALYUT, T, XONA, ber, bosh_xona, boshat, fon, havola, ism, joyla, kod, orin, sandiq, tahrir, yubor, yutuq
 
 JNOM = ["🔴 Qizil", "🔵 Ko‘k", "🟢 Yashil"]
 RBELGI = ["🔴", "🔵", "🟢", "🟠", "🟣", "🩷"]
@@ -144,12 +144,9 @@ class Xona:
 
     # ------------------------------------------------------------ boshlash
     def boshla(self):
-        for c in self.C:
-            x = FAOL.get(c)
-            if x and x.v:
-                x.v.cancel()
-            FAOL[c] = self
         XONA[self.kod] = self
+        for c in self.C:
+            joyla(self, c)
         self.v = fon(self._yur())
         return self
 
@@ -167,8 +164,7 @@ class Xona:
             if self.sahna:
                 self.sahna.tugadi()
             for c in self.C:
-                if FAOL.get(c) is self:
-                    del FAOL[c]
+                boshat(self, c)
 
     def _xona(self):
         t, uz = f"<b>{OYIN[self.tur].upper()}</b>\n\n{self.QOIDA}\n\n", f"📏 {self.uzun_nomi(self.n)}" + (f" ({self.vaqti(self.n)})" if self.vaqti(self.n) else "")
@@ -226,7 +222,7 @@ class Xona:
         if len(self.P) >= max(self.KOP, 6):
             return "Xonada joy qolmadi."
         x = FAOL.get(chat)
-        if x and x is not self:
+        if x and x is not self and x.egasi == u and bosh_xona(x):
             x.v and x.v.cancel()
         self.P.append(u)
         if self.rejim > 1:

@@ -60,9 +60,11 @@ def kochir(eski, yangi):
     x = ombor.holat(f"odob{eski}")
     if x:
         ombor.holat(f"odob{yangi}", x)
+    L = faollar(eski)
     o = FAOL.pop(eski, None)
     if o:
         FAOL[yangi] = o
+    for o in L:
         if hasattr(o, "C"):
             o.C = [yangi if c == eski else c for c in o.C]
         else:
@@ -237,6 +239,36 @@ async def yakun(o, natija, izoh="", sandiqqa=None):
 
 
 # ================================================================ O'YIN XONASI
+def faollar(chat):
+    """Shu chatdagi hamma ochiq o'yinlar: bitta guruhda bir vaqtda bir nechta o'yin ketaveradi."""
+    return [o for o in XONA.values() if not getattr(o, "jim", False) and chat in (getattr(o, "C", None) or [getattr(o, "chat", None)])]
+
+
+def joyla(o, chat):
+    """Yangi o'yin ochildi. Boshqalarning o'yini to'xtatilmaydi, faqat shu odamning o'zi ochib, hech kim kirmagan xonasi yopiladi."""
+    for x in faollar(chat):
+        if x is o or not x.v or x.egasi != o.egasi:
+            continue
+        if chat > 0 and len(getattr(x, "C", [])) < 2 and not any(u != x.egasi for u in getattr(x, "W", {})) or chat < 0 and bosh_xona(x):
+            x.v.cancel()
+    FAOL[chat] = o
+
+
+def bosh_xona(x):
+    """Hali boshlanmagan va egasidan boshqa odam yo'q."""
+    return x.bosqich == "xona" and not getattr(x, "sim", None) and not any(u > 0 and u != x.egasi for u in [*getattr(x, "P", []), *getattr(x, "W", {})])
+
+
+def boshat(o, chat):
+    """O'yin tugadi: shu chatda boshqasi ketayotgan bo'lsa, o'rnini o'sha oladi."""
+    if FAOL.get(chat) is o:
+        L = [x for x in faollar(chat) if x is not o]
+        if L:
+            FAOL[chat] = L[-1]
+        else:
+            del FAOL[chat]
+
+
 class Oyin:
     """Bitta chatdagi o'yin. Voris: tur, kam, kop, qoida, async o'yna()."""
     tur, kam, kop, qoida, oqish, xona = "", 2, 20, "", False, True      # xona=False: odam yig'ilmaydi, darhol boshlanadi
@@ -260,10 +292,8 @@ class Oyin:
             self.ev.clear()
 
     def boshla(self):
-        eski = FAOL.get(self.chat)
-        if eski and eski.v:
-            eski.v.cancel()
-        FAOL[self.chat] = XONA[self.kod] = self
+        XONA[self.kod] = self
+        joyla(self, self.chat)
         self.v = fon(self._yur())
         return self
 
@@ -279,8 +309,7 @@ class Oyin:
             await self.ayt("⚠️ O‘yinda xatolik bo‘ldi, uni to‘xtatdim. Qayta boshlab ko‘ring.")
         finally:
             XONA.pop(self.kod, None)
-            if FAOL.get(self.chat) is self:
-                del FAOL[self.chat]
+            boshat(self, self.chat)
 
     def _xona(self, qoldi):
         return (f"<b>{OYIN[self.tur]}</b>\n\n{self.qoida}\n\n👥 O‘yinchilar ({len(self.P)}): " + ", ".join(ism(u, self.chat) for u in self.P) + f"\n\n{'Kamida ' + str(self.kam) + ' kishi kerak. ' if len(self.P) < self.kam else ''}⏳ {qoldi} soniyadan keyin boshlanadi.",
