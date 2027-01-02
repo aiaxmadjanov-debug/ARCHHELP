@@ -22,11 +22,11 @@ _h = {"asosiy": None, "bot": None, "dp": None, "soni": -1, "fon": []}
 
 
 def yigish():
-    from . import panel, umumiy
+    from . import azo, panel, umumiy
     dp = Dispatcher()
     dp.message.outer_middleware(umumiy.Yoz())
     dp.callback_query.outer_middleware(umumiy.Yoz())
-    dp.include_routers(panel.r, umumiy.r)
+    dp.include_routers(panel.r, azo.r, umumiy.r)
 
     @dp.errors()
     async def xato(ev: ErrorEvent):
@@ -194,6 +194,12 @@ async def ishga(asosiy):
         logging.warning("Admin buyrug'i: %s", x)
     dp = yigish()
     _h.update(bot=bot, dp=dp)
+    from . import azo
+    if azo.GURUH:
+        ok, t = await azo.holat_matni(bot)
+        logging.info("Majburiy obuna %s: %s", azo.GURUH, "tayyor" if ok else "bot guruhda admin emas yoki huquqi kam")
+        if not ok:
+            await asos.yubor(bot, ADMIN_ID, "👥 <b>Majburiy obuna</b>\n\n" + t)
     _h["fon"].append(asyncio.create_task(_soat(bot)))
     logging.info("O'yinlar boti ishga tushdi: @%s", u.username)
     try:

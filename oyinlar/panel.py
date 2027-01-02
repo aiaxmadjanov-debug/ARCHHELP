@@ -17,7 +17,7 @@ from aiogram.types import BufferedInputFile, CallbackQuery, Message
 
 from archhelp.sozlama import ADMIN_ID, PORT
 
-from . import odob, ombor
+from . import azo, odob, ombor
 from .asos import KB, MEN, OYIN, T, XONA, daraja, e, ism, orin, yubor
 
 r = Router()
@@ -110,7 +110,7 @@ def bosh():
     b = sonlar(ombor.bugun())
     return (f"👑 <b>O‘yinlar boti: admin panel</b>\n\n👥 O‘yinchilar: <b>{son('SELECT COUNT(*) FROM odam WHERE faol=1 AND shaxsiy=1')}</b> ta\n💬 Guruhlar: <b>{son('SELECT COUNT(*) FROM guruh WHERE faol=1')}</b> ta\n🟢 Bugun qo‘shildi: {b['keldi']} ta\n🔴 Bugun chiqib ketdi: {b['ketdi']} ta\n🔥 Bugun o‘ynadi: {b['oynadi']} kishi",
             KB([A("📊 Hisobot", "hisob:0"), A("👥 O‘yinchilar", "odam:0:0")], [A("💬 Guruhlar", "guruh:0"), A("🔎 Qidirish", "qidir")], [A("📣 Xabar yuborish", "xabar"), A("🤬 So‘kinish nazorati", "sok")],
-               [A("🔔 Xabarnomalar", "sozla"), A("📄 Ro‘yxat (Excel)", "csv")], [A("🎤 Ovozli aloqa", "ovoz"), A("💾 Zaxira olish", "zaxira")], [A("🖥 Server holati", "server")]))
+               [A("🔔 Xabarnomalar", "sozla"), A("📄 Ro‘yxat (Excel)", "csv")], [A("🔒 Obuna va bloklanganlar", "obuna")], [A("🎤 Ovozli aloqa", "ovoz"), A("💾 Zaxira olish", "zaxira")], [A("🖥 Server holati", "server")]))
 
 
 async def koz(c, t, k):
@@ -168,7 +168,7 @@ def karta(uid):
     n, y = ombor.q("SELECT COALESCE(SUM(oynadi),0),COALESCE(SUM(yutdi),0) FROM stat WHERE id=?", uid)[0]
     f = lambda s: f"{_dm(s)}.{s[:4]}{s[10:16]}" if s else "noma’lum"
     t = (f"👤 <b>{kim(uid, o['ism'], o['username'])}</b>\n\n🆔 <code>{uid}</code>\n📅 Qo‘shilgan: {f(o['kelgan'])}\n🕐 Oxirgi marta: {f(o['oxirgi'])}\n{'⛔ Bloklangan' if o['ban'] else '🟢 Botda' if o['faol'] and o['shaxsiy'] else '💬 Faqat guruhda' if o['faol'] else '🔴 Chiqib ketgan'}\n\n"
-         f"{daraja(o['xp'])[0]}, {o['xp']} tajriba, {o['tanga']} 🪙\n🎮 O‘yinlar: {n}, g‘alaba: {y}\n🎖 Sardor: {o['sardor']} marta\n🤬 So‘kinish: {son('SELECT SUM(jami) FROM sok WHERE id=?', uid)} marta")
+         f"{daraja(o['xp'])[0]}, {o['xp']} tajriba, {o['tanga']} 🪙\n🎮 O‘yinlar: {n}, g‘alaba: {y}\n🎖 Sardor: {o['sardor']} marta\n🤬 So‘kinish: {son('SELECT SUM(jami) FROM sok WHERE id=?', uid)} marta\n🚪 Guruhdan chiqqan: {azo.soni(uid)} / {azo.CHEK}")
     q = [] if uid == ADMIN_ID else ([A("✉️ Xabar yozish", f"yoz:{uid}")] if o["faol"] and o["shaxsiy"] else []) + [A("✅ Blokdan chiqarish" if o["ban"] else "⛔ Bloklash", f"ban:{uid}:{0 if o['ban'] else 1}")]
     ov = [] if uid == ADMIN_ID else [A("🎤 Ovozini ochish" if o["ovoz"] == "0" else "🔇 Ovozini bloklash", f"ovb:{uid}:{0 if o['ovoz'] == '0' else 1}:k")]
     return t + ("\n🔇 Mikrofoni bloklangan" if o["ovoz"] == "0" else ""), KB(q, ov, [A("🎁 +50 🪙", f"tanga:{uid}:50"), A("🎁 +200 🪙", f"tanga:{uid}:200")], [A("👥 O‘yinchilar", "odam:0:0")], ORQA)
@@ -194,9 +194,24 @@ async def _ban(c: CallbackQuery):
     _, _, u, b = c.data.split(":")
     if int(u) == ADMIN_ID:
         return await c.answer("O‘zingizni bloklab bo‘lmaydi.", show_alert=True)
-    ombor.y("UPDATE odam SET ban=? WHERE id=?", int(b), int(u))
-    await c.answer("⛔ Bloklandi. U o‘yinlarda qatnasha olmaydi." if b == "1" else "✅ Blokdan chiqarildi.", show_alert=True)
+    if b == "1":
+        ombor.y("UPDATE odam SET ban=1 WHERE id=?", int(u))
+        ok = await azo.guruhdan_yop(c.bot, int(u))
+    else:
+        ok = await azo.och(c.bot, int(u))
+    await c.answer(("⛔ Bloklandi: botga ham, guruhga ham kira olmaydi." if b == "1" else "✅ Blokdan chiqarildi, guruhga qayta kira oladi.") if ok else ("⛔ Botda bloklandi" if b == "1" else "✅ Botda ochildi") + ", lekin guruhda o‘zgartira olmadim. Botni guruhga admin qiling.", show_alert=True)
     await koz(c, *karta(int(u)))
+
+
+# ---------------- majburiy obuna
+@r.callback_query(F.data.startswith("ad:obuna"))
+async def _obuna(c: CallbackQuery):
+    await c.answer()
+    L = ombor.q("SELECT id,ism FROM odam WHERE ban=1 ORDER BY oxirgi DESC")
+    X = ombor.q("SELECT a.id,o.ism,a.chiqdi FROM azo a LEFT JOIN odam o ON o.id=a.id WHERE a.chiqdi>0 AND COALESCE(o.ban,0)=0 ORDER BY a.chiqdi DESC LIMIT 10")
+    await koz(c, f"🔒 <b>Majburiy obuna</b>: {e(azo.GURUH) or 'o‘chiq'}\n\n{(await azo.holat_matni(c.bot))[1]}\n\nGuruhdan {azo.CHEK} marta chiqqan yoki admin chiqarib yuborgan odam botda ham, guruhda ham bloklanadi.\n\n⛔ Bloklangan: <b>{len(L)}</b> ta"
+              + ("\n\n🚪 <b>Guruhdan chiqqanlar</b>\n" + "\n".join(f"• {kim(i, n)}: {k} / {azo.CHEK}" for i, n, k in X) if X else "") + ("\n\nOchish uchun ismini bosing:" if L else ""),
+              KB(*_varaq("obuna", L, int((c.data.split(":") + ["0"])[2]), lambda x: A(f"⛔ {' '.join((x[1] or 'Ismsiz').split())[:28]}", f"kim:{x[0]}")), ORQA))
 
 
 # ---------------- ovozli aloqa

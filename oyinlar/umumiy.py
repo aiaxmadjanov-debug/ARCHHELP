@@ -9,7 +9,7 @@ from aiogram.types import CallbackQuery, ChatMemberUpdated, KeyboardButton, Mess
 
 from archhelp.sozlama import ADMIN_ID
 
-from . import hisob, juft, odob, ombor, panel
+from . import azo, hisob, juft, odob, ombor, panel
 from .changalzor import BIZOH, BUYUM, TOSH, Changalzor
 from .chizma import FIGURA
 from .asos import DARAJA, FAOL, IB, KB, OYIN, T, XONA, YUTUQ, bugungi, daraja, e, havola, ism, kochir, orin, rasm_yubor, yubor, yutuq
@@ -57,7 +57,9 @@ class Yoz(BaseMiddleware):
                     panel.navbat("guruh", m.chat.id, m.chat.title)
         o = ombor.odam(u.id)
         if o and o["ban"]:
-            return await _yoq(ev, sh, "⛔ Siz bu botda o‘ynay olmaysiz.")
+            return await _yoq(ev, sh, azo.BLOK)
+        if sh and not await azo.darvoza(ev, data["bot"]):     # majburiy obuna
+            return
         q = odob.jazoda(u.id, m.chat.id)
         if q:
             return await _yoq(ev, sh, f"🔇 So‘kinganingiz uchun yana {q} daqiqa o‘ynay olmaysiz.")
@@ -111,7 +113,7 @@ async def _start(m: Message, command: CommandObject):
         await m.answer("🎮 Raqibingiz topildi, boshladik!", reply_markup=MENYU)
         x = await juft.qabul(m.bot, p.split("_", 1)[1], m.from_user)
         return await m.answer(f"ℹ️ {x}", reply_markup=MENYU) if x else None
-    await m.answer(f"🎮 <b>Salom, {ism(m.from_user.id)}!</b>\n\nO‘yinlar maydoniga xush kelibsiz. Zerikish tugadi 😎\n\n🔫 Otishma, ⚽ ko‘cha futboli, 🐏 qo‘chqor jangi, ❄️ qor jangi, 🌴 Changalzorda sarguzasht, ✊ Tosh-Qaychi-Qog‘oz!\n🤖 Bot bilan, 👤 do‘stlar bilan yoki 👥 guruhda jamoa bo‘lib.\n🪙 Tanga yig‘ing, darajangizni oshiring va hafta chempioni bo‘ling 👑\n\nO‘yinni tanlang 👇", reply_markup=MENYU)
+    await m.answer(f"🎮 <b>Salom, {ism(m.from_user.id)}!</b>\n\nO‘yinlar maydoniga xush kelibsiz. Zerikish tugadi 😎\n\n🔫 Otishma, ⚽ ko‘cha futboli, 🐏 qo‘chqor jangi, ❄️ qor jangi, 🌴 Changalzorda sarguzasht, ✊ Tosh-Qaychi-Qog‘oz!\n🤖 Bot bilan, 👤 do‘stlar bilan yoki 👥 guruhda jamoa bo‘lib.\n🪙 Tanga yig‘ing, darajangizni oshiring va hafta chempioni bo‘ling 👑" + (f"\n\n{azo.OGOH}" if azo.GURUH else "") + "\n\nO‘yinni tanlang 👇", reply_markup=MENYU)
 
 
 @r.message(CommandStart(), GURUHDA)
