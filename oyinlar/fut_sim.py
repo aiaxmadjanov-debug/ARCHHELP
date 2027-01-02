@@ -1,5 +1,5 @@
 """Ko'cha futboli dvigateli. To'p mustaqil jism: og'irlik, havo qarshiligi, aylanma (Magnus), sakrash, shtanga. Futbolchi to'pni qadamma-qadam tepib olib yuradi,
-zarba kuchi bosib turishga bog'liq, chalingan yoki qattiq turtilgan odam yiqiladi. Qoidalar sahifa/futbol.html dagi bilan bir xil (raqamlarni ikkalasida birga o'zgartiring)."""
+zarba kuchi bosib turishga bog'liq, chalingan yoki qattiq turtilgan odam yiqiladi. O'z jarima maydonida to'pga tegmay raqibni chalgan jamoaga penalti beriladi. Qoidalar sahifa/futbol.html dagi bilan bir xil (raqamlarni ikkalasida birga o'zgartiring)."""
 from math import atan2, copysign, cos, exp, hypot, pi, sin
 from random import random, uniform
 
@@ -8,14 +8,16 @@ DT, RC, GW, GH, GD = 1 / 60, 3.0, 2.3, 2.7, 1.8      # burchak radiusi, darvoza 
 RP, BR, G, TR = .5, .4, 13.0, .08                             # odam va to'p radiusi, tortishish, shtanga radiusi
 JOY = [(0, -7), (.55, 5), (-.55, 4), (.5, -4), (-.5, -4.5), (0, 8), (.75, 0)]      # to'psiz sheriklarning o'rni: (eni, to'pdan oldinda/orqada)
 GOL, VAQT, CHEK = 3, 150.0, 270.0                             # nechta golgacha, asosiy vaqt, eng ko'p vaqt
-YIQ, YOP = 1.35, .3                                           # yiqilib turish vaqti; zarba to'pga tegishi mumkin bo'lgan oyna
+YIQ, YOP = 1.5, .3                                            # yiqilib turish vaqti; zarba to'pga tegishi mumkin bo'lgan oyna
+PX, PZ, PN = 5.2, 5.6, 5.0                                     # jarima maydoni: yarim eni, chuqurligi; penalti nuqtasi darvozadan shuncha uzoqda
+PHU, PKUT, PYUG, PSAK = 2.0, 8.0, .5, 6.8                     # hushtakdan joylashguncha; tepishga beriladigan vaqt; yugurib kelish; darvozabon sakrash tezligi
 qis = lambda x, a, b: max(a, min(b, x))
 burchak = lambda w: atan2(sin(w), cos(w))
 
 
 class F:
     """Bitta futbolchi. tm 0 tepaga (-z), tm 1 pastga (+z) hujum qiladi."""
-    __slots__ = ("i", "bot", "tm", "x", "z", "vx", "vz", "a", "ix", "iz", "cd", "slip", "tep", "kuchi", "pod", "yiq", "yon", "him", "teg", "oxt", "wins", "kos", "seq", "seqt", "at", "ax", "az", "xato", "shosh", "ildam", "qalqon", "zarba")
+    __slots__ = ("i", "bot", "tm", "x", "z", "vx", "vz", "a", "ix", "iz", "cd", "slip", "tep", "kuchi", "pod", "yiq", "yon", "him", "teg", "oxt", "wins", "kos", "seq", "seqt", "at", "ax", "az", "xato", "shosh", "ildam", "qalqon", "zarba", "sho", "toza")
 
     def __init__(self, i, bot, tm):
         self.i, self.bot, self.tm, self.wins, self.kos, self.seq, self.seqt, self.ix, self.iz = i, bot, tm, 0, 0, 0, 0.0, 0.0, 0.0
@@ -30,6 +32,7 @@ class FutSim:
         self.gol = 5 if len(botlar) == 2 else GOL
         self.P = [F(i, b, tm[i] if tm else i % 2) for i, b in enumerate(botlar)]
         self.ev, self.vaqt, self.round, self.tamom, self.items, self.hisob, self.soat, self.oltin = [], 0.0, 0, None, [], [0, 0], 0.0, False
+        self.pen, self.penb, self.pent, self.penk, self.penv = None, 0, 0.0, None, 0.0      # [tepuvchi, darvozabon, darvoza tomoni], bosqich, bosqich vaqti, mo'ljal, zarbadan keyingi sakrash oynasi
         self.ega, self.ox = None, [None, None]                # to'p kimning nazoratida; har jamoadan oxirgi kim tegdi va qachon
         self.yangi(0)
         self.ft = 0.0
@@ -49,7 +52,8 @@ class FutSim:
                 x, z = (-.5, .5, 0)[y] * self.W * (1 + .2 * (q % 2)), self.L * (.5 + .22 * q)
             p.x, p.z, p.a = x * s, min(z, self.L - 1) * s, pi if p.tm == 0 else 0.0
             p.vx = p.vz = p.cd = p.slip = p.pod = p.yiq = p.him = p.teg = p.at = p.ax = p.az = p.xato = p.ildam = p.qalqon = p.kuchi = 0.0
-            p.tep, p.yon, p.oxt, p.shosh = None, 1, -9.0, uniform(.85, 1)
+            p.tep, p.yon, p.oxt, p.shosh, p.sho, p.toza = None, 1, -9.0, uniform(.85, 1), 0, False
+        self.pen, self.penb, self.penv = None, 0, 0.0
         self.ega, self.ox = None, [None, None]
         self.faza, self.ft = "count", 1.9
         self.ev.append(["round", self.round, tm, [[round(p.x, 2), round(p.z, 2), round(p.a, 2)] for p in self.P]])
@@ -57,6 +61,8 @@ class FutSim:
     # ------------------------------------------------------------ tugmalar
     def zarb(self, p, a, v):
         """Tepish tugmasi qo'yib yuborildi. v: 0 dan 1 gacha kuch."""
+        if self._pen_tugma(p, a, v):
+            return
         if self.faza != "play" or p.cd > 0 or p.yiq > 0 or p.pod > 0:
             return
         p.a, p.tep, p.kuchi, p.cd = a, .1, qis(v, 0, 1), .5
@@ -64,9 +70,9 @@ class FutSim:
 
     def chal(self, p, a):
         """Chalish: oyoqni oldinga cho'zib sirpanadi. To'pga tegsa urib chiqaradi, raqib oyog'iga tegsa yiqitadi."""
-        if self.faza != "play" or p.cd > 0 or p.yiq > 0:
+        if self._pen_tugma(p, a, None) or self.faza != "play" or p.cd > 0 or p.yiq > 0:
             return
-        p.a, p.tep, p.pod, p.cd = a, None, .5, 1.3
+        p.a, p.tep, p.pod, p.cd, p.toza = a, None, .5, 1.3, False
         t = max(p.vx * sin(a) + p.vz * cos(a), 0)
         p.vx, p.vz = sin(a) * (t * .75 + 5.2), cos(a) * (t * .75 + 5.2)
         self.ev.append(["act", p.i, 1])
@@ -74,6 +80,8 @@ class FutSim:
     def ot(self, p, a=None):
         """Bitta tugmali boshqaruv: to'p yaqin bo'lsa tepadi, bo'lmasa chaladi."""
         a = p.a if a is None else a
+        if self._pen_tugma(p, a, .6):
+            return
         (self.zarb(p, a, .7) if hypot(self.b[0] - p.x, self.b[2] - p.z) < 1.9 else self.chal(p, a))
 
     def kuch(self, p, v):
@@ -230,7 +238,12 @@ class FutSim:
         for p in self.P:                                     # tana: to'p urilib qaytadi, yiqilgan odam ham to'siq
             dx, dz = b[0] - p.x, b[2] - p.z
             d, m = hypot(dx, dz) or .01, RP + BR - .06
-            if d < m and b[1] < (.9 if p.yiq > 0 or p.pod > 0 else 2.5):
+            if self.penv > 0 and p is self.pen[1] and b[5] * self.pen[2] > 0 and d < m + (.3 if p.sho else .1) and b[1] < (1.9 if p.sho else 2.3):
+                b[3], b[4], b[5] = b[3] * .4 + uniform(-3, 3), 2.5, -b[5] * uniform(.25, .5)      # darvozabon qaytardi
+                self.ox[p.tm], self.penv = (p, T), 0.0
+                self.ev.append(["qayt", p.i])
+                continue
+            if d < m and b[1] < (1.8 if p.sho else .9 if p.yiq > 0 or p.pod > 0 else 2.5):
                 nx, nz = dx / d, dz / d
                 b[0] += nx * (m - d)
                 b[2] += nz * (m - d)
@@ -290,11 +303,111 @@ class FutSim:
         b, fx, fz = self.b, p.x + sin(p.a) * .85, p.z + cos(p.a) * .85
         if b[1] < .95 and hypot(b[0] - fx, b[2] - fz) < .8 and p.teg <= 0 and not any(o.qalqon > 0 and o.tm != p.tm and hypot(b[0] - o.x, b[2] - o.z) < 1.5 for o in self.P):
             b[3], b[4], b[5], b[6] = sin(p.a) * 7.5 + p.vx * .45, 1.8, cos(p.a) * 7.5 + p.vz * .45, 0.0
-            self.ox[p.tm], p.teg = (p, self.vaqt), .5
+            self.ox[p.tm], p.teg, p.toza = (p, self.vaqt), .5, True
             self.ev.append(["poke", p.i])
         for o in self.P:
             if o.tm != p.tm and hypot(o.x - fx, o.z - fz) < .85:
-                self._yiqit(o, p.vx * .35, p.vz * .35, p)
+                if self._yiqit(o, p.vx * .35, p.vz * .35, p) and not p.toza and self._maydonda(p.tm, o.x, o.z):
+                    return self._penalti(o, p)
+
+    # ------------------------------------------------------------ penalti
+    def _maydonda(self, tm, x, z):
+        """Nuqta tm jamoaning o'z jarima maydonidami."""
+        return abs(x) <= PX and z * (1 if tm == 0 else -1) >= self.L - PZ
+
+    def _penalti(self, o, p):
+        """p o'z jarima maydonida o ni chaldi. Yiqitilgan odam tepadi (u bot bo'lsa, jamoadagi odam), chalgan jamoadan biri darvozada turadi."""
+        sg = 1 if p.tm == 0 else -1
+        uz = lambda q: hypot(q.x - o.x, q.z - o.z)
+        k = min((q for q in self.P if q.tm == o.tm and (not q.bot or q is o)), key=lambda q: (q.bot, uz(q)))
+        D = [q for q in self.P if q.tm == p.tm]
+        q = p if not p.bot else min(D, key=lambda q: (q.bot, abs(sg * self.L - q.z)))
+        self.pen, self.penb, self.pent, self.penk, self.ega = [k, q, sg], 0, 0.0, None, None
+        self.faza, self.ft = "pen", 0.0
+        for f in self.P:
+            f.tep = None
+        self.ev.append(["pen", k.i, q.i, p.i, o.i])
+
+    def _pen_joy(self):
+        """To'p nuqtada, darvozabon chiziqda, qolganlar jarima maydonidan tashqarida."""
+        k, q, sg = self.pen
+        self.penb, self.pent = 1, 0.0
+        self.b = [0.0, BR, sg * (self.L - PN), 0.0, 0.0, 0.0, 0.0]
+        n, m = 0, 2 * int((self.W - 2.4) / 1.7)               # o'rtasi ochiq qoladi: tepuvchiga darvoza ko'rinsin
+        for p in self.P:
+            p.vx = p.vz = p.cd = p.slip = p.pod = p.yiq = p.him = p.ix = p.iz = p.ax = p.az = 0.0
+            p.tep, p.sho, p.a = None, 0, 0.0 if sg > 0 else pi
+            if p is k:
+                p.x, p.z = -.9 * sg, sg * (self.L - PN - 2.4)
+                p.a = atan2(-p.x, sg * 2.4)
+            elif p is q:
+                p.x, p.z, p.a = 0.0, sg * (self.L - RP), pi if sg > 0 else 0.0
+            else:
+                j = n % m
+                p.x = (1 if j % 2 else -1) * (2.9 + j // 2 * 1.7)
+                p.z = sg * (self.L - PZ - 1.6 - n // m * 1.5)
+                n += 1
+        self.bott, self.botq = uniform(1.3, 2.4), uniform(-.04, .1)
+        self.ev.append(["pen2", [[round(p.x, 2), round(p.z, 2), round(p.a, 2)] for p in self.P]])
+
+    def _pen_tugma(self, p, a, v):
+        """Penalti paytidagi tugma. True: tugma penaltiga ishlatildi."""
+        if not self.pen or self.faza != "pen" and not (self.penv > 0 and p is self.pen[1]):
+            return False
+        k, q, sg = self.pen
+        if p is k and self.penb == 1 and self.pent > .5 and v is not None:
+            self.penk = (qis(PN * sin(a) / max(abs(cos(a)), .3), -2.6, 2.6), qis(v, 0, 1))
+            self.penb, self.pent = 2, 0.0
+            self.ev.append(["pent", p.i])
+        elif p is q and (self.penb == 2 or self.faza == "play"):
+            self._sakra(p, 1 if p.ix > .15 else -1 if p.ix < -.15 else 0)
+        return True
+
+    def _sakra(self, q, d):
+        """Darvozabon yonga otiladi."""
+        if d and q.pod <= 0 and q.cd <= 0 and q.yiq <= 0:
+            q.pod, q.sho, q.cd, q.vx, q.vz = .6, d, 1.2, d * PSAK, 0.0
+            self.ev.append(["sho", q.i, d])
+
+    def _pen_qadam(self):
+        k, q, sg = self.pen
+        self.pent += DT
+        if self.penb == 0:
+            if self.pent >= PHU:
+                self._pen_joy()
+            return
+        if q.pod <= 0:                                       # chiziqda yonga siljiydi
+            q.vx = (sin(self.vaqt * 3.1) * .5 if q.bot else qis(q.ix, -1, 1)) * 3.2
+            q.x, q.vz = qis(q.x, -1.5, 1.5), 0.0
+        q.x, q.z, q.a = qis(q.x, -GW + .1, GW - .1), sg * (self.L - RP), pi if sg > 0 else 0.0
+        if self.penb == 1:
+            k.a = atan2(qis(k.ix, -1, 1) * GW * 1.04, sg * PN)
+            if k.bot and self.pent > self.bott or self.pent > PKUT:
+                x = (1 if random() < .5 else -1) * uniform(1.1, 2.1) if random() < .85 else uniform(-.5, .5)
+                self._pen_tugma(k, atan2(x, sg * PN), uniform(.15, .8))
+            return
+        u = min(self.pent / PYUG, 1)                          # yugurib keladi
+        x0, z0, z1 = -.9 * sg, self.L - PN - 2.4, self.L - PN - .75
+        k.x, k.z, k.vx, k.vz, k.a = x0 * (1 - u * .8), sg * (z0 + (z1 - z0) * u), -x0 * .8 / PYUG, sg * (z1 - z0) / PYUG, atan2(-x0, sg * 2.4)
+        x, v = self.penk
+        if q.bot and self.pent > PYUG + self.botq - .05 and not q.sho:
+            self._bot_sakra(q, x)
+        if self.pent < PYUG:
+            return
+        V, h = 11.5 + 6 * v, .5 + 2 * v + max(v - .9, 0) * 9      # ortiqcha kuch: to'p darvoza ustidan o'tadi
+        if k.zarba and v > .4:
+            V, k.zarba = V * 1.25, False
+        t, b = PN / V, self.b
+        b[3], b[4], b[5], b[6] = x / t, (h - BR + G / 2 * t * t) / t, sg * V, 0.0
+        k.teg, k.cd, k.oxt, self.ox[k.tm] = .5, .5, -9.0, (k, self.vaqt)
+        self.faza, self.ft, self.penv = "play", 0.0, .8
+        self.ev.append(["kick", k.i, *(round(x, 2) for x in b)])
+
+    def _bot_sakra(self, q, x):
+        """Bot darvozabon tomonni ko'pincha taxmin qiladi."""
+        d = 1 if x > 0 else -1
+        self._sakra(q, d if random() < .5 else -d)
+        q.cd = max(q.cd, .9)
 
     # ------------------------------------------------------------ bot
     def _oyla(self, p):
@@ -347,7 +460,7 @@ class FutSim:
                     o = max((o for o in T if o is not p), key=lambda o: min(hypot(o.x - q.x, o.z - q.z) for q in self.P if q.tm != p.tm) - abs(hypot(o.x - p.x, o.z - p.z) - 8) * .3)
                     q = hypot(o.x - b[0], o.z - b[2])
                     self.zarb(p, atan2(o.x - b[0], o.z - b[2]), qis((q * .62 - 2.5) / 15, .05, .7))
-            elif self.ega and self.ega.tm != p.tm and .9 < hypot(self.ega.x - p.x, self.ega.z - p.z) < 2.3 and random() < DT * .42:      # chalish
+            elif self.ega and self.ega.tm != p.tm and .9 < hypot(self.ega.x - p.x, self.ega.z - p.z) < 2.3 and random() < DT * (.16 if self._maydonda(p.tm, p.x, p.z) else .42):      # chalish
                 o = self.ega
                 self.chal(p, atan2(o.x + o.vx * .15 - p.x, o.z + o.vz * .15 - p.z))
 
@@ -358,7 +471,7 @@ class FutSim:
 
     # ------------------------------------------------------------ qadam
     def _yur(self, p):
-        oyin = self.faza != "count"
+        oyin = self.faza not in ("count", "pen")
         ix, iz = (p.ix, p.iz) if oyin else (0.0, 0.0)
         d, v = hypot(ix, iz), hypot(p.vx, p.vz)
         if p.yiq > 0 or p.pod > 0:                           # maysada sirpanadi, boshqarib bo'lmaydi
@@ -446,7 +559,7 @@ class FutSim:
             if p.pod > 0:
                 p.pod -= DT
                 if p.pod <= 0:
-                    p.slip = .3                              # o'rnidan turadi
+                    p.slip, p.sho = .3, 0                              # o'rnidan turadi
             if p.bot and self.faza == "play":
                 self._oyla(p)
             elif p.bot:
@@ -456,13 +569,24 @@ class FutSim:
                 if p.tep <= 0 and (self.faza == "play" and self._tep(p) or p.tep < -YOP * .6):
                     p.tep = None
             self._yur(p)
-            if p.pod > 0 and self.faza == "play":
+            if p.pod > 0 and self.faza == "play" and not p.sho:
                 self._sirpan(p)
-        self._toqnash()
+        if self.faza == "pen":
+            self._pen_qadam()
+        elif self.penv > 0:
+            self.penv -= DT
+            q = self.pen[1]
+            if q.bot and not q.sho and self.penv > .7 and q.cd <= 0:
+                self._bot_sakra(q, self.penk[0])
+            if self.penv > 0:
+                q.x, q.a = qis(q.x, -GW + .1, GW - .1), pi if self.pen[2] > 0 else 0.0
+        if self.faza != "pen" or self.penb == 0:
+            self._toqnash()
         if self.faza != "count":
             if self.faza == "play":
                 self._tegish()
-            self._top()
+            if self.faza != "pen" or self.penb == 0:
+                self._top()
         if self.faza == "play":
             self.soat += DT
             z = self.b[2]
@@ -491,10 +615,10 @@ class FutSim:
 
     def surat(self):
         r = round
-        return [[r(p.x, 2), r(p.z, 2), r(p.vx, 2), r(p.vz, 2), r(p.a, 2), r(max(p.cd, 0), 2), r(max(p.slip, 0), 2), r(max(p.pod, 0), 2), r(p.ix, 2), r(p.iz, 2), r(max(p.yiq, 0), 2), p.yon] for p in self.P]
+        return [[r(p.x, 2), r(p.z, 2), r(p.vx, 2), r(p.vz, 2), r(p.a, 2), r(max(p.cd, 0), 2), r(max(p.slip, 0), 2), r(max(p.pod, 0), 2), r(p.ix, 2), r(p.iz, 2), r(max(p.yiq, 0), 2), p.yon, p.sho] for p in self.P]
 
     def qoshimcha(self):
         return {"b": [round(x, 2) for x in self.b], "e_": self.ega.i if self.ega else -1, "so": round(self.soat, 1)}
 
     def boshi(self):
-        return {"W": self.W, "L": self.L, "jamoa": True, "tm": [p.tm for p in self.P], "h": self.hisob, "gol": self.gol, "oltin": self.oltin, **self.qoshimcha()}
+        return {"W": self.W, "L": self.L, "jamoa": True, "tm": [p.tm for p in self.P], "h": self.hisob, "gol": self.gol, "oltin": self.oltin, "pen": [self.pen[0].i, self.pen[1].i, self.penb] if self.pen and self.faza == "pen" else None, **self.qoshimcha()}
